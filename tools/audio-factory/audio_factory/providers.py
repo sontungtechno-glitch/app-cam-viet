@@ -92,7 +92,7 @@ class VbeeProvider:
         self.base = cfg.get("synthesis", "api_base", "https://api.vbee.vn").rstrip("/")
         self.mode = cfg.get("synthesis", "mode", "sync")
         self.fmt = cfg.get("synthesis", "output_format", "wav")
-        self.sample_rate = int(cfg.get("synthesis", "sample_rate", 48000))
+        self.sample_rate = int(cfg.get("synthesis", "sample_rate", 0))
         self.webhook = cfg.get("synthesis", "webhook_url", "")
         self.timeout = float(cfg.get("synthesis", "timeout_s", 60))
         self.retries = int(cfg.get("synthesis", "max_retries", 4))
@@ -140,8 +140,9 @@ class VbeeProvider:
 
     # -- API --------------------------------------------------------------
     def _body(self, text: str, speed: float, voice_code: str, mode: str) -> dict:
-        body = {"text": text, "voiceCode": voice_code, "mode": mode, "outputFormat": self.fmt,
-                "sampleRate": self.sample_rate, "speed": speed}
+        body = {"text": text, "voiceCode": voice_code, "mode": mode, "outputFormat": self.fmt, "speed": speed}
+        if self.sample_rate:  # 0 = let Vbee use the highest rate the voice supports
+            body["sampleRate"] = self.sample_rate
         if mode == "async":
             body["webhookUrl"] = self.webhook
         return body

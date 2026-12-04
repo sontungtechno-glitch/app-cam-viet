@@ -56,7 +56,7 @@ class VbeeProviderTest(unittest.TestCase):
         self.assertEqual(req.get_header("App-id"), "app")
         body = json.loads(req.data)
         self.assertEqual(body, {"text": "Xin chào.", "voiceCode": "hn_female_test", "mode": "sync",
-                                "outputFormat": "wav", "sampleRate": 48000, "speed": 0.9})
+                                "outputFormat": "wav", "speed": 0.9})
 
     def test_proxy_auth_sends_no_token(self):
         seen = []

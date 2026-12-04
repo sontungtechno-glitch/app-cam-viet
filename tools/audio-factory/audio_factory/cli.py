@@ -91,7 +91,7 @@ def _setup(args, cfg: Config, strict: bool):
         content_out = Path(args.out or cfg.work_dir / "mock-content").resolve()
         if content_out == cfg.content_dir.resolve():
             raise SystemExit("mock audio must never be written to the real content/ folder")
-        provider = MockProvider(int(cfg.get("synthesis", "sample_rate", 48000)))
+        provider = MockProvider(int(cfg.get("synthesis", "sample_rate", 0)) or 48000)
         return provider, _voices(args, cfg, True, strict), content_out, cfg.work_dir / "mock-masters"
     if args.allow_draft:
         raise SystemExit("--allow-draft is only for --provider mock: Vbee audio is made from approved text only")
