@@ -28,4 +28,4 @@ Không có Android SDK, Gradle chỉ nạp hai module JVM (vẫn cần truy cậ
 Build nội dung phát hành (không `--dev`) chỉ nhận nội dung `approved` + `safety_checked`.
 
 ## Phiên bản chính
-AGP 9.5.3 (Kotlin tích hợp), Kotlin 2.4.21, Gradle 9.9.3, compileSdk/targetSdk 36, minSdk 24, Room 2.8.5, Compose 1.12, GMA Next-Gen 1.7.0, UMP 4.0.0. Xem `gradle/libs.versions.toml`.
+AGP 9.5.3 (Kotlin tích hợp), Kotlin 2.4.21, Gradle 9.9.3, compileSdk 37, targetSdk 36, minSdk 24, Room 2.8.5, Compose 1.12, GMA Next-Gen 1.7.0, UMP 4.0.0. Xem `gradle/libs.versions.toml`.

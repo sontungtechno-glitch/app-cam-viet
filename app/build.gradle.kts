@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "vn.camviet.app"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "vn.camviet.app"
