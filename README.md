@@ -17,7 +17,7 @@ Tài liệu dự án (quyết định, kiến trúc, schema): thư mục `app-ca
 | `asset_packs:pack_core` | Install-time asset pack (audio/ảnh A0 + A1) | Có |
 | `content/` | Nguồn nội dung (YAML/CSV) | – |
 
-Không có Android SDK, Gradle chỉ nạp hai module JVM.
+Không có Android SDK, Gradle chỉ nạp hai module JVM (vẫn cần truy cập Google Maven để tải plugin Android).
 
 ## Lệnh
 ```bash
