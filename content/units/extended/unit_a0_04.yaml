@@ -19,7 +19,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Em chào bà ạ.", example_km: "ខ្ញុំជម្រាបសួរយាយ។", audio: aud_vi_100301_v1 }
           - { context_track: student, example_vi: "Em chào cô ạ!", example_km: "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100302_v1 }
-          - { context_track: worker, example_vi: "Anh ơi, em hỏi một chút ạ.", example_km: "បង ខ្ញុំសុំសួរបន្តិច។", audio: aud_vi_100303_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, cho em hỏi một chút ạ.", example_km: "បង ខ្ញុំសុំសួរបន្តិច។", audio: aud_vi_100303_v1 }
     dialogues:
       - id: dlg_a0_008_01
         scenario: school

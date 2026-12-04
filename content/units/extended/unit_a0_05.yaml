@@ -120,7 +120,7 @@ lessons:
         explanation_vi: "Khi chưa hiểu, đừng ngại hỏi lại. Câu cứu nguy: Tôi không hiểu. Làm ơn nhắc lại. Làm ơn nói chậm một chút."
         explanation_km: "ពេលមិនទាន់យល់ កុំខ្មាសសួរម្ដងទៀត។ ប្រយោគជួយសង្គ្រោះ៖ Tôi không hiểu។ Làm ơn nhắc lại។ Làm ơn nói chậm một chút។"
         variants:
-          - { context_track: all, example_vi: "Xin lỗi, tôi không hiểu. Làm ơn nhắc lại.", example_km: "សុំទោស ខ្ញុំមិនយល់ទេ។ សូមនិយាយម្ដងទៀត។", audio: aud_vi_100415_v1 }
+          - { context_track: all, example_vi: "Xin lỗi, tôi không hiểu. Làm ơn nhắc lại giúp tôi.", example_km: "សុំទោស ខ្ញុំមិនយល់ទេ។ សូមនិយាយម្ដងទៀត។", audio: aud_vi_100415_v1 }
           - { context_track: student, example_vi: "Các em nghe và nhắc lại.", example_km: "សិស្សៗ ស្ដាប់ ហើយនិយាយតាម។", audio: aud_vi_100416_v1 }
           - { context_track: worker, example_vi: "Anh ơi, em không hiểu. Anh nói chậm một chút được không ạ?", example_km: "បង ខ្ញុំមិនយល់ទេ។ បងអាចនិយាយយឺតបន្តិចបានទេ?", audio: aud_vi_100417_v1 }
     dialogues:
