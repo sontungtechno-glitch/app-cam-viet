@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tên app chính thức chốt ở T7-03 -->
+    <string name="app_name">Cam Viet</string>
+</resources>

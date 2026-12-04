@@ -1,0 +1,6 @@
+audio_id,text_vi,source_ref,voice_id,version,duration_ms,file,review_status
+aud_vi_000001_v1,xin chào,voc_000001,vbee_hn_tbd,1,900,aud_vi_000001_v1.opus,generated
+aud_vi_000002_v1,cảm ơn,voc_000002,vbee_hn_tbd,1,800,aud_vi_000002_v1.opus,generated
+aud_vi_000003_v1,tạm biệt,voc_000003,vbee_hn_tbd,1,850,aud_vi_000003_v1.opus,generated
+aud_vi_000004_v1,vâng,voc_000004,vbee_hn_tbd,1,500,aud_vi_000004_v1.opus,generated
+aud_vi_000005_v1,không,voc_000005,vbee_hn_tbd,1,550,aud_vi_000005_v1.opus,generated

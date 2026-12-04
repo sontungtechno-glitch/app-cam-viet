@@ -1,0 +1,26 @@
+# SAMPLE – draft, Khmer chưa được người bản ngữ duyệt (T2-02)
+unit:
+  id: unit_a0_01
+  level: lvl_a0
+  title_km: "ការស្វាគមន៍"
+  title_vi: "Chào hỏi"
+  order: 1
+  topics: [daily]
+
+lessons:
+  - id: les_a0_001
+    order: 1
+    title_km: "សួស្តី"
+    title_vi: "Xin chào"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000001, voc_000002, voc_000003, voc_000004, voc_000005]
+
+vocab:
+  - { id: voc_000001, word_vi: "xin chào", meaning_km: "សួស្តី", pos: phrase, audio: aud_vi_000001_v1 }
+  - { id: voc_000002, word_vi: "cảm ơn", meaning_km: "អរគុណ", pos: phrase, audio: aud_vi_000002_v1 }
+  - { id: voc_000003, word_vi: "tạm biệt", meaning_km: "លាហើយ", pos: phrase, audio: aud_vi_000003_v1 }
+  - { id: voc_000004, word_vi: "vâng", meaning_km: "បាទ / ចាស", pos: particle, note: "Lễ phép, dùng khi trả lời người lớn tuổi", audio: aud_vi_000004_v1 }
+  - { id: voc_000005, word_vi: "không", meaning_km: "ទេ", pos: adverb, audio: aud_vi_000005_v1 }

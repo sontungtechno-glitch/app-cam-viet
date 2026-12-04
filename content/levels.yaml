@@ -1,0 +1,9 @@
+levels:
+  - id: lvl_a0
+    title_km: "កម្រិតដំបូង"
+    title_vi: "Nhập môn"
+    order: 0
+  - id: lvl_a1
+    title_km: "កម្រិត A1"
+    title_vi: "Sơ cấp A1"
+    order: 1
