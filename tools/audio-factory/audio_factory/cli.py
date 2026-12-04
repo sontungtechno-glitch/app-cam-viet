@@ -228,7 +228,10 @@ def cmd_sample(args, cfg: Config) -> int:
                 raw.write_bytes(res.audio)
                 dst = out / v.name / f"{it.audio_id}_speed{sp}.opus"
                 audio.process(raw, dst, cfg, cfg.work_dir / "tmp")
-                print(f"{dst}  {spoken}")
+                mp3 = out / "listen" / f"{v.name}_{it.audio_id}_speed{sp}.mp3"
+                mp3.parent.mkdir(parents=True, exist_ok=True)
+                audio._run(["ffmpeg", "-hide_banner", "-y", "-i", str(dst), "-c:a", "libmp3lame", "-b:a", "128k", str(mp3)])
+                print(f"{mp3}  {spoken}")
     print(f"\nListen in {out} and set [voices.*] speed in audio_factory.toml.")
     return 0
 

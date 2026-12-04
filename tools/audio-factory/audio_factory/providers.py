@@ -126,7 +126,8 @@ class VbeeProvider:
                 if e.code == 401:
                     raise ProviderError(f"Vbee 401 UNAUTHORIZED: {detail}", fatal=True) from None
                 if e.code == 400:
-                    fatal = "credit" in detail.lower() or "voice" in detail.lower()
+                    low = detail.lower()
+                    fatal = any(w in low for w in ("credit", "voice", "not supported", "package"))
                     raise ProviderError(f"Vbee 400 BAD_REQUEST: {detail}", fatal=fatal) from None
                 if e.code not in (429, 500, 502, 503, 504) or attempt == self.retries:
                     raise ProviderError(f"Vbee HTTP {e.code}: {detail}") from None

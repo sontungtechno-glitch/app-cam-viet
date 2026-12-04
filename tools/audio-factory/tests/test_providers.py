@@ -15,6 +15,7 @@ VOICE = "hn_female_test"
 
 def cfg():
     c = Config.load(ROOT / "audio_factory.toml")
+    c.set("synthesis", "mode", "sync")
     c.set("synthesis", "requests_per_minute", 60000)
     return c
 
@@ -91,6 +92,15 @@ class VbeeProviderTest(unittest.TestCase):
             p.synthesize("Chào.", 1.0, VOICE)
         self.assertTrue(e.exception.fatal)
         self.assertNotIn("s3cr3t-T0K", str(e.exception))
+
+    def test_unsupported_package_is_fatal(self):
+        def opener(req, timeout):
+            raise http_error(400, {"error": {"code": "BAD_REQUEST", "message": "This feature is not supported in user package"}})
+
+        p = VbeeProvider(cfg(), SECRETS, opener=opener, sleep=lambda s: None)
+        with self.assertRaises(ProviderError) as e:
+            p.synthesize("Chào.", 1.0, VOICE)
+        self.assertTrue(e.exception.fatal)
 
     def test_json_body_is_an_error(self):
         p = VbeeProvider(cfg(), SECRETS, opener=lambda r, timeout: FakeResponse(b'{"error":{}}', "application/json"),

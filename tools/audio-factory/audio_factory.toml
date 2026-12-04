@@ -27,8 +27,12 @@ approved_on = "2026-12-04"
 
 [synthesis]
 api_base = "https://api.vbee.vn"
-mode = "sync"            # sync: Realtime API, ≤ 300 ký tự, trả audio ngay. async: Batch API + hỏi trạng thái
-webhook_url = ""         # chỉ cần cho async (Vbee bắt buộc trường này); có thể là URL bất kỳ của bạn
+# async: Batch API + hỏi trạng thái (gói Vbee hiện tại của PO không có Realtime: "not supported in user package").
+# sync: Realtime API, ≤ 300 ký tự, trả audio ngay (cần gói có Realtime).
+mode = "async"
+# Vbee bắt buộc trường này ở async; công cụ không dùng callback mà tự hỏi trạng thái.
+# example.com là tên miền dành riêng (RFC 2606), không ai nhận được callback.
+webhook_url = "https://example.com/camviet-vbee-callback"
 output_format = "wav"    # bản gốc lưu trữ: WAV
 sample_rate = 48000
 requests_per_minute = 30

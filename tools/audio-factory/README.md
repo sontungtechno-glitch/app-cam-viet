@@ -63,8 +63,10 @@ Theo P-007, app phát chậm bằng tốc độ trình phát (0.75×, đã có �
 
 ## Vbee API (api-docs.vbee.vn, kiểm tra 2026-12-04)
 - `POST https://api.vbee.vn/v1/tts`, header `Authorization: Bearer <token>`, `App-Id`.
-- `mode: sync` (Realtime API) cho câu ≤ 300 ký tự, trả luồng audio `wav` ngay (mặc định). Lỗi 429 (quá nhiều yêu cầu đồng thời) được thử lại; 401 hoặc hết credit thì dừng cả lô.
-- `mode: async` (Batch API) cho câu dài: cần `webhook_url`; công cụ hỏi trạng thái `GET /v1/tts/requests/{id}` rồi tải `audioLink` (link hết hạn sau ~3 phút).
+- `mode: async` (Batch API, **mặc định**: gói Vbee hiện tại không có Realtime): Vbee bắt buộc `webhook_url` (để `https://example.com/…`, công cụ không dùng callback); công cụ hỏi trạng thái `GET /v1/tts/requests/{id}` rồi tải `audioLink` trên `vbee.vn` (link hết hạn sau ~3 phút). Máy chạy cần mở `api.vbee.vn`, `vbee.vn`, `*.vbee.vn`.
+- `mode: sync` (Realtime API, cần gói có Realtime) cho câu ≤ 300 ký tự, trả luồng audio `wav` ngay.
+- Lỗi 429 (quá nhiều yêu cầu đồng thời) được thử lại; 401, hết credit hoặc "not supported in user package" thì dừng cả lô.
+- Chạy trong phiên cloud: lưu token làm network secret cho `api.vbee.vn` (Bearer) và đặt `VBEE_APP_ID`, `VBEE_AUTH=proxy` trong biến môi trường; token không bao giờ nằm trên máy chạy.
 
 ## Test
 `python -m unittest discover -s tests` (cần ffmpeg). Chạy trên CI ở `.github/workflows/audio-factory.yml`, cùng `check` và `verify` trên `content/`.
