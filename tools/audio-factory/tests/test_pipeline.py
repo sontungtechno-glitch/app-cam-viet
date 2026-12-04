@@ -1,8 +1,11 @@
 """End-to-end with the mock provider (needs ffmpeg with libopus)."""
 import csv
+import os
+import re
 import shutil
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from audio_factory import cli
@@ -127,7 +130,15 @@ class PipelineTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.run_cli("generate", "--provider", "mock", "--script", str(self.script), "--out", str(self.tmp / "content"))
 
+    def test_vbee_stops_without_key(self):
+        clean = {k: v for k, v in os.environ.items() if not k.startswith("VBEE_")}
+        with mock.patch.dict(os.environ, clean, clear=True):
+            self.assertEqual(self.run_cli("generate", "--provider", "vbee", "--script", str(self.script),
+                                          "--env-file", str(self.tmp / "none.env")), 2)
+
     def test_vbee_stops_without_voice(self):
+        conf = self.config.read_text(encoding="utf-8")
+        self.config.write_text(re.sub(r'voice_code = "[^"]*"', 'voice_code = ""', conf), encoding="utf-8")
         self.assertEqual(self.run_cli("generate", "--provider", "vbee", "--script", str(self.script),
                                       "--env-file", str(self.tmp / "none.env")), 2)
 
