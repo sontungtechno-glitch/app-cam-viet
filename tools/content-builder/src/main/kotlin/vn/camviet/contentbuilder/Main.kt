@@ -13,13 +13,19 @@ fun main(args: Array<String>) {
         packVersion = arg("--pack-version") ?: usage(),
         minAppVersion = arg("--min-app-version")?.toInt() ?: 1,
         dev = "--dev" in args,
+        voicePacks = VOICES.associateWith { BuildOptions.CORE_PACK } + pairs(args, "--voice-pack"),
+        extraPackDirs = pairs(args, "--pack-dir").mapValues { Path.of(it.value) },
     )
     val report = ContentBuilder(options).build()
     println(report.render())
     if (!report.ok) exitProcess(1)
 }
 
+/** Repeated `--name key=value` options. */
+private fun pairs(args: Array<String>, name: String): Map<String, String> =
+    args.toList().zipWithNext().filter { it.first == name }.associate { it.second.substringBefore('=') to it.second.substringAfter('=') }
+
 private fun usage(): Nothing {
-    System.err.println("usage: content-builder --src content --out-db DIR --out-pack DIR --pack-version X.Y.Z [--min-app-version N] [--dev]")
+    System.err.println("usage: content-builder --src content --out-db DIR --out-pack DIR --pack-version X.Y.Z [--min-app-version N] [--dev] [--voice-pack male=pack_voice_male --pack-dir pack_voice_male=DIR]")
     exitProcess(2)
 }

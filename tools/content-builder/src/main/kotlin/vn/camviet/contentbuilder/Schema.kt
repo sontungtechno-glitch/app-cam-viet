@@ -3,11 +3,12 @@ package vn.camviet.contentbuilder
 /**
  * Content DB schema. v1 = levels, units, lessons, vocab, assets, id history.
  * v2 adds lesson objectives, knowledge points + examples, dialogues and authored
- * questions (units/extended/, CONTENT_SCHEMA §8–9). MUST match the Room entities in :core:content
+ * questions (units/extended/, CONTENT_SCHEMA §8–9). v3 splits audio into audio_asset (one row
+ * per clip) and audio_file (one row per clip and voice: female/male). MUST match the Room entities in :core:content
  * (checked in CI by ContentDatabaseOpenTest, which opens a built DB with Room).
  */
 object ContentSchema {
-    const val VERSION = 2
+    const val VERSION = 3
 
     val ddl = listOf(
         "CREATE TABLE meta (key TEXT NOT NULL, value TEXT NOT NULL, PRIMARY KEY(key))",
@@ -16,7 +17,8 @@ object ContentSchema {
         "CREATE TABLE lesson (lesson_id TEXT NOT NULL, unit_id TEXT NOT NULL, ord INTEGER NOT NULL, title_km TEXT NOT NULL, title_vi TEXT NOT NULL, context_track TEXT NOT NULL, content_version INTEGER NOT NULL, PRIMARY KEY(lesson_id))",
         "CREATE TABLE lesson_item (lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, item_type TEXT NOT NULL, item_id TEXT NOT NULL, PRIMARY KEY(lesson_id, ord))",
         "CREATE TABLE vocab (vocab_id TEXT NOT NULL, word_vi TEXT NOT NULL, meaning_km TEXT NOT NULL, note TEXT, pos TEXT NOT NULL, audio_id TEXT, image_id TEXT, context_track TEXT NOT NULL, PRIMARY KEY(vocab_id))",
-        "CREATE TABLE audio_asset (audio_id TEXT NOT NULL, text_vi TEXT NOT NULL, source_ref TEXT NOT NULL, voice_id TEXT NOT NULL, version INTEGER NOT NULL, duration_ms INTEGER NOT NULL, path TEXT NOT NULL, sha256 TEXT NOT NULL, pack TEXT NOT NULL, PRIMARY KEY(audio_id))",
+        "CREATE TABLE audio_asset (audio_id TEXT NOT NULL, text_vi TEXT NOT NULL, source_ref TEXT NOT NULL, version INTEGER NOT NULL, PRIMARY KEY(audio_id))",
+        "CREATE TABLE audio_file (audio_id TEXT NOT NULL, voice TEXT NOT NULL, voice_id TEXT NOT NULL, path TEXT NOT NULL, sha256 TEXT NOT NULL, bytes INTEGER NOT NULL, duration_ms INTEGER NOT NULL, pack TEXT NOT NULL, PRIMARY KEY(audio_id, voice))",
         "CREATE TABLE image_asset (image_id TEXT NOT NULL, path TEXT NOT NULL, sha256 TEXT NOT NULL, alt_km TEXT NOT NULL, alt_vi TEXT NOT NULL, pack TEXT NOT NULL, PRIMARY KEY(image_id))",
         "CREATE TABLE asset_file (path TEXT NOT NULL, pack TEXT NOT NULL, sha256 TEXT NOT NULL, bytes INTEGER NOT NULL, PRIMARY KEY(path))",
         "CREATE TABLE id_redirect (old_id TEXT NOT NULL, new_id TEXT NOT NULL, PRIMARY KEY(old_id))",

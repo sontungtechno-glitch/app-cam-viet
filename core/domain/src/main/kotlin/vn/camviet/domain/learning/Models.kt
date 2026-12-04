@@ -1,14 +1,42 @@
 package vn.camviet.domain.learning
 
-/** A pre-generated audio clip inside an asset pack (never streamed, never TTS at runtime). */
-data class AudioRef(
-    val audioId: String,
+/** Reading voice (two Vbee voices, Hà Nội accent). The learner picks one in Settings. */
+enum class Voice(val key: String, val code: String) {
+    FEMALE("female", "f"),
+    MALE("male", "m");
+
+    val other: Voice get() = if (this == FEMALE) MALE else FEMALE
+
+    companion object {
+        val DEFAULT = FEMALE
+        fun of(key: String?): Voice? = entries.firstOrNull { it.key == key }
+    }
+}
+
+/** One recorded file of a clip, in one voice, inside an asset pack. */
+data class AudioFile(
+    val voice: Voice,
     val pack: String,
     val path: String,
     val sha256: String,
     val bytes: Long,
     val durationMs: Int,
 )
+
+/** A pre-generated clip (never streamed, never TTS at runtime), recorded in one or both voices. */
+data class AudioRef(val audioId: String, val files: List<AudioFile>) {
+    init { require(files.isNotEmpty()) { "$audioId has no file" } }
+
+    /** Files to try in order: the learner's voice first, then the other one as a fallback. */
+    fun inOrder(preferred: Voice): List<AudioFile> =
+        files.sortedBy { if (it.voice == preferred) 0 else 1 }
+
+    companion object {
+        /** Single-voice clip, mainly for tests. */
+        fun single(audioId: String, pack: String, path: String, sha256: String, bytes: Long, durationMs: Int, voice: Voice = Voice.DEFAULT) =
+            AudioRef(audioId, listOf(AudioFile(voice, pack, path, sha256, bytes, durationMs)))
+    }
+}
 
 /** One vocabulary item as shown on a learning card. */
 data class VocabCard(

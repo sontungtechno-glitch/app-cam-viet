@@ -63,11 +63,20 @@ data class AudioAssetEntity(
     @PrimaryKey @ColumnInfo(name = "audio_id") val audioId: String,
     @ColumnInfo(name = "text_vi") val textVi: String,
     @ColumnInfo(name = "source_ref") val sourceRef: String,
-    @ColumnInfo(name = "voice_id") val voiceId: String,
     val version: Int,
-    @ColumnInfo(name = "duration_ms") val durationMs: Int,
+)
+
+/** One recording of a clip in one voice (schema v3). */
+@Entity(tableName = "audio_file", primaryKeys = ["audio_id", "voice"])
+data class AudioFileEntity(
+    @ColumnInfo(name = "audio_id") val audioId: String,
+    /** female | male */
+    val voice: String,
+    @ColumnInfo(name = "voice_id") val voiceId: String,
     val path: String,
     val sha256: String,
+    val bytes: Long,
+    @ColumnInfo(name = "duration_ms") val durationMs: Int,
     val pack: String,
 )
 
@@ -104,15 +113,6 @@ data class IdTombstoneEntity(
 /** Query result: number of items per lesson. */
 data class LessonItemCount(val lessonId: String, val items: Int)
 
-/** Query result: audio_asset joined with asset_file. */
-data class AudioFileRow(
-    val audioId: String,
-    val pack: String,
-    val path: String,
-    val sha256: String,
-    val bytes: Long,
-    val durationMs: Int,
-)
 
 // ---- schema v2: units/extended (CONTENT_SCHEMA §8–9) ----
 

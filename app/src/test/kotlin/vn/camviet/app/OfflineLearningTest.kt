@@ -96,7 +96,7 @@ class OfflineLearningTest {
         assertEquals(2, repo.homeStats(t0 + day + 120_000).streakDays)
 
         // Audio clips, when the content has them, resolve to files inside the app only.
-        content.cards.mapNotNull { it.audio }.forEach { a ->
+        content.cards.mapNotNull { it.audio }.flatMap { it.files }.forEach { a ->
             val uri = app.packLocator.playableUri(a.pack, a.path)
             assertTrue("$uri must be local", uri == null || uri.startsWith("asset:///") || uri.startsWith("file:"))
         }

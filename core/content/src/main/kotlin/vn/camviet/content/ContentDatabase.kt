@@ -49,12 +49,9 @@ interface ContentDao {
     )
     suspend fun vocabInLevel(levelId: String): List<VocabEntity>
 
-    /** Audio clips with their pack file entry (size needed for the integrity check). */
-    @Query(
-        "SELECT a.audio_id AS audioId, a.pack AS pack, a.path AS path, a.sha256 AS sha256, f.bytes AS bytes, " +
-            "a.duration_ms AS durationMs FROM audio_asset a JOIN asset_file f ON f.path = a.path WHERE a.audio_id IN (:ids)",
-    )
-    suspend fun audioFiles(ids: List<String>): List<AudioFileRow>
+    /** Every recorded voice of the given clips. */
+    @Query("SELECT * FROM audio_file WHERE audio_id IN (:ids)")
+    suspend fun audioFiles(ids: List<String>): List<AudioFileEntity>
 
     @Query("SELECT * FROM lesson_objective WHERE lesson_id = :lessonId ORDER BY ord")
     suspend fun objectives(lessonId: String): List<LessonObjectiveEntity>
@@ -93,7 +90,7 @@ interface ContentDao {
     exportSchema = false,
     entities = [
         MetaEntity::class, LevelEntity::class, UnitEntity::class, LessonEntity::class, LessonItemEntity::class,
-        VocabEntity::class, AudioAssetEntity::class, ImageAssetEntity::class, AssetFileEntity::class,
+        VocabEntity::class, AudioAssetEntity::class, AudioFileEntity::class, ImageAssetEntity::class, AssetFileEntity::class,
         IdRedirectEntity::class, IdTombstoneEntity::class,
         // v2
         LessonObjectiveEntity::class, KnowledgePointEntity::class, KpExampleEntity::class,
@@ -111,4 +108,4 @@ abstract class ContentDatabase : RoomDatabase() {
 }
 
 /** Must equal tools/content-builder ContentSchema.VERSION. */
-const val CONTENT_SCHEMA_VERSION = 2
+const val CONTENT_SCHEMA_VERSION = 3

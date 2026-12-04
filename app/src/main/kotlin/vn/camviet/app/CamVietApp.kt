@@ -4,6 +4,10 @@ import android.app.Application
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+import vn.camviet.domain.learning.Voice
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
@@ -40,6 +44,9 @@ class CamVietApp : Application() {
     val packLocator by lazy { PackLocator(this) }
     val assetIntegrity by lazy { AssetIntegrity(this, packLocator) }
     val settings by lazy { SettingsStore.of(this) }
+
+    /** Reading voice for the player (main thread reads it on every play). */
+    val voice: StateFlow<Voice> by lazy { settings.voice.stateIn(appScope, SharingStarted.Eagerly, Voice.DEFAULT) }
     val ads by lazy { AdsGateway(this, ADMOB_APP_ID, appScope) }
 
     /** Offline learning data for every screen (content.db + progress.db). */

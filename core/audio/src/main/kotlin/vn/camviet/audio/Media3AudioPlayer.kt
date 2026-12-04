@@ -13,12 +13,18 @@ import androidx.media3.exoplayer.ExoPlayer
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import vn.camviet.domain.learning.AudioRef
+import vn.camviet.domain.learning.Voice
 
 /**
  * Media3 ExoPlayer for Ogg/Opus clips from asset packs. Must be used on the main thread.
  * Slow mode keeps the pitch (Media3 time stretching). Repeat queues the clip N times.
  */
-class Media3AudioPlayer(context: Context, private val resolver: AudioSourceResolver) : AudioPlayer {
+class Media3AudioPlayer(
+    context: Context,
+    private val resolver: AudioSourceResolver,
+    /** Voice chosen in Settings, read at every play. */
+    private val voice: () -> Voice = { Voice.DEFAULT },
+) : AudioPlayer {
     private val appContext = context.applicationContext
     private val _state = MutableStateFlow<PlaybackState>(PlaybackState.Idle)
     override val state: StateFlow<PlaybackState> = _state
@@ -48,20 +54,21 @@ class Media3AudioPlayer(context: Context, private val resolver: AudioSourceResol
 
     override fun play(ref: AudioRef, mode: PlayMode): Boolean {
         check(Looper.myLooper() == Looper.getMainLooper()) { "play() on main thread" }
-        val uri = resolver.localUri(ref)
-        if (uri == null) {
+        val picked = resolver.pick(ref, voice())
+        if (picked == null) {
             stop()
             _state.value = PlaybackState.Unavailable(ref.audioId)
             return false
         }
         val p = player()
+        val (file, uri) = picked
         val item = MediaItem.Builder().setUri(uri).setMediaId(ref.audioId).build()
         p.stop()
         p.setMediaItems(List(mode.times) { item })
         p.playbackParameters = PlaybackParameters(mode.speed)
         p.prepare()
         p.play()
-        _state.value = PlaybackState.Playing(ref.audioId, mode)
+        _state.value = PlaybackState.Playing(ref.audioId, mode, file.voice)
         return true
     }
 

@@ -47,14 +47,14 @@ class ContentBuilderTest {
         assertEquals(1, report.lessons); assertEquals(1, report.audioClips)
 
         val pack = PackManifest.parse(Files.readString(o.outPack.resolve("manifest.json")))
-        assertEquals("audio/01/aud_vi_000001_v1.opus", pack.files.single().path)
+        assertEquals("audio/01/aud_vi_000001_v1_f.opus", pack.files.single().path)
         val dbManifest = PackManifest.parse(Files.readString(o.outDb.resolve("content_manifest.json")))
         assertEquals(Sha256.of(o.outDb.resolve("content.db")), dbManifest.files.single().sha256)
 
         DriverManager.getConnection("jdbc:sqlite:${o.outDb.resolve("content.db")}").use { c ->
             c.createStatement().use { st ->
                 st.executeQuery("PRAGMA user_version").use { assertEquals(ContentSchema.VERSION, it.getInt(1)) }
-                st.executeQuery("SELECT path, sha256 FROM audio_asset").use {
+                st.executeQuery("SELECT path, sha256 FROM audio_file").use {
                     assertTrue(it.next()); assertEquals(pack.files.single().sha256, it.getString(2))
                 }
                 st.executeQuery("SELECT item_id FROM lesson_item WHERE lesson_id='les_a0_001'").use {
@@ -213,5 +213,72 @@ $questions
       - { id: q_a0_001_04, type: order_words, prompt_km: "រៀប", tokens: ["tên", "Tôi", "Sokha", "là"], answer: "Tôi tên là Sokha" }
       - { id: q_a0_001_05, type: fill_blank, prompt_vi: "Tôi là người ____.", answer: "Campuchia" }
 """
+    }
+
+    // ---- two voices (schema v3) ----
+
+    private fun twoVoices(src: Path, maleStatus: String = "approved", maleFile: Boolean = true) {
+        Files.writeString(src.resolve("audio_registry.csv"),
+            "audio_id,text_vi,source_ref,voice_id,version,duration_ms,file,review_status,voice\n" +
+                "aud_vi_000001_v1,xin chào,voc_000001,vbee_hn_f1,1,900,female/01/a_female.opus,approved,female\n" +
+                "aud_vi_000001_v1,xin chào,voc_000001,vbee_hn_m1,1,950,male/01/a_male.opus,$maleStatus,male\n")
+        Files.createDirectories(src.resolve("audio/female/01")); Files.createDirectories(src.resolve("audio/male/01"))
+        Files.write(src.resolve("audio/female/01/a_female.opus"), byteArrayOf(1, 2, 3))
+        if (maleFile) Files.write(src.resolve("audio/male/01/a_male.opus"), byteArrayOf(4, 5, 6, 7))
+    }
+
+    @Test fun `both voices are packed and listed per voice`() {
+        val src = writeSource(approved = true)
+        twoVoices(src)
+        val o = options(src, dev = false)
+        val report = ContentBuilder(o).build()
+        assertTrue(report.render(), report.ok)
+        assertEquals(mapOf("female" to 1, "male" to 1), report.audioByVoice)
+        val pack = PackManifest.parse(Files.readString(o.outPack.resolve("manifest.json")))
+        assertEquals(setOf("audio/01/aud_vi_000001_v1_f.opus", "audio/01/aud_vi_000001_v1_m.opus"), pack.files.map { it.path }.toSet())
+        DriverManager.getConnection("jdbc:sqlite:${o.outDb.resolve("content.db")}").use { c ->
+            c.createStatement().use { st ->
+                st.executeQuery("SELECT voice, voice_id, bytes, pack FROM audio_file ORDER BY voice").use {
+                    assertTrue(it.next()); assertEquals("female", it.getString(1)); assertEquals(3, it.getLong(3))
+                    assertTrue(it.next()); assertEquals("male", it.getString(1)); assertEquals("vbee_hn_m1", it.getString(2))
+                    assertEquals("pack_core", it.getString(4))
+                }
+                st.executeQuery("SELECT COUNT(*) FROM audio_asset").use { assertEquals(1, it.getInt(1)) }
+            }
+        }
+    }
+
+    @Test fun `release ships only the approved voice and warns`() {
+        val src = writeSource(approved = true)
+        twoVoices(src, maleStatus = "generated")
+        val report = ContentBuilder(options(src, dev = false)).build()
+        assertTrue(report.render(), report.ok)
+        assertEquals(mapOf("female" to 1), report.audioByVoice)
+        assertTrue(report.warnings.any { "only female voice" in it })
+    }
+
+    @Test fun `second voice can go to its own pack`() {
+        val src = writeSource(approved = true)
+        twoVoices(src)
+        val malePack = tmp.root.toPath().resolve("pack_voice_male")
+        val o = options(src, dev = false).copy(voicePacks = mapOf("female" to "pack_core", "male" to "pack_voice_male"),
+            extraPackDirs = mapOf("pack_voice_male" to malePack))
+        val report = ContentBuilder(o).build()
+        assertTrue(report.render(), report.ok)
+        assertEquals(listOf("audio/01/aud_vi_000001_v1_m.opus"), PackManifest.parse(Files.readString(malePack.resolve("manifest.json"))).files.map { it.path })
+        assertEquals(4L, report.packSizes["pack_voice_male"])
+    }
+
+    @Test fun `bad voice rows fail`() {
+        val src = writeSource(approved = true)
+        Files.writeString(src.resolve("audio_registry.csv"),
+            "audio_id,text_vi,source_ref,voice_id,version,duration_ms,file,review_status,voice\n" +
+                "aud_vi_000001_v1,xin chào,voc_000001,v,1,900,a1.opus,approved,robot\n" +
+                "aud_vi_000001_v1,xin chao,voc_000001,v,1,900,a1.opus,approved,female\n" +
+                "aud_vi_000001_v1,xin chào,voc_000001,v,1,900,a1.opus,approved,female\n")
+        val errors = ContentBuilder(options(src, dev = false)).build().errors
+        assertTrue(errors.toString(), errors.any { "voice 'robot'" in it })
+        assertTrue(errors.toString(), errors.any { "two rows for voice female" in it })
+        assertTrue(errors.toString(), errors.any { "different text_vi" in it })
     }
 }

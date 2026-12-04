@@ -29,7 +29,7 @@ class StudyViewModelTest {
     @Before fun main() = Dispatchers.setMain(UnconfinedTestDispatcher())
     @After fun reset() = Dispatchers.resetMain()
 
-    private val audio = AudioRef("aud_vi_000001_v1", "pack_core", "audio/01/a.opus", "x", 1, 900)
+    private val audio = AudioRef.single("aud_vi_000001_v1", "pack_core", "audio/01/a.opus", "x", 1, 900)
     private val cards = listOf(
         VocabCard("voc_000001", "xin chào", "សួស្តី", null, "phrase", audio),
         VocabCard("voc_000002", "cảm ơn", "អរគុណ", null, "phrase", null),

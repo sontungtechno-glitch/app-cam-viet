@@ -1,9 +1,10 @@
 package vn.camviet.app.data
 
-import vn.camviet.content.AudioFileRow
+import vn.camviet.content.AudioFileEntity
 import vn.camviet.content.ContentRepository
 import vn.camviet.content.VocabEntity
 import vn.camviet.domain.content.QuestionPayload
+import vn.camviet.domain.learning.AudioFile
 import vn.camviet.domain.learning.AudioRef
 import vn.camviet.domain.learning.AuthoredQuestion
 import vn.camviet.domain.learning.ContextPreference
@@ -22,6 +23,7 @@ import vn.camviet.domain.learning.SessionResult
 import vn.camviet.domain.learning.Streak
 import vn.camviet.domain.learning.UnitSection
 import vn.camviet.domain.learning.VocabCard
+import vn.camviet.domain.learning.Voice
 import vn.camviet.progress.ProgressRepository
 import java.time.ZoneId
 
@@ -135,7 +137,11 @@ class OfflineLearningRepository(
 
 }
 
-private fun AudioFileRow.toRef() = AudioRef(audioId, pack, path, sha256, bytes, durationMs)
+/** Null when no recording in a voice this app knows exists (text only). */
+private fun List<AudioFileEntity>.toRef(): AudioRef? {
+    val files = mapNotNull { f -> Voice.of(f.voice)?.let { AudioFile(it, f.pack, f.path, f.sha256, f.bytes, f.durationMs) } }
+    return if (files.isEmpty()) null else AudioRef(first().audioId, files)
+}
 
-private fun VocabEntity.toCard(audio: Map<String, AudioFileRow>) =
+private fun VocabEntity.toCard(audio: Map<String, List<AudioFileEntity>>) =
     VocabCard(vocabId, wordVi, meaningKm, note, pos, audioId?.let(audio::get)?.toRef(), contextTrack)

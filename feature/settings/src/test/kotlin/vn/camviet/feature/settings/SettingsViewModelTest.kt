@@ -24,4 +24,11 @@ class SettingsViewModelTest {
         vm.select(ContextPreference.STUDENT)
         assertEquals(ContextPreference.STUDENT, vm.context.value)
     }
+
+    @Test fun `voice is saved`() {
+        val voice = MutableStateFlow(vn.camviet.domain.learning.Voice.FEMALE)
+        val vm = SettingsViewModel(MutableStateFlow(ContextPreference.ALL), {}, voice) { voice.value = it }
+        vm.selectVoice(vn.camviet.domain.learning.Voice.MALE)
+        assertEquals(vn.camviet.domain.learning.Voice.MALE, vm.voice.value)
+    }
 }

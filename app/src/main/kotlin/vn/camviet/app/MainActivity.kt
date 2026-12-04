@@ -30,12 +30,13 @@ import vn.camviet.feature.settings.SettingsViewModel
 class MainActivity : ComponentActivity() {
     private val player by lazy {
         val app = application as CamVietApp
-        Media3AudioPlayer(this, PackAudioResolver(app.packLocator, app.assetIntegrity))
+        Media3AudioPlayer(this, PackAudioResolver(app.packLocator, app.assetIntegrity), voice = { app.voice.value })
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val app = application as CamVietApp
+        app.voice // start reading the saved voice before the first clip plays
         setContent {
             CamVietTheme {
                 Surface(Modifier.fillMaxSize().safeDrawingPadding(), color = CvTheme.colors.background) {
@@ -84,7 +85,9 @@ class MainActivity : ComponentActivity() {
             }
             route == Routes.SETTINGS -> {
                 val vm: SettingsViewModel = viewModel(key = Routes.SETTINGS, factory = viewModelFactory {
-                    initializer { SettingsViewModel(app.settings.contextPreference, app.settings::setContextPreference) }
+                    initializer {
+                        SettingsViewModel(app.settings.contextPreference, app.settings::setContextPreference, app.settings.voice, app.settings::setVoice)
+                    }
                 })
                 SettingsScreen(vm, onBack = { back() })
             }
