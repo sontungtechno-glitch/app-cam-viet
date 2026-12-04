@@ -13,7 +13,7 @@ import vn.camviet.domain.learning.ContextPreference
 
 /**
  * Learner settings (TECH_DESIGN_PHASE1 §6.1): DataStore file datastore/settings.preferences_pb,
- * included in Auto Backup (res/xml/*backup*). No personal data, no ad consent here.
+ * included in Auto Backup (backup_rules.xml, data_extraction_rules.xml). No personal data, no ad consent here.
  */
 class SettingsStore(private val store: DataStore<Preferences>) {
     val contextPreference: Flow<ContextPreference> = store.data.map { p ->
