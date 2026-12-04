@@ -12,7 +12,7 @@ default_voice = "female"
 voice_code = "hn_female_maiphuong_vdts_48k-fhg"
 # Nhãn ổn định ghi vào registry; đổi khi đổi giọng hoặc tốc độ: vbee_hn_<tên>_v1
 voice_id = "vbee_hn_maiphuong_v1"
-# Tốc độ đọc khi tạo (Vbee 0.25–1.9). 0.9 = vừa phải cho người mới học (chờ PO nghe thử bằng lệnh sample).
+# Tốc độ đọc khi tạo (Vbee 0.25–1.9). PO chọn 0.9 cho cả 2 giọng sau khi nghe mẫu (2026-12-04).
 speed = 0.9
 approved_by = "Son Tung (PO)"
 approved_on = "2026-12-04"
