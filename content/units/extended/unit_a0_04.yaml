@@ -1,0 +1,98 @@
+# EXTENDED · schema v2 (đề xuất). content-builder v1 CHƯA đọc thư mục này (xem docs/CONTENT_SCHEMA.md §7).
+# DRAFT – tiếng Việt chờ reviewed_vi; MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt (reviewed_km).
+unit: unit_a0_04
+review: { vi: draft, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_008
+    objectives_vi:
+      - "Chọn cách xưng hô đúng theo tuổi và vai: anh, chị, em, ông, bà, cô."
+      - "Biết tự xưng \"em\" khi nói với người lớn hơn."
+    objectives_km:
+      - "ជ្រើសរើសពាក្យហៅឱ្យត្រូវតាមអាយុ និងតួនាទី៖ anh, chị, em, ông, bà, cô។"
+      - "ដឹងថាត្រូវហៅខ្លួនឯងថា \"em\" ពេលនិយាយជាមួយអ្នកចាស់ជាង។"
+    knowledge_points:
+      - id: kp_a0_008_01
+        type: culture
+        explanation_vi: "Tiếng Việt gọi nhau như trong gia đình. Người nói chọn từ theo tuổi của người nghe so với mình. Với người lớn hơn, mình xưng \"em\"; với người nhỏ hơn, mình xưng \"anh\" hoặc \"chị\"."
+        explanation_km: "ភាសាវៀតណាមហៅគ្នាដូចក្នុងគ្រួសារ។ អ្នកនិយាយជ្រើសពាក្យតាមអាយុរបស់អ្នកស្ដាប់ធៀបនឹងខ្លួន។ ចំពោះអ្នកចាស់ជាង ហៅខ្លួនឯងថា \"em\"; ចំពោះអ្នកក្មេងជាង ហៅខ្លួនឯងថា \"anh\" ឬ \"chị\"។ ស្រដៀងនឹង បង/ប្អូន ក្នុងភាសាខ្មែរ។"
+        variants:
+          - { context_track: all, example_vi: "Em chào bà ạ.", example_km: "ខ្ញុំជម្រាបសួរយាយ។", audio: aud_vi_100301_v1 }
+          - { context_track: student, example_vi: "Em chào cô ạ!", example_km: "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100302_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, em hỏi một chút ạ.", example_km: "បង ខ្ញុំសុំសួរបន្តិច។", audio: aud_vi_100303_v1 }
+    dialogues:
+      - id: dlg_a0_008_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Sokha", text_vi: "Em chào cô ạ!", text_km: "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100304_v1 }
+          - { speaker: "Cô giáo", text_vi: "Chào em!", text_km: "សួស្តីប្អូន!", audio: aud_vi_100305_v1 }
+      - id: dlg_a0_008_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Dara", text_vi: "Em chào anh ạ!", text_km: "ខ្ញុំជម្រាបសួរបង!", audio: aud_vi_100306_v1 }
+          - { speaker: "Anh Nam", text_vi: "Chào em! Em là người mới à?", text_km: "សួស្តីប្អូន! ប្អូនជាបុគ្គលិកថ្មីមែនទេ?", audio: aud_vi_100307_v1 }
+          - { speaker: "Dara", text_vi: "Vâng ạ.", text_km: "បាទ។", audio: aud_vi_100308_v1 }
+    questions:
+      - id: q_a0_008_01
+        type: mcq
+        prompt_km: "អ្នកអាយុ ១៦ ឆ្នាំ។ អ្នកជួបស្ត្រីម្នាក់អាយុ ២២ ឆ្នាំ។ តើអ្នកហៅគាត់ថាអ្វី?"
+        options: [ { id: a, text: "em" }, { id: b, text: "chị" }, { id: c, text: "bà" } ]
+        answer: [b]
+        explanation_km: "គាត់ជាស្ត្រីចាស់ជាងអ្នកបន្តិច ដូច្នេះហៅថា \"chị\"។"
+        explanation_vi: "Người nữ lớn hơn mình một chút → \"chị\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_008_02
+        type: mcq
+        prompt_km: "ពេលនិយាយជាមួយអ្នកចាស់ជាង តើអ្នកហៅខ្លួនឯងថាអ្វី?"
+        options: [ { id: a, text: "em" }, { id: b, text: "anh" }, { id: c, text: "ông" } ]
+        answer: [a]
+        explanation_km: "ហៅខ្លួនឯងថា \"em\" ពេលនិយាយជាមួយអ្នកចាស់ជាង។"
+        explanation_vi: "Xưng \"em\" với người lớn hơn."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_009
+    objectives_vi:
+      - "Giới thiệu các thành viên trong gia đình."
+      - "Dùng \"có\" để nói mình có anh chị em."
+    objectives_km:
+      - "ណែនាំសមាជិកក្នុងគ្រួសារ។"
+      - "ប្រើ \"có\" ដើម្បីនិយាយថាមានបងប្អូន។"
+    knowledge_points:
+      - id: kp_a0_009_01
+        type: grammar
+        explanation_vi: "Mẫu câu: Tôi có + số + người thân. \"Trai\" = nam, \"gái\" = nữ, đặt sau anh / chị / em."
+        explanation_km: "គំរូប្រយោគ៖ Tôi có + ចំនួន + សមាជិកគ្រួសារ។ \"trai\" = ប្រុស, \"gái\" = ស្រី ដាក់ពីក្រោយ anh / chị / em។"
+        variants:
+          - { context_track: all, example_vi: "Tôi có một anh trai và hai em gái.", example_km: "ខ្ញុំមានបងប្រុសម្នាក់ និងប្អូនស្រីពីរនាក់។", audio: aud_vi_100309_v1 }
+          - { context_track: student, example_vi: "Gia đình mình có năm người.", example_km: "គ្រួសារខ្ញុំមានប្រាំនាក់។", audio: aud_vi_100310_v1 }
+          - { context_track: worker, example_vi: "Bố mẹ tôi ở Campuchia.", example_km: "ឪពុកម្ដាយខ្ញុំនៅកម្ពុជា។", audio: aud_vi_100311_v1 }
+    dialogues:
+      - id: dlg_a0_009_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "A", text_vi: "Gia đình bạn có mấy người?", text_km: "គ្រួសារអ្នកមានប៉ុន្មាននាក់?", audio: aud_vi_100312_v1 }
+          - { speaker: "B", text_vi: "Gia đình tôi có bốn người: bố, mẹ, em gái và tôi.", text_km: "គ្រួសារខ្ញុំមានបួននាក់៖ ឪពុក ម្ដាយ ប្អូនស្រី និងខ្ញុំ។", audio: aud_vi_100313_v1 }
+    questions:
+      - id: q_a0_009_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ"
+        pairs:
+          - { left: "anh trai", right: "បងប្រុស" }
+          - { left: "em gái", right: "ប្អូនស្រី" }
+          - { left: "bố", right: "ឪពុក" }
+        context_track: all
+        difficulty: 1
+      - id: q_a0_009_02
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំមានប្អូនប្រុសពីរនាក់"
+        tokens: ["có", "em trai", "Tôi", "hai"]
+        answer: "Tôi có hai em trai"
+        explanation_km: "Tôi + có + ចំនួន + សមាជិកគ្រួសារ។"
+        explanation_vi: "Tôi + có + số + người thân."
+        context_track: all
+        difficulty: 2
