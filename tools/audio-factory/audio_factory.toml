@@ -36,7 +36,7 @@ webhook_url = "https://example.com/camviet-vbee-callback"
 output_format = "wav"    # bản gốc lưu trữ: WAV
 # 0 = tần số cao nhất giọng hỗ trợ (Mai Phương chỉ nhận 8000/16000/22050 dù tên có "48k").
 sample_rate = 0
-requests_per_minute = 30
+requests_per_minute = 90
 max_retries = 4
 timeout_s = 60
 

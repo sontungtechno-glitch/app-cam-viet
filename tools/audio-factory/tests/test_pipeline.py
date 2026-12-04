@@ -112,6 +112,13 @@ class PipelineTest(unittest.TestCase):
         row = Registry(self.out / "audio_registry.csv").get("aud_vi_100009_v1", "male")
         self.assertEqual(row["text_spoken"], "Tôi tên là Xô-kha.")
 
+    def test_approvals_overlay_needs_exact_text(self):
+        from audio_factory import script
+        items = [script.ScriptItem("aud_vi_000001_v1", "xin chào", "voc_000001", "vocab", "all", "draft"),
+                 script.ScriptItem("aud_vi_000002_v1", "cảm ơn bạn", "voc_000002", "vocab", "all", "draft")]
+        script.apply_approvals(items, {"aud_vi_000001_v1": "xin chào", "aud_vi_000002_v1": "cảm ơn"})
+        self.assertEqual([i.status for i in items], ["approved", "draft"])
+
     def test_one_voice_only(self):
         self.assertEqual(self.generate("--voice", "male", "--ids", "aud_vi_000001_v1"), 0)
         reg = Registry(self.out / "audio_registry.csv")

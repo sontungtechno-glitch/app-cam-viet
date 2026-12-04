@@ -23,7 +23,7 @@ def _items(args, cfg: Config) -> list[script.ScriptItem]:
     if args.ids:
         wanted = set(",".join(args.ids).split(","))
         items = [i for i in items if i.audio_id in wanted]
-    items = script.dedupe(items)
+    items = script.dedupe(script.apply_approvals(items, script.load_approvals(HERE / "approvals")))
     return items[: args.limit] if args.limit else items
 
 

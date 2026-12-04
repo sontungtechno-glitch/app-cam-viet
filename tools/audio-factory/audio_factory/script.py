@@ -102,3 +102,24 @@ def dedupe(items: list[ScriptItem]) -> list[ScriptItem]:
     for i in items:
         out.setdefault(i.audio_id, i)
     return sorted(out.values(), key=lambda i: i.audio_id)
+
+
+def load_approvals(folder: Path) -> dict[str, str]:
+    """approvals/*.csv: Vietnamese text approved for audio, audio_id -> exact approved text.
+
+    Audio is Vietnamese only, so it is approved separately from the Khmer review (T2-02).
+    An approval only counts while the content still has exactly the approved text."""
+    out: dict[str, str] = {}
+    for f in sorted(folder.glob("*.csv")):
+        with f.open(encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if (r.get("status") or "").strip() == "approved":
+                    out[r["audio_id"].strip()] = r["text_vi"].strip()
+    return out
+
+
+def apply_approvals(items: list[ScriptItem], approvals: dict[str, str]) -> list[ScriptItem]:
+    for i in items:
+        if approvals.get(i.audio_id) == i.text_vi:
+            i.status = "approved"
+    return items
