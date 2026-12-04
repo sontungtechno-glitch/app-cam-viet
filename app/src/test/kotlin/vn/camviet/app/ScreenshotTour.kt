@@ -22,6 +22,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import org.robolectric.shadows.ShadowLooper
 import vn.camviet.audio.AudioPlayer
 import vn.camviet.audio.PlayMode
 import vn.camviet.audio.PlaybackState
@@ -59,8 +60,10 @@ class ScreenshotTour {
     private var frame = 0
     private var screen by mutableStateOf<@Composable () -> Unit>({})
 
-    @Test fun tour() = runBlocking {
+    @Test fun tour() {
         assumeTrue("run with -Pscreenshots", System.getProperty("camviet.screenshots") == "true")
+        // Open both databases and pick the lesson before any screen runs (no lock waits on the main thread).
+        val lessonId = runBlocking { app.contentRepository(); app.progressRepository(); pickLesson() }
         compose.setContent {
             CamVietTheme(dark = false) {
                 Surface(Modifier.fillMaxSize().safeDrawingPadding(), color = CvTheme.colors.background) { screen() }
@@ -69,11 +72,12 @@ class ScreenshotTour {
         val now = System.currentTimeMillis()
 
         // 1. Home, first launch.
-        show { HomeScreen(HomeViewModel(app.learning), onOpenLesson = {}, onReview = {}, onSettings = {}) }
+        val home = HomeViewModel(app.learning)
+        show { HomeScreen(home, onOpenLesson = {}, onReview = {}, onSettings = {}) }
+        waitFor { !home.ui.value.loading }
         shot("01_home_first_launch")
 
         // 2. Lesson with the most question kinds.
-        val lessonId = pickLesson()
         val vm = StudyViewModel(app.learning, SilentPlayer, StudyMode.Lesson(lessonId), random = Random(SEED))
         show { StudyScreen(vm, onExit = {}) }
         waitLoaded(vm)
@@ -104,12 +108,14 @@ class ScreenshotTour {
             vm.next()
             idle()
         }
-        compose.waitUntil(5_000) { vm.ui.value.saved }
+        waitFor { vm.ui.value.saved }
         idle()
         shot("04_lesson_result")
 
         // 3. Home after the lesson: progress, streak.
-        show { HomeScreen(HomeViewModel(app.learning, clock = { now }), onOpenLesson = {}, onReview = {}, onSettings = {}) }
+        val homeAfter = HomeViewModel(app.learning, clock = { now })
+        show { HomeScreen(homeAfter, onOpenLesson = {}, onReview = {}, onSettings = {}) }
+        waitFor { !homeAfter.ui.value.loading && homeAfter.ui.value.stats?.studiedToday == true }
         shot("05_home_after_lesson")
 
         // 4. Review two days later (spaced repetition).
@@ -120,7 +126,7 @@ class ScreenshotTour {
         (review.ui.value.phase as? StudySession.Phase.Quiz)?.let { review.answer(rightAnswer(it.question)); idle(); shot("06_review_answered") }
 
         // 5. Settings: learner context + reading voice.
-        app.settings.setVoice(Voice.FEMALE)
+        runBlocking { app.settings.setVoice(Voice.FEMALE) }
         show {
             SettingsScreen(SettingsViewModel(app.settings.contextPreference, app.settings::setContextPreference, app.settings.voice, app.settings::setVoice), onBack = {})
         }
@@ -144,10 +150,20 @@ class ScreenshotTour {
 
     private fun show(content: @Composable () -> Unit) { screen = content; idle() }
 
-    private fun waitLoaded(vm: StudyViewModel) { compose.waitUntil(10_000) { !vm.ui.value.loading }; idle() }
+    private fun waitLoaded(vm: StudyViewModel) = waitFor { !vm.ui.value.loading }
+
+    /** Lets IO work finish and its results reach the main thread. */
+    private fun waitFor(condition: () -> Boolean) {
+        val end = System.currentTimeMillis() + 30_000
+        while (!condition()) {
+            check(System.currentTimeMillis() < end) { "timed out" }
+            ShadowLooper.idleMainLooper(); Thread.sleep(20)
+        }
+        idle()
+    }
 
     private fun idle() {
-        repeat(3) { compose.waitForIdle(); Thread.sleep(50) }
+        repeat(3) { ShadowLooper.idleMainLooper(); compose.waitForIdle(); Thread.sleep(50) }
     }
 
     private fun shot(name: String) {
