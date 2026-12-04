@@ -104,8 +104,8 @@ def process(master: Path, out: Path, cfg, work: Path) -> dict:
               "-application", "audio", "-map_metadata", "-1", str(out)])
 
     encode(gain)
-    # Short clips: R128 gating, padding and the limiter shift the result; correct once or twice.
-    for _ in range(2):
+    # Short clips: R128 gating, padding and the limiter shift the result; correct a few times.
+    for _ in range(4):
         got = measure(out).lufs
         if got == float("-inf") or abs(got - target) <= 0.3:
             break
@@ -138,7 +138,9 @@ def qc(release: Path, master: Path | None, syllables: int, speed: float, cfg) ->
         r.errors.append(f"channels={info['channels']} (need mono)")
     if r.duration_ms < int(Q("min_duration_ms", 250)):
         r.errors.append(f"too short: {r.duration_ms} ms")
-    tol = float(L("tolerance_lu", 1.0)) + (0.5 if r.duration_ms < 1000 else 0)
+    # EBU R128 integrated loudness is not reliable below ~1 s (400 ms gating blocks, padding,
+    # limiter ceiling on one-syllable words), so single words get a wider window.
+    tol = float(L("tolerance_lu", 1.0)) + (1.5 if r.duration_ms < 1000 else 0)
     if m.lufs == float("-inf") or abs(m.lufs - float(L("target_lufs", -16))) > tol:
         r.errors.append(f"loudness {m.lufs:.1f} LUFS, target {L('target_lufs')} ± {tol}")
     if m.true_peak > float(L("true_peak_db", -1.5)) + 0.5:

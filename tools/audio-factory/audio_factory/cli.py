@@ -151,8 +151,9 @@ def cmd_generate(args, cfg: Config) -> int:
     reg = Registry(content / "audio_registry.csv")
     plan = pipeline.make_plan(_items(args, cfg), reg, cfg, args.provider, voices, masters,
                               content / "audio", args.allow_draft, args.take)
-    if args.force:
-        for j in plan.by("up_to_date"):
+    if args.force:  # re-process from cached masters (no API cost unless a master is missing)
+        for j in plan.by("up_to_date") + [j for j in plan.by("rejected")
+                                          if (reg.get(j.item.audio_id, j.voice.name) or {}).get("notes", "").startswith("auto-qc")]:
             j.action = "generate"
     _print_plan(plan)
     if not plan.by("generate"):
@@ -386,7 +387,7 @@ def build_parser() -> argparse.ArgumentParser:
         sp.add_argument("--take", type=int, default=1, help="ask for a new take of the selected clips")
         if name == "generate":
             sp.add_argument("--yes", action="store_true", help="confirm spending Vbee credits")
-            sp.add_argument("--force", action="store_true", help="re-process clips that are up to date")
+            sp.add_argument("--force", action="store_true", help="re-process up-to-date and auto-QC-rejected clips from cached masters")
             sp.add_argument("--env-file", default=str(DEFAULT_ENV))
             sp.add_argument("--skip-compliance-check", action="store_true")
     sp = sub.add_parser("sample", help="listening test: a few clips at several speeds per voice")
