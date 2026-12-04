@@ -32,7 +32,7 @@ import java.time.ZoneId
 class OfflineLearningRepository(
     private val content: suspend () -> ContentRepository,
     private val progress: suspend () -> ProgressRepository,
-    private val contextPreference: () -> ContextPreference = { ContextPreference.ALL },
+    private val contextPreference: suspend () -> ContextPreference = { ContextPreference.ALL },
     private val zone: () -> ZoneId = ZoneId::systemDefault,
 ) : LearningRepository {
 
@@ -127,7 +127,8 @@ class OfflineLearningRepository(
         val vocab = c.vocabByIds(ids).associateBy { it.vocabId }
         val audio = c.audioFiles(vocab.values.mapNotNull { it.audioId }.toSet())
         // Keep the most-overdue-first order; ids no longer in content are skipped.
-        return ids.mapNotNull { vocab[it]?.toCard(audio) }.filter { contextPreference().shows(it.contextTrack) }
+        val pref = contextPreference()
+        return ids.mapNotNull { vocab[it]?.toCard(audio) }.filter { pref.shows(it.contextTrack) }
     }
 
     override suspend fun recordResult(result: SessionResult) = progress().record(result)

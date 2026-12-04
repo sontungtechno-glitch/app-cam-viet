@@ -10,6 +10,7 @@ import kotlinx.coroutines.withContext
 import vn.camviet.app.data.OfflineLearningRepository
 import vn.camviet.domain.learning.LearningRepository
 import vn.camviet.progress.ProgressRepository
+import vn.camviet.progress.SettingsStore
 import vn.camviet.ads.AdsGateway
 import vn.camviet.assets.AssetIntegrity
 import vn.camviet.assets.PackLocator
@@ -38,11 +39,16 @@ class CamVietApp : Application() {
     val progressDb by lazy { ProgressDbFactory.open(this) }
     val packLocator by lazy { PackLocator(this) }
     val assetIntegrity by lazy { AssetIntegrity(this, packLocator) }
+    val settings by lazy { SettingsStore.of(this) }
     val ads by lazy { AdsGateway(this, ADMOB_APP_ID, appScope) }
 
     /** Offline learning data for every screen (content.db + progress.db). */
     val learning: LearningRepository by lazy {
-        OfflineLearningRepository(content = { contentRepository() }, progress = { progressRepository() })
+        OfflineLearningRepository(
+            content = { contentRepository() },
+            progress = { progressRepository() },
+            contextPreference = { settings.contextPreference() },
+        )
     }
 
     private val progressRepo by lazy { ProgressRepository(progressDb) }

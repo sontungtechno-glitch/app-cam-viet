@@ -83,3 +83,16 @@ class ProgressRepositoryTest {
         assertEquals(listOf(100 * day), repo.studyTimesSince(0))
     }
 }
+
+@RunWith(RobolectricTestRunner::class)
+class SettingsStoreTest {
+    @Test fun `context preference defaults to all and is saved`() = runBlocking {
+        val app = RuntimeEnvironment.getApplication()
+        val store = SettingsStore.of(app)
+        assertEquals(vn.camviet.domain.learning.ContextPreference.ALL, store.contextPreference())
+        store.setContextPreference(vn.camviet.domain.learning.ContextPreference.WORKER)
+        assertEquals(vn.camviet.domain.learning.ContextPreference.WORKER, store.contextPreference())
+        // The file name the backup rules expect.
+        assertTrue(java.io.File(app.filesDir, "datastore/settings.preferences_pb").exists())
+    }
+}

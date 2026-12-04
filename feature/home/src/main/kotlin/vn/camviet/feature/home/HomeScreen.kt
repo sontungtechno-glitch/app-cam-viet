@@ -28,6 +28,7 @@ import vn.camviet.domain.learning.LessonSummary
 
 object HomeLabels {
     const val appName = "Cam Viet"
+    const val settings = "⚙ ការកំណត់ · Cài đặt"
     const val continueLesson = "បន្តរៀន · Học tiếp"
     const val allDone = "បានរៀនគ្រប់មេរៀន · Đã học hết bài"
     fun streak(days: Int) = "🔥 $days ថ្ងៃ · $days ngày liên tiếp"
@@ -41,23 +42,32 @@ object HomeLabels {
  * (P-008), never inside lesson cards.
  */
 @Composable
-fun HomeScreen(viewModel: HomeViewModel, onOpenLesson: (String) -> Unit, onReview: () -> Unit, modifier: Modifier = Modifier) {
+fun HomeScreen(
+    viewModel: HomeViewModel,
+    onOpenLesson: (String) -> Unit,
+    onReview: () -> Unit,
+    onSettings: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     val ui by viewModel.ui.collectAsStateWithLifecycle()
     Box(modifier.fillMaxSize()) {
         when {
             ui.error != null -> Text("${HomeLabels.broken} (${ui.error})", style = CvType.bodyKm, modifier = Modifier.padding(16.dp))
             ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
-            else -> HomeContent(ui, onOpenLesson, onReview)
+            else -> HomeContent(ui, onOpenLesson, onReview, onSettings)
         }
     }
 }
 
 @Composable
-private fun HomeContent(ui: HomeUi, onOpenLesson: (String) -> Unit, onReview: () -> Unit) {
+private fun HomeContent(ui: HomeUi, onOpenLesson: (String) -> Unit, onReview: () -> Unit, onSettings: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)) {
         item {
-            Text(HomeLabels.appName, style = MaterialTheme.typography.headlineMedium)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Text(HomeLabels.appName, style = MaterialTheme.typography.headlineMedium)
+                androidx.compose.material3.TextButton(onClick = onSettings) { Text(HomeLabels.settings) }
+            }
             ui.stats?.let { s ->
                 Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(HomeLabels.streak(s.streakDays), style = CvType.bodyKm)

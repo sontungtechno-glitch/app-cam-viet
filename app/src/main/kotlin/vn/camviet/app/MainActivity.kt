@@ -24,6 +24,8 @@ import vn.camviet.feature.home.HomeViewModel
 import vn.camviet.feature.lesson.StudyMode
 import vn.camviet.feature.lesson.StudyScreen
 import vn.camviet.feature.lesson.StudyViewModel
+import vn.camviet.feature.settings.SettingsScreen
+import vn.camviet.feature.settings.SettingsViewModel
 
 class MainActivity : ComponentActivity() {
     private val player by lazy {
@@ -70,10 +72,21 @@ class MainActivity : ComponentActivity() {
         when {
             route == Routes.HOME -> {
                 val vm: HomeViewModel = viewModel(key = Routes.HOME, factory = viewModelFactory {
-                    initializer { HomeViewModel(app.learning, onContentShown = { app.contentInstaller.markBootOk() }) }
+                    initializer {
+                        HomeViewModel(app.learning, onContentShown = {
+                            app.contentInstaller.markBootOk()
+                            MaintenanceWorker.schedule(app)
+                        })
+                    }
                 })
                 LaunchedEffect(stack.size) { if (stack.size == 1) vm.refresh() }
-                HomeScreen(vm, onOpenLesson = { push(Routes.lesson(it)) }, onReview = { push(Routes.review()) })
+                HomeScreen(vm, onOpenLesson = { push(Routes.lesson(it)) }, onReview = { push(Routes.review()) }, onSettings = { push(Routes.SETTINGS) })
+            }
+            route == Routes.SETTINGS -> {
+                val vm: SettingsViewModel = viewModel(key = Routes.SETTINGS, factory = viewModelFactory {
+                    initializer { SettingsViewModel(app.settings.contextPreference, app.settings::setContextPreference) }
+                })
+                SettingsScreen(vm, onBack = { back() })
             }
             else -> {
                 val mode = Routes.studyMode(route) ?: return back()
@@ -88,6 +101,7 @@ class MainActivity : ComponentActivity() {
 
 internal object Routes {
     const val HOME = "home"
+    const val SETTINGS = "settings"
     private var counter = 0
     fun lesson(id: String) = "lesson/$id/${++counter}"
     fun review() = "review/${++counter}"

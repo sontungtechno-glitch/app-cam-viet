@@ -1,0 +1,37 @@
+package vn.camviet.progress
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import vn.camviet.domain.learning.ContextPreference
+
+/**
+ * Learner settings (TECH_DESIGN_PHASE1 §6.1): DataStore file datastore/settings.preferences_pb,
+ * included in Auto Backup (res/xml/*backup*). No personal data, no ad consent here.
+ */
+class SettingsStore(private val store: DataStore<Preferences>) {
+    val contextPreference: Flow<ContextPreference> = store.data.map { p ->
+        ContextPreference.entries.firstOrNull { it.track == p[CONTEXT] } ?: ContextPreference.ALL
+    }
+
+    suspend fun contextPreference(): ContextPreference = contextPreference.first()
+
+    suspend fun setContextPreference(value: ContextPreference) {
+        store.edit { it[CONTEXT] = value.track }
+    }
+
+    companion object {
+        /** Must stay "settings": the backup rules name datastore/settings.preferences_pb. */
+        const val FILE = "settings"
+        private val CONTEXT = stringPreferencesKey("context_preference")
+        private val Context.settingsDataStore by preferencesDataStore(FILE)
+
+        fun of(context: Context) = SettingsStore(context.applicationContext.settingsDataStore)
+    }
+}

@@ -110,6 +110,17 @@ class OfflineLearningTest {
         else -> q.answerText!!
     }
 
+    @Test fun `context preference from settings filters lesson content`() = runBlocking {
+        val id = app.learning.catalog().first().units.first().lessons.first().lessonId
+        val all = requireNotNull(app.learning.lesson(id))
+        app.settings.setContextPreference(vn.camviet.domain.learning.ContextPreference.STUDENT)
+        val student = requireNotNull(app.learning.lesson(id))
+        assertTrue(student.cards.all { it.contextTrack != "worker" })
+        assertTrue(student.dialogues.all { it.contextTrack != "worker" })
+        assertTrue(student.cards.size <= all.cards.size)
+        assertEquals(0, NetworkCut.attempts.get())
+    }
+
     @Test fun `a lesson result survives reopening the database`() = runBlocking {
         app.learning.recordResult(SessionResult("les_a0_001", 1, 4, 4, mapOf("voc_000001" to true), 1000L))
         app.progressDb.close()

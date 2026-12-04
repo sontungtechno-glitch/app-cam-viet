@@ -44,6 +44,8 @@ dependencies {
     implementation(project(":core:audio"))
     implementation(project(":feature:home"))
     implementation(project(":feature:lesson"))
+    implementation(project(":feature:settings"))
+    implementation(libs.work.runtime.ktx)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
@@ -66,7 +68,7 @@ tasks.named("preBuild") { dependsOn(":tools:content-builder:buildContent") }
 val checkLearningScreensAdFree by tasks.registering {
     group = "verification"
     val root = rootDir
-    val learningModules = listOf(":feature:lesson", ":feature:quiz", ":feature:home")
+    val learningModules = listOf(":feature:lesson", ":feature:quiz", ":feature:home", ":feature:settings")
     inputs.files(fileTree(root) { include("feature/*/build.gradle.kts", "core/*/build.gradle.kts") })
     doLast {
         val projectDep = Regex("""project\(\"(:[a-z:_-]+)\"\)""")
