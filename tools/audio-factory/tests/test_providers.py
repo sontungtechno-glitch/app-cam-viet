@@ -57,6 +57,18 @@ class VbeeProviderTest(unittest.TestCase):
         self.assertEqual(body, {"text": "Xin chào.", "voiceCode": "hn_female_test", "mode": "sync",
                                 "outputFormat": "wav", "sampleRate": 48000, "speed": 0.9})
 
+    def test_proxy_auth_sends_no_token(self):
+        seen = []
+
+        def opener(req, timeout):
+            seen.append(req)
+            return FakeResponse(b"\0" * 400, "audio/wav")
+
+        p = VbeeProvider(cfg(), {"VBEE_APP_ID": "app", "VBEE_AUTH": "proxy"}, opener=opener, sleep=lambda s: None)
+        p.synthesize("Chào.", 1.0, VOICE)
+        self.assertIsNone(seen[0].get_header("Authorization"))
+        self.assertEqual(seen[0].get_header("App-id"), "app")
+
     def test_retries_on_429_then_succeeds(self):
         calls = []
 

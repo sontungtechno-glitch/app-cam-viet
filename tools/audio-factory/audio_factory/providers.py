@@ -84,7 +84,10 @@ class VbeeProvider:
     def __init__(self, cfg, secrets: dict[str, str], opener=None, sleep=time.sleep):
         self.app_id = secrets.get("VBEE_APP_ID", "")
         self.token = secrets.get("VBEE_ACCESS_TOKEN", "")
-        if not self.app_id or not self.token:
+        # VBEE_AUTH=proxy: a cloud environment's network secret adds "Authorization: Bearer …" outside
+        # the machine, so the token never exists here.
+        self.proxy_auth = secrets.get("VBEE_AUTH", "") == "proxy"
+        if not self.app_id or not (self.token or self.proxy_auth):
             raise ProviderError("VBEE_APP_ID / VBEE_ACCESS_TOKEN missing (environment or --env-file)", fatal=True)
         self.base = cfg.get("synthesis", "api_base", "https://api.vbee.vn").rstrip("/")
         self.mode = cfg.get("synthesis", "mode", "sync")
@@ -107,11 +110,10 @@ class VbeeProvider:
             self._sleep(wait)
         self._last = time.monotonic()
         data = json.dumps(body).encode("utf-8") if body is not None else None
-        req = urllib.request.Request(url, data=data, method=method, headers={
-            "Authorization": f"Bearer {self.token}",
-            "App-Id": self.app_id,
-            "Content-Type": "application/json",
-        })
+        headers = {"App-Id": self.app_id, "Content-Type": "application/json"}
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        req = urllib.request.Request(url, data=data, method=method, headers=headers)
         return self._open(req, timeout=self.timeout)
 
     def _with_retries(self, fn):

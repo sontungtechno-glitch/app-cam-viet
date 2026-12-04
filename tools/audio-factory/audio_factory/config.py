@@ -64,7 +64,7 @@ def load_secrets(env_file: Path | None) -> dict[str, str]:
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 values[k.strip()] = v.strip().strip('"').strip("'")
-    for k in ("VBEE_APP_ID", "VBEE_ACCESS_TOKEN"):
+    for k in ("VBEE_APP_ID", "VBEE_ACCESS_TOKEN", "VBEE_AUTH"):
         if os.environ.get(k):
             values[k] = os.environ[k]
     return values
