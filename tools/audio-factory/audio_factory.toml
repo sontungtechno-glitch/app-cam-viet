@@ -77,7 +77,7 @@ work_dir = "build"
 [compliance]
 # D-011: lưu tên gói trả phí, ảnh chụp điều khoản và hóa đơn tại thời điểm tạo audio phát hành.
 # Bản lưu nằm ở thư mục dự án chung (project files) app-cam-viet/vbee-records/.
-plan_name = "Vbee AIVoice VIP - Năm (HSD 22/09/2027), ảnh chụp gói: vbee-records/vbee_plan_VIP-Nam_2026-12-04.png"
+plan_name = "Vbee AIVoice Studio - VIP - Năm, 2.497.000đ, hạn 22/09/2027 (ảnh chụp gói: vbee-records/vbee_plan_VIP-Nam_2026-12-04.png)"
 # Ảnh chụp điều khoản (sửa đổi lần cuối 01/07/2026), chụp 2026-12-04. Đổi đường dẫn nếu chạy ở máy khác.
 terms_snapshot = "/mnt/project-files/app-cam-viet/vbee-records/vbee_terms_2026-12-04.pdf"
-invoices = []            # đường dẫn hoặc số hóa đơn (PO bổ sung)
+invoices = ["/mnt/project-files/app-cam-viet/vbee-records/vbee_order_Studio-VIP-Nam_receipt.png"]  # email xác nhận đơn hàng Vbee
