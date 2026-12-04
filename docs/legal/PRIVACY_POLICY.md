@@ -1,7 +1,7 @@
 # PRIVACY POLICY – bản nháp
 
 > **Trạng thái: BẢN NHÁP, chưa đăng.** Không phải tư vấn pháp lý. Thông tin nhà phát triển đã điền theo PO (2026-12-04). Còn: ngày hiệu lực (điền khi đăng), luật sư đọc lại, AI Khmer/Vietnamese Reviewer dịch sang tiếng Khmer (bản Khmer là bản hiển thị đầu tiên ở Campuchia). Tên app "Cam Viet" lấy từ `app_name`; sửa nếu tên trên store khác.
-> Số điện thoại của PO **không** đưa vào bản công khai (chờ PO xác nhận, LEGAL.md Q2).
+> Số điện thoại của PO **không** đưa vào bản công khai (PO xác nhận 2026-12-04, LEGAL.md Q2).
 > Bản tiếng Anh là bản gốc. Nếu các bản dịch khác nhau, bản tiếng Anh được ưu tiên (ghi trong chính văn bản).
 > Viết theo cấu hình: không tài khoản, không analytics, offline-first, AdMob + UMP (P-008), quảng cáo rating G (Q1), luôn không cá nhân hóa ở EEA/UK/Thụy Sĩ (P-010) và Việt Nam (Q3).
 

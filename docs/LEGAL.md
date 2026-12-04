@@ -58,7 +58,7 @@ PO duyệt phần quảng cáo, cung cấp thông tin nhà phát triển và gia
 | # | Câu hỏi | Quyết định | Ai quyết |
 |---|---|---|---|
 | Q1 | `max_ad_content_rating = T` mâu thuẫn xếp hạng app dự kiến 3+/Everyone | **Hạ xuống G** cho mọi request (sửa P-008) | PO |
-| Q2 | Thông tin bên kiểm soát dữ liệu | **Shan Song VN**, email liên hệ `sontung.techno@gmail.com`. Không ghi địa chỉ (email đủ làm kênh liên hệ). **Số điện thoại không đưa vào trang công khai** cho tới khi PO xác nhận riêng; nếu Play Console bắt buộc số điện thoại cho hồ sơ nhà phát triển thì nhập ở đó (Google chỉ hiển thị theo quy định của Play) | PO (thông tin); AI (không công khai SĐT) |
+| Q2 | Thông tin bên kiểm soát dữ liệu | **Shan Song VN**, email liên hệ `sontung.techno@gmail.com`. Không ghi địa chỉ (email đủ làm kênh liên hệ). **Số điện thoại không đưa vào trang công khai** (PO xác nhận 2026-12-04 11:45); nếu Play Console bắt buộc số điện thoại cho hồ sơ nhà phát triển thì nhập ở đó (Google chỉ hiển thị theo quy định của Play) | PO (thông tin); AI (không công khai SĐT) |
 | Q3 | Việt Nam: đồng ý quảng cáo cá nhân hóa của người dùng 13–15 | **Luôn quảng cáo không cá nhân hóa tại Việt Nam** | PO |
 | P-010 | EEA/UK/Thụy Sĩ: luôn không cá nhân hóa | **Áp dụng** (phương án an toàn nhất; thị trường chính là Campuchia nên ảnh hưởng doanh thu nhỏ) | AI theo ủy quyền PO; ghi vào DECISIONS khi PO/AI MASTER cập nhật |
 | Q4 | Đại diện tại EU/UK (GDPR Điều 27) | Không chỉ định ngay vì nhà phát triển không giữ dữ liệu cá nhân và không có quảng cáo cá nhân hóa ở EEA/UK. **Điều kiện an toàn:** trước khi phát hành ở EEA/UK, nhờ luật sư xác nhận ngoại lệ "xử lý không thường xuyên, rủi ro thấp"; nếu chưa xác nhận được thì thuê dịch vụ đại diện EU/UK hoặc tạm không phát hành ở EEA/UK/CH | AI |
