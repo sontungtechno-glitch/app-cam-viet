@@ -65,21 +65,41 @@ def cmd_extract(args, cfg: Config) -> int:
 
 
 # ---------------------------------------------------------------- plan / generate
-def _setup(args, cfg: Config):
+def _voices(args, cfg: Config, mock: bool, strict: bool) -> list[pipeline.Voice]:
+    conf = cfg.voices()
+    names = list(conf) if args.voice == "all" else [args.voice]
+    unknown = [n for n in names if n not in conf]
+    if unknown:
+        raise SystemExit(f"no [voices.{unknown[0]}] in {cfg.path.name}")
+    out = []
+    for n in names:
+        c = conf[n]
+        speed = float(c.get("speed", 1.0))
+        if mock:
+            out.append(pipeline.Voice(n, f"mock_{n}", f"mock_{n}_v0", speed))
+        elif c.get("voice_code") and c.get("voice_id"):
+            out.append(pipeline.Voice(n, c["voice_code"], c["voice_id"], speed))
+        elif strict and args.voice != "all":
+            raise SystemExit(f"[voices.{n}] voice_code / voice_id are empty: set the PO-approved voice first")
+        elif not strict:
+            out.append(pipeline.Voice(n, "", f"{n}_voice_not_set", speed))
+    return out
+
+
+def _setup(args, cfg: Config, strict: bool):
     if args.provider == "mock":
         content_out = Path(args.out or cfg.work_dir / "mock-content").resolve()
         if content_out == cfg.content_dir.resolve():
             raise SystemExit("mock audio must never be written to the real content/ folder")
         provider = MockProvider(int(cfg.get("synthesis", "sample_rate", 48000)))
-        return provider, provider.voice_id, "", content_out, cfg.work_dir / "mock-masters"
+        return provider, _voices(args, cfg, True, strict), content_out, cfg.work_dir / "mock-masters"
     if args.allow_draft:
         raise SystemExit("--allow-draft is only for --provider mock: Vbee audio is made from approved text only")
-    voice_code, voice_id = cfg.get("voice", "voice_code", ""), cfg.get("voice", "voice_id", "")
-    return None, voice_id or "vbee_voice_not_set", voice_code, cfg.content_dir, cfg.masters_dir
+    return None, _voices(args, cfg, False, strict), cfg.content_dir, cfg.masters_dir
 
 
 def _print_plan(plan: pipeline.Plan) -> None:
-    print(f"provider={plan.provider_name} voice_id={plan.voice_id}")
+    print(f"provider={plan.provider_name} voices=" + ", ".join(f"{v.name}:{v.voice_id}@{v.speed}" for v in plan.voices))
     for action in ("generate", "up_to_date", "blocked", "invalid", "conflict", "rejected"):
         jobs = plan.by(action)
         if not jobs:
@@ -87,7 +107,7 @@ def _print_plan(plan: pipeline.Plan) -> None:
         print(f"\n{action}: {len(jobs)}")
         for j in jobs[:12] if action in ("blocked", "up_to_date") else jobs:
             extra = " (cache)" if action == "generate" and j.cached else ""
-            print(f"  {j.item.audio_id}  {j.norm.spoken!r}{extra}  {j.reason}")
+            print(f"  {j.item.audio_id} [{j.voice.name}]  {j.norm.spoken!r}{extra}  {j.reason}")
         if action in ("blocked", "up_to_date") and len(jobs) > 12:
             print(f"  … {len(jobs) - 12} more")
     for p in plan.problems:
@@ -96,9 +116,9 @@ def _print_plan(plan: pipeline.Plan) -> None:
 
 
 def cmd_plan(args, cfg: Config) -> int:
-    _, voice_id, voice_code, content, masters = _setup(args, cfg)
+    _, voices, content, masters = _setup(args, cfg, strict=False)
     reg = Registry(content / "audio_registry.csv")
-    plan = pipeline.make_plan(_items(args, cfg), reg, cfg, args.provider, voice_code, voice_id, masters,
+    plan = pipeline.make_plan(_items(args, cfg), reg, cfg, args.provider, voices, masters,
                               content / "audio", args.allow_draft, args.take)
     _print_plan(plan)
     return 0
@@ -106,7 +126,11 @@ def cmd_plan(args, cfg: Config) -> int:
 
 def cmd_generate(args, cfg: Config) -> int:
     audio.require_ffmpeg()
-    provider, voice_id, voice_code, content, masters = _setup(args, cfg)
+    provider, voices, content, masters = _setup(args, cfg, strict=True)
+    if not voices:
+        print("stop: no voice has voice_code + voice_id in audio_factory.toml ([voices.female], [voices.male])",
+              file=sys.stderr)
+        return 2
     if args.provider == "vbee":
         try:
             provider = VbeeProvider(cfg, load_secrets(Path(args.env_file).expanduser()))
@@ -125,7 +149,7 @@ def cmd_generate(args, cfg: Config) -> int:
                 return 2
     content.mkdir(parents=True, exist_ok=True)
     reg = Registry(content / "audio_registry.csv")
-    plan = pipeline.make_plan(_items(args, cfg), reg, cfg, args.provider, voice_code, voice_id, masters,
+    plan = pipeline.make_plan(_items(args, cfg), reg, cfg, args.provider, voices, masters,
                               content / "audio", args.allow_draft, args.take)
     if args.force:
         for j in plan.by("up_to_date"):
@@ -137,8 +161,8 @@ def cmd_generate(args, cfg: Config) -> int:
     if args.provider == "vbee" and plan.api_calls and not args.yes:
         print("\nThis spends Vbee credits. Re-run with --yes to generate.")
         return 0
-    outcome = pipeline.run(plan, provider, reg, cfg, masters, content / "audio", cfg.work_dir, voice_code)
-    manifest = pipeline.write_manifest(masters, cfg, plan, outcome, voice_code)
+    outcome = pipeline.run(plan, provider, reg, cfg, masters, content / "audio", cfg.work_dir)
+    manifest = pipeline.write_manifest(masters, cfg, plan, outcome)
     report = _write_report(cfg, plan, outcome, manifest)
     s = outcome["stats"]
     print(f"\ngenerated={s['generated']} qc_failed={s['qc_failed']} errors={s['errors']} "
@@ -150,26 +174,67 @@ def cmd_generate(args, cfg: Config) -> int:
 def _write_report(cfg: Config, plan: pipeline.Plan, outcome: dict, manifest: Path) -> Path:
     s = outcome["stats"]
     lines = [f"# Audio Factory · {manifest.stem}", "",
-             f"Provider `{plan.provider_name}` · voice `{plan.voice_id}`", "",
+             f"Provider `{plan.provider_name}` · " + ", ".join(f"{v.name} `{v.voice_id}` ×{v.speed}" for v in plan.voices), "",
              f"- Tạo đạt QC: {s['generated']}", f"- QC không đạt: {s['qc_failed']}", f"- Lỗi: {s['errors']}",
              f"- Gọi API: {s['api_calls']} ({s['api_chars']} ký tự) · dùng lại bản gốc: {s['cache_hits']}",
              f"- Bị chặn (chưa duyệt): {len(plan.by('blocked'))} · văn bản lỗi: {len(plan.by('invalid'))}"
              f" · xung đột: {len(plan.by('conflict'))}", "",
-             "| audio_id | Kết quả | ms | LUFS | dBTP | Ghi chú |", "|---|---|---|---|---|---|"]
+             "| audio_id | Giọng | Kết quả | ms | LUFS | dBTP | Ghi chú |", "|---|---|---|---|---|---|---|"]
     for r in outcome["results"]:
         note = "; ".join(r.get("errors", []) + r.get("warnings", [])) or r.get("detail", "")
-        lines.append(f"| `{r['audio_id']}` | {r['result']} | {r.get('duration_ms', '')} | {r.get('lufs', '')} | "
+        lines.append(f"| `{r['audio_id']}` | {r.get('voice', '')} | {r['result']} | {r.get('duration_ms', '')} | {r.get('lufs', '')} | "
                      f"{r.get('true_peak', '')} | {note} |")
     for j in plan.by("invalid") + plan.by("conflict"):
-        lines.append(f"| `{j.item.audio_id}` | {j.action} | | | | {j.reason} |")
+        lines.append(f"| `{j.item.audio_id}` | {j.voice.name} | {j.action} | | | | {j.reason} |")
     path = cfg.work_dir / "reports" / f"{manifest.stem}.md"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return path
 
 
+# ---------------------------------------------------------------- sample (listening test)
+def cmd_sample(args, cfg: Config) -> int:
+    """A few clips at several speeds per voice, for the PO to choose voice and speed. Not for release."""
+    audio.require_ffmpeg()
+    items = _items(args, cfg)[: args.limit or 5]
+    speeds = [float(x) for x in args.speeds.split(",")]
+    voices = _voices(args, cfg, args.provider == "mock", strict=True)
+    if args.provider == "mock":
+        provider = MockProvider()
+    else:
+        voices = [v for v in voices if v.voice_code]
+        if args.voice_code:
+            if args.voice == "all":
+                raise SystemExit("--voice-code needs --voice female or --voice male")
+            voices = [pipeline.Voice(args.voice, args.voice_code, args.voice_code, 1.0)]
+        if not voices:
+            print("stop: set voice_code in [voices.*] or pass --voice-code <Vbee voice code>", file=sys.stderr)
+            return 2
+        calls = len(items) * len(speeds) * len(voices)
+        if not args.yes:
+            print(f"{calls} Vbee calls ({sum(len(i.text_vi) for i in items) * len(speeds) * len(voices)} characters). "
+                  f"Re-run with --yes.")
+            return 0
+        provider = VbeeProvider(cfg, load_secrets(Path(args.env_file).expanduser()))
+    lex = Lexicon.load(cfg.lexicon_path)
+    out = cfg.work_dir / "samples"
+    for v in voices:
+        for it in items:
+            spoken = normalize(it.text_vi, lex).spoken
+            for sp in speeds:
+                res = provider.synthesize(spoken, sp, v.voice_code)
+                raw = out / "raw" / f"{v.name}_{it.audio_id}_{sp}.{res.fmt}"
+                raw.parent.mkdir(parents=True, exist_ok=True)
+                raw.write_bytes(res.audio)
+                dst = out / v.name / f"{it.audio_id}_speed{sp}.opus"
+                audio.process(raw, dst, cfg, cfg.work_dir / "tmp")
+                print(f"{dst}  {spoken}")
+    print(f"\nListen in {out} and set [voices.*] speed in audio_factory.toml.")
+    return 0
+
+
 # ---------------------------------------------------------------- review
-SHEET_FIELDS = ["audio_id", "text_vi", "text_spoken", "file", "duration_ms", "review_status",
+SHEET_FIELDS = ["audio_id", "voice", "text_vi", "text_spoken", "file", "duration_ms", "review_status",
                 "new_status", "reviewer", "notes"]
 
 
@@ -197,21 +262,26 @@ def cmd_review(args, cfg: Config) -> int:
     reg = Registry(content / "audio_registry.csv")
     if args.sheet:
         with open(args.sheet, encoding="utf-8-sig", newline="") as f:
-            changes = [(r["audio_id"], (r.get("new_status") or "").strip(), (r.get("reviewer") or "").strip(),
+            changes = [(r["audio_id"], (r.get("voice") or "female").strip(), (r.get("new_status") or "").strip(), (r.get("reviewer") or "").strip(),
                         (r.get("notes") or "").strip()) for r in csv.DictReader(f)]
     else:
         if not (args.ids and args.status and args.reviewer):
             raise SystemExit("review needs --sheet, or --ids + --status + --reviewer")
-        changes = [(i, args.status, args.reviewer, args.notes or "") for i in ",".join(args.ids).split(",")]
+        voices = list(cfg.voices()) if args.voice == "all" else [args.voice]
+        changes = [(i, v, args.status, args.reviewer, args.notes or "")
+                   for i in ",".join(args.ids).split(",") for v in voices if reg.get(i, v)]
     errors, done = [], 0
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
-    for audio_id, new, reviewer, notes in changes:
+    if not changes:
+        errors.append("no matching clips in the registry")
+    for audio_id, voice, new, reviewer, notes in changes:
         if not new:
             continue
-        row = reg.get(audio_id)
+        row = reg.get(audio_id, voice)
         if not row:
-            errors.append(f"{audio_id}: not in registry")
+            errors.append(f"{audio_id} [{voice}]: not in registry")
             continue
+        audio_id = f"{audio_id} [{voice}]"
         cur = row["review_status"]
         if new == "rejected":
             if not notes:
@@ -226,7 +296,7 @@ def cmd_review(args, cfg: Config) -> int:
         if row.get("tts_provider") == "mock" and new == "approved" and content == cfg.content_dir:
             errors.append(f"{audio_id}: mock audio cannot be approved")
             continue
-        reg.upsert({"audio_id": audio_id, "review_status": new, "reviewer": reviewer, "reviewed_at": now,
+        reg.upsert({"audio_id": row["audio_id"], "voice": voice, "review_status": new, "reviewer": reviewer, "reviewed_at": now,
                     "notes": notes or row.get("notes", "")})
         done += 1
     reg.save()
@@ -242,13 +312,17 @@ def cmd_verify(args, cfg: Config) -> int:
     reg = Registry(content / "audio_registry.csv")
     real = content == cfg.content_dir
     errors, warnings = [], []
-    voices = {r["voice_id"] for r in reg.rows.values() if r["review_status"] == "approved"}
-    if len(voices) > 1:
-        errors.append(f"approved clips use several voices: {sorted(voices)}")
-    cfg_voice = cfg.get("voice", "voice_id", "")
+    conf = cfg.voices()
+    for name in {r["voice"] for r in reg.rows.values()}:
+        if name not in conf:
+            errors.append(f"registry has voice '{name}' that is not in [voices.*] of the config")
+        ids = {r["voice_id"] for r in reg.rows.values() if r["voice"] == name and r["review_status"] == "approved"}
+        if len(ids) > 1:
+            errors.append(f"approved {name} clips use several voice_id: {sorted(ids)}")
     for r in reg.rows.values():
-        a, st = r["audio_id"], r["review_status"]
-        m = script.AUDIO_ID.match(a)
+        a, st = f"{r['audio_id']} [{r['voice']}]", r["review_status"]
+        cfg_voice = conf.get(r["voice"], {}).get("voice_id", "")
+        m = script.AUDIO_ID.match(r["audio_id"])
         if not m:
             errors.append(f"{a}: bad audio_id")
             continue
@@ -273,7 +347,8 @@ def cmd_verify(args, cfg: Config) -> int:
             if abs(d - int(r["duration_ms"] or 0)) > 30:
                 errors.append(f"{a}: duration {d} ms != registry {r['duration_ms']}")
     counts = {s: sum(r["review_status"] == s for r in reg.rows.values()) for s in STATUSES}
-    print(json.dumps({"rows": len(reg.rows), **counts}, ensure_ascii=False))
+    per_voice = {v: sum(r["voice"] == v for r in reg.rows.values()) for v in sorted({r["voice"] for r in reg.rows.values()})}
+    print(json.dumps({"rows": len(reg.rows), "voices": per_voice, **counts}, ensure_ascii=False))
     for w in warnings:
         print(f"warning: {w}")
     for e in errors:
@@ -304,12 +379,21 @@ def build_parser() -> argparse.ArgumentParser:
         sp.add_argument("--provider", choices=["vbee", "mock"], default="vbee")
         sp.add_argument("--allow-draft", action="store_true", help="mock only: include unapproved text")
         sp.add_argument("--out", help="mock only: content folder to write (default build/mock-content)")
+        sp.add_argument("--voice", default="all", help="female, male or all (default: every configured voice)")
         sp.add_argument("--take", type=int, default=1, help="ask for a new take of the selected clips")
         if name == "generate":
             sp.add_argument("--yes", action="store_true", help="confirm spending Vbee credits")
             sp.add_argument("--force", action="store_true", help="re-process clips that are up to date")
             sp.add_argument("--env-file", default=str(DEFAULT_ENV))
             sp.add_argument("--skip-compliance-check", action="store_true")
+    sp = sub.add_parser("sample", help="listening test: a few clips at several speeds per voice")
+    selection(sp)
+    sp.add_argument("--provider", choices=["vbee", "mock"], default="vbee")
+    sp.add_argument("--voice", default="all")
+    sp.add_argument("--voice-code", help="try a Vbee voice code that is not in the config yet (needs --voice)")
+    sp.add_argument("--speeds", default="0.85,0.9,1.0")
+    sp.add_argument("--yes", action="store_true")
+    sp.add_argument("--env-file", default=str(DEFAULT_ENV))
     sp = sub.add_parser("review-sheet", help="export clips for listening review")
     sp.add_argument("--status", default="generated")
     sp.add_argument("--out", required=True)
@@ -318,6 +402,7 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--sheet")
     sp.add_argument("--ids", action="append")
     sp.add_argument("--status", choices=STATUSES[2:])
+    sp.add_argument("--voice", default="all", help="female, male or all")
     sp.add_argument("--reviewer")
     sp.add_argument("--notes")
     sp.add_argument("--content")
@@ -330,5 +415,5 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     cfg = Config.load(Path(args.config))
-    return {"check": cmd_check, "extract": cmd_extract, "plan": cmd_plan, "generate": cmd_generate,
+    return {"check": cmd_check, "extract": cmd_extract, "plan": cmd_plan, "generate": cmd_generate, "sample": cmd_sample,
             "review-sheet": cmd_review_sheet, "review": cmd_review, "verify": cmd_verify}[args.cmd](args, cfg)

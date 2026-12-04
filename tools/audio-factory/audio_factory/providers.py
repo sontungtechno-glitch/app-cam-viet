@@ -40,15 +40,15 @@ class SynthesisResult:
 
 class MockProvider:
     name = "mock"
-    voice_id = "mock_tone_v0"
 
     def __init__(self, sample_rate: int = 48000):
         self.sample_rate = sample_rate
         self.calls = 0
 
-    def synthesize(self, text: str, speed: float = 1.0) -> SynthesisResult:
+    def synthesize(self, text: str, speed: float, voice_code: str) -> SynthesisResult:
         self.calls += 1
-        rng = random.Random(text)
+        rng = random.Random(voice_code + text)
+        base = 110 if "male" in voice_code and "female" not in voice_code else 190
         sr = self.sample_rate
         frames: list[float] = []
 
@@ -60,7 +60,7 @@ class MockProvider:
         for token in text.split():
             word = token.strip(".,!?;:…")
             if word:
-                f0 = 150 + (sum(map(ord, word)) % 120)
+                f0 = base + (sum(map(ord, word)) % 80)
                 n = int(sr * 0.26 / speed)
                 for k in range(n):
                     env = math.sin(math.pi * k / n)
@@ -82,11 +82,6 @@ class VbeeProvider:
     name = "vbee"
 
     def __init__(self, cfg, secrets: dict[str, str], opener=None, sleep=time.sleep):
-        self.voice_code = cfg.get("voice", "voice_code", "")
-        self.voice_id = cfg.get("voice", "voice_id", "")
-        if not self.voice_code or not self.voice_id:
-            raise ProviderError("voice.voice_code / voice.voice_id are empty: set the PO-approved Hanoi voice "
-                                "in audio_factory.toml first", fatal=True)
         self.app_id = secrets.get("VBEE_APP_ID", "")
         self.token = secrets.get("VBEE_ACCESS_TOKEN", "")
         if not self.app_id or not self.token:
@@ -141,19 +136,21 @@ class VbeeProvider:
         raise AssertionError("unreachable")
 
     # -- API --------------------------------------------------------------
-    def _body(self, text: str, speed: float, mode: str) -> dict:
-        body = {"text": text, "voiceCode": self.voice_code, "mode": mode, "outputFormat": self.fmt,
+    def _body(self, text: str, speed: float, voice_code: str, mode: str) -> dict:
+        body = {"text": text, "voiceCode": voice_code, "mode": mode, "outputFormat": self.fmt,
                 "sampleRate": self.sample_rate, "speed": speed}
         if mode == "async":
             body["webhookUrl"] = self.webhook
         return body
 
-    def synthesize(self, text: str, speed: float = 1.0) -> SynthesisResult:
+    def synthesize(self, text: str, speed: float, voice_code: str) -> SynthesisResult:
+        if not voice_code:
+            raise ProviderError("empty voice_code", fatal=True)
         if self.mode == "async" or len(text) > 300:
-            return self._synthesize_async(text, speed)
+            return self._synthesize_async(text, speed, voice_code)
 
         def call():
-            with self._request("POST", f"{self.base}/v1/tts", self._body(text, speed, "sync")) as r:
+            with self._request("POST", f"{self.base}/v1/tts", self._body(text, speed, voice_code, "sync")) as r:
                 ctype = r.headers.get("Content-Type", "")
                 payload = r.read()
             if "json" in ctype:
@@ -164,9 +161,9 @@ class VbeeProvider:
 
         return self._with_retries(call)
 
-    def _synthesize_async(self, text: str, speed: float) -> SynthesisResult:
+    def _synthesize_async(self, text: str, speed: float, voice_code: str) -> SynthesisResult:
         def submit():
-            with self._request("POST", f"{self.base}/v1/tts", self._body(text, speed, "async")) as r:
+            with self._request("POST", f"{self.base}/v1/tts", self._body(text, speed, voice_code, "async")) as r:
                 return json.loads(r.read())
 
         resp = self._with_retries(submit)

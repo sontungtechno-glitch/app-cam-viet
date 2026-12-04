@@ -10,10 +10,11 @@ from audio_factory.providers import MockProvider, ProviderError, VbeeProvider
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def cfg(**voice):
+VOICE = "hn_female_test"
+
+
+def cfg():
     c = Config.load(ROOT / "audio_factory.toml")
-    c.set("voice", "voice_code", voice.get("voice_code", "hn_female_test"))
-    c.set("voice", "voice_id", voice.get("voice_id", "vbee_hn_test_v1"))
     c.set("synthesis", "requests_per_minute", 60000)
     return c
 
@@ -46,7 +47,7 @@ class VbeeProviderTest(unittest.TestCase):
             return FakeResponse(b"RIFF" + b"\0" * 400, "audio/wav")
 
         p = VbeeProvider(cfg(), SECRETS, opener=opener, sleep=lambda s: None)
-        res = p.synthesize("Xin chào.")
+        res = p.synthesize("Xin chào.", 0.9, VOICE)
         self.assertEqual(res.fmt, "wav")
         req = seen[0]
         self.assertEqual(req.full_url, "https://api.vbee.vn/v1/tts")
@@ -54,7 +55,7 @@ class VbeeProviderTest(unittest.TestCase):
         self.assertEqual(req.get_header("App-id"), "app")
         body = json.loads(req.data)
         self.assertEqual(body, {"text": "Xin chào.", "voiceCode": "hn_female_test", "mode": "sync",
-                                "outputFormat": "wav", "sampleRate": 48000, "speed": 1.0})
+                                "outputFormat": "wav", "sampleRate": 48000, "speed": 0.9})
 
     def test_retries_on_429_then_succeeds(self):
         calls = []
@@ -66,7 +67,7 @@ class VbeeProviderTest(unittest.TestCase):
             return FakeResponse(b"\0" * 400, "audio/wav")
 
         p = VbeeProvider(cfg(), SECRETS, opener=opener, sleep=lambda s: None)
-        p.synthesize("Chào.")
+        p.synthesize("Chào.", 1.0, VOICE)
         self.assertEqual(len(calls), 3)
 
     def test_401_is_fatal(self):
@@ -75,7 +76,7 @@ class VbeeProviderTest(unittest.TestCase):
 
         p = VbeeProvider(cfg(), SECRETS, opener=opener, sleep=lambda s: None)
         with self.assertRaises(ProviderError) as e:
-            p.synthesize("Chào.")
+            p.synthesize("Chào.", 1.0, VOICE)
         self.assertTrue(e.exception.fatal)
         self.assertNotIn("s3cr3t-T0K", str(e.exception))
 
@@ -83,7 +84,7 @@ class VbeeProviderTest(unittest.TestCase):
         p = VbeeProvider(cfg(), SECRETS, opener=lambda r, timeout: FakeResponse(b'{"error":{}}', "application/json"),
                          sleep=lambda s: None)
         with self.assertRaises(ProviderError):
-            p.synthesize("Chào.")
+            p.synthesize("Chào.", 1.0, VOICE)
 
     def test_async_polls_until_completed(self):
         answers = iter([
@@ -96,13 +97,14 @@ class VbeeProviderTest(unittest.TestCase):
         c.set("synthesis", "mode", "async")
         c.set("synthesis", "webhook_url", "https://example.org/hook")
         p = VbeeProvider(c, SECRETS, opener=lambda r, timeout: next(answers), sleep=lambda s: None)
-        res = p.synthesize("Chào.")
+        res = p.synthesize("Chào.", 1.0, VOICE)
         self.assertEqual(res.request_id, "r1")
         self.assertEqual(len(res.audio), 500)
 
     def test_needs_voice_and_secrets(self):
+        p = VbeeProvider(cfg(), SECRETS, opener=lambda r, timeout: None, sleep=lambda s: None)
         with self.assertRaises(ProviderError):
-            VbeeProvider(cfg(voice_code=""), SECRETS)
+            p.synthesize("Chào.", 1.0, "")
         with self.assertRaises(ProviderError):
             VbeeProvider(cfg(), {})
 
@@ -110,7 +112,8 @@ class VbeeProviderTest(unittest.TestCase):
 class MockProviderTest(unittest.TestCase):
     def test_deterministic(self):
         m = MockProvider()
-        self.assertEqual(m.synthesize("Chào bạn.").audio, m.synthesize("Chào bạn.").audio)
+        self.assertEqual(m.synthesize("Chào bạn.", 1, "mock_female").audio, m.synthesize("Chào bạn.", 1, "mock_female").audio)
+        self.assertNotEqual(m.synthesize("Chào bạn.", 1, "mock_female").audio, m.synthesize("Chào bạn.", 1, "mock_male").audio)
 
 
 if __name__ == "__main__":

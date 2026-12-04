@@ -53,12 +53,17 @@ class PipelineTest(unittest.TestCase):
     def test_end_to_end(self):
         self.assertEqual(self.generate(), 0)
         reg = Registry(self.out / "audio_registry.csv")
-        # approved + valid only: drafts are blocked, digits are invalid
-        self.assertEqual(sorted(reg.rows), ["aud_vi_000001_v1", "aud_vi_000004_v1", "aud_vi_100019_v1"])
-        row = reg.get("aud_vi_100019_v1")
+        # approved + valid only: drafts are blocked, digits are invalid; one row per (audio_id, voice)
+        ids = ["aud_vi_000001_v1", "aud_vi_000004_v1", "aud_vi_100019_v1"]
+        self.assertEqual(sorted(reg.rows), [(i, v) for i in ids for v in ("female", "male")])
+        row = reg.get("aud_vi_100019_v1", "female")
+        male = reg.get("aud_vi_100019_v1", "male")
         self.assertEqual(row["review_status"], "generated")
         self.assertEqual(row["text_spoken"], "Xin lỗi! Không sao.")
-        self.assertEqual(row["file"], "19/aud_vi_100019_v1.opus")
+        self.assertEqual(row["file"], "female/19/aud_vi_100019_v1_female.opus")
+        self.assertEqual(male["file"], "male/19/aud_vi_100019_v1_male.opus")
+        self.assertEqual(row["voice_id"], "mock_female_v0")
+        self.assertNotEqual(row["sha256"], male["sha256"])
         self.assertEqual(row["version"], "1")
         self.assertAlmostEqual(float(row["loudness_lufs"]), -16.0, delta=1.0)
         self.assertTrue((self.out / "audio" / row["file"]).exists())
@@ -67,19 +72,24 @@ class PipelineTest(unittest.TestCase):
         # second run: nothing to do
         first_sha = row["sha256"]
         self.assertEqual(self.generate(), 0)
-        self.assertEqual(Registry(self.out / "audio_registry.csv").get("aud_vi_100019_v1")["sha256"], first_sha)
+        self.assertEqual(Registry(self.out / "audio_registry.csv").get("aud_vi_100019_v1", "female")["sha256"], first_sha)
 
         # review flow: order enforced, rejection needs a note
         content = ["--content", str(self.out)]
         self.assertEqual(self.run_cli("review", *content, "--ids", "aud_vi_000001_v1", "--status", "approved",
                                       "--reviewer", "Lan"), 1)
-        for st in ("pron_checked", "qa_passed", "approved"):
+        for st in ("pron_checked", "qa_passed", "approved"):  # both voices at once
             self.assertEqual(self.run_cli("review", *content, "--ids", "aud_vi_000001_v1", "--status", st,
                                           "--reviewer", "Lan"), 0)
+        self.assertEqual(Registry(self.out / "audio_registry.csv").get("aud_vi_000001_v1", "male")["review_status"],
+                         "approved")
         self.assertEqual(self.run_cli("review", *content, "--ids", "aud_vi_000004_v1", "--status", "rejected",
                                       "--reviewer", "Lan"), 1)
-        self.assertEqual(self.run_cli("review", *content, "--ids", "aud_vi_000004_v1", "--status", "rejected",
-                                      "--reviewer", "Lan", "--notes", "sai thanh"), 0)
+        self.assertEqual(self.run_cli("review", *content, "--ids", "aud_vi_000004_v1", "--voice", "male",
+                                      "--status", "rejected", "--reviewer", "Lan", "--notes", "sai thanh"), 0)
+        reg = Registry(self.out / "audio_registry.csv")
+        self.assertEqual(reg.get("aud_vi_000004_v1", "male")["review_status"], "rejected")
+        self.assertEqual(reg.get("aud_vi_000004_v1", "female")["review_status"], "generated")
         self.assertEqual(self.run_cli("verify", *content, "--deep"), 0)
 
         # text change after approval must use a new version id
@@ -87,7 +97,7 @@ class PipelineTest(unittest.TestCase):
         changed[0][1] = "xin chào bạn"
         self._write_script(changed)
         self.assertEqual(self.generate(), 0)
-        self.assertEqual(Registry(self.out / "audio_registry.csv").get("aud_vi_000001_v1")["text_vi"], "xin chào")
+        self.assertEqual(Registry(self.out / "audio_registry.csv").get("aud_vi_000001_v1", "female")["text_vi"], "xin chào")
 
         # a file edited by hand is caught
         f = self.out / "audio" / row["file"]
@@ -96,8 +106,20 @@ class PipelineTest(unittest.TestCase):
 
     def test_drafts_only_with_mock(self):
         self.assertEqual(self.generate("--allow-draft", "--ids", "aud_vi_100009_v1"), 0)
-        row = Registry(self.out / "audio_registry.csv").get("aud_vi_100009_v1")
+        row = Registry(self.out / "audio_registry.csv").get("aud_vi_100009_v1", "male")
         self.assertEqual(row["text_spoken"], "Tôi tên là Xô-kha.")
+
+    def test_one_voice_only(self):
+        self.assertEqual(self.generate("--voice", "male", "--ids", "aud_vi_000001_v1"), 0)
+        reg = Registry(self.out / "audio_registry.csv")
+        self.assertEqual(list(reg.rows), [("aud_vi_000001_v1", "male")])
+
+    def test_rows_without_voice_column_are_female(self):
+        self.out.mkdir(parents=True)
+        (self.out / "audio_registry.csv").write_text(
+            "audio_id,text_vi,source_ref,voice_id,version,duration_ms,file,review_status\n"
+            "aud_vi_000001_v1,xin chào,voc_000001,x,1,0,a.opus,planned\n", encoding="utf-8")
+        self.assertIsNotNone(Registry(self.out / "audio_registry.csv").get("aud_vi_000001_v1", "female"))
         with self.assertRaises(SystemExit):
             self.run_cli("generate", "--provider", "vbee", "--allow-draft", "--script", str(self.script))
 

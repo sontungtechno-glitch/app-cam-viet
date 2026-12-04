@@ -2,12 +2,25 @@
 # Khóa đọc từ biến môi trường VBEE_APP_ID và VBEE_ACCESS_TOKEN, hoặc file --env-file
 # (mặc định ~/.config/camviet/vbee.env, nằm ngoài git).
 
-[voice]
-# Mã giọng Vbee Hà Nội do PO duyệt. Để trống thì lệnh generate với Vbee sẽ dừng.
-# Ví dụ trong tài liệu Vbee: hn_female_ngochuyen_full_48k-fhg (HN - Ngọc Huyền).
+# Hai giọng: người học chọn trong app (Giọng nữ / Giọng nam). Khóa [voices.<voice>] = giá trị
+# cột `voice` trong registry. Giọng nào để trống voice_code thì lệnh generate với Vbee bỏ qua
+# (hoặc dừng nếu được chọn bằng --voice).
+default_voice = "female"
+
+[voices.female]
+# Mã giọng Vbee Hà Nội do PO duyệt, ví dụ hn_female_ngochuyen_full_48k-fhg (HN - Ngọc Huyền).
 voice_code = ""
-# Nhãn ổn định ghi vào registry, đổi khi đổi giọng hoặc cài đặt giọng: vbee_hn_<tên>_v1
+# Nhãn ổn định ghi vào registry; đổi khi đổi giọng hoặc tốc độ: vbee_hn_<tên>_v1
 voice_id = ""
+# Tốc độ đọc khi tạo (Vbee 0.25–1.9). 0.9 = vừa phải cho người mới học (chờ PO nghe thử).
+speed = 0.9
+approved_by = ""
+approved_on = ""
+
+[voices.male]
+voice_code = ""
+voice_id = ""
+speed = 0.9
 approved_by = ""
 approved_on = ""
 
@@ -17,13 +30,13 @@ mode = "sync"            # sync: Realtime API, ≤ 300 ký tự, trả audio nga
 webhook_url = ""         # chỉ cần cho async (Vbee bắt buộc trường này); có thể là URL bất kỳ của bạn
 output_format = "wav"    # bản gốc lưu trữ: WAV
 sample_rate = 48000
-speed = 1.0
 requests_per_minute = 30
 max_retries = 4
 timeout_s = 60
 
 [slow]
 # P-007: mặc định nghe chậm bằng tốc độ phát của trình phát (0.75x). Bật nếu nghe thử thấy kém.
+# speed ở đây là hệ số nhân với tốc độ của từng giọng (0.9 × 0.75 ≈ 0.68).
 enabled = false
 speed = 0.75
 

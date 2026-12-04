@@ -29,6 +29,16 @@ class Config:
         return p if p.is_absolute() else (self.path.parent / p).resolve()
 
     @property
+    def default_voice(self) -> str:
+        return self.data.get("default_voice", "female")
+
+    def voices(self) -> dict[str, dict[str, Any]]:
+        """voice (female|male) -> {voice_code, voice_id, speed, ...}; default voice first."""
+        v = self.data.get("voices", {})
+        order = sorted(v, key=lambda k: (k != self.default_voice, k))
+        return {k: v[k] for k in order}
+
+    @property
     def content_dir(self) -> Path:
         return self.path_of("content_dir")
 
