@@ -44,7 +44,9 @@ class Config:
 
     @property
     def masters_dir(self) -> Path:
-        return self.path_of("masters_dir")
+        # Cloud sessions keep masters on the project's shared folder: AUDIO_FACTORY_MASTERS_DIR overrides.
+        env = os.environ.get("AUDIO_FACTORY_MASTERS_DIR")
+        return Path(os.path.expanduser(env)) if env else self.path_of("masters_dir")
 
     @property
     def work_dir(self) -> Path:
