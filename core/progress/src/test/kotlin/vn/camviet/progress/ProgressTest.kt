@@ -44,3 +44,42 @@ class ProgressTest {
         other.close()
     }
 }
+
+@RunWith(RobolectricTestRunner::class)
+class ProgressRepositoryTest {
+    private val db = Room.inMemoryDatabaseBuilder(RuntimeEnvironment.getApplication(), ProgressDatabase::class.java)
+        .allowMainThreadQueries().build()
+    private val repo = ProgressRepository(db)
+    private val day = vn.camviet.domain.learning.SpacedRepetition.DAY_MS
+
+    @After fun close() = db.close()
+
+    private fun result(lesson: String?, outcomes: Map<String, Boolean>, correct: Int, total: Int, at: Long) =
+        vn.camviet.domain.learning.SessionResult(lesson, 1, total, correct, outcomes, at)
+
+    @Test fun `lesson result saves progress, item memory and a study event`() = runBlocking {
+        repo.record(result("les_a0_001", mapOf("voc_1" to true, "voc_2" to false), 8, 10, 10 * day))
+        val p = repo.lessons().getValue("les_a0_001")
+        assertEquals(vn.camviet.domain.learning.LessonStatus.COMPLETED, p.status)
+        assertEquals(80, p.bestScore)
+        // voc_2 was missed: due again in 10 minutes; voc_1 tomorrow.
+        assertEquals(listOf("voc_2"), repo.dueItemIds(10 * day + 11 * 60_000, 10))
+        assertEquals(2, repo.countDue(11 * day))
+        assertEquals(listOf(10 * day), repo.studyTimesSince(0))
+    }
+
+    @Test fun `review moves items forward and failed attempt keeps lesson in progress`() = runBlocking {
+        repo.record(result("les_a0_002", mapOf("voc_3" to true), 3, 10, 0))
+        assertEquals(vn.camviet.domain.learning.LessonStatus.IN_PROGRESS, repo.lessons().getValue("les_a0_002").status)
+        repo.record(result(null, mapOf("voc_3" to true), 1, 1, day))
+        assertEquals(0, repo.countDue(3 * day)) // second success: next due in 3 days
+        assertEquals(1, repo.countDue(4 * day))
+        assertEquals(1, repo.lessons().size) // review creates no lesson row
+    }
+
+    @Test fun `old study events are pruned after 90 days`() = runBlocking {
+        repo.record(result("les_a0_001", emptyMap(), 1, 1, 0))
+        repo.record(result("les_a0_001", emptyMap(), 1, 1, 100 * day))
+        assertEquals(listOf(100 * day), repo.studyTimesSince(0))
+    }
+}

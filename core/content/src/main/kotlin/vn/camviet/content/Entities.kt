@@ -4,7 +4,7 @@ import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-// Must match tools/content-builder ContentSchemaV1 exactly (ContentDatabaseOpenTest).
+// Must match tools/content-builder ContentSchema exactly (ContentDatabaseOpenTest).
 
 @Entity(tableName = "meta")
 data class MetaEntity(@PrimaryKey val key: String, val value: String)
@@ -99,4 +99,85 @@ data class IdRedirectEntity(
 data class IdTombstoneEntity(
     @PrimaryKey val id: String,
     @ColumnInfo(name = "removed_in") val removedIn: String,
+)
+
+/** Query result: number of items per lesson. */
+data class LessonItemCount(val lessonId: String, val items: Int)
+
+/** Query result: audio_asset joined with asset_file. */
+data class AudioFileRow(
+    val audioId: String,
+    val pack: String,
+    val path: String,
+    val sha256: String,
+    val bytes: Long,
+    val durationMs: Int,
+)
+
+// ---- schema v2: units/extended (CONTENT_SCHEMA §8–9) ----
+
+@Entity(tableName = "lesson_objective", primaryKeys = ["lesson_id", "ord"])
+data class LessonObjectiveEntity(
+    @ColumnInfo(name = "lesson_id") val lessonId: String,
+    val ord: Int,
+    @ColumnInfo(name = "text_vi") val textVi: String,
+    @ColumnInfo(name = "text_km") val textKm: String,
+)
+
+@Entity(tableName = "knowledge_point")
+data class KnowledgePointEntity(
+    @PrimaryKey @ColumnInfo(name = "kp_id") val kpId: String,
+    @ColumnInfo(name = "lesson_id") val lessonId: String,
+    val ord: Int,
+    val type: String,
+    @ColumnInfo(name = "explanation_vi") val explanationVi: String,
+    @ColumnInfo(name = "explanation_km") val explanationKm: String,
+)
+
+@Entity(tableName = "kp_example", primaryKeys = ["kp_id", "ord"])
+data class KpExampleEntity(
+    @ColumnInfo(name = "kp_id") val kpId: String,
+    val ord: Int,
+    @ColumnInfo(name = "context_track") val contextTrack: String,
+    @ColumnInfo(name = "example_vi") val exampleVi: String,
+    @ColumnInfo(name = "example_km") val exampleKm: String,
+    @ColumnInfo(name = "audio_id") val audioId: String?,
+    @ColumnInfo(name = "image_id") val imageId: String?,
+)
+
+@Entity(tableName = "dialogue")
+data class DialogueEntity(
+    @PrimaryKey @ColumnInfo(name = "dialogue_id") val dialogueId: String,
+    @ColumnInfo(name = "lesson_id") val lessonId: String,
+    val ord: Int,
+    val scenario: String,
+    @ColumnInfo(name = "context_track") val contextTrack: String,
+)
+
+@Entity(tableName = "dialogue_line", primaryKeys = ["dialogue_id", "ord"])
+data class DialogueLineEntity(
+    @ColumnInfo(name = "dialogue_id") val dialogueId: String,
+    val ord: Int,
+    val speaker: String,
+    @ColumnInfo(name = "text_vi") val textVi: String,
+    @ColumnInfo(name = "text_km") val textKm: String,
+    @ColumnInfo(name = "audio_id") val audioId: String?,
+)
+
+@Entity(tableName = "question")
+data class QuestionEntity(
+    @PrimaryKey @ColumnInfo(name = "question_id") val questionId: String,
+    @ColumnInfo(name = "lesson_id") val lessonId: String,
+    val ord: Int,
+    val type: String,
+    @ColumnInfo(name = "prompt_km") val promptKm: String?,
+    @ColumnInfo(name = "prompt_vi") val promptVi: String?,
+    @ColumnInfo(name = "audio_id") val audioId: String?,
+    @ColumnInfo(name = "image_id") val imageId: String?,
+    /** JSON, vn.camviet.domain.content.QuestionPayload. */
+    val payload: String,
+    @ColumnInfo(name = "explanation_km") val explanationKm: String?,
+    @ColumnInfo(name = "explanation_vi") val explanationVi: String?,
+    @ColumnInfo(name = "context_track") val contextTrack: String,
+    val difficulty: Int,
 )

@@ -12,6 +12,19 @@ class ContentRepository(private val db: ContentDatabase) {
     suspend fun lessonVocab(lessonId: String) = dao.lessonVocab(lessonId)
     suspend fun audio(audioId: String) = dao.audio(audioId)
     suspend fun assetFiles(pack: String) = dao.assetFiles(pack)
+    suspend fun lesson(lessonId: String) = dao.lesson(lessonId)
+    suspend fun allUnits() = dao.allUnits()
+    suspend fun lessonItemCounts(): Map<String, Int> = dao.lessonItemCounts().associate { it.lessonId to it.items }
+    suspend fun vocabByIds(ids: Collection<String>) = ids.chunked(500).flatMap { dao.vocabByIds(it) }
+    suspend fun vocabInLevel(levelId: String) = dao.vocabInLevel(levelId)
+    suspend fun audioFiles(ids: Collection<String>): Map<String, AudioFileRow> =
+        ids.chunked(500).flatMap { dao.audioFiles(it) }.associateBy { it.audioId }
+    suspend fun objectives(lessonId: String) = dao.objectives(lessonId)
+    suspend fun knowledgePoints(lessonId: String) = dao.knowledgePoints(lessonId)
+    suspend fun kpExamples(lessonId: String) = dao.kpExamples(lessonId)
+    suspend fun dialogues(lessonId: String) = dao.dialogues(lessonId)
+    suspend fun dialogueLines(lessonId: String) = dao.dialogueLines(lessonId)
+    suspend fun questions(lessonId: String) = dao.questions(lessonId)
     suspend fun packVersion() = dao.meta("pack_version")
 
     suspend fun idRemapper(): IdRemapper =
