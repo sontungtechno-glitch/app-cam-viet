@@ -1,0 +1,62 @@
+# Cấu hình Vbee Audio Factory (ARCHITECTURE §9). KHÔNG ghi khóa API vào file này.
+# Khóa đọc từ biến môi trường VBEE_APP_ID và VBEE_ACCESS_TOKEN, hoặc file --env-file
+# (mặc định ~/.config/camviet/vbee.env, nằm ngoài git).
+
+[voice]
+# Mã giọng Vbee Hà Nội do PO duyệt. Để trống thì lệnh generate với Vbee sẽ dừng.
+# Ví dụ trong tài liệu Vbee: hn_female_ngochuyen_full_48k-fhg (HN - Ngọc Huyền).
+voice_code = ""
+# Nhãn ổn định ghi vào registry, đổi khi đổi giọng hoặc cài đặt giọng: vbee_hn_<tên>_v1
+voice_id = ""
+approved_by = ""
+approved_on = ""
+
+[synthesis]
+api_base = "https://api.vbee.vn"
+mode = "sync"            # sync: Realtime API, ≤ 300 ký tự, trả audio ngay. async: Batch API + hỏi trạng thái
+webhook_url = ""         # chỉ cần cho async (Vbee bắt buộc trường này); có thể là URL bất kỳ của bạn
+output_format = "wav"    # bản gốc lưu trữ: WAV
+sample_rate = 48000
+speed = 1.0
+requests_per_minute = 30
+max_retries = 4
+timeout_s = 60
+
+[slow]
+# P-007: mặc định nghe chậm bằng tốc độ phát của trình phát (0.75x). Bật nếu nghe thử thấy kém.
+enabled = false
+speed = 0.75
+
+[loudness]
+target_lufs = -16.0
+true_peak_db = -1.5
+tolerance_lu = 1.0
+silence_threshold_db = -50
+lead_ms = 100
+tail_ms = 250
+
+[encode]
+codec = "libopus"
+bitrate_kbps = 24
+sample_rate = 48000
+extension = "opus"
+
+[qc]
+min_duration_ms = 250
+max_internal_silence_s = 1.5
+min_syllables_per_s = 0.8
+max_syllables_per_s = 7.0
+
+[paths]
+# Đường dẫn tương đối tính từ thư mục chứa file cấu hình này.
+content_dir = "../../content"
+lexicon = "lexicon.csv"
+# Kho bản gốc (WAV + thông tin yêu cầu), NGOÀI git. Sao lưu riêng (ổ ngoài / Drive).
+masters_dir = "~/CamViet/audio_masters"
+work_dir = "build"
+
+[compliance]
+# D-011: lưu tên gói trả phí, ảnh chụp điều khoản và hóa đơn tại thời điểm tạo audio phát hành.
+plan_name = ""
+terms_snapshot = ""      # đường dẫn file ảnh chụp/PDF điều khoản Vbee
+invoices = []            # đường dẫn hoặc số hóa đơn

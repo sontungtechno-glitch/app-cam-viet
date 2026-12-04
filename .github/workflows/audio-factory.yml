@@ -1,0 +1,32 @@
+name: Audio Factory
+
+on:
+  push:
+    branches: [main]
+    paths: ["tools/audio-factory/**", "content/audio_registry.csv", ".github/workflows/audio-factory.yml"]
+  pull_request:
+    paths: ["tools/audio-factory/**", "content/**", ".github/workflows/audio-factory.yml"]
+
+jobs:
+  test:
+    name: Python tests + registry check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/audio-factory
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Unit + end-to-end (mock provider)
+        run: python -m unittest discover -s tests -v
+      - name: Lint audio text in content/ (drafts included)
+        run: python -m audio_factory check --out "$RUNNER_TEMP/audio_text_check.md"
+      - name: Registry matches files
+        run: python -m audio_factory verify
