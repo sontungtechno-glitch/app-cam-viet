@@ -31,7 +31,16 @@ android {
     buildFeatures { compose = true; buildConfig = true }
     androidResources { noCompress += listOf("opus", "webp", "db") }
     assetPacks += listOf(":asset_packs:pack_core", ":asset_packs:pack_voice_male")
-    testOptions { unitTests.isIncludeAndroidResources = true }
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
+        // ./gradlew :app:testDebugUnitTest --tests '*ScreenshotTour*' -Pscreenshots
+        if (project.hasProperty("screenshots")) {
+            unitTests.all {
+                it.systemProperty("camviet.screenshots", "true")
+                it.systemProperty("roborazzi.test.record", "true")
+            }
+        }
+    }
 }
 
 dependencies {
@@ -55,6 +64,10 @@ dependencies {
     testImplementation(libs.robolectric)
     testImplementation(libs.room.runtime)
     testImplementation(libs.kotlinx.coroutines.test)
+    // Screenshot tour (ScreenshotTour, run with -Pscreenshots).
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.compose.ui.test.junit4)
+    debugImplementation(libs.compose.ui.test.manifest)
 }
 
 // Content DB and pack_core assets are generated from /content.
