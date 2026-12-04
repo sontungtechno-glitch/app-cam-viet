@@ -2,29 +2,29 @@ package vn.camviet.feature.home
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedCard
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import vn.camviet.designsystem.CvType
+import vn.camviet.designsystem.BilingualText
+import vn.camviet.designsystem.CvButton
+import vn.camviet.designsystem.CvButtonVariant
+import vn.camviet.designsystem.CvSpacing
+import vn.camviet.designsystem.CvText
+import vn.camviet.designsystem.CvTextRole
+import vn.camviet.designsystem.LessonCard
 import vn.camviet.domain.learning.LessonStatus
 import vn.camviet.domain.learning.LessonSummary
+import vn.camviet.designsystem.LessonStatus as CardStatus
 
 object HomeLabels {
     const val appName = "Cam Viet"
@@ -52,7 +52,7 @@ fun HomeScreen(
     val ui by viewModel.ui.collectAsStateWithLifecycle()
     Box(modifier.fillMaxSize()) {
         when {
-            ui.error != null -> Text("${HomeLabels.broken} (${ui.error})", style = CvType.bodyKm, modifier = Modifier.padding(16.dp))
+            ui.error != null -> CvText("${HomeLabels.broken} (${ui.error})", Modifier.padding(CvSpacing.lg))
             ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
             else -> HomeContent(ui, onOpenLesson, onReview, onSettings)
         }
@@ -61,58 +61,57 @@ fun HomeScreen(
 
 @Composable
 private fun HomeContent(ui: HomeUi, onOpenLesson: (String) -> Unit, onReview: () -> Unit, onSettings: () -> Unit) {
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
         item {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                Text(HomeLabels.appName, style = MaterialTheme.typography.headlineMedium)
-                androidx.compose.material3.TextButton(onClick = onSettings) { Text(HomeLabels.settings) }
+                CvText(HomeLabels.appName, role = CvTextRole.Headline)
+                CvButton(HomeLabels.settings, onClick = onSettings, variant = CvButtonVariant.Tertiary)
             }
             ui.stats?.let { s ->
-                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(HomeLabels.streak(s.streakDays), style = CvType.bodyKm)
-                    Text(HomeLabels.progress(s.completedLessons, s.totalLessons), style = CvType.bodyKm)
+                Row(Modifier.fillMaxWidth().padding(vertical = CvSpacing.sm), horizontalArrangement = Arrangement.SpaceBetween) {
+                    CvText(HomeLabels.streak(s.streakDays))
+                    CvText(HomeLabels.progress(s.completedLessons, s.totalLessons))
                 }
                 val next = ui.nextLessonId
-                if (next != null) {
-                    Button(onClick = { onOpenLesson(next) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(HomeLabels.continueLesson) }
-                } else {
-                    Text(HomeLabels.allDone, style = CvType.bodyKm)
-                }
+                if (next != null) CvButton(HomeLabels.continueLesson, onClick = { onOpenLesson(next) }, modifier = Modifier.fillMaxWidth())
+                else CvText(HomeLabels.allDone)
                 if (s.dueReviews > 0) {
-                    OutlinedButton(onClick = onReview, modifier = Modifier.fillMaxWidth().padding(top = 8.dp).heightIn(min = 48.dp)) {
-                        Text(HomeLabels.review(s.dueReviews))
-                    }
+                    CvButton(HomeLabels.review(s.dueReviews), onClick = onReview, variant = CvButtonVariant.Secondary,
+                        modifier = Modifier.fillMaxWidth().padding(top = CvSpacing.sm))
                 }
             }
         }
         for (level in ui.levels) {
             item(key = level.levelId) {
-                Text("${level.titleKm} · ${level.titleVi}", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
+                BilingualText(vi = level.titleVi, km = level.titleKm, modifier = Modifier.padding(top = CvSpacing.lg), viRole = CvTextRole.Headline)
             }
             for (unit in level.units) {
                 item(key = unit.unitId) {
-                    Text("${unit.titleKm} · ${unit.titleVi}", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
+                    BilingualText(vi = unit.titleVi, km = unit.titleKm, modifier = Modifier.padding(top = CvSpacing.sm))
                 }
-                items(unit.lessons, key = { it.lessonId }) { l -> LessonRow(l, l.lessonId == ui.nextLessonId) { onOpenLesson(l.lessonId) } }
+                items(unit.lessons, key = { it.lessonId }) { l -> LessonRow(l) { onOpenLesson(l.lessonId) } }
             }
         }
     }
 }
 
+/** No lesson is locked: learners may open any lesson; "Học tiếp" points to the next one. */
 @Composable
-private fun LessonRow(l: LessonSummary, isNext: Boolean, onClick: () -> Unit) {
-    OutlinedCard(onClick = onClick, modifier = Modifier.fillMaxWidth()) {
-        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                when (l.status) { LessonStatus.COMPLETED -> "✅"; LessonStatus.IN_PROGRESS -> "◐"; LessonStatus.NOT_STARTED -> if (isNext) "▶" else "○" },
-                modifier = Modifier.padding(end = 12.dp),
-            )
-            Column(Modifier.weight(1f)) {
-                Text(l.titleKm, style = CvType.bodyKm)
-                Text(l.titleVi, style = CvType.bodyVi)
-            }
-            if (l.bestScore > 0) Text("${l.bestScore}%", style = MaterialTheme.typography.labelLarge)
-        }
-    }
+private fun LessonRow(l: LessonSummary, onClick: () -> Unit) {
+    LessonCard(
+        titleKm = l.titleKm,
+        titleVi = l.titleVi,
+        status = when (l.status) {
+            LessonStatus.COMPLETED -> CardStatus.Completed
+            LessonStatus.IN_PROGRESS -> CardStatus.InProgress
+            LessonStatus.NOT_STARTED -> CardStatus.Available
+        },
+        onClick = onClick,
+        progress = if (l.status == LessonStatus.IN_PROGRESS) l.bestScore / 100f else null,
+        meta = buildString {
+            append("${l.itemCount} từ · ពាក្យ")
+            if (l.bestScore > 0) append(" · ${l.bestScore}%")
+        },
+        modifier = Modifier.fillMaxWidth(),
+    )
 }

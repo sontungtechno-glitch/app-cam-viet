@@ -98,4 +98,16 @@ class StudyViewModelTest {
         val vm = StudyViewModel(FakeRepo(cards, due = cards.take(2)), FakePlayer(), StudyMode.Review, random = Random(1))
         assertTrue(vm.ui.value.phase is StudySession.Phase.Quiz)
     }
+
+    @Test fun `audio controls - play pause, session slow mode`() {
+        val player = FakePlayer()
+        val vm = StudyViewModel(FakeRepo(cards), player, StudyMode.Lesson("les_a0_001"))
+        vm.togglePlay(audio)
+        assertEquals(audio.audioId, vm.ui.value.playingAudioId)
+        vm.togglePlay(audio) // pause
+        assertEquals(null, vm.ui.value.playingAudioId)
+        vm.toggleSlow()
+        vm.play(audio)
+        assertEquals(listOf(PlayMode.NORMAL, PlayMode.SLOW), player.played)
+    }
 }
