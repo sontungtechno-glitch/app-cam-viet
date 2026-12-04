@@ -19,7 +19,7 @@ class SettingsViewModelTest {
 
     @Test fun `select saves and the state follows the store`() {
         val stored = MutableStateFlow(ContextPreference.ALL)
-        val vm = SettingsViewModel(stored) { stored.value = it }
+        val vm = SettingsViewModel(stored, save = { stored.value = it })
         assertEquals(ContextPreference.ALL, vm.context.value)
         vm.select(ContextPreference.STUDENT)
         assertEquals(ContextPreference.STUDENT, vm.context.value)
