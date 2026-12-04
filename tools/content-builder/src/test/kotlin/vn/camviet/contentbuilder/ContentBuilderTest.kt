@@ -269,6 +269,17 @@ $questions
         assertEquals(4L, report.packSizes["pack_voice_male"])
     }
 
+    @Test fun `voice pack without recordings still gets an empty manifest`() {
+        val src = writeSource(approved = true)
+        twoVoices(src, maleFile = false)
+        val malePack = tmp.root.toPath().resolve("pack_voice_male")
+        val o = options(src, dev = true).copy(voicePacks = mapOf("female" to "pack_core", "male" to "pack_voice_male"),
+            extraPackDirs = mapOf("pack_voice_male" to malePack))
+        val report = ContentBuilder(o).build()
+        assertTrue(report.render(), report.ok)
+        assertTrue(PackManifest.parse(Files.readString(malePack.resolve("manifest.json"))).files.isEmpty())
+    }
+
     @Test fun `bad voice rows fail`() {
         val src = writeSource(approved = true)
         Files.writeString(src.resolve("audio_registry.csv"),

@@ -5,6 +5,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import vn.camviet.domain.learning.Voice
@@ -46,7 +47,11 @@ class CamVietApp : Application() {
     val settings by lazy { SettingsStore.of(this) }
 
     /** Reading voice for the player (main thread reads it on every play). */
-    val voice: StateFlow<Voice> by lazy { settings.voice.stateIn(appScope, SharingStarted.Eagerly, Voice.DEFAULT) }
+    val voice: StateFlow<Voice> by lazy {
+        settings.voice
+            .onEach { if (it == Voice.MALE) withContext(Dispatchers.IO) { packLocator.requestIfMissing(MALE_VOICE_PACK) } }
+            .stateIn(appScope, SharingStarted.Eagerly, Voice.DEFAULT)
+    }
     val ads by lazy { AdsGateway(this, ADMOB_APP_ID, appScope) }
 
     /** Offline learning data for every screen (content.db + progress.db). */
@@ -81,6 +86,9 @@ class CamVietApp : Application() {
     }
 
     companion object {
+        /** Fast-follow pack with the male voice (female ships in pack_core). */
+        const val MALE_VOICE_PACK = "pack_voice_male"
+
         // Sample ID; replaced by the real one via manifest placeholder + BuildConfig at T5-01.
         const val ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"
     }

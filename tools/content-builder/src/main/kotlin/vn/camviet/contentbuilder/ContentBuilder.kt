@@ -122,7 +122,9 @@ class ContentBuilder(private val o: BuildOptions) {
         validate(levels, units, lessons.map { it.second }, vocab, audio, images, history, previousIds, extended, selectedLessons)
 
         // ---- copy assets into the pack and compute the manifest ----
-        val packFiles = mutableMapOf<String, MutableList<ManifestFile>>(BuildOptions.CORE_PACK to mutableListOf())
+        // Every pack gets a manifest, even an empty one (a voice not recorded yet), so the app can tell "empty" from "missing".
+        val packFiles = (o.voicePacks.values + BuildOptions.CORE_PACK).toSet()
+            .associateWith { mutableListOf<ManifestFile>() }.toMutableMap()
         val audioFiles = mutableListOf<PackedAudio>()
         val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() }
         for (pack in o.voicePacks.values.toSet()) if (o.packDir(pack) == null) problem("voice pack $pack has no output folder")
