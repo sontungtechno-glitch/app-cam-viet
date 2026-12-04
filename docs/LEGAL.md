@@ -8,7 +8,7 @@
 | Tệp | Nội dung | Dùng ở đâu |
 |---|---|---|
 | `docs/LEGAL.md` (tệp này) | Nghĩa vụ theo thị trường, checklist Play Console, câu hỏi mở | Nội bộ |
-| `docs/legal/PRIVACY_POLICY.md` | Bản nháp Privacy Policy tiếng Anh (bản gốc) + tiếng Việt; bản Khmer chờ dịch | URL công khai + màn Cài đặt › Quyền riêng tư |
+| `docs/legal/privacy-policy/` | Privacy Policy để đăng: `en.md` (bản gốc), `vi.md`, `km.md` (nháp, cần người bản ngữ duyệt), hướng dẫn Google Sites | URL công khai + màn Cài đặt › Quyền riêng tư |
 | `docs/legal/DATA_SAFETY.md` | Bản nháp trả lời form Data safety | Play Console › App content › Data safety |
 | `docs/legal/CONTENT_RATING.md` | Câu trả lời dự kiến cho bảng hỏi IARC, Target audience, Ads, Advertising ID | Play Console › App content |
 
