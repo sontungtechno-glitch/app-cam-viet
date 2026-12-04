@@ -167,7 +167,7 @@ class ContentBuilder(private val o: BuildOptions) {
             for ((pack, files) in packFiles) {
                 PackManifest(contentPackId = pack.removePrefix("pack_"), packVersion = o.packVersion, schemaVersion = ContentSchema.VERSION,
                     minAppVersion = o.minAppVersion, createdAt = o.createdAt, files = files)
-                    .also { Files.writeString(o.packDir(pack)!!.resolve("manifest.json"), it.encode()) }
+                    .also { Files.writeString(o.packDir(pack)!!.resolve(PackManifest.fileName(pack)), it.encode()) }
             }
             dbBytes = writeDb(levels, units, lessons, vocab, audio.filter { it.audioId in audioPaths }, audioFiles,
                 images, packFiles, history, extended)

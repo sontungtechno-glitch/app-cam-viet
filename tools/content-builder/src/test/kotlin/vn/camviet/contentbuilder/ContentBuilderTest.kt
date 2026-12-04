@@ -265,7 +265,7 @@ $questions
             extraPackDirs = mapOf("pack_voice_male" to malePack))
         val report = ContentBuilder(o).build()
         assertTrue(report.render(), report.ok)
-        assertEquals(listOf("audio/01/aud_vi_000001_v1_m.opus"), PackManifest.parse(Files.readString(malePack.resolve("manifest.json"))).files.map { it.path })
+        assertEquals(listOf("audio/01/aud_vi_000001_v1_m.opus"), PackManifest.parse(Files.readString(malePack.resolve("pack_voice_male_manifest.json"))).files.map { it.path })
         assertEquals(4L, report.packSizes["pack_voice_male"])
     }
 
@@ -277,7 +277,7 @@ $questions
             extraPackDirs = mapOf("pack_voice_male" to malePack))
         val report = ContentBuilder(o).build()
         assertTrue(report.render(), report.ok)
-        assertTrue(PackManifest.parse(Files.readString(malePack.resolve("manifest.json"))).files.isEmpty())
+        assertTrue(PackManifest.parse(Files.readString(malePack.resolve("pack_voice_male_manifest.json"))).files.isEmpty())
     }
 
     @Test fun `bad voice rows fail`() {
