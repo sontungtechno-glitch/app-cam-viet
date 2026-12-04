@@ -138,6 +138,8 @@ interface LearningRepository {
     suspend fun lesson(lessonId: String): LessonContent?
     /** Cards of the same level, used as wrong options in quizzes. */
     suspend fun distractorPool(lessonId: String): List<VocabCard>
+    /** Wrong options for a review session: words of the levels the [cards] belong to. */
+    suspend fun reviewPool(cards: List<VocabCard>): List<VocabCard>
     /** First not-completed lesson in course order, or null if all are done. */
     suspend fun nextLessonId(): String?
     suspend fun homeStats(now: Long): HomeStats
