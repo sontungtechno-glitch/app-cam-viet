@@ -159,7 +159,7 @@ private fun LearnView(
                 }
             }
         }
-        // "Quay lại" is the longer label: give it more room so it stays on one line on a 360dp phone.
+        // "Quay lại" is the longer label: give it more room so it stays on one line on phone widths.
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
             CvButton(LessonLabels.back, onClick = onBack, enabled = phase.index > 0, variant = CvButtonVariant.Secondary, modifier = Modifier.weight(1.4f))
             CvButton(if (phase.index + 1 == phase.total) LessonLabels.toQuiz else LessonLabels.next, onClick = onNext, modifier = Modifier.weight(1f))
