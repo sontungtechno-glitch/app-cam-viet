@@ -3,7 +3,7 @@
 > **Trạng thái: BẢN NHÁP.** Câu trả lời dự kiến cho Play Console › Policy › App content. Kết quả xếp hạng do IARC tính từ câu trả lời; không tự chọn được. Trả lời trung thực theo nội dung **thực tế** của bản phát hành (sau T6-01). Từ đợt chính sách 07/2026: app chưa có xếp hạng không được có mặt trên Google Play.
 
 ## 1. Bảng hỏi IARC
-- **Email liên hệ IARC:** [EMAIL QUYỀN RIÊNG TƯ hoặc email nhà phát triển]
+- **Email liên hệ IARC:** sontung.techno@gmail.com
 - **Hạng mục:** *Reference, News, or Educational*
 
 | Nhóm câu hỏi | Trả lời dự kiến | Căn cứ |
@@ -20,7 +20,7 @@
 | Mua hàng kỹ thuật số trong app | Không | Không có Play Billing ở bản đầu |
 | Trình duyệt web / truy cập Internet không giới hạn | Không | Chỉ mở Privacy Policy bằng trình duyệt ngoài |
 
-**Kết quả dự kiến:** mức thấp nhất (ví dụ ESRB Everyone, PEGI 3, USK 0, IARC 3+). ⚠️ Xem LEGAL.md **Q1**: quảng cáo phải phù hợp xếp hạng của app, trong khi code đang đặt `max_ad_content_rating = T`. Đề xuất PG/G, chờ PO.
+**Kết quả dự kiến:** mức thấp nhất (ví dụ ESRB Everyone, PEGI 3, USK 0, IARC 3+). Quảng cáo phải phù hợp xếp hạng của app → PO đã duyệt hạ `max_ad_content_rating` xuống **G** (LEGAL.md Q1).
 
 ## 2. Target audience and content
 | Mục | Trả lời |
@@ -28,7 +28,7 @@
 | Nhóm tuổi | **13–15, 16–17, 18+** (D-013); không chọn 12 tuổi trở xuống |
 | App có thể hấp dẫn trẻ em không? | **Không** – kèm giải thích: "Vietnamese course for Khmer-speaking teens and adults; topics are school, work, shopping, travel, services and daily life; no child characters; store listing targets teens and adults." Chỉ đúng khi T3-01 và store listing (T7-02) tuân thủ PROJECT_BRIEF §3 |
 | Families program | Không tham gia |
-| Hệ quả | App có người dùng 13–17 → Google áp dụng yêu cầu bảo vệ thanh thiếu niên; giữ `max_ad_content_rating` không vượt quá mức phù hợp (Q1) |
+| Hệ quả | App có người dùng 13–17 → Google áp dụng yêu cầu bảo vệ thanh thiếu niên; `max_ad_content_rating = G` (Q1) |
 
 ## 3. Ads
 - **App có chứa quảng cáo:** Có (P-008). Store listing hiện nhãn "Có quảng cáo".

@@ -1,27 +1,28 @@
 # PRIVACY POLICY – bản nháp
 
-> **Trạng thái: BẢN NHÁP, chưa đăng.** Không phải tư vấn pháp lý. Cần PO điền các chỗ `[...]` (LEGAL.md Q2), luật sư đọc lại, và AI Khmer/Vietnamese Reviewer dịch sang tiếng Khmer (bản Khmer là bản hiển thị đầu tiên ở Campuchia).
+> **Trạng thái: BẢN NHÁP, chưa đăng.** Không phải tư vấn pháp lý. Thông tin nhà phát triển đã điền theo PO (2026-12-04). Còn: ngày hiệu lực (điền khi đăng), luật sư đọc lại, AI Khmer/Vietnamese Reviewer dịch sang tiếng Khmer (bản Khmer là bản hiển thị đầu tiên ở Campuchia). Tên app "Cam Viet" lấy từ `app_name`; sửa nếu tên trên store khác.
+> Số điện thoại của PO **không** đưa vào bản công khai (chờ PO xác nhận, LEGAL.md Q2).
 > Bản tiếng Anh là bản gốc. Nếu các bản dịch khác nhau, bản tiếng Anh được ưu tiên (ghi trong chính văn bản).
-> Viết theo cấu hình: không tài khoản, không analytics, offline-first, AdMob + UMP (P-008). **Nếu P-010 hoặc Q1/Q3 được duyệt, sửa mục 4 và 5.**
+> Viết theo cấu hình: không tài khoản, không analytics, offline-first, AdMob + UMP (P-008), quảng cáo rating G (Q1), luôn không cá nhân hóa ở EEA/UK/Thụy Sĩ (P-010) và Việt Nam (Q3).
 
 ---
 
 ## English (master)
 
-# Privacy Policy – [APP NAME]
+# Privacy Policy – Cam Viet
 
 **Effective date:** [YYYY-MM-DD]
 
-This Privacy Policy explains how [APP NAME] ("the app"), an app for Khmer speakers to learn Vietnamese, handles your information. The app is provided by **[DEVELOPER NAME]** ("we", "us"), [ADDRESS]. Contact: **[PRIVACY EMAIL]**.
+This Privacy Policy explains how Cam Viet ("the app"), an app for Khmer speakers to learn Vietnamese, handles your information. The app is provided by **Shan Song VN** ("we", "us"). Contact: **sontung.techno@gmail.com**.
 
 ## 1. Summary
 - You do not need an account. We do not ask for your name, email, phone number, date of birth or age.
 - Your lessons and learning progress stay on your device. We do not run servers that receive your learning data.
 - The app shows ads from Google AdMob. Google may collect some device data to show ads, measure them and prevent fraud, as described in section 4.
-- In some regions (for example the EEA, the UK and Switzerland) we ask for your choice about ads before ads load. You can change it any time in **Settings › Privacy**.
+- In the EEA, the UK, Switzerland and Vietnam the app only shows non-personalised ads. Where the law requires it, we ask for your choice about ads before ads load. You can change it any time in **Settings › Privacy**.
 
 ## 2. Who the app is for
-The app is intended for people aged **13 and over**. It is not directed at children under 13. If you believe a child under 13 is using the app, contact us at [PRIVACY EMAIL]. Because we do not hold personal data on our servers, there is no account to delete, but we will help you remove the app's data from the device and answer any questions.
+The app is intended for people aged **13 and over**. It is not directed at children under 13. If you believe a child under 13 is using the app, contact us at sontung.techno@gmail.com. Because we do not hold personal data on our servers, there is no account to delete, but we will help you remove the app's data from the device and answer any questions.
 
 ## 3. Information stored only on your device
 | Information | Purpose | Where it goes |
@@ -47,12 +48,13 @@ Google uses this data to serve and measure ads, for analytics and to prevent fra
 
 - **Your choices.** Where the law requires it, we ask for your consent before personalised ads are shown. If you do not consent, you may still see non-personalised or limited ads, and all learning content stays available. You can change your choice in **Settings › Privacy › Privacy options**.
 - You can reset or delete your advertising ID in your Android settings (Settings › Privacy › Ads, depending on your device).
-- Ads are never shown during lessons, audio playback or tests. Ads are filtered to be suitable for teens.
-- [IF P-010 IS APPROVED: In the EEA, the UK and Switzerland, the app only requests non-personalised ads.]
+- Ads are never shown during lessons, audio playback or tests. Ads are filtered to the "General audiences" (G) rating.
+- In the EEA, the UK, Switzerland and Vietnam, the app only requests non-personalised ads, whatever is chosen in the consent form. Non-personalised ads still use the data listed above for ad delivery, measurement and fraud prevention, but not to build an ads profile.
 
 ## 5. Legal basis (EEA/UK users)
 - Storing your progress and settings on your device: necessary to provide the app you requested.
-- Personalised advertising and storing or accessing information on your device for ads: your consent, which you can withdraw at any time in Settings › Privacy.
+- Personalised advertising: not used for users in the EEA, the UK and Switzerland.
+- Storing or accessing information on your device for ads: your consent where required, which you can withdraw at any time in Settings › Privacy.
 - Non-personalised ads, ad measurement and fraud prevention: our legitimate interest in funding a free app, or your consent where required.
 
 ## 6. What we do not do
@@ -66,7 +68,7 @@ Google uses this data to serve and measure ads, for analytics and to prevent fra
 - Data collected by Google for ads is kept according to Google's policies. You can reset your advertising ID at any time.
 
 ## 8. Your rights
-Depending on where you live (for example under the GDPR, the UK GDPR or Vietnam's Law on Personal Data Protection), you may have the right to access, correct, delete or restrict the use of your personal data, to object, to withdraw consent, and to complain to your data protection authority. Because we do not hold your data on our servers, most of these rights can be exercised directly on your device (sections 3 and 7) or with Google (section 4). For any request or question, contact [PRIVACY EMAIL]. We will reply within 30 days.
+Depending on where you live (for example under the GDPR, the UK GDPR or Vietnam's Law on Personal Data Protection), you may have the right to access, correct, delete or restrict the use of your personal data, to object, to withdraw consent, and to complain to your data protection authority. Because we do not hold your data on our servers, most of these rights can be exercised directly on your device (sections 3 and 7) or with Google (section 4). For any request or question, contact sontung.techno@gmail.com. We will reply within 30 days.
 
 ## 9. Security
 Your learning data stays on your device and is protected by Android's app sandbox. Data sent by the ad SDKs is encrypted in transit.
@@ -81,26 +83,26 @@ If we change this policy, we will update the effective date above and, for impor
 This policy is available in Khmer, Vietnamese and English. If the versions differ, the English version applies.
 
 ## 13. Contact
-[DEVELOPER NAME] · [ADDRESS] · [PRIVACY EMAIL]
+Shan Song VN · sontung.techno@gmail.com
 
 ---
 
 ## Tiếng Việt
 
-# Chính sách quyền riêng tư – [TÊN APP]
+# Chính sách quyền riêng tư – Cam Viet
 
 **Ngày hiệu lực:** [YYYY-MM-DD]
 
-Chính sách này giải thích cách [TÊN APP] ("ứng dụng"), ứng dụng giúp người nói tiếng Khmer học tiếng Việt, xử lý thông tin của bạn. Ứng dụng do **[TÊN NHÀ PHÁT TRIỂN]** ("chúng tôi") cung cấp, địa chỉ [ĐỊA CHỈ]. Liên hệ: **[EMAIL QUYỀN RIÊNG TƯ]**.
+Chính sách này giải thích cách Cam Viet ("ứng dụng"), ứng dụng giúp người nói tiếng Khmer học tiếng Việt, xử lý thông tin của bạn. Ứng dụng do **Shan Song VN** ("chúng tôi") cung cấp. Liên hệ: **sontung.techno@gmail.com**.
 
 ## 1. Tóm tắt
 - Không cần tài khoản. Chúng tôi không hỏi tên, email, số điện thoại, ngày sinh hay tuổi của bạn.
 - Bài học và tiến độ học nằm trên thiết bị của bạn. Chúng tôi không có máy chủ nhận dữ liệu học tập của bạn.
 - Ứng dụng hiển thị quảng cáo của Google AdMob. Google có thể thu thập một số dữ liệu thiết bị để hiển thị, đo lường quảng cáo và chống gian lận (mục 4).
-- Ở một số khu vực (ví dụ EEA, Vương quốc Anh, Thụy Sĩ), chúng tôi hỏi lựa chọn của bạn về quảng cáo trước khi tải quảng cáo. Bạn có thể đổi bất cứ lúc nào tại **Cài đặt › Quyền riêng tư**.
+- Tại EEA, Vương quốc Anh, Thụy Sĩ và Việt Nam, ứng dụng chỉ hiển thị quảng cáo không cá nhân hóa. Khi pháp luật yêu cầu, chúng tôi hỏi lựa chọn của bạn về quảng cáo trước khi tải quảng cáo. Bạn có thể đổi bất cứ lúc nào tại **Cài đặt › Quyền riêng tư**.
 
 ## 2. Đối tượng sử dụng
-Ứng dụng dành cho người từ **13 tuổi trở lên**, không hướng tới trẻ em dưới 13 tuổi. Nếu bạn cho rằng có trẻ dưới 13 tuổi đang dùng ứng dụng, hãy liên hệ [EMAIL QUYỀN RIÊNG TƯ]. Vì chúng tôi không lưu dữ liệu cá nhân trên máy chủ nên không có tài khoản nào để xóa, nhưng chúng tôi sẽ hướng dẫn xóa dữ liệu của ứng dụng trên thiết bị và trả lời mọi câu hỏi.
+Ứng dụng dành cho người từ **13 tuổi trở lên**, không hướng tới trẻ em dưới 13 tuổi. Nếu bạn cho rằng có trẻ dưới 13 tuổi đang dùng ứng dụng, hãy liên hệ sontung.techno@gmail.com. Vì chúng tôi không lưu dữ liệu cá nhân trên máy chủ nên không có tài khoản nào để xóa, nhưng chúng tôi sẽ hướng dẫn xóa dữ liệu của ứng dụng trên thiết bị và trả lời mọi câu hỏi.
 
 ## 3. Thông tin chỉ lưu trên thiết bị
 | Thông tin | Mục đích | Đi đâu |
@@ -126,12 +128,13 @@ Google dùng dữ liệu này để phân phối và đo lường quảng cáo, 
 
 - **Lựa chọn của bạn.** Khi pháp luật yêu cầu, chúng tôi xin bạn đồng ý trước khi hiển thị quảng cáo cá nhân hóa. Nếu bạn không đồng ý, bạn vẫn có thể thấy quảng cáo không cá nhân hóa hoặc quảng cáo giới hạn, và mọi nội dung học vẫn dùng được. Đổi lựa chọn tại **Cài đặt › Quyền riêng tư › Tùy chọn quyền riêng tư**.
 - Bạn có thể đặt lại hoặc xóa advertising ID trong cài đặt Android (Cài đặt › Quyền riêng tư › Quảng cáo, tùy thiết bị).
-- Không có quảng cáo trong lúc học, nghe audio hay làm bài kiểm tra. Quảng cáo được lọc để phù hợp với thanh thiếu niên.
-- [NẾU P-010 ĐƯỢC DUYỆT: Tại EEA, Vương quốc Anh và Thụy Sĩ, ứng dụng chỉ yêu cầu quảng cáo không cá nhân hóa.]
+- Không có quảng cáo trong lúc học, nghe audio hay làm bài kiểm tra. Quảng cáo được lọc ở mức "Mọi lứa tuổi" (G).
+- Tại EEA, Vương quốc Anh, Thụy Sĩ và Việt Nam, ứng dụng chỉ yêu cầu quảng cáo không cá nhân hóa, bất kể lựa chọn trong form đồng ý. Quảng cáo không cá nhân hóa vẫn dùng các dữ liệu nêu trên để phân phối, đo lường và chống gian lận, nhưng không dùng để xây hồ sơ quảng cáo.
 
 ## 5. Cơ sở pháp lý (người dùng EEA/UK)
 - Lưu tiến độ và cài đặt trên thiết bị: cần thiết để cung cấp ứng dụng bạn yêu cầu.
-- Quảng cáo cá nhân hóa và việc lưu/đọc thông tin trên thiết bị cho quảng cáo: sự đồng ý của bạn, có thể rút lại bất cứ lúc nào tại Cài đặt › Quyền riêng tư.
+- Quảng cáo cá nhân hóa: không dùng cho người dùng tại EEA, Vương quốc Anh và Thụy Sĩ.
+- Lưu/đọc thông tin trên thiết bị cho quảng cáo: sự đồng ý của bạn khi pháp luật yêu cầu, có thể rút lại bất cứ lúc nào tại Cài đặt › Quyền riêng tư.
 - Quảng cáo không cá nhân hóa, đo lường quảng cáo và chống gian lận: lợi ích chính đáng của chúng tôi trong việc duy trì ứng dụng miễn phí, hoặc sự đồng ý của bạn khi pháp luật yêu cầu.
 
 ## 6. Những việc chúng tôi không làm
@@ -145,7 +148,7 @@ Google dùng dữ liệu này để phân phối và đo lường quảng cáo, 
 - Dữ liệu Google thu thập cho quảng cáo được lưu theo chính sách của Google. Bạn có thể đặt lại advertising ID bất cứ lúc nào.
 
 ## 8. Quyền của bạn
-Tùy nơi bạn sống (ví dụ theo GDPR, UK GDPR hoặc Luật Bảo vệ dữ liệu cá nhân của Việt Nam), bạn có thể có quyền truy cập, chỉnh sửa, xóa, hạn chế xử lý dữ liệu cá nhân, phản đối, rút lại đồng ý và khiếu nại tới cơ quan bảo vệ dữ liệu. Vì chúng tôi không lưu dữ liệu của bạn trên máy chủ, phần lớn các quyền này thực hiện trực tiếp trên thiết bị (mục 3 và 7) hoặc với Google (mục 4). Mọi yêu cầu hoặc câu hỏi, gửi tới [EMAIL QUYỀN RIÊNG TƯ]. Chúng tôi trả lời trong vòng 30 ngày.
+Tùy nơi bạn sống (ví dụ theo GDPR, UK GDPR hoặc Luật Bảo vệ dữ liệu cá nhân của Việt Nam), bạn có thể có quyền truy cập, chỉnh sửa, xóa, hạn chế xử lý dữ liệu cá nhân, phản đối, rút lại đồng ý và khiếu nại tới cơ quan bảo vệ dữ liệu. Vì chúng tôi không lưu dữ liệu của bạn trên máy chủ, phần lớn các quyền này thực hiện trực tiếp trên thiết bị (mục 3 và 7) hoặc với Google (mục 4). Mọi yêu cầu hoặc câu hỏi, gửi tới sontung.techno@gmail.com. Chúng tôi trả lời trong vòng 30 ngày.
 
 ## 9. Bảo mật
 Dữ liệu học tập nằm trên thiết bị và được bảo vệ bởi cơ chế sandbox của Android. Dữ liệu do SDK quảng cáo gửi đi được mã hóa khi truyền.
@@ -160,7 +163,7 @@ Khi thay đổi chính sách, chúng tôi cập nhật ngày hiệu lực ở tr
 Chính sách có bản tiếng Khmer, tiếng Việt và tiếng Anh. Nếu các bản khác nhau, bản tiếng Anh được áp dụng.
 
 ## 13. Liên hệ
-[TÊN NHÀ PHÁT TRIỂN] · [ĐỊA CHỈ] · [EMAIL QUYỀN RIÊNG TƯ]
+Shan Song VN · sontung.techno@gmail.com
 
 ---
 
