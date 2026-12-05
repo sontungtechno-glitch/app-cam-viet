@@ -10,7 +10,7 @@ import java.time.ZoneId
 import kotlin.random.Random
 
 class LearningEngineTest {
-    private val audio = AudioRef("aud_vi_000002_v1", "pack_core", "audio/02/aud_vi_000002_v1.opus", "ab", 9000, 800)
+    private val audio = AudioRef.single("aud_vi_000002_v1", "pack_core", "audio/02/aud_vi_000002_v1.opus", "ab", 9000, 800)
     private val cards = listOf(
         VocabCard("voc_000001", "xin chào", "សួស្តី", null, "phrase", null),
         VocabCard("voc_000002", "cảm ơn", "អរគុណ", null, "phrase", audio),
@@ -229,5 +229,15 @@ class LearningEngineTest {
         val r = (s.phase as StudySession.Phase.Done).result
         assertEquals(100, r.scorePercent)
         assertEquals(cards.map { it.id }.toSet(), r.itemOutcomes.keys)
+    }
+
+    @Test fun `audio prefers the chosen voice and falls back to the other`() {
+        val f = AudioFile(Voice.FEMALE, "pack_core", "audio/01/a_f.opus", "1", 1, 1)
+        val m = AudioFile(Voice.MALE, "pack_core", "audio/01/a_m.opus", "2", 1, 1)
+        val both = AudioRef("aud_vi_000001_v1", listOf(f, m))
+        assertEquals(listOf(m, f), both.inOrder(Voice.MALE))
+        assertEquals(listOf(f, m), both.inOrder(Voice.FEMALE))
+        assertEquals(listOf(f), AudioRef("aud_vi_000001_v1", listOf(f)).inOrder(Voice.MALE))
+        assertEquals(Voice.MALE, Voice.of("male")); assertNull(Voice.of("robot")); assertEquals(Voice.FEMALE, Voice.MALE.other)
     }
 }

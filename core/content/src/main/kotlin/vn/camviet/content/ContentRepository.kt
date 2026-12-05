@@ -17,8 +17,9 @@ class ContentRepository(private val db: ContentDatabase) {
     suspend fun lessonItemCounts(): Map<String, Int> = dao.lessonItemCounts().associate { it.lessonId to it.items }
     suspend fun vocabByIds(ids: Collection<String>) = ids.chunked(500).flatMap { dao.vocabByIds(it) }
     suspend fun vocabInLevel(levelId: String) = dao.vocabInLevel(levelId)
-    suspend fun audioFiles(ids: Collection<String>): Map<String, AudioFileRow> =
-        ids.chunked(500).flatMap { dao.audioFiles(it) }.associateBy { it.audioId }
+    /** audio_id → its recordings (one per voice). */
+    suspend fun audioFiles(ids: Collection<String>): Map<String, List<AudioFileEntity>> =
+        ids.toList().chunked(500).flatMap { dao.audioFiles(it) }.groupBy { it.audioId }
     suspend fun objectives(lessonId: String) = dao.objectives(lessonId)
     suspend fun knowledgePoints(lessonId: String) = dao.knowledgePoints(lessonId)
     suspend fun kpExamples(lessonId: String) = dao.kpExamples(lessonId)

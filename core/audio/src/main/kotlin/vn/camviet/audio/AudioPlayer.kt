@@ -1,7 +1,9 @@
 package vn.camviet.audio
 
 import kotlinx.coroutines.flow.StateFlow
+import vn.camviet.domain.learning.AudioFile
 import vn.camviet.domain.learning.AudioRef
+import vn.camviet.domain.learning.Voice
 
 /** Replay, slow (0.75×) and repeat (3×) of a pre-generated clip. */
 enum class PlayMode(val speed: Float, val times: Int) {
@@ -12,7 +14,8 @@ enum class PlayMode(val speed: Float, val times: Int) {
 
 sealed interface PlaybackState {
     data object Idle : PlaybackState
-    data class Playing(val audioId: String, val mode: PlayMode) : PlaybackState
+    /** [voice] is the voice actually played (the other one when the chosen voice's file is missing). */
+    data class Playing(val audioId: String, val mode: PlayMode, val voice: Voice = Voice.DEFAULT) : PlaybackState
     /** File missing or corrupt: the screen shows text only (TECH_DESIGN_PHASE1 §3.5). */
     data class Unavailable(val audioId: String) : PlaybackState
 }
@@ -26,7 +29,11 @@ interface AudioPlayer {
     fun release()
 }
 
-/** Turns an [AudioRef] into a local URI after the per-file integrity check; null = do not play. */
+/** Turns one recording into a local URI after the per-file integrity check; null = cannot play it. */
 fun interface AudioSourceResolver {
-    fun localUri(ref: AudioRef): String?
+    fun localUri(file: AudioFile): String?
 }
+
+/** The learner's voice if its file is playable, otherwise the other voice; null if neither is. */
+fun AudioSourceResolver.pick(ref: AudioRef, preferred: Voice): Pair<AudioFile, String>? =
+    ref.inOrder(preferred).firstNotNullOfOrNull { f -> localUri(f)?.let { f to it } }

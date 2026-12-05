@@ -75,7 +75,16 @@ data class AudioRow(
     val durationMs: Int,
     val file: String,
     val reviewStatus: String,
+    /** female | male (two Vbee voices). */
+    val voice: String = "female",
 )
+
+/** A recording copied into an asset pack. */
+data class PackedAudio(val row: AudioRow, val pack: String, val file: vn.camviet.domain.manifest.ManifestFile)
+
+val VOICES = setOf("female", "male")
+/** Short code in pack file names: aud_vi_000123_v1_f.opus. */
+val VOICE_CODES = mapOf("female" to "f", "male" to "m")
 
 data class ImageRow(
     val imageId: String,

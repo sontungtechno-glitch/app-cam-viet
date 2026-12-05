@@ -48,6 +48,16 @@ class PackLocator(private val context: Context) {
         return PackLocation.Files(FilePackSource(root), root)
     }
 
+    /**
+     * Asks Google Play to download a fast-follow pack that is not on the device yet
+     * (Play normally does it right after install; this covers a failed or skipped download).
+     * Best effort: without network or Play it does nothing, and playback keeps the other voice.
+     */
+    fun requestIfMissing(pack: String) {
+        if (pack == CORE_PACK || locate(pack) !is PackLocation.NotAvailable) return
+        runCatching { AssetPackManagerFactory.getInstance(context).fetch(listOf(pack)) }
+    }
+
     /** URI for Media3 ExoPlayer. */
     fun playableUri(pack: String, path: String): String? = when (val l = locate(pack)) {
         is PackLocation.InstallTime -> "asset:///$path"

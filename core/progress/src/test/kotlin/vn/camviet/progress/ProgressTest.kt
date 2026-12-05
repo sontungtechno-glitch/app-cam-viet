@@ -1,6 +1,7 @@
 package vn.camviet.progress
 
 import androidx.room.Room
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -94,5 +95,8 @@ class SettingsStoreTest {
         assertEquals(vn.camviet.domain.learning.ContextPreference.WORKER, store.contextPreference())
         // The file name the backup rules expect.
         assertTrue(java.io.File(app.filesDir, "datastore/settings.preferences_pb").exists())
+        assertEquals(vn.camviet.domain.learning.Voice.FEMALE, store.voice.first())
+        store.setVoice(vn.camviet.domain.learning.Voice.MALE)
+        assertEquals(vn.camviet.domain.learning.Voice.MALE, store.voice.first())
     }
 }

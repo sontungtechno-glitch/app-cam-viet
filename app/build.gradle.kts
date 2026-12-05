@@ -30,7 +30,7 @@ android {
     }
     buildFeatures { compose = true; buildConfig = true }
     androidResources { noCompress += listOf("opus", "webp", "db") }
-    assetPacks += listOf(":asset_packs:pack_core")
+    assetPacks += listOf(":asset_packs:pack_core", ":asset_packs:pack_voice_male")
     testOptions { unitTests.isIncludeAndroidResources = true }
 }
 

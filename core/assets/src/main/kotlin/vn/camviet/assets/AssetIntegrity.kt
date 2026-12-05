@@ -17,8 +17,8 @@ class AssetIntegrity(private val context: Context, private val locator: PackLoca
     private val badFile get() = File(context.filesDir, "integrity/bad_assets.txt")
 
     fun manifest(pack: String): PackManifest? = when (val l = locator.locate(pack)) {
-        is PackLocation.InstallTime -> runCatching { l.source.open("manifest.json").use { PackManifest.parse(it.reader().readText()) } }.getOrNull()
-        is PackLocation.Files -> runCatching { PackManifest.parse(File(l.root, "manifest.json").readText()) }.getOrNull()
+        is PackLocation.InstallTime -> runCatching { l.source.open(PackManifest.fileName(pack)).use { PackManifest.parse(it.reader().readText()) } }.getOrNull()
+        is PackLocation.Files -> runCatching { PackManifest.parse(File(l.root, PackManifest.fileName(pack)).readText()) }.getOrNull()
         PackLocation.NotAvailable -> null
     }
 

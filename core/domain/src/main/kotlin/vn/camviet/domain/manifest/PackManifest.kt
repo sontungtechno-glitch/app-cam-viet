@@ -20,6 +20,12 @@ data class PackManifest(
     companion object {
         val json = Json { ignoreUnknownKeys = true; prettyPrint = true; encodeDefaults = true }
         fun parse(text: String): PackManifest = json.decodeFromString(serializer(), text)
+
+        /**
+         * Manifest file name inside a pack. Every asset path must be unique across all packs of the
+         * bundle, so packs other than pack_core name theirs after the pack.
+         */
+        fun fileName(pack: String): String = if (pack == "pack_core") "manifest.json" else "${pack}_manifest.json"
     }
 
     fun encode(): String = json.encodeToString(serializer(), this)
