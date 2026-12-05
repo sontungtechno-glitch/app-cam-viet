@@ -4,9 +4,9 @@ Nguồn duy nhất cho Content DB. `tools/content-builder` đọc thư mục nà
 
 - `levels.yaml` – cấp độ
 - `units/*.yaml` – mỗi file một unit: bài học + từ vựng
-- `audio_registry.csv` – audio_id ↔ văn bản ↔ voice_id ↔ trạng thái duyệt (Audio Factory, ARCHITECTURE §9)
+- `audio_registry.csv` – audio_id ↔ văn bản ↔ voice_id ↔ trạng thái duyệt; do `tools/audio-factory` ghi, không sửa tay (ARCHITECTURE §9)
 - `image_registry.csv` – ảnh
-- `audio/`, `images/` – file phát hành (Opus mono, WebP). Sẽ chuyển sang Git LFS khi có audio thật.
+- `audio/`, `images/` – file phát hành (Opus mono, WebP). `audio/` lưu bằng Git LFS (`git lfs install` trước khi clone/pull).
 - `id_history.yaml` – ID đã đổi (`redirects`) hoặc đã xóa (`tombstones`). Không bao giờ dùng lại ID.
 - `release/previous_ids.txt` – ID của bản phát hành trước, để builder bắt lỗi xóa ID mà không khai báo.
 
