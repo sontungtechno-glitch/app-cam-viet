@@ -7,7 +7,7 @@ APK="$1"; OUT="$2"; PKG=vn.camviet.app
 mkdir -p "$OUT"
 log() { echo "== $*"; }
 shot() { adb exec-out screencap -p > "$OUT/$1.png"; log "screenshot $1"; }
-dump() { adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb shell cat /sdcard/ui.xml > "$OUT/ui.xml"; }
+dump() { adb shell rm -f /sdcard/ui.xml; timeout 25 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb shell cat /sdcard/ui.xml > "$OUT/ui.xml" 2>/dev/null || echo "<hierarchy/>" > "$OUT/ui.xml"; }
 # Tap the centre of the first node whose text or content-desc contains $1.
 tap_text() {
   dump
@@ -38,7 +38,7 @@ sleep 30  # let the freshly booted system settle
 adb install -r "$APK" || exit 1
 log "APK assets"; unzip -l "$APK" | awk '{print $4}' | grep '^assets/' | cut -d/ -f1-2 | sort | uniq -c | tee "$OUT/apk_assets.txt"
 adb logcat -c
-adb shell am start -W -n $PKG/.MainActivity
+timeout 60 adb shell am start -W -n $PKG/.MainActivity
 sleep 12
 dismiss_anr
 shot 01_home
@@ -46,7 +46,7 @@ adb shell input swipe 540 1600 540 700 400; sleep 2
 shot 02_home_scrolled
 adb shell input swipe 540 1600 540 400 400; sleep 2
 shot 03_home_culture
-adb shell am force-stop $PKG; adb shell am start -W -n $PKG/.MainActivity; sleep 8
+adb shell am force-stop $PKG; timeout 60 adb shell am start -W -n $PKG/.MainActivity; sleep 8
 dismiss_anr
 tap_text "Học tiếp" 5 || tap_text "Xin chào" 5
 shot 04_lesson_intro

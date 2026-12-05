@@ -50,7 +50,7 @@ jobs:
           profile: pixel_6
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none
-          script: bash tools/device-check/emulator_check.sh cam-viet-test-debug.apk device-check
+          script: timeout 900 bash tools/device-check/emulator_check.sh cam-viet-test-debug.apk device-check
       - name: Print screenshots into the log
         if: always()
         run: |
