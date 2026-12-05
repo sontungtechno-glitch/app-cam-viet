@@ -1,0 +1,54 @@
+name: Screenshots
+
+# Renders the real app screens (Robolectric + Roborazzi) with the built content, for review.
+# Output: artifact "screenshots" (PNG per screen + numbered frames for a walkthrough video).
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      content_ref:
+        description: "Branch whose content/ folder to render (empty = this branch)"
+        required: false
+        default: "claude/project-thread-73vqf7"
+
+env:
+  # Lesson content still in review (curriculum PR). Used only for the pictures; falls back to this branch.
+  CONTENT_REF: ${{ github.event.inputs.content_ref || 'claude/project-thread-73vqf7' }}
+
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Use lesson content from ${{ env.CONTENT_REF }}
+        if: env.CONTENT_REF != ''
+        run: |
+          if git fetch --depth=1 origin "$CONTENT_REF"; then
+            rm -rf content && git checkout FETCH_HEAD -- content && git reset -q
+            git lfs pull --include="content/**" || true
+            echo "Rendering content from $CONTENT_REF"
+          else
+            echo "Branch $CONTENT_REF not found: rendering this branch's content"
+          fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Render screens
+        run: ./gradlew :app:testDebugUnitTest --tests '*ScreenshotTour*' -Pscreenshots --stacktrace
+      - name: Print screenshots into the log (for tools that cannot download artifacts)
+        if: always()
+        run: |
+          [ -d app/build/screenshots ] || exit 0
+          tar -C app/build -czf /tmp/screenshots.tgz screenshots
+          echo "SCREENSHOTS_TGZ_BEGIN"; base64 -w 0 /tmp/screenshots.tgz; echo; echo "SCREENSHOTS_TGZ_END"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: app/build/screenshots/
+          if-no-files-found: warn
