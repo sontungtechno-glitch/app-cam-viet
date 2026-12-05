@@ -19,7 +19,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Xin chào!", example_km: "សួស្តី!", audio: aud_vi_100001_v1 }
           - { context_track: student, example_vi: "Chào bạn! Chào cô ạ!", example_km: "សួស្តីមិត្ត! ជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100002_v1 }
-          - { context_track: worker, example_vi: "Chào anh! Chào chị ạ!", example_km: "ជម្រាបសួរបង!", audio: aud_vi_100003_v1 }
+          - { context_track: worker, example_vi: "Chào anh! Chào chị ạ!", example_km: "ជម្រាបសួរបង! ជម្រាបសួរបងស្រី!", audio: aud_vi_100003_v1 }
       - id: kp_a0_001_02
         type: grammar
         explanation_vi: "Thêm \"ạ\" ở cuối câu để lễ phép hơn khi nói với người lớn tuổi: Cảm ơn chị ạ. Vâng ạ."
@@ -156,7 +156,7 @@ lessons:
         context_track: all
         lines:
           - { speaker: "A", text_vi: "Xin lỗi, làm ơn nói chậm một chút.", text_km: "សុំទោស សូមនិយាយយឺតបន្តិច។", audio: aud_vi_100022_v1 }
-          - { speaker: "B", text_vi: "Vâng, không sao.", text_km: "បាទ មិនអីទេ។", audio: aud_vi_100023_v1 }
+          - { speaker: "B", text_vi: "Vâng, không sao.", text_km: "មិនអីទេ។", audio: aud_vi_100023_v1 }
           - { speaker: "A", text_vi: "Cảm ơn nhiều!", text_km: "អរគុណច្រើន!", audio: aud_vi_100024_v1 }
           - { speaker: "B", text_vi: "Không có gì.", text_km: "មិនអីទេ។", audio: aud_vi_100025_v1 }
     questions:

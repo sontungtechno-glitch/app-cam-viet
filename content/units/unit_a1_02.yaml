@@ -48,13 +48,13 @@ vocab:
   - { id: voc_000127, word_vi: "rau", meaning_km: "បន្លែ", pos: noun, audio: aud_vi_000127_v1, image: img_000105, review_status: reviewed_vi }
   - { id: voc_000128, word_vi: "thịt", meaning_km: "សាច់", pos: noun, audio: aud_vi_000128_v1, review_status: reviewed_vi }
   - { id: voc_000129, word_vi: "gà", meaning_km: "មាន់", pos: noun, audio: aud_vi_000129_v1, image: img_000106, review_status: reviewed_vi }
-  - { id: voc_000130, word_vi: "cho tôi", meaning_km: "សុំ… ឱ្យខ្ញុំ", pos: phrase, note: "Cho tôi một cốc trà đá.", audio: aud_vi_000130_v1, review_status: reviewed_vi }
+  - { id: voc_000130, word_vi: "cho tôi", meaning_km: "សុំ… (ឱ្យខ្ញុំ)", pos: phrase, note: "Cho tôi một cốc trà đá.", audio: aud_vi_000130_v1, review_status: reviewed_vi }
   - { id: voc_000131, word_vi: "muốn", meaning_km: "ចង់", pos: verb, audio: aud_vi_000131_v1, review_status: reviewed_vi }
   - { id: voc_000132, word_vi: "ăn", meaning_km: "ញ៉ាំ / ហូប", pos: verb, audio: aud_vi_000132_v1, review_status: reviewed_vi }
   - { id: voc_000133, word_vi: "uống", meaning_km: "ផឹក", pos: verb, audio: aud_vi_000133_v1, review_status: reviewed_vi }
   - { id: voc_000134, word_vi: "ngon", meaning_km: "ឆ្ងាញ់", pos: adjective, audio: aud_vi_000134_v1, review_status: reviewed_vi }
   - { id: voc_000135, word_vi: "cay", meaning_km: "ហឹរ", pos: adjective, audio: aud_vi_000135_v1, review_status: reviewed_vi }
-  - { id: voc_000136, word_vi: "bát", meaning_km: "ចាន (ចានគោម)", pos: noun, note: "Hà Nội: bát; miền Nam: chén / tô", audio: aud_vi_000136_v1, image: img_000107, review_status: reviewed_vi }
+  - { id: voc_000136, word_vi: "bát", meaning_km: "ចាន", pos: noun, note: "Hà Nội: bát; miền Nam: chén / tô", audio: aud_vi_000136_v1, image: img_000107, review_status: reviewed_vi }
   - { id: voc_000137, word_vi: "tính tiền", meaning_km: "គិតលុយ", pos: verb, audio: aud_vi_000137_v1, review_status: reviewed_vi }
   - { id: voc_000138, word_vi: "hết bao nhiêu?", meaning_km: "អស់ប៉ុន្មាន?", pos: phrase, audio: aud_vi_000138_v1, review_status: reviewed_vi }
   - { id: voc_000139, word_vi: "căng tin", meaning_km: "អាហារដ្ឋានសាលា", pos: noun, context_track: student, audio: aud_vi_000139_v1, image: img_000108, review_status: reviewed_vi }

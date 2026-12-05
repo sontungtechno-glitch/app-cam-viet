@@ -17,21 +17,21 @@ lessons:
         explanation_vi: "Tiếng Việt gọi nhau như trong gia đình. Người nói chọn từ theo tuổi của người nghe so với mình. Với người lớn hơn, mình xưng \"em\"; với người nhỏ hơn, mình xưng \"anh\" hoặc \"chị\"."
         explanation_km: "ភាសាវៀតណាមហៅគ្នាដូចក្នុងគ្រួសារ។ អ្នកនិយាយជ្រើសពាក្យតាមអាយុរបស់អ្នកស្ដាប់ធៀបនឹងខ្លួន។ ចំពោះអ្នកចាស់ជាង ហៅខ្លួនឯងថា \"em\"; ចំពោះអ្នកក្មេងជាង ហៅខ្លួនឯងថា \"anh\" ឬ \"chị\"។ ស្រដៀងនឹង បង/ប្អូន ក្នុងភាសាខ្មែរ។"
         variants:
-          - { context_track: all, example_vi: "Em chào bà ạ.", example_km: "ខ្ញុំជម្រាបសួរយាយ។", audio: aud_vi_100301_v1 }
-          - { context_track: student, example_vi: "Em chào cô ạ!", example_km: "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100302_v1 }
+          - { context_track: all, example_vi: "Em chào bà ạ.", example_km: "ចៅជម្រាបសួរយាយ។", audio: aud_vi_100301_v1 }
+          - { context_track: student, example_vi: "Em chào cô ạ!", example_km: "ជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100302_v1 }
           - { context_track: worker, example_vi: "Anh ơi, cho em hỏi một chút ạ.", example_km: "បង ខ្ញុំសុំសួរបន្តិច។", audio: aud_vi_100303_v1 }
     dialogues:
       - id: dlg_a0_008_01
         scenario: school
         context_track: student
         lines:
-          - { speaker: "Sokha", text_vi: "Em chào cô ạ!", text_km: "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100304_v1 }
+          - { speaker: "Sokha", text_vi: "Em chào cô ạ!", text_km: "ជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100304_v1 }
           - { speaker: "Cô giáo", text_vi: "Chào em!", text_km: "សួស្តីប្អូន!", audio: aud_vi_100305_v1 }
       - id: dlg_a0_008_02
         scenario: work
         context_track: worker
         lines:
-          - { speaker: "Dara", text_vi: "Em chào anh ạ!", text_km: "ខ្ញុំជម្រាបសួរបង!", audio: aud_vi_100306_v1 }
+          - { speaker: "Dara", text_vi: "Em chào anh ạ!", text_km: "ជម្រាបសួរបង!", audio: aud_vi_100306_v1 }
           - { speaker: "Anh Nam", text_vi: "Chào em! Em là người mới à?", text_km: "សួស្តីប្អូន! ប្អូនជាបុគ្គលិកថ្មីមែនទេ?", audio: aud_vi_100307_v1 }
           - { speaker: "Dara", text_vi: "Vâng ạ.", text_km: "បាទ។", audio: aud_vi_100308_v1 }
     questions:

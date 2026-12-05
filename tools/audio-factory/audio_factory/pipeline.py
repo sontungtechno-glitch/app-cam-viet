@@ -176,9 +176,9 @@ def run(plan: Plan, provider, registry: Registry, cfg, masters_dir: Path, audio_
                                 "detail": "fatal provider error, batch stopped"})
                 break
             continue
-        except RuntimeError as e:
+        except Exception as e:  # one bad clip (network, ffmpeg) must not stop a paid batch
             stats["errors"] += 1
-            results.append({**entry, "result": "error", "detail": str(e)})
+            results.append({**entry, "result": "error", "detail": f"{type(e).__name__}: {e}"})
             continue
         errors = q.errors + ([f"slow: {x}" for x in q_slow.errors] if q_slow else [])
         warnings = q.warnings + [str(i) for i in job.norm.issues] + ([f"slow: {x}" for x in q_slow.warnings] if q_slow else [])

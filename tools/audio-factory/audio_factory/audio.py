@@ -93,10 +93,11 @@ def process(master: Path, out: Path, cfg, work: Path) -> dict:
     target, tp = float(L("target_lufs", -16.0)), float(L("true_peak_db", -1.5))
     gain = 0.0 if m.lufs == float("-inf") else target - m.lufs
     lead, tail = int(L("lead_ms", 100)), int(L("tail_ms", 250))
-    limit = 10 ** ((tp - 0.5) / 20)  # leave headroom for the encoder
+    ceiling = tp - 0.5  # leave headroom for the encoder
     out.parent.mkdir(parents=True, exist_ok=True)
 
     def encode(g: float) -> None:
+        limit = 10 ** (ceiling / 20)
         chain = (f"volume={g:.2f}dB,alimiter=limit={limit:.4f}:level=false:attack=2:release=50,"
                  f"adelay={lead}:all=1,apad=pad_dur={tail / 1000:.3f}")
         _run(["ffmpeg", "-hide_banner", "-y", "-i", str(trimmed), "-af", chain, "-ac", "1", "-ar", str(sr),
@@ -104,12 +105,18 @@ def process(master: Path, out: Path, cfg, work: Path) -> dict:
               "-application", "audio", "-map_metadata", "-1", str(out)])
 
     encode(gain)
-    # Short clips: R128 gating, padding and the limiter shift the result; correct a few times.
-    for _ in range(4):
-        got = measure(out).lufs
-        if got == float("-inf") or abs(got - target) <= 0.3:
+    # Short clips: R128 gating, padding and the limiter shift the result, and Opus can
+    # overshoot the limiter on hard plosives. Correct peak first, then loudness, a few times.
+    for _ in range(6):
+        got = measure(out)
+        if got.lufs == float("-inf"):
             break
-        gain += target - got
+        if got.true_peak > tp:
+            ceiling -= (got.true_peak - tp) + 0.1
+        elif abs(got.lufs - target) > 0.3:
+            gain += target - got.lufs
+        else:
+            break
         encode(gain)
     trimmed.unlink(missing_ok=True)
     return {"gain_db": round(gain, 2), "input_lufs": m.lufs}

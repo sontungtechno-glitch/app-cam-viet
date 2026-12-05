@@ -58,6 +58,6 @@ vocab:
   - { id: voc_000116, word_vi: "ăn sáng", meaning_km: "ញ៉ាំអាហារពេលព្រឹក", pos: verb, audio: aud_vi_000116_v1, review_status: reviewed_vi }
   - { id: voc_000117, word_vi: "về nhà", meaning_km: "ត្រឡប់ទៅផ្ទះ", pos: verb, audio: aud_vi_000117_v1, review_status: reviewed_vi }
   - { id: voc_000118, word_vi: "thời khóa biểu", meaning_km: "កាលវិភាគសិក្សា", pos: noun, context_track: student, audio: aud_vi_000118_v1, review_status: reviewed_vi }
-  - { id: voc_000119, word_vi: "ca làm", meaning_km: "វេនការងារ", pos: noun, context_track: worker, note: "ca sáng, ca chiều, ca đêm", audio: aud_vi_000119_v1, review_status: reviewed_vi }
+  - { id: voc_000119, word_vi: "ca làm", meaning_km: "វេនធ្វើការ", pos: noun, context_track: worker, note: "ca sáng, ca chiều, ca đêm", audio: aud_vi_000119_v1, review_status: reviewed_vi }
   - { id: voc_000120, word_vi: "nghỉ trưa", meaning_km: "សម្រាកថ្ងៃត្រង់", pos: verb, audio: aud_vi_000120_v1, review_status: reviewed_vi }
   - { id: voc_000121, word_vi: "lúc", meaning_km: "នៅម៉ោង / នៅពេល", pos: preposition, note: "Tôi thức dậy lúc sáu giờ.", audio: aud_vi_000121_v1, review_status: reviewed_vi }
