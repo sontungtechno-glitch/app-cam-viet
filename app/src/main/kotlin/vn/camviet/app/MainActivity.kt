@@ -81,7 +81,8 @@ class MainActivity : ComponentActivity() {
                     }
                 })
                 LaunchedEffect(stack.size) { if (stack.size == 1) vm.refresh() }
-                HomeScreen(vm, onOpenLesson = { push(Routes.lesson(it)) }, onReview = { push(Routes.review()) }, onSettings = { push(Routes.SETTINGS) })
+                HomeScreen(vm, onOpenLesson = { push(Routes.lesson(it)) }, onReview = { push(Routes.review()) }, onSettings = { push(Routes.SETTINGS) },
+                    onPlayAudio = { player.play(it) })
             }
             route == Routes.SETTINGS -> {
                 val vm: SettingsViewModel = viewModel(key = Routes.SETTINGS, factory = viewModelFactory {
