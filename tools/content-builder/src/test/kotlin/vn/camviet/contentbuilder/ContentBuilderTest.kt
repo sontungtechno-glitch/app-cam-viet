@@ -53,7 +53,7 @@ class ContentBuilderTest {
 
         DriverManager.getConnection("jdbc:sqlite:${o.outDb.resolve("content.db")}").use { c ->
             c.createStatement().use { st ->
-                st.executeQuery("PRAGMA user_version").use { assertEquals(1, it.getInt(1)) }
+                st.executeQuery("PRAGMA user_version").use { assertEquals(ContentSchema.VERSION, it.getInt(1)) }
                 st.executeQuery("SELECT path, sha256 FROM audio_asset").use {
                     assertTrue(it.next()); assertEquals(pack.files.single().sha256, it.getString(2))
                 }
@@ -106,5 +106,112 @@ class ContentBuilderTest {
     @Test fun csv() {
         val rows = Csv.parse("a,b\n\"x, y\",\"say \"\"hi\"\"\"\n")
         assertEquals(mapOf("a" to "x, y", "b" to "say \"hi\""), rows.single())
+    }
+
+    // ---- units/extended (schema v2) ----
+
+    private fun writeExtended(src: Path, approved: Boolean, questions: String = DEFAULT_QUESTIONS) {
+        Files.createDirectories(src.resolve("units/extended"))
+        val st = if (approved) "approved" else "draft"
+        Files.writeString(src.resolve("units/extended/unit_a0_01.yaml"), """
+unit: unit_a0_01
+review: { vi: $st, km: $st, safety_checked: $approved }
+lessons:
+  - lesson: les_a0_001
+    objectives_vi: ["Chào hỏi."]
+    objectives_km: ["ជម្រាបសួរ។"]
+    knowledge_points:
+      - id: kp_a0_001_01
+        type: culture
+        explanation_vi: "Chào + anh / chị."
+        explanation_km: "Chào + បង។"
+        variants:
+          - { context_track: all, example_vi: "Xin chào!", example_km: "សួស្តី!", audio: aud_vi_000001_v1 }
+          - { context_track: worker, example_vi: "Chào anh!", example_km: "ជម្រាបសួរបង!", audio: aud_vi_100003_v1 }
+    dialogues:
+      - id: dlg_a0_001_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Chào bạn!", text_km: "សួស្តីមិត្ត!" }
+          - { speaker: "Sokha", text_vi: "Tạm biệt!", text_km: "លាហើយ!" }
+    questions:
+$questions
+""".trimStart())
+    }
+
+    @Test fun `extended lessons are written to schema v2 tables`() {
+        val src = writeSource(approved = true)
+        writeExtended(src, approved = true)
+        val o = options(src, dev = true) // dev: aud_vi_100003_v1 is not produced yet
+        val report = ContentBuilder(o).build()
+        assertTrue(report.render(), report.ok)
+        assertEquals(1, report.knowledgePoints); assertEquals(1, report.dialogues); assertEquals(4, report.questions)
+        DriverManager.getConnection("jdbc:sqlite:${o.outDb.resolve("content.db")}").use { c ->
+            c.createStatement().use { st ->
+                st.executeQuery("SELECT text_km FROM lesson_objective WHERE lesson_id='les_a0_001'").use { assertTrue(it.next()); assertEquals("ជម្រាបសួរ។", it.getString(1)) }
+                // Existing clip kept, missing clip becomes NULL (text only).
+                st.executeQuery("SELECT audio_id FROM kp_example ORDER BY ord").use {
+                    assertTrue(it.next()); assertEquals("aud_vi_000001_v1", it.getString(1))
+                    assertTrue(it.next()); assertEquals(null, it.getString(1))
+                }
+                st.executeQuery("SELECT COUNT(*) FROM dialogue_line WHERE dialogue_id='dlg_a0_001_01'").use { assertEquals(2, it.getInt(1)) }
+                st.executeQuery("SELECT type, payload FROM question ORDER BY ord").use {
+                    val rows = buildList { while (it.next()) add(it.getString(1) to vn.camviet.domain.content.QuestionPayload.parse(it.getString(2))) }
+                    assertEquals(listOf("mcq", "match", "order_words", "fill_blank"), rows.map { r -> r.first })
+                    assertEquals(listOf("b"), rows[0].second.answerIds)
+                    assertEquals(2, rows[1].second.pairs.size)
+                    assertEquals("Tôi tên là Sokha", rows[2].second.answerText)
+                    assertEquals("Campuchia", rows[3].second.answerText)
+                }
+            }
+        }
+    }
+
+    @Test fun `release refuses unapproved extended blocks and dev accepts them`() {
+        val src = writeSource(approved = true)
+        writeExtended(src, approved = false)
+        assertTrue(ContentBuilder(options(src, dev = false)).build().errors.any { "extended/unit_a0_01:les_a0_001" in it })
+        assertTrue(ContentBuilder(options(src, dev = true)).build().ok)
+    }
+
+    @Test fun `broken questions fail the build`() {
+        val bad = """
+      - { id: q_a0_001_01, type: mcq, prompt_km: "?", options: [ { id: a, text: "x" }, { id: b, text: "y" } ], answer: [c] }
+      - { id: q_a0_001_02, type: order_words, prompt_km: "?", tokens: ["Tôi", "là"], answer: "Tôi tên là" }
+      - { id: q_a0_001_03, type: fill_blank, prompt_vi: "no blank", answer: "x" }
+      - { id: q_a0_001_04, type: listen_choose, prompt_km: "?", options: [ { id: a, text: "x" }, { id: b, text: "y" } ], answer: [a] }
+      - { id: q_a0_001_05, type: essay, prompt_km: "?" }
+      - { id: q_a0_001_06, type: match, prompt_km: "?", pairs: [ { left: "a", right: "b" } ], difficulty: 9 }
+""".trimStart('\n')
+        val src = writeSource(approved = true)
+        writeExtended(src, approved = true, questions = bad)
+        val errors = ContentBuilder(options(src, dev = true)).build().errors
+        for (id in listOf("q_a0_001_01", "q_a0_001_02", "q_a0_001_03", "q_a0_001_04", "q_a0_001_05", "q_a0_001_06")) {
+            assertTrue("$id in $errors", errors.any { id in it })
+        }
+    }
+
+    @Test fun `extended block for an unknown lesson fails`() {
+        val src = writeSource(approved = true)
+        writeExtended(src, approved = true)
+        val f = src.resolve("units/extended/unit_a0_01.yaml")
+        Files.writeString(f, Files.readString(f).replace("lesson: les_a0_001", "lesson: les_a0_099"))
+        assertTrue(ContentBuilder(options(src, dev = true)).build().errors.any { "les_a0_099" in it })
+    }
+
+    private companion object {
+        const val DEFAULT_QUESTIONS = """      - id: q_a0_001_02
+        type: mcq
+        prompt_km: "តើអ្នកនិយាយអ្វី?"
+        options: [ { id: a, text: "Chào em!" }, { id: b, text: "Chào anh!" } ]
+        answer: [b]
+        explanation_vi: "Anh."
+        context_track: all
+        difficulty: 1
+      - { id: q_a0_001_03, type: match, prompt_km: "ផ្គូផ្គង", pairs: [ { left: "vâng", right: "បាទ" }, { left: "không", right: "ទេ" } ] }
+      - { id: q_a0_001_04, type: order_words, prompt_km: "រៀប", tokens: ["tên", "Tôi", "Sokha", "là"], answer: "Tôi tên là Sokha" }
+      - { id: q_a0_001_05, type: fill_blank, prompt_vi: "Tôi là người ____.", answer: "Campuchia" }
+"""
     }
 }

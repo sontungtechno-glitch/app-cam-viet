@@ -84,3 +84,90 @@ data class ImageRow(
     val altVi: String,
     val reviewStatus: String,
 )
+
+// ---- units/extended/*.yaml (CONTENT_SCHEMA §8, Content DB schema_version 2) ----
+
+@Serializable
+data class ExtendedUnitFile(
+    val unit: String,
+    val review: ExtReview = ExtReview(),
+    val lessons: List<ExtLessonSrc> = emptyList(),
+)
+
+@Serializable
+data class ExtReview(
+    val vi: String = "draft",
+    val km: String = "draft",
+    @SerialName("safety_checked") val safetyChecked: Boolean = false,
+) {
+    val approved get() = vi == "approved" && km == "approved" && safetyChecked
+}
+
+@Serializable
+data class ExtLessonSrc(
+    val lesson: String,
+    @SerialName("objectives_vi") val objectivesVi: List<String> = emptyList(),
+    @SerialName("objectives_km") val objectivesKm: List<String> = emptyList(),
+    @SerialName("knowledge_points") val knowledgePoints: List<KnowledgePointSrc> = emptyList(),
+    val dialogues: List<DialogueSrc> = emptyList(),
+    val questions: List<QuestionSrc> = emptyList(),
+)
+
+@Serializable
+data class KnowledgePointSrc(
+    val id: String,
+    val type: String,
+    @SerialName("explanation_vi") val explanationVi: String,
+    @SerialName("explanation_km") val explanationKm: String,
+    val variants: List<KpVariantSrc> = emptyList(),
+)
+
+@Serializable
+data class KpVariantSrc(
+    @SerialName("context_track") val contextTrack: String = "all",
+    @SerialName("example_vi") val exampleVi: String,
+    @SerialName("example_km") val exampleKm: String,
+    val audio: String? = null,
+    val image: String? = null,
+)
+
+@Serializable
+data class DialogueSrc(
+    val id: String,
+    val scenario: String,
+    @SerialName("context_track") val contextTrack: String = "all",
+    val lines: List<DialogueLineSrc> = emptyList(),
+)
+
+@Serializable
+data class DialogueLineSrc(
+    val speaker: String,
+    @SerialName("text_vi") val textVi: String,
+    @SerialName("text_km") val textKm: String,
+    val audio: String? = null,
+)
+
+@Serializable
+data class QuestionSrc(
+    val id: String,
+    val type: String,
+    @SerialName("prompt_km") val promptKm: String? = null,
+    @SerialName("prompt_vi") val promptVi: String? = null,
+    val audio: String? = null,
+    val image: String? = null,
+    val options: List<OptionSrc> = emptyList(),
+    /** mcq/listen_choose: list of option ids; order_words/fill_blank: the answer string. */
+    val answer: com.charleskorn.kaml.YamlNode? = null,
+    val pairs: List<PairSrc> = emptyList(),
+    val tokens: List<String> = emptyList(),
+    @SerialName("explanation_km") val explanationKm: String? = null,
+    @SerialName("explanation_vi") val explanationVi: String? = null,
+    @SerialName("context_track") val contextTrack: String = "all",
+    val difficulty: Int = 1,
+)
+
+@Serializable
+data class OptionSrc(val id: String, val text: String, val image: String? = null)
+
+@Serializable
+data class PairSrc(val left: String, val right: String)

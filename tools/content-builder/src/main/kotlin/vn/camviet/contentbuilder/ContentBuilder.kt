@@ -37,11 +37,15 @@ data class BuildReport(
     val audioMillis: Long,
     val packBytes: Long,
     val dbBytes: Long,
+    val knowledgePoints: Int = 0,
+    val dialogues: Int = 0,
+    val questions: Int = 0,
 ) {
     val ok get() = errors.isEmpty()
     fun render(): String = buildString {
         appendLine("Content build: ${if (ok) "OK" else "FAILED"}")
-        appendLine("  lessons=$lessons vocab=$vocab audio=$audioClips (${audioMillis / 1000}s)")
+        appendLine("  lessons=$lessons vocab=$vocab knowledge_points=$knowledgePoints dialogues=$dialogues questions=$questions")
+        appendLine("  audio=$audioClips (${audioMillis / 1000}s)")
         appendLine("  content.db=${dbBytes / 1024} KB, pack_core=${packBytes / 1024} KB")
         warnings.forEach { appendLine("  WARN  $it") }
         errors.forEach { appendLine("  ERROR $it") }
@@ -62,6 +66,10 @@ class ContentBuilder(private val o: BuildOptions) {
         val units = Files.list(o.src.resolve("units")).use { s ->
             s.filter { it.isRegularFile() && it.extension == "yaml" }.sorted().toList()
         }.map { yaml.decodeFromString(UnitFile.serializer(), it.readText()) }
+        val extDir = o.src.resolve("units/extended")
+        val extendedFiles = if (Files.isDirectory(extDir)) Files.list(extDir).use { s ->
+            s.filter { it.isRegularFile() && it.extension == "yaml" }.sorted().toList()
+        }.map { yaml.decodeFromString(ExtendedUnitFile.serializer(), it.readText()) } else emptyList()
         val audio = readCsv("audio_registry.csv").map {
             AudioRow(it.req("audio_id"), it.req("text_vi"), it.req("source_ref"), it.req("voice_id"),
                 it.req("version").toInt(), it.req("duration_ms").toInt(), it.req("file"), it.req("review_status"))
@@ -86,12 +94,19 @@ class ContentBuilder(private val o: BuildOptions) {
             approved || o.dev
         }
 
-        validate(levels, units, lessons.map { it.second }, vocab, audio, images, history, previousIds)
+        val selectedLessons = lessons.associate { (u, l) -> l.id to u.id }
+        val extended = extendedFiles.flatMap { f -> f.lessons.map { ExtLesson(f.unit, f.review, it) } }.filter { e ->
+            if (!e.review.approved) problem("extended/${e.unitId}:${e.src.lesson}: review vi=${e.review.vi}, km=${e.review.km}, safety_checked=${e.review.safetyChecked} (only approved + safety checked ships)", devTolerated = true)
+            (e.review.approved || o.dev) && (e.src.lesson in selectedLessons || units.none { u -> u.lessons.any { it.id == e.src.lesson } })
+        }
+        extended.groupBy { it.src.lesson }.filter { it.value.size > 1 }.keys.forEach { problem("lesson $it has more than one extended block") }
+
+        validate(levels, units, lessons.map { it.second }, vocab, audio, images, history, previousIds, extended, selectedLessons)
 
         // ---- copy assets into the pack and compute the manifest ----
         val packFiles = mutableListOf<ManifestFile>()
         val audioPaths = mutableMapOf<String, Pair<String, String>>() // id -> (path, sha)
-        val usedAudio = vocab.mapNotNull { it.audio }.toSet()
+        val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() }
         if (errors.isEmpty()) {
             resetDir(o.outPack)
             for (a in audio.filter { it.audioId in usedAudio }) {
@@ -100,7 +115,7 @@ class ContentBuilder(private val o: BuildOptions) {
                 val rel = "audio/${Ids.shard(a.audioId)}/${a.audioId}.${srcFile.extension}"
                 packFiles += copyInto(srcFile, rel).also { audioPaths[a.audioId] = rel to it.sha256 }
             }
-            val usedImages = vocab.mapNotNull { it.image }.toSet()
+            val usedImages = vocab.mapNotNull { it.image }.toSet() + extended.flatMap { it.src.imageRefs() }
             for (im in images.filter { it.imageId in usedImages }) {
                 val srcFile = o.src.resolve("images").resolve(im.file)
                 if (!Files.exists(srcFile)) { problem("${im.imageId}: missing file images/${im.file}", devTolerated = true); continue }
@@ -113,20 +128,25 @@ class ContentBuilder(private val o: BuildOptions) {
 
         var dbBytes = 0L
         if (errors.isEmpty()) {
-            PackManifest(contentPackId = "core", packVersion = o.packVersion, schemaVersion = ContentSchemaV1.VERSION,
+            PackManifest(contentPackId = "core", packVersion = o.packVersion, schemaVersion = ContentSchema.VERSION,
                 minAppVersion = o.minAppVersion, createdAt = o.createdAt, files = packFiles)
                 .also { Files.writeString(o.outPack.resolve("manifest.json"), it.encode()) }
             dbBytes = writeDb(levels, units, lessons, vocab, audio.filter { it.audioId in audioPaths }, audioPaths,
-                images, packFiles, history)
+                images, packFiles, history, extended)
         }
+        collapseMissingAssetWarnings()
 
         return BuildReport(errors, warnings, lessons.size, vocab.size, audioPaths.size,
-            audio.filter { it.audioId in audioPaths }.sumOf { it.durationMs.toLong() }, packBytes, dbBytes)
+            audio.filter { it.audioId in audioPaths }.sumOf { it.durationMs.toLong() }, packBytes, dbBytes,
+            knowledgePoints = extended.sumOf { it.src.knowledgePoints.size },
+            dialogues = extended.sumOf { it.src.dialogues.size },
+            questions = extended.sumOf { it.src.questions.size })
     }
 
     private fun validate(
         levels: List<LevelSrc>, units: List<UnitFile>, lessons: List<LessonSrc>, vocab: List<VocabSrc>,
         audio: List<AudioRow>, images: List<ImageRow>, history: IdHistoryFile, previousIds: Set<String>,
+        extended: List<ExtLesson>, selectedLessons: Map<String, String>,
     ) {
         val tombstoned = history.tombstones.map { it.id }.toSet()
         val redirected = history.redirects.map { it.old }.toSet()
@@ -162,6 +182,17 @@ class ContentBuilder(private val o: BuildOptions) {
             v.image?.let { if (it !in imageIds) problem("${v.id}: image $it not in image_registry.csv", devTolerated = true) }
             checkText(v.id, v.wordVi); checkText(v.id, v.meaningKm)
         }
+        val audioById = audio.associateBy { it.audioId }
+        val questionCount = extended.associate { it.src.lesson to it.src.questions.size }
+        lessons.forEach { l ->
+            if (l.vocab.size < 2 && (questionCount[l.id] ?: 0) == 0) {
+                warnings += "${l.id}: fewer than 2 words and no authored questions: the lesson quiz will be empty"
+            }
+        }
+        extended.forEach { e ->
+            validateExtended(e, selectedLessons[e.src.lesson], audioById, imageIds,
+                problem = { m, tolerated -> problem(m, devTolerated = tolerated) }, checkText = ::checkText, id = ::id)
+        }
         audio.forEach { id(it.audioId, Ids.audio, "audio") }
         images.forEach { id(it.imageId, Ids.image, "image") }
         all.groupingBy { it }.eachCount().filter { it.value > 1 }.forEach { problem("duplicate id ${it.key}") }
@@ -181,14 +212,14 @@ class ContentBuilder(private val o: BuildOptions) {
     private fun writeDb(
         levels: List<LevelSrc>, units: List<UnitFile>, lessons: List<Pair<UnitSrc, LessonSrc>>, vocab: List<VocabSrc>,
         audio: List<AudioRow>, audioPaths: Map<String, Pair<String, String>>, images: List<ImageRow>,
-        packFiles: List<ManifestFile>, history: IdHistoryFile,
+        packFiles: List<ManifestFile>, history: IdHistoryFile, extended: List<ExtLesson>,
     ): Long {
         Files.createDirectories(o.outDb)
         val db = o.outDb.resolve("content.db")
         Files.deleteIfExists(db)
         DriverManager.getConnection("jdbc:sqlite:${db.toAbsolutePath()}").use { c ->
             c.autoCommit = false
-            c.createStatement().use { st -> ContentSchemaV1.ddl.forEach(st::execute) }
+            c.createStatement().use { st -> ContentSchema.ddl.forEach(st::execute) }
             fun insert(sql: String, vararg rows: List<Any?>) = c.prepareStatement(sql).use { ps ->
                 rows.forEach { r -> r.forEachIndexed { i, v -> ps.setObject(i + 1, v) }; ps.addBatch() }
                 ps.executeBatch()
@@ -196,7 +227,7 @@ class ContentBuilder(private val o: BuildOptions) {
             fun <T> insertAll(sql: String, items: List<T>, map: (T) -> List<Any?>) = insert(sql, *items.map(map).toTypedArray())
 
             insertAll("INSERT INTO meta VALUES (?,?)", listOf(
-                "pack_version" to o.packVersion, "schema_version" to ContentSchemaV1.VERSION.toString(),
+                "pack_version" to o.packVersion, "schema_version" to ContentSchema.VERSION.toString(),
                 "min_app_version" to o.minAppVersion.toString(), "created_at" to o.createdAt, "dev_build" to o.dev.toString(),
             )) { listOf(it.first, it.second) }
             insertAll("INSERT INTO level VALUES (?,?,?,?)", levels) { listOf(it.id, it.titleKm, it.titleVi, it.order) }
@@ -224,7 +255,8 @@ class ContentBuilder(private val o: BuildOptions) {
             insertAll("INSERT INTO asset_file VALUES (?,?,?,?)", packFiles) { listOf(it.path, "pack_core", it.sha256, it.bytes) }
             insertAll("INSERT INTO id_redirect VALUES (?,?)", history.redirects) { listOf(it.old, it.new) }
             insertAll("INSERT INTO id_tombstone VALUES (?,?)", history.tombstones) { listOf(it.id, it.removedIn) }
-            c.createStatement().use { it.execute("PRAGMA user_version = ${ContentSchemaV1.VERSION}") }
+            writeExtended({ sql, rows -> insert(sql, *rows.toTypedArray()) }, extended, audioPaths.keys, imageFiles.keys)
+            c.createStatement().use { it.execute("PRAGMA user_version = ${ContentSchema.VERSION}") }
             c.commit()
         }
         DriverManager.getConnection("jdbc:sqlite:${db.toAbsolutePath()}").use { c ->
@@ -232,10 +264,56 @@ class ContentBuilder(private val o: BuildOptions) {
         }
         val sha = Sha256.of(db)
         val bytes = Files.size(db)
-        PackManifest(contentPackId = "content_db", packVersion = o.packVersion, schemaVersion = ContentSchemaV1.VERSION,
+        PackManifest(contentPackId = "content_db", packVersion = o.packVersion, schemaVersion = ContentSchema.VERSION,
             minAppVersion = o.minAppVersion, createdAt = o.createdAt, files = listOf(ManifestFile("content.db", sha, bytes)))
             .also { Files.writeString(o.outDb.resolve("content_manifest.json"), it.encode()) }
         return bytes
+    }
+
+    private fun writeExtended(
+        insertRows: (String, List<List<Any?>>) -> Unit,
+        extended: List<ExtLesson>, audioIds: Set<String>, imageIds: Set<String>,
+    ) {
+        fun a(id: String?) = id?.takeIf { it in audioIds } // missing clip (dev) → text only
+        fun i(id: String?) = id?.takeIf { it in imageIds }
+        val ls = extended.map { it.src }
+        insertRows("INSERT INTO lesson_objective VALUES (?,?,?,?)", ls.flatMap { l ->
+            l.objectivesVi.zip(l.objectivesKm).mapIndexed { n, (vi, km) -> listOf(l.lesson, n, vi, km) }
+        })
+        insertRows("INSERT INTO knowledge_point VALUES (?,?,?,?,?,?)", ls.flatMap { l ->
+            l.knowledgePoints.mapIndexed { n, kp -> listOf(kp.id, l.lesson, n, kp.type, kp.explanationVi, kp.explanationKm) }
+        })
+        insertRows("INSERT INTO kp_example VALUES (?,?,?,?,?,?,?)", ls.flatMap { l -> l.knowledgePoints }.flatMap { kp ->
+            kp.variants.mapIndexed { n, v -> listOf(kp.id, n, v.contextTrack, v.exampleVi, v.exampleKm, a(v.audio), i(v.image)) }
+        })
+        insertRows("INSERT INTO dialogue VALUES (?,?,?,?,?)", ls.flatMap { l ->
+            l.dialogues.mapIndexed { n, d -> listOf(d.id, l.lesson, n, d.scenario, d.contextTrack) }
+        })
+        insertRows("INSERT INTO dialogue_line VALUES (?,?,?,?,?,?)", ls.flatMap { l -> l.dialogues }.flatMap { d ->
+            d.lines.mapIndexed { n, ln -> listOf(d.id, n, ln.speaker, ln.textVi, ln.textKm, a(ln.audio)) }
+        })
+        insertRows("INSERT INTO question VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", ls.flatMap { l ->
+            l.questions.mapIndexed { n, q ->
+                listOf(q.id, l.lesson, n, q.type, q.promptKm, q.promptVi, a(q.audio), i(q.image), q.payload().encode(),
+                    q.explanationKm, q.explanationVi, q.contextTrack, q.difficulty)
+            }
+        })
+    }
+
+    /** Dev builds of draft content reference hundreds of clips not produced yet: one line per kind. */
+    private fun collapseMissingAssetWarnings() {
+        if (!o.dev) return
+        val missing = warnings.filter { "not in audio_registry.csv" in it || "not in image_registry.csv" in it || ": missing file " in it }
+        if (missing.size > 5) {
+            warnings.removeAll(missing.toSet())
+            val audio = missing.count { "audio_registry" in it || "missing file audio/" in it }
+            warnings += "$audio audio and ${missing.size - audio} image references have no registry entry or file yet (dev build: shown as text only)"
+        }
+        val drafts = warnings.filter { "review_status=" in it || "review vi=" in it }
+        if (drafts.size > 5) {
+            warnings.removeAll(drafts.toSet())
+            warnings += "${drafts.size} lessons, words, extended blocks or clips are not approved yet (dev build includes them; release refuses)"
+        }
     }
 
     private fun copyInto(src: Path, rel: String): ManifestFile {
