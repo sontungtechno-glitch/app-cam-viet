@@ -16,6 +16,8 @@ import kotlin.io.path.isRegularFile
 import kotlin.io.path.name
 import kotlin.io.path.readText
 
+private val LFS_MAGIC = "version https://git-lfs.github.com/spec/".toByteArray()
+
 data class BuildOptions(
     val src: Path,
     val outDb: Path,
@@ -72,6 +74,9 @@ class ContentBuilder(private val o: BuildOptions) {
     private val errors = mutableListOf<String>()
     private val warnings = mutableListOf<String>()
     private val yaml = Yaml(configuration = YamlConfiguration(strictMode = true))
+
+    private fun isLfsPointer(f: Path): Boolean = Files.size(f) < 1024 &&
+        Files.newInputStream(f).use { it.readNBytes(LFS_MAGIC.size) }.contentEquals(LFS_MAGIC)
 
     private fun problem(msg: String, devTolerated: Boolean = false) {
         if (devTolerated && o.dev) warnings += msg else errors += msg
@@ -148,6 +153,11 @@ class ContentBuilder(private val o: BuildOptions) {
             for (a in audio.filter { it.audioId in usedAudio && (o.dev || it.reviewStatus == "approved") }) {
                 val srcFile = o.src.resolve("audio").resolve(a.file)
                 if (!Files.exists(srcFile)) { problem("${a.audioId}: missing file audio/${a.file} (${a.voice})", devTolerated = true); continue }
+                if (isLfsPointer(srcFile)) {
+                    // A checkout without `git lfs pull` has 130-byte text stubs instead of audio: never pack them.
+                    problem("${a.audioId}: audio/${a.file} is a Git LFS pointer, not audio. Run `git lfs install && git lfs pull`.")
+                    continue
+                }
                 val pack = o.voicePacks.getValue(a.voice)
                 val rel = "audio/${Ids.shard(a.audioId)}/${a.audioId}_${VOICE_CODES.getValue(a.voice)}.${srcFile.extension}"
                 val mf = copyInto(srcFile, rel, pack)
