@@ -1,0 +1,148 @@
+# EXTENDED · A1 Unit 2. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_02
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_004
+    objectives_vi:
+      - "Gọi tên món ăn, đồ uống quen thuộc ở Việt Nam."
+    objectives_km:
+      - "ហៅឈ្មោះម្ហូប និងភេសជ្ជៈដែលគេស្គាល់ច្រើននៅវៀតណាម។"
+    knowledge_points:
+      - id: kp_a1_004_01
+        type: grammar
+        explanation_vi: "Tính từ đứng SAU danh từ, giống tiếng Khmer: phở ngon, trà đá, cơm gà."
+        explanation_km: "គុណនាមនៅពីក្រោយនាម ដូចភាសាខ្មែរ៖ phở ngon (ផឺឆ្ងាញ់), trà đá (តែទឹកកក), cơm gà (បាយមាន់)។"
+        variants:
+          - { context_track: all, example_vi: "Bánh mì ở đây rất ngon.", example_km: "នំបុ័ងនៅទីនេះឆ្ងាញ់ណាស់។", audio: aud_vi_101301_v1 }
+          - { context_track: student, example_vi: "Buổi trưa mình ăn cơm gà ở căng tin.", example_km: "ពេលថ្ងៃត្រង់ ខ្ញុំញ៉ាំបាយមាន់នៅអាហារដ្ឋានសាលា។", audio: aud_vi_101302_v1 }
+          - { context_track: worker, example_vi: "Sáng nào tôi cũng uống một cốc cà phê.", example_km: "រៀងរាល់ព្រឹក ខ្ញុំផឹកកាហ្វេមួយកែវ។", audio: aud_vi_101303_v1 }
+    dialogues:
+      - id: dlg_a1_004_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Mẹ", text_vi: "Con muốn ăn gì?", text_km: "កូនចង់ញ៉ាំអ្វី?", audio: aud_vi_101304_v1 }
+          - { speaker: "Dara", text_vi: "Con muốn ăn bún chả ạ.", text_km: "កូនចង់ញ៉ាំបុនចា។", audio: aud_vi_101305_v1 }
+    questions:
+      - id: q_a1_004_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000125_v1
+        options: [ { id: a, text: "trà đá" }, { id: b, text: "cà phê" }, { id: c, text: "bánh mì" } ]
+        answer: [a]
+        explanation_km: "\"trà đá\" = តែទឹកកក។"
+        explanation_vi: "\"trà đá\" là trà có đá."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_004_02
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ"
+        pairs:
+          - { left: "rau", right: "បន្លែ" }
+          - { left: "thịt", right: "សាច់" }
+          - { left: "gà", right: "មាន់" }
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_005
+    objectives_vi:
+      - "Gọi món ở quán bằng \"Cho tôi…\" và nói mình muốn ăn, uống gì."
+    objectives_km:
+      - "កុម្ម៉ង់ម្ហូបនៅហាងដោយប្រើ \"Cho tôi…\" ហើយនិយាយថាចង់ញ៉ាំ ឬផឹកអ្វី។"
+    knowledge_points:
+      - id: kp_a1_005_01
+        type: grammar
+        explanation_vi: "Gọi món: Cho tôi + số + đơn vị + món. Đơn vị hay gặp: bát (phở, bún), cốc (nước, trà), đĩa (cơm), suất (một phần ăn). Người nhỏ tuổi hơn nói \"Cho em…\" cho lịch sự."
+        explanation_km: "កុម្ម៉ង់ម្ហូប៖ Cho tôi + ចំនួន + ឯកតា + ម្ហូប។ ឯកតាញឹកញាប់៖ bát (ចានគោម), cốc (កែវ), đĩa (ចាន), suất (មួយចំណែក)។ អ្នកក្មេងជាង និយាយ \"Cho em…\" ដើម្បីគួរសម។"
+        variants:
+          - { context_track: all, example_vi: "Cho tôi một bát phở bò.", example_km: "សុំផឺសាច់គោមួយចាន។", audio: aud_vi_101401_v1 }
+          - { context_track: student, example_vi: "Cô ơi, cho em một suất cơm và một cốc nước.", example_km: "អ្នកមីង សុំបាយមួយចំណែក និងទឹកមួយកែវ។", audio: aud_vi_101402_v1 }
+          - { context_track: worker, example_vi: "Chị ơi, cho em hai đĩa cơm gà, không cay nhé.", example_km: "បង សុំបាយមាន់ពីរចាន កុំហឹរណា។", audio: aud_vi_101403_v1 }
+    dialogues:
+      - id: dlg_a1_005_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Người bán", text_vi: "Em ăn gì?", text_km: "ប្អូនញ៉ាំអ្វី?", audio: aud_vi_101404_v1 }
+          - { speaker: "Vanna", text_vi: "Cho em một bát bún chả và một cốc trà đá ạ.", text_km: "សុំបុនចាមួយចាន និងតែទឹកកកមួយកែវ។", audio: aud_vi_101405_v1 }
+          - { speaker: "Người bán", text_vi: "Có ăn cay không?", text_km: "ញ៉ាំហឹរទេ?", audio: aud_vi_101406_v1 }
+          - { speaker: "Vanna", text_vi: "Có, cay một chút ạ.", text_km: "បាទ ហឹរបន្តិច។", audio: aud_vi_101407_v1 }
+    questions:
+      - id: q_a1_005_01
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ សុំកាហ្វេមួយកែវ"
+        tokens: ["một cốc", "Cho tôi", "cà phê"]
+        answer: "Cho tôi một cốc cà phê"
+        explanation_km: "Cho tôi + ចំនួន + ឯកតា + ម្ហូប។"
+        explanation_vi: "Cho tôi + số + đơn vị + món."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_005_02
+        type: mcq
+        prompt_km: "\"ngon\" មានន័យថា៖"
+        options: [ { id: a, text: "ឆ្ងាញ់" }, { id: b, text: "ហឹរ" }, { id: c, text: "ឆ្អែត" } ]
+        answer: [a]
+        explanation_km: "\"ngon\" = ឆ្ងាញ់។"
+        explanation_vi: "\"ngon\" dùng để khen món ăn."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_005_03
+        type: fill_blank
+        prompt_vi: "Tôi ____ uống trà đá. (ចង់)"
+        answer: "muốn"
+        explanation_km: "\"muốn\" = ចង់។"
+        explanation_vi: "\"muốn\" đứng trước động từ."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_006
+    objectives_vi:
+      - "Xin tính tiền, hỏi tổng tiền và cảm ơn sau bữa ăn."
+      - "Biết mời người khác trước khi ăn."
+    objectives_km:
+      - "សុំគិតលុយ សួរតម្លៃសរុប និងអរគុណក្រោយពេលញ៉ាំ។"
+      - "ដឹងពីការអញ្ជើញអ្នកដទៃមុនពេលញ៉ាំ។"
+    knowledge_points:
+      - id: kp_a1_006_01
+        type: culture
+        explanation_vi: "Trước khi ăn cùng người khác, người Việt thường mời: \"Mời anh, mời chị ăn cơm.\" Người nhỏ tuổi mời người lớn tuổi trước."
+        explanation_km: "មុនពេលញ៉ាំជាមួយអ្នកដទៃ ជនជាតិវៀតណាមតែងអញ្ជើញ៖ \"Mời anh, mời chị ăn cơm.\" អ្នកក្មេងអញ្ជើញអ្នកចាស់មុន។"
+        variants:
+          - { context_track: all, example_vi: "Em mời cả nhà ăn cơm ạ.", example_km: "ខ្ញុំអញ្ជើញគ្រួសារទាំងអស់ញ៉ាំបាយ។", audio: aud_vi_101501_v1 }
+          - { context_track: student, example_vi: "Ở căng tin, mỗi bạn tự trả tiền.", example_km: "នៅអាហារដ្ឋានសាលា មិត្តម្នាក់ៗបង់លុយខ្លួនឯង។", audio: aud_vi_101502_v1 }
+          - { context_track: worker, example_vi: "Chị ơi, tính tiền cho em. Hết bao nhiêu ạ?", example_km: "បង សូមគិតលុយឱ្យខ្ញុំ។ អស់ប៉ុន្មាន?", audio: aud_vi_101503_v1 }
+    dialogues:
+      - id: dlg_a1_006_01
+        scenario: service
+        context_track: worker
+        lines:
+          - { speaker: "Dara", text_vi: "Chị ơi, tính tiền ạ!", text_km: "បង គិតលុយ!", audio: aud_vi_101504_v1 }
+          - { speaker: "Người bán", text_vi: "Hai suất cơm, một trà đá. Hết tám mươi nghìn.", text_km: "បាយពីរចំណែក តែទឹកកកមួយ។ អស់ប្រាំបីម៉ឺន។", audio: aud_vi_101505_v1 }
+          - { speaker: "Dara", text_vi: "Dạ, em gửi chị. Cơm ngon lắm ạ!", text_km: "បាទ ខ្ញុំជូនបង។ បាយឆ្ងាញ់ណាស់!", audio: aud_vi_101506_v1 }
+      - id: dlg_a1_006_02
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn ăn no chưa?", text_km: "អ្នកញ៉ាំឆ្អែតហើយឬនៅ?", audio: aud_vi_101507_v1 }
+          - { speaker: "Sokha", text_vi: "No rồi. Cơm căng tin hôm nay ngon quá!", text_km: "ឆ្អែតហើយ។ បាយអាហារដ្ឋានថ្ងៃនេះឆ្ងាញ់ណាស់!", audio: aud_vi_101508_v1 }
+    questions:
+      - id: q_a1_006_01
+        type: mcq
+        prompt_km: "អ្នកញ៉ាំរួច ហើយចង់បង់លុយ។ តើអ្នកនិយាយអ្វី?"
+        options: [ { id: a, text: "Tính tiền ạ!" }, { id: b, text: "Mời anh ăn cơm." }, { id: c, text: "Cho tôi một bát phở." } ]
+        answer: [a]
+        explanation_km: "\"Tính tiền\" = គិតលុយ។"
+        explanation_vi: "Muốn trả tiền thì nói \"Tính tiền\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_006_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000138_v1
+        options: [ { id: a, text: "អស់ប៉ុន្មាន?" }, { id: b, text: "ញ៉ាំអ្វី?" }, { id: c, text: "ឆ្អែតហើយឬនៅ?" } ]
+        answer: [a]
+        explanation_km: "\"Hết bao nhiêu?\" = អស់ប៉ុន្មាន?"
+        explanation_vi: "\"Hết bao nhiêu?\" hỏi tổng số tiền."
+        context_track: all
+        difficulty: 2

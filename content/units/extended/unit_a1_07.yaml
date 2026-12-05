@@ -1,0 +1,136 @@
+# EXTENDED · A1 Unit 7. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_07
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_019
+    objectives_vi:
+      - "Nói mình thích làm gì, hỏi sở thích của người khác."
+    objectives_km:
+      - "និយាយថាខ្លួនចូលចិត្តធ្វើអ្វី ហើយសួរចំណូលចិត្តអ្នកដទៃ។"
+    knowledge_points:
+      - id: kp_a1_019_01
+        type: grammar
+        explanation_vi: "Thích + danh từ / động từ: thích âm nhạc, thích bơi. Hỏi: Bạn thích làm gì? Phủ định: không thích."
+        explanation_km: "Thích + នាម / កិរិយាសព្ទ៖ thích âm nhạc (ចូលចិត្តតន្ត្រី), thích bơi (ចូលចិត្តហែលទឹក)។ សួរ៖ Bạn thích làm gì? បដិសេធ៖ không thích។"
+        variants:
+          - { context_track: all, example_vi: "Bạn thích làm gì? – Tôi thích nấu ăn.", example_km: "អ្នកចូលចិត្តធ្វើអ្វី? – ខ្ញុំចូលចិត្តចម្អិនម្ហូប។", audio: aud_vi_102901_v1 }
+          - { context_track: student, example_vi: "Mình thích đá bóng với các bạn sau giờ học.", example_km: "ខ្ញុំចូលចិត្តទាត់បាល់ជាមួយមិត្តៗក្រោយម៉ោងរៀន។", audio: aud_vi_102902_v1 }
+          - { context_track: worker, example_vi: "Cuối tuần tôi thích nghe nhạc và đọc sách.", example_km: "ចុងសប្ដាហ៍ ខ្ញុំចូលចិត្តស្ដាប់តន្ត្រី និងអានសៀវភៅ។", audio: aud_vi_102903_v1 }
+    dialogues:
+      - id: dlg_a1_019_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn có thích xem phim không?", text_km: "អ្នកចូលចិត្តមើលភាពយន្តទេ?", audio: aud_vi_102904_v1 }
+          - { speaker: "Sokha", text_vi: "Có, mình rất thích. Còn bạn?", text_km: "ចូលចិត្ត ខ្ញុំចូលចិត្តណាស់។ ចុះអ្នក?", audio: aud_vi_102905_v1 }
+          - { speaker: "Lan", text_vi: "Mình thích bơi hơn.", text_km: "ខ្ញុំចូលចិត្តហែលទឹកជាង។", audio: aud_vi_102906_v1 }
+    questions:
+      - id: q_a1_019_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000237_v1
+        options: [ { id: a, text: "ចម្អិនម្ហូប" }, { id: b, text: "ហែលទឹក" }, { id: c, text: "អានសៀវភៅ" } ]
+        answer: [a]
+        explanation_km: "\"nấu ăn\" = ចម្អិនម្ហូប។"
+        explanation_vi: "\"nấu ăn\" là làm đồ ăn."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_019_02
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំមិនចូលចិត្តបាល់ទាត់"
+        tokens: ["không", "Tôi", "bóng đá", "thích"]
+        answer: "Tôi không thích bóng đá"
+        explanation_km: "không ដាក់ពីមុខ thích។"
+        explanation_vi: "\"không\" đứng trước \"thích\"."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_020
+    objectives_vi:
+      - "Nói về thời tiết hôm nay: trời nóng, trời mưa, trời mát."
+    objectives_km:
+      - "និយាយអំពីអាកាសធាតុថ្ងៃនេះ៖ ក្ដៅ ភ្លៀង ត្រជាក់ស្រួល។"
+    knowledge_points:
+      - id: kp_a1_020_01
+        type: grammar
+        explanation_vi: "Trời + tính từ: Trời nóng. Trời mưa. Hỏi: Hôm nay trời thế nào? Thêm \"quá\" hoặc \"lắm\" để nhấn mạnh: Nóng quá!"
+        explanation_km: "Trời + គុណនាម៖ Trời nóng (ក្ដៅ)។ Trời mưa (ភ្លៀង)។ សួរ៖ Hôm nay trời thế nào? (ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច?) បន្ថែម \"quá\" ឬ \"lắm\" ដើម្បីសង្កត់ន័យ៖ Nóng quá! (ក្ដៅណាស់!)"
+        variants:
+          - { context_track: all, example_vi: "Hôm nay trời thế nào? – Trời nắng, nóng quá!", example_km: "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច? – ថ្ងៃក្ដៅ ក្ដៅណាស់!", audio: aud_vi_103001_v1 }
+          - { context_track: student, example_vi: "Trời mưa to, mình mang áo mưa đi học.", example_km: "ភ្លៀងខ្លាំង ខ្ញុំយកអាវភ្លៀងទៅរៀន។", audio: aud_vi_103002_v1 }
+          - { context_track: worker, example_vi: "Trời mưa nên đường đông, tôi đi làm sớm hơn.", example_km: "ភ្លៀង ផ្លូវកកស្ទះ ខ្ញុំទៅធ្វើការមុនម៉ោង។", audio: aud_vi_103003_v1 }
+    dialogues:
+      - id: dlg_a1_020_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Dara", text_vi: "Ở Hà Nội bây giờ có lạnh không?", text_km: "នៅហាណូយឥឡូវនេះត្រជាក់ទេ?", audio: aud_vi_103004_v1 }
+          - { speaker: "Anh Nam", text_vi: "Lạnh lắm! Tháng mười hai là mùa đông.", text_km: "ត្រជាក់ណាស់! ខែធ្នូជារដូវរងា។", audio: aud_vi_103005_v1 }
+    questions:
+      - id: q_a1_020_01
+        type: match
+        prompt_km: "ផ្គូផ្គងអាកាសធាតុ"
+        pairs:
+          - { left: "nóng", right: "ក្ដៅ" }
+          - { left: "lạnh", right: "ត្រជាក់ / រងា" }
+          - { left: "mưa", right: "ភ្លៀង" }
+          - { left: "gió", right: "ខ្យល់" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_020_02
+        type: fill_blank
+        prompt_vi: "Hôm nay ____ nóng quá! (អាកាសធាតុ)"
+        answer: "trời"
+        explanation_km: "Trời + គុណនាម។"
+        explanation_vi: "Trời + tính từ."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_021
+    objectives_vi:
+      - "Nói về các mùa và kế hoạch cuối tuần với \"sẽ\"."
+    objectives_km:
+      - "និយាយអំពីរដូវ និងគម្រោងចុងសប្ដាហ៍ដោយប្រើ \"sẽ\"។"
+    knowledge_points:
+      - id: kp_a1_021_01
+        type: grammar
+        explanation_vi: "\"Sẽ\" đứng trước động từ để nói việc tương lai: Chủ nhật tôi sẽ đi chơi. Hỏi lịch rảnh: Cuối tuần bạn có rảnh không?"
+        explanation_km: "\"Sẽ\" ដាក់ពីមុខកិរិយាសព្ទ ដើម្បីនិយាយពីអនាគត៖ Chủ nhật tôi sẽ đi chơi (ថ្ងៃអាទិត្យ ខ្ញុំនឹងទៅដើរលេង)។ សួរថាទំនេរឬទេ៖ Cuối tuần bạn có rảnh không?"
+        variants:
+          - { context_track: all, example_vi: "Cuối tuần bạn có rảnh không? – Có, tôi rảnh.", example_km: "ចុងសប្ដាហ៍អ្នកទំនេរទេ? – បាទ ខ្ញុំទំនេរ។", audio: aud_vi_103101_v1 }
+          - { context_track: student, example_vi: "Thứ Bảy này câu lạc bộ tiếng Anh sẽ đi dã ngoại.", example_km: "ថ្ងៃសៅរ៍នេះ ក្លឹបភាសាអង់គ្លេសនឹងទៅដើរកម្សាន្ត។", audio: aud_vi_103102_v1 }
+          - { context_track: worker, example_vi: "Chủ nhật tôi sẽ đưa gia đình đi công viên.", example_km: "ថ្ងៃអាទិត្យ ខ្ញុំនឹងនាំគ្រួសារទៅសួនច្បារ។", audio: aud_vi_103103_v1 }
+    dialogues:
+      - id: dlg_a1_021_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Thứ Bảy này bạn có rảnh không?", text_km: "ថ្ងៃសៅរ៍នេះ អ្នកទំនេរទេ?", audio: aud_vi_103104_v1 }
+          - { speaker: "Sokha", text_vi: "Buổi sáng mình có câu lạc bộ bóng đá. Buổi chiều mình rảnh.", text_km: "ពេលព្រឹកខ្ញុំមានក្លឹបបាល់ទាត់។ ពេលរសៀលខ្ញុំទំនេរ។", audio: aud_vi_103105_v1 }
+          - { speaker: "Lan", text_vi: "Chiều mình đi thư viện nhé!", text_km: "រសៀលយើងទៅបណ្ណាល័យណា!", audio: aud_vi_103106_v1 }
+      - id: dlg_a1_021_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Chủ nhật này em làm gì?", text_km: "ថ្ងៃអាទិត្យនេះ ប្អូនធ្វើអ្វី?", audio: aud_vi_103107_v1 }
+          - { speaker: "Vanna", text_vi: "Em sẽ đi chợ và nấu ăn ở nhà ạ.", text_km: "ខ្ញុំនឹងទៅផ្សារ ហើយចម្អិនម្ហូបនៅផ្ទះ។", audio: aud_vi_103108_v1 }
+    questions:
+      - id: q_a1_021_01
+        type: mcq
+        prompt_km: "\"Ngày mai tôi sẽ đi chơi.\" — តើរឿងនេះកើតឡើងពេលណា?"
+        options: [ { id: a, text: "ម្សិលមិញ" }, { id: b, text: "ឥឡូវនេះ" }, { id: c, text: "ថ្ងៃស្អែក" } ]
+        answer: [c]
+        explanation_km: "\"sẽ\" និង \"ngày mai\" បង្ហាញពីអនាគត។"
+        explanation_vi: "\"sẽ\" và \"ngày mai\" nói về tương lai."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_021_02
+        type: mcq
+        prompt_km: "\"mùa đông\" មានន័យថា៖"
+        options: [ { id: a, text: "រដូវរងា" }, { id: b, text: "រដូវក្ដៅ" }, { id: c, text: "រដូវភ្លៀង" } ]
+        answer: [a]
+        explanation_km: "\"mùa đông\" = រដូវរងា។"
+        explanation_vi: "\"mùa đông\" là mùa lạnh nhất."
+        context_track: all
+        difficulty: 1
