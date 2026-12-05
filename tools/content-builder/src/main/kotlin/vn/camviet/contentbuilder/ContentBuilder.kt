@@ -77,6 +77,20 @@ class ContentBuilder(private val o: BuildOptions) {
         if (devTolerated && o.dev) warnings += msg else errors += msg
     }
 
+    /**
+     * Clips of the situational phrasebook (the JSON files in content/phrasebook, read by :feature:practice).
+     * They ship in the same packs as the lesson clips.
+     */
+    private fun phrasebookAudio(audio: List<AudioRow>): Set<String> {
+        val dir = o.src.resolve("phrasebook")
+        if (!Files.isDirectory(dir)) return emptySet()
+        val known = audio.map { it.audioId }.toSet()
+        return Files.list(dir).use { s -> s.filter { it.isRegularFile() && it.extension == "json" }.sorted().toList() }
+            .flatMap { f -> vn.camviet.domain.practice.Phrasebook.parse(f.readText()).phrases.mapNotNull { p -> p.audio?.let { p.id to it } } }
+            .onEach { (id, a) -> if (a !in known) problem("phrasebook $id: audio $a not in audio_registry.csv", devTolerated = true) }
+            .map { it.second }.toSet()
+    }
+
     fun build(): BuildReport {
         val levels = yaml.decodeFromString(LevelsFile.serializer(), o.src.resolve("levels.yaml").readText()).levels
         val units = Files.list(o.src.resolve("units")).use { s ->
@@ -126,7 +140,7 @@ class ContentBuilder(private val o: BuildOptions) {
         val packFiles = (o.voicePacks.values + BuildOptions.CORE_PACK).toSet()
             .associateWith { mutableListOf<ManifestFile>() }.toMutableMap()
         val audioFiles = mutableListOf<PackedAudio>()
-        val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() }
+        val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() } + phrasebookAudio(audio)
         for (pack in o.voicePacks.values.toSet()) if (o.packDir(pack) == null) problem("voice pack $pack has no output folder")
         if (errors.isEmpty()) {
             (o.voicePacks.values + BuildOptions.CORE_PACK).toSet().forEach { resetDir(o.packDir(it)!!) }

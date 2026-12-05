@@ -79,7 +79,8 @@ class ListeningDrillTest {
             assertEquals(10, qs.size)
             for (q in qs) {
                 if (q.type == ListenQuestion.Type.ORDER_WORDS) {
-                    assertEquals(ListenQuestion.tokensOf(q.item.vi).sorted(), q.tokens.sorted())
+                    assertEquals(ListenQuestion.tokensOf(q.item.vi.lowercase()).sorted(), q.tokens.map { it.lowercase() }.sorted())
+                    assertTrue(q.tokens.none { it.first().isUpperCase() })
                     assertTrue(q.isCorrect(ListenQuestion.tokensOf(q.item.vi).joinToString(" ")))
                     val t = ListenQuestion.tokensOf(q.item.vi)
                     if (t[0] != t[1]) assertFalse(q.isCorrect((listOf(t[1], t[0]) + t.drop(2)).joinToString(" ")))

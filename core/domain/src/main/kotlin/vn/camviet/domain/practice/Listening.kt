@@ -95,7 +95,12 @@ class ListeningDrill(private val random: Random = Random.Default) {
     }
 
     private fun sentenceQuestion(target: ListenItem, sentences: List<ListenItem>): ListenQuestion? {
-        val tokens = ListenQuestion.tokensOf(target.vi)
+        // Capitals at the start of a sentence would give the order away; names keep theirs.
+        val raw = target.vi.trim().split(Regex("\\s+"))
+        val tokens = ListenQuestion.tokensOf(target.vi).mapIndexed { i, t ->
+            val startsSentence = i == 0 || raw.getOrNull(i - 1)?.lastOrNull() in setOf('.', '!', '?')
+            if (startsSentence && t.lowercase() !in PROPER_NAMES) t.replaceFirstChar { it.lowercase() } else t
+        }
         val orderable = tokens.size in 3..8 && '–' !in target.vi
         if (orderable && (random.nextBoolean() || sentences.size < 3)) {
             var shuffled = tokens.shuffled(random)
@@ -130,6 +135,7 @@ class ListeningDrill(private val random: Random = Random.Default) {
         const val DEFAULT_SIZE = 10
         const val OPTIONS = 4
         const val SENTENCE_OPTIONS = 3
+        private val PROPER_NAMES = setOf("sokha", "dara", "vanna", "lan", "minh", "hoa", "nam", "campuchia", "việt", "hà", "phnôm")
 
         fun base(s: String): String = Answers.stripMarks(Answers.normalize(s))
 
