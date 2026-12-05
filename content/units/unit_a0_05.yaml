@@ -1,0 +1,64 @@
+# A0 · Unit 5 – Ở trường, ở chỗ làm. Unit có nhiều biến thể student / worker ở cấp từ vựng.
+# DRAFT: Khmer cần người bản ngữ duyệt (T2-02). Nội dung mở rộng: extended/unit_a0_05.yaml
+unit:
+  id: unit_a0_05
+  level: lvl_a0
+  title_km: "នៅសាលា នៅកន្លែងធ្វើការ"
+  title_vi: "Ở trường, ở chỗ làm"
+  order: 5
+  topics: [school, work]
+
+lessons:
+  - id: les_a0_010
+    order: 1
+    title_km: "ខ្ញុំជាសិស្ស ខ្ញុំធ្វើការ"
+    title_vi: "Tôi đi học, tôi đi làm"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000063, voc_000064, voc_000065, voc_000066, voc_000067, voc_000068, voc_000069, voc_000070]
+
+  - id: les_a0_011
+    order: 2
+    title_km: "របស់នៅជុំវិញខ្លួន"
+    title_vi: "Đồ vật quanh ta"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000071, voc_000072, voc_000073, voc_000074, voc_000075, voc_000076, voc_000077]
+
+  - id: les_a0_012
+    order: 3
+    title_km: "ពាក្យប្រើក្នុងថ្នាក់ និងកន្លែងធ្វើការ"
+    title_vi: "Câu dùng trong lớp và nơi làm việc"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000078, voc_000079, voc_000080, voc_000081, voc_000082, voc_000083, voc_000084]
+
+vocab:
+  - { id: voc_000063, word_vi: "học sinh", meaning_km: "សិស្ស", pos: noun, context_track: student, audio: aud_vi_000063_v1, image: img_000008 }
+  - { id: voc_000064, word_vi: "sinh viên", meaning_km: "និស្សិត", pos: noun, context_track: student, audio: aud_vi_000064_v1, image: img_000073 }
+  - { id: voc_000065, word_vi: "đi học", meaning_km: "ទៅរៀន", pos: verb, context_track: student, audio: aud_vi_000065_v1, image: img_000074 }
+  - { id: voc_000066, word_vi: "giáo viên", meaning_km: "គ្រូបង្រៀន", pos: noun, audio: aud_vi_000066_v1, image: img_000009 }
+  - { id: voc_000067, word_vi: "công nhân", meaning_km: "កម្មករ", pos: noun, context_track: worker, audio: aud_vi_000067_v1, image: img_000010 }
+  - { id: voc_000068, word_vi: "nhân viên", meaning_km: "បុគ្គលិក", pos: noun, context_track: worker, audio: aud_vi_000068_v1, image: img_000011 }
+  - { id: voc_000069, word_vi: "đi làm", meaning_km: "ទៅធ្វើការ", pos: verb, context_track: worker, audio: aud_vi_000069_v1, image: img_000075 }
+  - { id: voc_000070, word_vi: "bạn làm nghề gì?", meaning_km: "តើអ្នកធ្វើការងារអ្វី?", pos: phrase, audio: aud_vi_000070_v1, image: img_000076 }
+  - { id: voc_000071, word_vi: "cái này là gì?", meaning_km: "នេះជាអ្វី?", pos: phrase, audio: aud_vi_000071_v1, image: img_000077 }
+  - { id: voc_000072, word_vi: "sách", meaning_km: "សៀវភៅ", pos: noun, audio: aud_vi_000072_v1, image: img_000012 }
+  - { id: voc_000073, word_vi: "bút", meaning_km: "ប៊ិច", pos: noun, audio: aud_vi_000073_v1, image: img_000013 }
+  - { id: voc_000074, word_vi: "vở", meaning_km: "សៀវភៅសរសេរ", pos: noun, context_track: student, audio: aud_vi_000074_v1, image: img_000014 }
+  - { id: voc_000075, word_vi: "bàn", meaning_km: "តុ", pos: noun, audio: aud_vi_000075_v1, image: img_000015 }
+  - { id: voc_000076, word_vi: "máy tính", meaning_km: "កុំព្យូទ័រ", pos: noun, audio: aud_vi_000076_v1, image: img_000016 }
+  - { id: voc_000077, word_vi: "điện thoại", meaning_km: "ទូរស័ព្ទ", pos: noun, audio: aud_vi_000077_v1, image: img_000017 }
+  - { id: voc_000078, word_vi: "nghe", meaning_km: "ស្ដាប់", pos: verb, audio: aud_vi_000078_v1, image: img_000078 }
+  - { id: voc_000079, word_vi: "nói", meaning_km: "និយាយ", pos: verb, audio: aud_vi_000079_v1, image: img_000079 }
+  - { id: voc_000080, word_vi: "đọc", meaning_km: "អាន", pos: verb, audio: aud_vi_000080_v1, image: img_000080 }
+  - { id: voc_000081, word_vi: "viết", meaning_km: "សរសេរ", pos: verb, audio: aud_vi_000081_v1, image: img_000081 }
+  - { id: voc_000082, word_vi: "nhắc lại", meaning_km: "និយាយម្ដងទៀត", pos: verb, audio: aud_vi_000082_v1, image: img_000082 }
+  - { id: voc_000083, word_vi: "tôi không hiểu", meaning_km: "ខ្ញុំមិនយល់ទេ", pos: phrase, audio: aud_vi_000083_v1, image: img_000083 }
+  - { id: voc_000084, word_vi: "nói chậm thôi", meaning_km: "សូមនិយាយយឺតៗ", pos: phrase, note: "Lịch sự hơn: Làm ơn nói chậm một chút.", audio: aud_vi_000084_v1, image: img_000084 }

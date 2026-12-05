@@ -1,11 +1,13 @@
-# SAMPLE – draft, Khmer chưa được người bản ngữ duyệt (T2-02)
+# A0 · Unit 1 – Chào hỏi. DRAFT: tiếng Việt chưa duyệt (reviewed_vi), Khmer là bản nháp,
+# BẮT BUỘC người bản ngữ Khmer duyệt (reviewed_km) trước khi approved (T2-02).
+# Nội dung mở rộng (mục tiêu, ngữ pháp, hội thoại, câu hỏi): extended/unit_a0_01.yaml
 unit:
   id: unit_a0_01
   level: lvl_a0
   title_km: "ការស្វាគមន៍"
   title_vi: "Chào hỏi"
   order: 1
-  topics: [daily]
+  topics: [daily, greeting]
 
 lessons:
   - id: les_a0_001
@@ -16,11 +18,47 @@ lessons:
     review_status: draft
     safety_checked: false
     content_version: 1
-    vocab: [voc_000001, voc_000002, voc_000003, voc_000004, voc_000005]
+    vocab: [voc_000001, voc_000006, voc_000007, voc_000008, voc_000002, voc_000003, voc_000004, voc_000005]
+
+  - id: les_a0_002
+    order: 2
+    title_km: "ណែនាំខ្លួន"
+    title_vi: "Giới thiệu bản thân"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000009, voc_000010, voc_000011, voc_000012, voc_000013, voc_000014, voc_000015, voc_000016]
+
+  - id: les_a0_003
+    order: 3
+    title_km: "ពាក្យគួរសម"
+    title_vi: "Lời lịch sự"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000017, voc_000018, voc_000019, voc_000020, voc_000021]
 
 vocab:
-  - { id: voc_000001, word_vi: "xin chào", meaning_km: "សួស្តី", pos: phrase, audio: aud_vi_000001_v1 }
-  - { id: voc_000002, word_vi: "cảm ơn", meaning_km: "អរគុណ", pos: phrase, audio: aud_vi_000002_v1 }
-  - { id: voc_000003, word_vi: "tạm biệt", meaning_km: "លាហើយ", pos: phrase, audio: aud_vi_000003_v1 }
-  - { id: voc_000004, word_vi: "vâng", meaning_km: "បាទ / ចាស", pos: particle, note: "Lễ phép, dùng khi trả lời người lớn tuổi", audio: aud_vi_000004_v1 }
-  - { id: voc_000005, word_vi: "không", meaning_km: "ទេ", pos: adverb, audio: aud_vi_000005_v1 }
+  - { id: voc_000001, word_vi: "xin chào", meaning_km: "សួស្តី", pos: phrase, audio: aud_vi_000001_v1, image: img_000018 }
+  - { id: voc_000002, word_vi: "cảm ơn", meaning_km: "អរគុណ", pos: phrase, audio: aud_vi_000002_v1, image: img_000019 }
+  - { id: voc_000003, word_vi: "tạm biệt", meaning_km: "លាហើយ", pos: phrase, audio: aud_vi_000003_v1, image: img_000020 }
+  - { id: voc_000004, word_vi: "vâng", meaning_km: "បាទ / ចាស", pos: particle, note: "Lễ phép, dùng khi trả lời người lớn tuổi", audio: aud_vi_000004_v1, image: img_000021 }
+  - { id: voc_000005, word_vi: "không", meaning_km: "ទេ", pos: adverb, audio: aud_vi_000005_v1, image: img_000022 }
+  - { id: voc_000006, word_vi: "chào anh", meaning_km: "ជម្រាបសួរបង (ប្រុស)", pos: phrase, note: "Chào người nam lớn hơn mình một chút", audio: aud_vi_000006_v1, image: img_000023 }
+  - { id: voc_000007, word_vi: "chào chị", meaning_km: "ជម្រាបសួរបង (ស្រី)", pos: phrase, note: "Chào người nữ lớn hơn mình một chút", audio: aud_vi_000007_v1, image: img_000024 }
+  - { id: voc_000008, word_vi: "chào em", meaning_km: "សួស្តីប្អូន", pos: phrase, note: "Chào người nhỏ tuổi hơn mình", audio: aud_vi_000008_v1, image: img_000025 }
+  - { id: voc_000009, word_vi: "tôi", meaning_km: "ខ្ញុំ", pos: pronoun, audio: aud_vi_000009_v1, image: img_000026 }
+  - { id: voc_000010, word_vi: "bạn", meaning_km: "អ្នក / មិត្ត", pos: pronoun, note: "Gọi người ngang tuổi; cũng có nghĩa là bạn bè", audio: aud_vi_000010_v1, image: img_000027 }
+  - { id: voc_000011, word_vi: "tên", meaning_km: "ឈ្មោះ", pos: noun, audio: aud_vi_000011_v1, image: img_000028 }
+  - { id: voc_000012, word_vi: "là", meaning_km: "គឺ / ជា", pos: verb, audio: aud_vi_000012_v1, image: img_000029 }
+  - { id: voc_000013, word_vi: "người Campuchia", meaning_km: "ជនជាតិកម្ពុជា", pos: noun, audio: aud_vi_000013_v1, image: img_000030 }
+  - { id: voc_000014, word_vi: "người Việt Nam", meaning_km: "ជនជាតិវៀតណាម", pos: noun, audio: aud_vi_000014_v1, image: img_000031 }
+  - { id: voc_000015, word_vi: "rất vui được gặp bạn", meaning_km: "រីករាយដែលបានជួបអ្នក", pos: phrase, audio: aud_vi_000015_v1, image: img_000032 }
+  - { id: voc_000016, word_vi: "tên bạn là gì?", meaning_km: "តើអ្នកឈ្មោះអ្វី?", pos: phrase, audio: aud_vi_000016_v1, image: img_000033 }
+  - { id: voc_000017, word_vi: "xin lỗi", meaning_km: "សុំទោស", pos: phrase, audio: aud_vi_000017_v1, image: img_000034 }
+  - { id: voc_000018, word_vi: "không sao", meaning_km: "មិនអីទេ", pos: phrase, note: "Đáp lại lời xin lỗi", audio: aud_vi_000018_v1, image: img_000035 }
+  - { id: voc_000019, word_vi: "cảm ơn nhiều", meaning_km: "អរគុណច្រើន", pos: phrase, audio: aud_vi_000019_v1, image: img_000036 }
+  - { id: voc_000020, word_vi: "không có gì", meaning_km: "មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ)", pos: phrase, note: "Đáp lại lời cảm ơn", audio: aud_vi_000020_v1, image: img_000037 }
+  - { id: voc_000021, word_vi: "làm ơn", meaning_km: "សូម / សូមមេត្តា", pos: phrase, note: "Đặt trước lời nhờ: Làm ơn nói chậm.", audio: aud_vi_000021_v1, image: img_000038 }

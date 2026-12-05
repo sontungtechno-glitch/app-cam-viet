@@ -1,0 +1,44 @@
+# A0 · Unit 4 – Xưng hô và gia đình. DRAFT: Khmer cần người bản ngữ duyệt (T2-02).
+# Nội dung mở rộng: extended/unit_a0_04.yaml
+unit:
+  id: unit_a0_04
+  level: lvl_a0
+  title_km: "ការហៅគ្នា និងគ្រួសារ"
+  title_vi: "Xưng hô và gia đình"
+  order: 4
+  topics: [family, culture]
+
+lessons:
+  - id: les_a0_008
+    order: 1
+    title_km: "ហៅគ្នាតាមអាយុ"
+    title_vi: "Xưng hô theo tuổi"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000051, voc_000052, voc_000053, voc_000054, voc_000055, voc_000024]
+
+  - id: les_a0_009
+    order: 2
+    title_km: "គ្រួសាររបស់ខ្ញុំ"
+    title_vi: "Gia đình tôi"
+    context_track: all
+    review_status: draft
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000056, voc_000057, voc_000027, voc_000058, voc_000059, voc_000060, voc_000061, voc_000062]
+
+vocab:
+  - { id: voc_000051, word_vi: "anh", meaning_km: "បង (ប្រុស)", pos: pronoun, note: "Người nam lớn hơn mình (không quá nhiều tuổi)", audio: aud_vi_000051_v1, image: img_000062 }
+  - { id: voc_000052, word_vi: "chị", meaning_km: "បង (ស្រី)", pos: pronoun, note: "Người nữ lớn hơn mình (không quá nhiều tuổi)", audio: aud_vi_000052_v1, image: img_000063 }
+  - { id: voc_000053, word_vi: "em", meaning_km: "ប្អូន", pos: pronoun, note: "Người nhỏ tuổi hơn mình; cũng dùng để tự xưng với người lớn hơn", audio: aud_vi_000053_v1, image: img_000064 }
+  - { id: voc_000054, word_vi: "ông", meaning_km: "តា / លោក", pos: pronoun, note: "Người nam lớn tuổi; cũng là cách gọi trang trọng", audio: aud_vi_000054_v1, image: img_000065 }
+  - { id: voc_000055, word_vi: "cô", meaning_km: "អ្នកគ្រូ (ស្រី) / មីង", pos: pronoun, note: "Cô giáo; người nữ trạc tuổi bố mẹ", audio: aud_vi_000055_v1, image: img_000066 }
+  - { id: voc_000056, word_vi: "gia đình", meaning_km: "គ្រួសារ", pos: noun, audio: aud_vi_000056_v1, image: img_000007 }
+  - { id: voc_000057, word_vi: "bố", meaning_km: "ឪពុក", pos: noun, note: "Hà Nội nói \"bố\", miền Nam nói \"ba\"", audio: aud_vi_000057_v1, image: img_000067 }
+  - { id: voc_000058, word_vi: "anh trai", meaning_km: "បងប្រុស", pos: noun, audio: aud_vi_000058_v1, image: img_000068 }
+  - { id: voc_000059, word_vi: "chị gái", meaning_km: "បងស្រី", pos: noun, audio: aud_vi_000059_v1, image: img_000069 }
+  - { id: voc_000060, word_vi: "em trai", meaning_km: "ប្អូនប្រុស", pos: noun, audio: aud_vi_000060_v1, image: img_000070 }
+  - { id: voc_000061, word_vi: "em gái", meaning_km: "ប្អូនស្រី", pos: noun, audio: aud_vi_000061_v1, image: img_000071 }
+  - { id: voc_000062, word_vi: "có", meaning_km: "មាន", pos: verb, note: "Tôi có hai em gái. Cũng dùng để trả lời \"có\" (បាទ/ចាស)", audio: aud_vi_000062_v1, image: img_000072 }
