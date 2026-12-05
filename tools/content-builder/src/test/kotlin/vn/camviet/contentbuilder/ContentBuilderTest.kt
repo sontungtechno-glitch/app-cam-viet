@@ -77,6 +77,16 @@ class ContentBuilderTest {
         assertEquals(0, report.audioClips)
     }
 
+    @Test fun `git lfs pointer instead of audio fails even in dev`() {
+        val src = writeSource(approved = true)
+        Files.writeString(src.resolve("audio/a1.opus"),
+            "version https://git-lfs.github.com/spec/v1\noid sha256:abc\nsize 2866\n")
+        for (dev in listOf(false, true)) {
+            val r = ContentBuilder(options(src, dev)).build()
+            assertTrue(r.errors.joinToString(), r.errors.any { "Git LFS pointer" in it })
+        }
+    }
+
     @Test fun `removed id without history entry fails`() {
         val src = writeSource(approved = true)
         Files.createDirectories(src.resolve("release"))
