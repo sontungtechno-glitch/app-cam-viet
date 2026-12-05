@@ -160,7 +160,7 @@ lessons:
         options: [ { id: a, text: "trời" }, { id: b, text: "bơi" }, { id: c, text: "mùa" } ]
         answer: [c]
         explanation_km: "\"mùa\" = រដូវ។"
-        explanation_vi: "\"mùa\" = រដូវ."
+        explanation_vi: "Ôn lại từ \"mùa\"."
         context_track: all
         difficulty: 2
       - id: q_a1_033_02
@@ -170,7 +170,7 @@ lessons:
         options: [ { id: a, text: "mùa đông" }, { id: b, text: "đọc sách" }, { id: c, text: "đi chơi" } ]
         answer: [b]
         explanation_km: "\"đọc sách\" = អានសៀវភៅ។"
-        explanation_vi: "\"đọc sách\" = អានសៀវភៅ."
+        explanation_vi: "Ôn lại từ \"đọc sách\"."
         context_track: all
         difficulty: 2
       - id: q_a1_033_03
@@ -179,7 +179,7 @@ lessons:
         options: [ { id: a, text: "បាល់ទាត់" }, { id: b, text: "រដូវរងា" }, { id: c, text: "រដូវក្ដៅ" } ]
         answer: [c]
         explanation_km: "\"mùa hè\" = រដូវក្ដៅ។"
-        explanation_vi: "\"mùa hè\" = រដូវក្ដៅ."
+        explanation_vi: "Ôn lại từ \"mùa hè\"."
         context_track: all
         difficulty: 1
       - id: q_a1_033_04

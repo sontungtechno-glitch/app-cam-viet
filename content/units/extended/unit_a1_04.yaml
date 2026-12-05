@@ -165,7 +165,7 @@ lessons:
         options: [ { id: a, text: "đi bộ" }, { id: b, text: "rẽ phải" }, { id: c, text: "xe ôm" } ]
         answer: [a]
         explanation_km: "\"đi bộ\" = ដើរ។"
-        explanation_vi: "\"đi bộ\" = ដើរ."
+        explanation_vi: "Ôn lại từ \"đi bộ\"."
         context_track: all
         difficulty: 2
       - id: q_a1_030_02
@@ -175,7 +175,7 @@ lessons:
         options: [ { id: a, text: "xe ôm" }, { id: b, text: "bằng" }, { id: c, text: "xe máy" } ]
         answer: [b]
         explanation_km: "\"bằng\" = ដោយ / ជិះ (មធ្យោបាយ)។"
-        explanation_vi: "\"bằng\" = ដោយ / ជិះ (មធ្យោបាយ)."
+        explanation_vi: "Ôn lại từ \"bằng\"."
         context_track: all
         difficulty: 2
       - id: q_a1_030_03
@@ -184,7 +184,7 @@ lessons:
         options: [ { id: a, text: "ឡានក្រុង" }, { id: b, text: "ក្បែរ / ជាប់" }, { id: c, text: "ម៉ូតូ" } ]
         answer: [b]
         explanation_km: "\"bên cạnh\" = ក្បែរ / ជាប់។"
-        explanation_vi: "\"bên cạnh\" = ក្បែរ / ជាប់."
+        explanation_vi: "Ôn lại từ \"bên cạnh\"."
         context_track: all
         difficulty: 1
       - id: q_a1_030_04

@@ -132,7 +132,7 @@ lessons:
         prompt_vi: "Tôi là người ____. (កម្ពុជា)"
         answer: "Campuchia"
         explanation_km: "\"Campuchia\" = កម្ពុជា។"
-        explanation_vi: "\"Campuchia\" = កម្ពុជា."
+        explanation_vi: "Ôn lại từ \"Campuchia\"."
         context_track: all
         difficulty: 2
 
@@ -178,7 +178,7 @@ lessons:
         options: [ { id: a, text: "សុំទោស" }, { id: b, text: "អរគុណ" }, { id: c, text: "លាហើយ" } ]
         answer: [a]
         explanation_km: "\"Xin lỗi\" = សុំទោស។"
-        explanation_vi: "\"Xin lỗi\" = សុំទោស."
+        explanation_vi: "Ôn lại từ \"Xin lỗi\"."
         context_track: all
         difficulty: 1
 
@@ -205,7 +205,7 @@ lessons:
         options: [ { id: a, text: "rất vui được gặp bạn" }, { id: b, text: "chào anh" }, { id: c, text: "chào chị" } ]
         answer: [a]
         explanation_km: "\"rất vui được gặp bạn\" = រីករាយដែលបានជួបអ្នក។"
-        explanation_vi: "\"rất vui được gặp bạn\" = រីករាយដែលបានជួបអ្នក."
+        explanation_vi: "Ôn lại từ \"rất vui được gặp bạn\"."
         context_track: all
         difficulty: 2
       - id: q_a0_020_02
@@ -215,7 +215,7 @@ lessons:
         options: [ { id: a, text: "rất vui được gặp bạn" }, { id: b, text: "không sao" }, { id: c, text: "không có gì" } ]
         answer: [c]
         explanation_km: "\"không có gì\" = មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ)។"
-        explanation_vi: "\"không có gì\" = មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ)."
+        explanation_vi: "Ôn lại từ \"không có gì\"."
         context_track: all
         difficulty: 2
       - id: q_a0_020_03
@@ -224,7 +224,7 @@ lessons:
         options: [ { id: a, text: "ជនជាតិកម្ពុជា" }, { id: b, text: "ឈ្មោះ" }, { id: c, text: "សួស្តីប្អូន" } ]
         answer: [b]
         explanation_km: "\"tên\" = ឈ្មោះ។"
-        explanation_vi: "\"tên\" = ឈ្មោះ."
+        explanation_vi: "Ôn lại từ \"tên\"."
         context_track: all
         difficulty: 1
       - id: q_a0_020_04

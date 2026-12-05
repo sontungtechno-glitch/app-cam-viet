@@ -38,7 +38,7 @@ lessons:
         options: [ { id: a, text: "ធ្មេញ" }, { id: b, text: "ត្រចៀក" }, { id: c, text: "មាត់" } ]
         answer: [a]
         explanation_km: "\"răng\" = ធ្មេញ។"
-        explanation_vi: "\"răng\" = ធ្មេញ."
+        explanation_vi: "Ôn lại từ \"răng\"."
         context_track: all
         difficulty: 2
 
@@ -161,7 +161,7 @@ lessons:
         options: [ { id: a, text: "bụng" }, { id: b, text: "mệt" }, { id: c, text: "bác sĩ" } ]
         answer: [a]
         explanation_km: "\"bụng\" = ពោះ។"
-        explanation_vi: "\"bụng\" = ពោះ."
+        explanation_vi: "Ôn lại từ \"bụng\"."
         context_track: all
         difficulty: 2
       - id: q_a1_032_02
@@ -171,7 +171,7 @@ lessons:
         options: [ { id: a, text: "đau" }, { id: b, text: "bác sĩ" }, { id: c, text: "tai" } ]
         answer: [c]
         explanation_km: "\"tai\" = ត្រចៀក។"
-        explanation_vi: "\"tai\" = ត្រចៀក."
+        explanation_vi: "Ôn lại từ \"tai\"."
         context_track: all
         difficulty: 2
       - id: q_a1_032_03
@@ -180,7 +180,7 @@ lessons:
         options: [ { id: a, text: "ឈឺ" }, { id: b, text: "សុខសប្បាយ / មាំមួន" }, { id: c, text: "ក្បាល" } ]
         answer: [a]
         explanation_km: "\"đau\" = ឈឺ។"
-        explanation_vi: "\"đau\" = ឈឺ."
+        explanation_vi: "Ôn lại từ \"đau\"."
         context_track: all
         difficulty: 1
       - id: q_a1_032_04

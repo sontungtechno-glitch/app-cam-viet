@@ -190,7 +190,7 @@ lessons:
         options: [ { id: a, text: "gia đình" }, { id: b, text: "bố" }, { id: c, text: "dì" } ]
         answer: [c]
         explanation_km: "\"dì\" = មីង។"
-        explanation_vi: "\"dì\" = មីង."
+        explanation_vi: "Ôn lại từ \"dì\"."
         context_track: all
         difficulty: 2
       - id: q_a0_023_02
@@ -200,7 +200,7 @@ lessons:
         options: [ { id: a, text: "anh" }, { id: b, text: "anh trai" }, { id: c, text: "chú" } ]
         answer: [b]
         explanation_km: "\"anh trai\" = បងប្រុស។"
-        explanation_vi: "\"anh trai\" = បងប្រុស."
+        explanation_vi: "Ôn lại từ \"anh trai\"."
         context_track: all
         difficulty: 2
       - id: q_a0_023_03
@@ -209,7 +209,7 @@ lessons:
         options: [ { id: a, text: "ចៅ / ក្មួយ" }, { id: b, text: "មាន" }, { id: c, text: "គ្រួសារ" } ]
         answer: [a]
         explanation_km: "\"cháu\" = ចៅ / ក្មួយ។"
-        explanation_vi: "\"cháu\" = ចៅ / ក្មួយ."
+        explanation_vi: "Ôn lại từ \"cháu\"."
         context_track: all
         difficulty: 1
       - id: q_a0_023_04

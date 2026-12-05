@@ -172,7 +172,7 @@ lessons:
         options: [ { id: a, text: "gà" }, { id: b, text: "mời" }, { id: c, text: "cho tôi" } ]
         answer: [a]
         explanation_km: "\"gà\" = មាន់។"
-        explanation_vi: "\"gà\" = មាន់."
+        explanation_vi: "Ôn lại từ \"gà\"."
         context_track: all
         difficulty: 2
       - id: q_a1_028_02
@@ -182,7 +182,7 @@ lessons:
         options: [ { id: a, text: "uống" }, { id: b, text: "no" }, { id: c, text: "gà" } ]
         answer: [b]
         explanation_km: "\"no\" = ឆ្អែត។"
-        explanation_vi: "\"no\" = ឆ្អែត."
+        explanation_vi: "Ôn lại từ \"no\"."
         context_track: all
         difficulty: 2
       - id: q_a1_028_03
@@ -191,7 +191,7 @@ lessons:
         options: [ { id: a, text: "បន្លែ" }, { id: b, text: "ចង់" }, { id: c, text: "កាហ្វេ" } ]
         answer: [a]
         explanation_km: "\"rau\" = បន្លែ។"
-        explanation_vi: "\"rau\" = បន្លែ."
+        explanation_vi: "Ôn lại từ \"rau\"."
         context_track: all
         difficulty: 1
       - id: q_a1_028_04

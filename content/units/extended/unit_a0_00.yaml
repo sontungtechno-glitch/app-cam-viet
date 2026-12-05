@@ -275,7 +275,7 @@ lessons:
         options: [ { id: a, text: "tiếng Khmer" }, { id: b, text: "cam" }, { id: c, text: "hoa" } ]
         answer: [b]
         explanation_km: "\"cam\" = ក្រូច។"
-        explanation_vi: "\"cam\" = ក្រូច."
+        explanation_vi: "Ôn lại từ \"cam\"."
         context_track: all
         difficulty: 2
       - id: q_a0_019_02
@@ -285,7 +285,7 @@ lessons:
         options: [ { id: a, text: "học" }, { id: b, text: "đẹp" }, { id: c, text: "hoa" } ]
         answer: [b]
         explanation_km: "\"đẹp\" = ស្អាត។"
-        explanation_vi: "\"đẹp\" = ស្អាត."
+        explanation_vi: "Ôn lại từ \"đẹp\"."
         context_track: all
         difficulty: 2
       - id: q_a0_019_03
@@ -294,7 +294,7 @@ lessons:
         options: [ { id: a, text: "ក្រូច" }, { id: b, text: "ស្ករគ្រាប់" }, { id: c, text: "ផ្លែឈើ" } ]
         answer: [c]
         explanation_km: "\"quả\" = ផ្លែឈើ។"
-        explanation_vi: "\"quả\" = ផ្លែឈើ."
+        explanation_vi: "Ôn lại từ \"quả\"."
         context_track: all
         difficulty: 1
       - id: q_a0_019_04

@@ -212,7 +212,7 @@ lessons:
         options: [ { id: a, text: "một" }, { id: b, text: "hai" }, { id: c, text: "tuổi" } ]
         answer: [a]
         explanation_km: "\"một\" = មួយ។"
-        explanation_vi: "\"một\" = មួយ."
+        explanation_vi: "Ôn lại từ \"một\"."
         context_track: all
         difficulty: 2
       - id: q_a0_022_02
@@ -222,7 +222,7 @@ lessons:
         options: [ { id: a, text: "một trăm" }, { id: b, text: "bảy" }, { id: c, text: "số điện thoại" } ]
         answer: [a]
         explanation_km: "\"một trăm\" = មួយរយ។"
-        explanation_vi: "\"một trăm\" = មួយរយ."
+        explanation_vi: "Ôn lại từ \"một trăm\"."
         context_track: all
         difficulty: 2
       - id: q_a0_022_03
@@ -231,7 +231,7 @@ lessons:
         options: [ { id: a, text: "ម្ភៃបួន" }, { id: b, text: "ប៉ុន្មាន" }, { id: c, text: "អាយុ" } ]
         answer: [c]
         explanation_km: "\"tuổi\" = អាយុ។"
-        explanation_vi: "\"tuổi\" = អាយុ."
+        explanation_vi: "Ôn lại từ \"tuổi\"."
         context_track: all
         difficulty: 1
       - id: q_a0_022_04

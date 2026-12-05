@@ -158,7 +158,7 @@ lessons:
         options: [ { id: a, text: "nhà vệ sinh" }, { id: b, text: "phòng ngủ" }, { id: c, text: "ghế" } ]
         answer: [b]
         explanation_km: "\"phòng ngủ\" = បន្ទប់គេង។"
-        explanation_vi: "\"phòng ngủ\" = បន្ទប់គេង."
+        explanation_vi: "Ôn lại từ \"phòng ngủ\"."
         context_track: all
         difficulty: 2
       - id: q_a1_031_02
@@ -168,7 +168,7 @@ lessons:
         options: [ { id: a, text: "tiền điện" }, { id: b, text: "rộng" }, { id: c, text: "cửa sổ" } ]
         answer: [a]
         explanation_km: "\"tiền điện\" = ថ្លៃភ្លើង។"
-        explanation_vi: "\"tiền điện\" = ថ្លៃភ្លើង."
+        explanation_vi: "Ôn lại từ \"tiền điện\"."
         context_track: all
         difficulty: 2
       - id: q_a1_031_03
@@ -177,7 +177,7 @@ lessons:
         options: [ { id: a, text: "ទូ" }, { id: b, text: "ភ្លើង / អំពូល" }, { id: c, text: "គ្រែ" } ]
         answer: [a]
         explanation_km: "\"tủ\" = ទូ។"
-        explanation_vi: "\"tủ\" = ទូ."
+        explanation_vi: "Ôn lại từ \"tủ\"."
         context_track: all
         difficulty: 1
       - id: q_a1_031_04

@@ -49,6 +49,6 @@ vocab:
   - { id: voc_000028, word_vi: "đi", meaning_km: "ទៅ", pos: verb, note: "អក្សរ đ៖ ចុងអណ្ដាតប៉ះអញ្ចាញ ស្រដៀង ដ។ ខុសពី d (នៅហាណូយ អានដូច z)។", audio: aud_vi_000028_v1, image: img_000043 }
   - { id: voc_000029, word_vi: "nhà", meaning_km: "ផ្ទះ", pos: noun, note: "Âm nh gần với ញ trong tiếng Khmer", audio: aud_vi_000029_v1, image: img_000003 }
   - { id: voc_000030, word_vi: "ngủ", meaning_km: "គេង", pos: verb, note: "Âm ng gần với ង trong tiếng Khmer", audio: aud_vi_000030_v1, image: img_000044 }
-  - { id: voc_000031, word_vi: "cơm", meaning_km: "បាយ", pos: noun, note: "ស្រៈ ơ៖ ស្រដៀង អឺ មិនមូលបបូរមាត់។", audio: aud_vi_000031_v1, image: img_000004 }
+  - { id: voc_000031, word_vi: "cơm", meaning_km: "បាយ", pos: noun, note: "ស្រៈ ơ៖ ស្រដៀង អើ ប៉ុន្តែមិនមូលបបូរមាត់។", audio: aud_vi_000031_v1, image: img_000004 }
   - { id: voc_000032, word_vi: "sữa", meaning_km: "ទឹកដោះគោ", pos: noun, note: "ស្រៈ ư (ស្រដៀង អឹ មិនមូលបបូរមាត់) និងសូរ ngã។", audio: aud_vi_000032_v1, image: img_000005 }
   - { id: voc_000033, word_vi: "phở", meaning_km: "ហ្វើ (គុយទាវវៀតណាម)", pos: noun, note: "ph អានដូច f៖ ធ្មេញលើប៉ះបបូរមាត់ក្រោម ហើយផ្លុំខ្យល់។", audio: aud_vi_000033_v1, image: img_000006 }

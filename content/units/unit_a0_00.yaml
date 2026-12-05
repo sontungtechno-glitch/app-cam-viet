@@ -66,7 +66,7 @@ vocab:
   - { id: voc_000086, word_vi: "tiếng Việt", meaning_km: "ភាសាវៀតណាម", pos: noun, note: "ពីរព្យាង្គ៖ tiếng + Việt។ ព្យាង្គនីមួយៗសរសេរដាច់ពីគ្នា។", audio: aud_vi_000086_v1, review_status: reviewed_vi }
   - { id: voc_000087, word_vi: "tiếng Khmer", meaning_km: "ភាសាខ្មែរ", pos: noun, note: "kh អានស្រដៀង ខ ប៉ុន្តែមានខ្យល់ចេញពីបំពង់ក។", audio: aud_vi_000087_v1, review_status: reviewed_vi }
   - { id: voc_000088, word_vi: "kẹo", meaning_km: "ស្ករគ្រាប់", pos: noun, note: "k ប្រើនៅមុខ i, e, ê។ អានដូច c (ក)។", audio: aud_vi_000088_v1, review_status: reviewed_vi }
-  - { id: voc_000089, word_vi: "quả", meaning_km: "ផ្លែឈើ", pos: noun, note: "q តែងតែមក u ជាប់ជាមួយ៖ qu អានស្រដៀង គួ។", audio: aud_vi_000089_v1, review_status: reviewed_vi }
+  - { id: voc_000089, word_vi: "quả", meaning_km: "ផ្លែឈើ", pos: noun, note: "q តែងតែមក u ជាប់ជាមួយ៖ qu អានស្រដៀង 'ក្វ'។", audio: aud_vi_000089_v1, review_status: reviewed_vi }
   - { id: voc_000090, word_vi: "ghi", meaning_km: "កត់ត្រា", pos: verb, note: "gh ប្រើនៅមុខ i, e, ê។ អានដូច g។", audio: aud_vi_000090_v1, review_status: reviewed_vi }
   - { id: voc_000091, word_vi: "lá", meaning_km: "ស្លឹកឈើ", pos: noun, note: "សញ្ញា sắc (´)៖ សំឡេងឡើងលើ។", audio: aud_vi_000091_v1, review_status: reviewed_vi }
   - { id: voc_000092, word_vi: "lạ", meaning_km: "ចម្លែក / មិនស្គាល់", pos: adjective, note: "សញ្ញា nặng (.) សរសេរនៅក្រោមស្រៈ៖ សំឡេងខ្លី ធ្ងន់ ចុះក្រោម។", audio: aud_vi_000092_v1, review_status: reviewed_vi }

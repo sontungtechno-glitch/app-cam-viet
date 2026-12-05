@@ -42,7 +42,7 @@ lessons:
         options: [ { id: a, text: "តើអ្នកធ្វើការងារអ្វី?" }, { id: b, text: "តើអ្នករៀននៅណា?" }, { id: c, text: "តើអ្នកឈ្មោះអ្វី?" } ]
         answer: [a]
         explanation_km: "\"nghề\" = មុខរបរ, \"gì\" = អ្វី។"
-        explanation_vi: "\"nghề\" = មុខរបរ."
+        explanation_vi: "Ôn lại từ \"nghề\"."
         context_track: all
         difficulty: 1
       - id: q_a0_010_02
@@ -60,7 +60,7 @@ lessons:
         options: [ { id: a, text: "công nhân" }, { id: b, text: "nhân viên" }, { id: c, text: "học sinh" } ]
         answer: [b]
         explanation_km: "\"nhân viên\" = បុគ្គលិក។"
-        explanation_vi: "\"nhân viên\" = បុគ្គលិក."
+        explanation_vi: "Ôn lại từ \"nhân viên\"."
         context_track: worker
         difficulty: 1
 
@@ -95,7 +95,7 @@ lessons:
         options: [ { id: a, text: "điện thoại", image: img_000017 }, { id: b, text: "máy tính", image: img_000016 }, { id: c, text: "bàn", image: img_000015 } ]
         answer: [a]
         explanation_km: "\"điện thoại\" = ទូរស័ព្ទ។"
-        explanation_vi: "\"điện thoại\" = ទូរស័ព្ទ."
+        explanation_vi: "Ôn lại từ \"điện thoại\"."
         context_track: all
         difficulty: 1
       - id: q_a0_011_02
@@ -183,8 +183,8 @@ lessons:
         audio: aud_vi_000070_v1
         options: [ { id: a, text: "máy tính" }, { id: b, text: "điện thoại" }, { id: c, text: "bạn làm nghề gì?" } ]
         answer: [c]
-        explanation_km: "\"bạn làm nghề gì?\" = តើអ្នកធ្វើការងារអ្វី?។"
-        explanation_vi: "\"bạn làm nghề gì?\" = តើអ្នកធ្វើការងារអ្វី?."
+        explanation_km: "\"bạn làm nghề gì?\" = តើអ្នកធ្វើការងារអ្វី?"
+        explanation_vi: "Ôn lại từ \"bạn làm nghề gì?\"."
         context_track: all
         difficulty: 2
       - id: q_a0_024_02
@@ -194,7 +194,7 @@ lessons:
         options: [ { id: a, text: "nói" }, { id: b, text: "bạn làm nghề gì?" }, { id: c, text: "tôi không hiểu" } ]
         answer: [c]
         explanation_km: "\"tôi không hiểu\" = ខ្ញុំមិនយល់ទេ។"
-        explanation_vi: "\"tôi không hiểu\" = ខ្ញុំមិនយល់ទេ."
+        explanation_vi: "Ôn lại từ \"tôi không hiểu\"."
         context_track: all
         difficulty: 2
       - id: q_a0_024_03
@@ -203,7 +203,7 @@ lessons:
         options: [ { id: a, text: "ស្ដាប់" }, { id: b, text: "និយាយម្ដងទៀត" }, { id: c, text: "និយាយ" } ]
         answer: [c]
         explanation_km: "\"nói\" = និយាយ។"
-        explanation_vi: "\"nói\" = និយាយ."
+        explanation_vi: "Ôn lại từ \"nói\"."
         context_track: all
         difficulty: 1
       - id: q_a0_024_04

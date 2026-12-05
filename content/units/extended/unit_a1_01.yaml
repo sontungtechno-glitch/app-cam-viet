@@ -49,7 +49,7 @@ lessons:
         options: [ { id: a, text: "ព្រឹក" }, { id: b, text: "រសៀល" }, { id: c, text: "យប់" } ]
         answer: [b]
         explanation_km: "\"chiều\" = រសៀល។"
-        explanation_vi: "\"chiều\" = រសៀល."
+        explanation_vi: "Ôn lại từ \"chiều\"."
         context_track: all
         difficulty: 1
       - id: q_a1_001_03
@@ -274,7 +274,7 @@ lessons:
         options: [ { id: a, text: "chiều" }, { id: b, text: "ăn sáng" }, { id: c, text: "lúc" } ]
         answer: [a]
         explanation_km: "\"chiều\" = រសៀល។"
-        explanation_vi: "\"chiều\" = រសៀល."
+        explanation_vi: "Ôn lại từ \"chiều\"."
         context_track: all
         difficulty: 2
       - id: q_a1_027_02
@@ -284,7 +284,7 @@ lessons:
         options: [ { id: a, text: "rưỡi" }, { id: b, text: "thứ Hai" }, { id: c, text: "trưa" } ]
         answer: [b]
         explanation_km: "\"thứ Hai\" = ថ្ងៃចន្ទ។"
-        explanation_vi: "\"thứ Hai\" = ថ្ងៃចន្ទ."
+        explanation_vi: "Ôn lại từ \"thứ Hai\"."
         context_track: all
         difficulty: 2
       - id: q_a1_027_03
@@ -293,7 +293,7 @@ lessons:
         options: [ { id: a, text: "ថ្ងៃស្អែក" }, { id: b, text: "សម្រាកថ្ងៃត្រង់" }, { id: c, text: "ថ្ងៃ / ថ្ងៃទី" } ]
         answer: [b]
         explanation_km: "\"nghỉ trưa\" = សម្រាកថ្ងៃត្រង់។"
-        explanation_vi: "\"nghỉ trưa\" = សម្រាកថ្ងៃត្រង់."
+        explanation_vi: "Ôn lại từ \"nghỉ trưa\"."
         context_track: all
         difficulty: 1
       - id: q_a1_027_04

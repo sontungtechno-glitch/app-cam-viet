@@ -97,7 +97,7 @@ lessons:
         options: [ { id: a, text: "cơm" }, { id: b, text: "phở" }, { id: c, text: "sữa" } ]
         answer: [a]
         explanation_km: "\"cơm\" = បាយ។"
-        explanation_vi: "\"cơm\" = បាយ."
+        explanation_vi: "Ôn lại từ \"cơm\"."
         context_track: all
         difficulty: 1
 
@@ -124,7 +124,7 @@ lessons:
         options: [ { id: a, text: "mẹ" }, { id: b, text: "sữa" }, { id: c, text: "cơm" } ]
         answer: [c]
         explanation_km: "\"cơm\" = បាយ។"
-        explanation_vi: "\"cơm\" = បាយ."
+        explanation_vi: "Ôn lại từ \"cơm\"."
         context_track: all
         difficulty: 2
       - id: q_a0_021_02
@@ -134,7 +134,7 @@ lessons:
         options: [ { id: a, text: "cơm" }, { id: b, text: "cá" }, { id: c, text: "mũ" } ]
         answer: [c]
         explanation_km: "\"mũ\" = មួក។"
-        explanation_vi: "\"mũ\" = មួក."
+        explanation_vi: "Ôn lại từ \"mũ\"."
         context_track: all
         difficulty: 2
       - id: q_a0_021_03
@@ -143,7 +143,7 @@ lessons:
         options: [ { id: a, text: "ទឹកដោះគោ" }, { id: b, text: "យាយ / ជីដូន" }, { id: c, text: "ទាំងអស់" } ]
         answer: [a]
         explanation_km: "\"sữa\" = ទឹកដោះគោ។"
-        explanation_vi: "\"sữa\" = ទឹកដោះគោ."
+        explanation_vi: "Ôn lại từ \"sữa\"."
         context_track: all
         difficulty: 1
       - id: q_a0_021_04
