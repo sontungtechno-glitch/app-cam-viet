@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000181, voc_000182, voc_000183, voc_000184, voc_000185, voc_000186, voc_000187, voc_000188]
 
+  - id: les_a1_030
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000171, voc_000172, voc_000183, voc_000176, voc_000186, voc_000180, voc_000185, voc_000178]
+
 vocab:
   - { id: voc_000167, word_vi: "xe máy", meaning_km: "ម៉ូតូ", pos: noun, audio: aud_vi_000167_v1, image: img_000116, review_status: reviewed_vi }
   - { id: voc_000168, word_vi: "xe đạp", meaning_km: "កង់", pos: noun, audio: aud_vi_000168_v1, image: img_000117, review_status: reviewed_vi }

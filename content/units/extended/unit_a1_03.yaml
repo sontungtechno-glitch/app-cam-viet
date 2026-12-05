@@ -228,3 +228,81 @@ lessons:
         explanation_vi: "Tôi chuyển khoản được không?"
         context_track: all
         difficulty: 2
+
+  - lesson: les_a1_029
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_029_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Mua sắm\": Tiền Việt Nam, Màu sắc và quần áo, Hỏi giá, mặc cả, Kích cỡ, đổi hàng. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការទិញទំនិញ\"៖ លុយវៀតណាម, ពណ៌ និងសម្លៀកបំពាក់, សួរតម្លៃ និងតថ្លៃ, ទំហំ និងការប្ដូរទំនិញ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Ba mươi lăm nghìn em ạ.", example_km: "សាមសិបប្រាំពាន់ ប្អូន។", audio: aud_vi_103608_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_029_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000159_v1
+        options: [ { id: a, text: "to" }, { id: b, text: "nhỏ" }, { id: c, text: "chuyển khoản" } ]
+        answer: [a]
+        explanation_km: "\"to\" = ធំ។"
+        explanation_vi: "\"to\" = ធំ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000147_v1
+        options: [ { id: a, text: "đen" }, { id: b, text: "siêu thị" }, { id: c, text: "rẻ" } ]
+        answer: [a]
+        explanation_km: "\"đen\" = ខ្មៅ។"
+        explanation_vi: "\"đen\" = ខ្មៅ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_03
+        type: mcq
+        prompt_km: "តើ \"tờ\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ថោក" }, { id: b, text: "សន្លឹក" }, { id: c, text: "ប្ដូរ" } ]
+        answer: [b]
+        explanation_km: "\"tờ\" = សន្លឹក។"
+        explanation_vi: "\"tờ\" = សន្លឹក."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_029_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "vừa", right: "ល្មម / ត្រូវខ្នាត" }
+          - { left: "đắt", right: "ថ្លៃ" }
+          - { left: "tiền lẻ", right: "លុយរាយ" }
+          - { left: "tiền thừa", right: "លុយអាប់" }
+        explanation_km: "vừa = ល្មម / ត្រូវខ្នាត, đắt = ថ្លៃ, tiền lẻ = លុយរាយ, tiền thừa = លុយអាប់។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_029_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សាមសិបប្រាំពាន់ ប្អូន។"
+        audio: aud_vi_103608_v1
+        tokens: ["nghìn", "lăm", "ạ.", "em", "Ba", "mươi"]
+        answer: "Ba mươi lăm nghìn em ạ."
+        explanation_km: "Ba mươi lăm nghìn em ạ. = សាមសិបប្រាំពាន់ ប្អូន។"
+        explanation_vi: "Ba mươi lăm nghìn em ạ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បង អស់ប៉ុន្មាន?"
+        audio: aud_vi_103607_v1
+        tokens: ["ạ?", "ơi,", "hết bao nhiêu", "Chị", "tiền"]
+        answer: "Chị ơi, hết bao nhiêu tiền ạ?"
+        explanation_km: "Chị ơi, hết bao nhiêu tiền ạ? = បង អស់ប៉ុន្មាន?"
+        explanation_vi: "Chị ơi, hết bao nhiêu tiền ạ?"
+        context_track: all
+        difficulty: 2

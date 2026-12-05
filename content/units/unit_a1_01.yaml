@@ -49,6 +49,16 @@ lessons:
     content_version: 1
     vocab: [voc_000268, voc_000269, voc_000270, voc_000271, voc_000272, voc_000273]
 
+  - id: les_a1_027
+    order: 5
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000106, voc_000111, voc_000120, voc_000104, voc_000117, voc_000268, voc_000107, voc_000269]
+
 vocab:
   - { id: voc_000101, word_vi: "bây giờ", meaning_km: "ឥឡូវនេះ", pos: adverb, audio: aud_vi_000101_v1, review_status: reviewed_vi }
   - { id: voc_000102, word_vi: "phút", meaning_km: "នាទី", pos: noun, audio: aud_vi_000102_v1, review_status: reviewed_vi }

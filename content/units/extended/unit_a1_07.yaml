@@ -136,3 +136,81 @@ lessons:
         explanation_vi: "\"mùa đông\" là mùa lạnh nhất."
         context_track: all
         difficulty: 1
+
+  - lesson: les_a1_033
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_033_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Sở thích và thời tiết\": Sở thích, Thời tiết, Mùa và kế hoạch cuối tuần. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ចំណូលចិត្ត និងអាកាសធាតុ\"៖ ចំណូលចិត្ត, អាកាសធាតុ, រដូវ និងគម្រោងចុងសប្ដាហ៍។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Có, mình rất thích. Còn bạn?", example_km: "ចូលចិត្ត ខ្ញុំចូលចិត្តណាស់។ ចុះអ្នក?", audio: aud_vi_102905_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_033_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000247_v1
+        options: [ { id: a, text: "trời" }, { id: b, text: "bơi" }, { id: c, text: "mùa" } ]
+        answer: [c]
+        explanation_km: "\"mùa\" = រដូវ។"
+        explanation_vi: "\"mùa\" = រដូវ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_033_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000236_v1
+        options: [ { id: a, text: "mùa đông" }, { id: b, text: "đọc sách" }, { id: c, text: "đi chơi" } ]
+        answer: [b]
+        explanation_km: "\"đọc sách\" = អានសៀវភៅ។"
+        explanation_vi: "\"đọc sách\" = អានសៀវភៅ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_033_03
+        type: mcq
+        prompt_km: "តើ \"mùa hè\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "បាល់ទាត់" }, { id: b, text: "រដូវរងា" }, { id: c, text: "រដូវក្ដៅ" } ]
+        answer: [c]
+        explanation_km: "\"mùa hè\" = រដូវក្ដៅ។"
+        explanation_vi: "\"mùa hè\" = រដូវក្ដៅ."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_033_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "nấu ăn", right: "ចម្អិនម្ហូប" }
+          - { left: "mưa", right: "ភ្លៀង" }
+          - { left: "xem phim", right: "មើលភាពយន្ត" }
+          - { left: "bơi", right: "ហែលទឹក" }
+        explanation_km: "nấu ăn = ចម្អិនម្ហូប, mưa = ភ្លៀង, xem phim = មើលភាពយន្ត, bơi = ហែលទឹក។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_033_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ចូលចិត្ត ខ្ញុំចូលចិត្តណាស់។ ចុះអ្នក?"
+        audio: aud_vi_102905_v1
+        tokens: ["Còn", "Có,", "bạn?", "thích.", "rất", "mình"]
+        answer: "Có, mình rất thích. Còn bạn?"
+        explanation_km: "Có, mình rất thích. Còn bạn? = ចូលចិត្ត ខ្ញុំចូលចិត្តណាស់។ ចុះអ្នក?"
+        explanation_vi: "Có, mình rất thích. Còn bạn?"
+        context_track: all
+        difficulty: 2
+      - id: q_a1_033_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំចូលចិត្តហែលទឹកជាង។"
+        audio: aud_vi_102906_v1
+        tokens: ["bơi", "Mình", "hơn.", "thích"]
+        answer: "Mình thích bơi hơn."
+        explanation_km: "Mình thích bơi hơn. = ខ្ញុំចូលចិត្តហែលទឹកជាង។"
+        explanation_vi: "Mình thích bơi hơn."
+        context_track: all
+        difficulty: 2

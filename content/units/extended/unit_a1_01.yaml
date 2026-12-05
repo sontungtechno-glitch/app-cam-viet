@@ -250,3 +250,81 @@ lessons:
         explanation_vi: "Tám giờ đúng."
         context_track: all
         difficulty: 2
+
+  - lesson: les_a1_027
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_027_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Thời gian\": Mấy giờ rồi?, Ngày và thứ, Ngày tháng và giờ kém, Lịch hằng ngày. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ពេលវេលា\"៖ ម៉ោងប៉ុន្មានហើយ?, ថ្ងៃ និងសប្ដាហ៍, ថ្ងៃខែ និងម៉ោងខ្វះ, ទម្លាប់ប្រចាំថ្ងៃ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Mùng năm tháng Mười.", example_km: "ថ្ងៃទី ៥ ខែតុលា។", audio: aud_vi_103508_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_027_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000106_v1
+        options: [ { id: a, text: "chiều" }, { id: b, text: "ăn sáng" }, { id: c, text: "lúc" } ]
+        answer: [a]
+        explanation_km: "\"chiều\" = រសៀល។"
+        explanation_vi: "\"chiều\" = រសៀល."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_027_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000111_v1
+        options: [ { id: a, text: "rưỡi" }, { id: b, text: "thứ Hai" }, { id: c, text: "trưa" } ]
+        answer: [b]
+        explanation_km: "\"thứ Hai\" = ថ្ងៃចន្ទ។"
+        explanation_vi: "\"thứ Hai\" = ថ្ងៃចន្ទ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_027_03
+        type: mcq
+        prompt_km: "តើ \"nghỉ trưa\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ថ្ងៃស្អែក" }, { id: b, text: "សម្រាកថ្ងៃត្រង់" }, { id: c, text: "ថ្ងៃ / ថ្ងៃទី" } ]
+        answer: [b]
+        explanation_km: "\"nghỉ trưa\" = សម្រាកថ្ងៃត្រង់។"
+        explanation_vi: "\"nghỉ trưa\" = សម្រាកថ្ងៃត្រង់."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_027_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "sáng", right: "ព្រឹក" }
+          - { left: "về nhà", right: "ត្រឡប់ទៅផ្ទះ" }
+          - { left: "ngày", right: "ថ្ងៃ / ថ្ងៃទី" }
+          - { left: "tối", right: "ល្ងាច / យប់" }
+        explanation_km: "sáng = ព្រឹក, về nhà = ត្រឡប់ទៅផ្ទះ, ngày = ថ្ងៃ / ថ្ងៃទី, tối = ល្ងាច / យប់។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_027_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ថ្ងៃទី ៥ ខែតុលា។"
+        audio: aud_vi_103508_v1
+        tokens: ["tháng", "Mười.", "năm", "Mùng"]
+        answer: "Mùng năm tháng Mười."
+        explanation_km: "Mùng năm tháng Mười. = ថ្ងៃទី ៥ ខែតុលា។"
+        explanation_vi: "Mùng năm tháng Mười."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_027_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ថ្ងៃកំណើតរបស់អ្នកជាថ្ងៃណា?"
+        audio: aud_vi_103506_v1
+        tokens: ["nào?", "Sinh nhật", "bạn", "là", "ngày"]
+        answer: "Sinh nhật bạn là ngày nào?"
+        explanation_km: "Sinh nhật bạn là ngày nào? = ថ្ងៃកំណើតរបស់អ្នកជាថ្ងៃណា?"
+        explanation_vi: "Sinh nhật bạn là ngày nào?"
+        context_track: all
+        difficulty: 2

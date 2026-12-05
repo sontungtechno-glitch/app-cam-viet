@@ -166,3 +166,81 @@ lessons:
         explanation_vi: "Con chào mẹ ạ!"
         context_track: all
         difficulty: 2
+
+  - lesson: les_a0_023
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_023_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Xưng hô và gia đình\": Xưng hô theo tuổi, Gia đình tôi, Gọi người lớn tuổi và họ hàng. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការហៅគ្នា និងគ្រួសារ\"៖ ហៅគ្នាតាមអាយុ, គ្រួសាររបស់ខ្ញុំ, ហៅមនុស្សចាស់ និងសាច់ញាតិ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Cháu tên là Sokha ạ.", example_km: "ខ្ញុំឈ្មោះសុខា។", audio: aud_vi_100807_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_023_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000308_v1
+        options: [ { id: a, text: "gia đình" }, { id: b, text: "bố" }, { id: c, text: "dì" } ]
+        answer: [c]
+        explanation_km: "\"dì\" = មីង។"
+        explanation_vi: "\"dì\" = មីង."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_023_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000058_v1
+        options: [ { id: a, text: "anh" }, { id: b, text: "anh trai" }, { id: c, text: "chú" } ]
+        answer: [b]
+        explanation_km: "\"anh trai\" = បងប្រុស។"
+        explanation_vi: "\"anh trai\" = បងប្រុស."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_023_03
+        type: mcq
+        prompt_km: "តើ \"cháu\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ចៅ / ក្មួយ" }, { id: b, text: "មាន" }, { id: c, text: "គ្រួសារ" } ]
+        answer: [a]
+        explanation_km: "\"cháu\" = ចៅ / ក្មួយ។"
+        explanation_vi: "\"cháu\" = ចៅ / ក្មួយ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_023_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "bác", right: "អ៊ំ" }
+          - { left: "anh", right: "បង (ប្រុស)" }
+          - { left: "con", right: "កូន" }
+          - { left: "có", right: "មាន" }
+        explanation_km: "bác = អ៊ំ, anh = បង (ប្រុស), con = កូន, có = មាន។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_023_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំឈ្មោះសុខា។"
+        audio: aud_vi_100807_v1
+        tokens: ["là", "Sokha", "tên", "Cháu", "ạ."]
+        answer: "Cháu tên là Sokha ạ."
+        explanation_km: "Cháu tên là Sokha ạ. = ខ្ញុំឈ្មោះសុខា។"
+        explanation_vi: "Cháu tên là Sokha ạ."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_023_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ គ្រួសារអ្នកមានប៉ុន្មាននាក់?"
+        audio: aud_vi_100312_v1
+        tokens: ["người?", "Gia đình", "mấy", "có", "bạn"]
+        answer: "Gia đình bạn có mấy người?"
+        explanation_km: "Gia đình bạn có mấy người? = គ្រួសារអ្នកមានប៉ុន្មាននាក់?"
+        explanation_vi: "Gia đình bạn có mấy người?"
+        context_track: all
+        difficulty: 2

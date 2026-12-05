@@ -51,6 +51,16 @@ lessons:
     content_version: 1
     vocab: [voc_000095, voc_000096, voc_000097]
 
+  - id: les_a0_019
+    order: 5
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000097, voc_000096, voc_000089, voc_000092, voc_000094, voc_000087, voc_000093, voc_000085]
+
 vocab:
   - { id: voc_000085, word_vi: "chữ cái", meaning_km: "តួអក្សរ", pos: noun, note: "ch អានស្រដៀង ច។ ư អានដោយមិនមូលបបូរមាត់។", audio: aud_vi_000085_v1, review_status: reviewed_vi }
   - { id: voc_000086, word_vi: "tiếng Việt", meaning_km: "ភាសាវៀតណាម", pos: noun, note: "ពីរព្យាង្គ៖ tiếng + Việt។ ព្យាង្គនីមួយៗសរសេរដាច់ពីគ្នា។", audio: aud_vi_000086_v1, review_status: reviewed_vi }

@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000098, voc_000099, voc_000100, voc_000301, voc_000302, voc_000303, voc_000304, voc_000305]
 
+  - id: les_a0_022
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000034, voc_000304, voc_000305, voc_000301, voc_000045, voc_000048, voc_000098, voc_000039]
+
 vocab:
   - { id: voc_000034, word_vi: "một", meaning_km: "មួយ", pos: number, audio: aud_vi_000034_v1, image: img_000045 }
   - { id: voc_000035, word_vi: "hai", meaning_km: "ពីរ", pos: number, audio: aud_vi_000035_v1, image: img_000046 }

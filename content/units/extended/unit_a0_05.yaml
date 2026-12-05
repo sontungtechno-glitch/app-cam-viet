@@ -160,3 +160,81 @@ lessons:
         explanation_vi: "\"Tôi không hiểu\" dùng khi chưa hiểu."
         context_track: all
         difficulty: 1
+
+  - lesson: les_a0_024
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_024_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Ở trường, ở chỗ làm\": Tôi đi học, tôi đi làm, Đồ vật quanh ta, Câu dùng trong lớp và nơi làm việc. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"នៅសាលា នៅកន្លែងធ្វើការ\"៖ ខ្ញុំទៅរៀន ខ្ញុំទៅធ្វើការ, របស់នៅជុំវិញខ្លួន, ប្រយោគប្រើក្នុងថ្នាក់ និងកន្លែងធ្វើការ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Đây là quyển sách tiếng Việt.", example_km: "នេះជាសៀវភៅភាសាវៀតណាម។", audio: aud_vi_100414_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_024_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000070_v1
+        options: [ { id: a, text: "máy tính" }, { id: b, text: "điện thoại" }, { id: c, text: "bạn làm nghề gì?" } ]
+        answer: [c]
+        explanation_km: "\"bạn làm nghề gì?\" = តើអ្នកធ្វើការងារអ្វី?។"
+        explanation_vi: "\"bạn làm nghề gì?\" = តើអ្នកធ្វើការងារអ្វី?."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_024_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000083_v1
+        options: [ { id: a, text: "nói" }, { id: b, text: "bạn làm nghề gì?" }, { id: c, text: "tôi không hiểu" } ]
+        answer: [c]
+        explanation_km: "\"tôi không hiểu\" = ខ្ញុំមិនយល់ទេ។"
+        explanation_vi: "\"tôi không hiểu\" = ខ្ញុំមិនយល់ទេ."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_024_03
+        type: mcq
+        prompt_km: "តើ \"nói\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ស្ដាប់" }, { id: b, text: "និយាយម្ដងទៀត" }, { id: c, text: "និយាយ" } ]
+        answer: [c]
+        explanation_km: "\"nói\" = និយាយ។"
+        explanation_vi: "\"nói\" = និយាយ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_024_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "sách", right: "សៀវភៅ" }
+          - { left: "giáo viên", right: "គ្រូបង្រៀន" }
+          - { left: "điện thoại", right: "ទូរស័ព្ទ" }
+          - { left: "viết", right: "សរសេរ" }
+        explanation_km: "sách = សៀវភៅ, giáo viên = គ្រូបង្រៀន, điện thoại = ទូរស័ព្ទ, viết = សរសេរ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_024_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ នេះជាសៀវភៅភាសាវៀតណាម។"
+        audio: aud_vi_100414_v1
+        tokens: ["tiếng Việt.", "quyển", "là", "Đây", "sách"]
+        answer: "Đây là quyển sách tiếng Việt."
+        explanation_km: "Đây là quyển sách tiếng Việt. = នេះជាសៀវភៅភាសាវៀតណាម។"
+        explanation_vi: "Đây là quyển sách tiếng Việt."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_024_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ នេះជាអ្វី?"
+        audio: aud_vi_100413_v1
+        tokens: ["Cái", "là", "gì?", "này"]
+        answer: "Cái này là gì?"
+        explanation_km: "Cái này là gì? = នេះជាអ្វី?"
+        explanation_vi: "Cái này là gì?"
+        context_track: all
+        difficulty: 2

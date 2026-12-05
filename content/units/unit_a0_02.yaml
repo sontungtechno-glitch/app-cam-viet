@@ -29,6 +29,16 @@ lessons:
     content_version: 1
     vocab: [voc_000028, voc_000029, voc_000030, voc_000031, voc_000032, voc_000033]
 
+  - id: les_a0_021
+    order: 3
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000031, voc_000026, voc_000032, voc_000030, voc_000025, voc_000027, voc_000033, voc_000023]
+
 vocab:
   - { id: voc_000022, word_vi: "ba", meaning_km: "បី", pos: number, note: "សូរ ngang (គ្មានសញ្ញា)៖ សំឡេងស្មើ រក្សាខ្ពស់។", audio: aud_vi_000022_v1, image: img_000039 }
   - { id: voc_000023, word_vi: "cá", meaning_km: "ត្រី", pos: noun, note: "សូរ sắc (´)៖ សំឡេងឡើងលើ។", audio: aud_vi_000023_v1, image: img_000001 }

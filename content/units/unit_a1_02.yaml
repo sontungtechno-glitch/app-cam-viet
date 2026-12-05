@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000137, voc_000138, voc_000139, voc_000140, voc_000141, voc_000142]
 
+  - id: les_a1_028
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000129, voc_000141, voc_000127, voc_000130, voc_000142, voc_000123, voc_000137, voc_000133]
+
 vocab:
   - { id: voc_000122, word_vi: "bánh mì", meaning_km: "នំបុ័ង", pos: noun, audio: aud_vi_000122_v1, image: img_000101, review_status: reviewed_vi }
   - { id: voc_000123, word_vi: "bún chả", meaning_km: "បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ)", pos: noun, note: "ម្ហូបល្បីរបស់ទីក្រុងហាណូយ។", audio: aud_vi_000123_v1, image: img_000102, review_status: reviewed_vi }

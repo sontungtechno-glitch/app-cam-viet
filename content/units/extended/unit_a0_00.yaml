@@ -251,3 +251,81 @@ lessons:
         explanation_vi: "Tôi + học + tiếng Việt."
         context_track: all
         difficulty: 1
+
+  - lesson: les_a0_019
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_019_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Làm quen chữ và âm\": Chữ cái tiếng Việt, Một tiếng gồm những gì, Dấu thanh, Âm cuối. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ស្គាល់អក្សរ និងសំឡេងវៀតណាម\"៖ អក្សរវៀតណាម, ព្យាង្គមួយមានអ្វីខ្លះ, សញ្ញាសូរ, ព្យញ្ជនៈចុង។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Bạn học gì?", example_km: "តើអ្នករៀនអ្វី?", audio: aud_vi_100616_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_019_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000097_v1
+        options: [ { id: a, text: "tiếng Khmer" }, { id: b, text: "cam" }, { id: c, text: "hoa" } ]
+        answer: [b]
+        explanation_km: "\"cam\" = ក្រូច។"
+        explanation_vi: "\"cam\" = ក្រូច."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000096_v1
+        options: [ { id: a, text: "học" }, { id: b, text: "đẹp" }, { id: c, text: "hoa" } ]
+        answer: [b]
+        explanation_km: "\"đẹp\" = ស្អាត។"
+        explanation_vi: "\"đẹp\" = ស្អាត."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_03
+        type: mcq
+        prompt_km: "តើ \"quả\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ក្រូច" }, { id: b, text: "ស្ករគ្រាប់" }, { id: c, text: "ផ្លែឈើ" } ]
+        answer: [c]
+        explanation_km: "\"quả\" = ផ្លែឈើ។"
+        explanation_vi: "\"quả\" = ផ្លែឈើ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_019_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "lạ", right: "ចម្លែក / មិនស្គាល់" }
+          - { left: "của", right: "របស់" }
+          - { left: "tiếng Khmer", right: "ភាសាខ្មែរ" }
+          - { left: "hoa", right: "ផ្កា" }
+        explanation_km: "lạ = ចម្លែក / មិនស្គាល់, của = របស់, tiếng Khmer = ភាសាខ្មែរ, hoa = ផ្កា។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_019_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ តើអ្នករៀនអ្វី?"
+        audio: aud_vi_100616_v1
+        tokens: ["Bạn", "gì?", "học"]
+        answer: "Bạn học gì?"
+        explanation_km: "Bạn học gì? = តើអ្នករៀនអ្វី?"
+        explanation_vi: "Bạn học gì?"
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំរៀនភាសាវៀតណាម។"
+        audio: aud_vi_100615_v1
+        tokens: ["học", "Tôi", "tiếng Việt."]
+        answer: "Tôi học tiếng Việt."
+        explanation_km: "Tôi học tiếng Việt. = ខ្ញុំរៀនភាសាវៀតណាម។"
+        explanation_vi: "Tôi học tiếng Việt."
+        context_track: all
+        difficulty: 2

@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000306, voc_000307, voc_000308, voc_000309, voc_000310, voc_000311]
 
+  - id: les_a0_023
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000308, voc_000058, voc_000309, voc_000306, voc_000051, voc_000310, voc_000062, voc_000024]
+
 vocab:
   - { id: voc_000051, word_vi: "anh", meaning_km: "បង (ប្រុស)", pos: pronoun, note: "ហៅបុរសដែលចាស់ជាងយើង (មិនចាស់ពេក)។", audio: aud_vi_000051_v1, image: img_000062 }
   - { id: voc_000052, word_vi: "chị", meaning_km: "បង (ស្រី)", pos: pronoun, note: "ហៅស្ត្រីដែលចាស់ជាងយើង (មិនចាស់ពេក)។", audio: aud_vi_000052_v1, image: img_000063 }

@@ -49,6 +49,16 @@ lessons:
     content_version: 1
     vocab: [voc_000274, voc_000275, voc_000276, voc_000277, voc_000278, voc_000279, voc_000280, voc_000281, voc_000282]
 
+  - id: les_a1_029
+    order: 5
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000159, voc_000147, voc_000274, voc_000163, voc_000151, voc_000276, voc_000277, voc_000144]
+
 vocab:
   - { id: voc_000143, word_vi: "màu", meaning_km: "ពណ៌", pos: noun, audio: aud_vi_000143_v1, review_status: reviewed_vi }
   - { id: voc_000144, word_vi: "đỏ", meaning_km: "ក្រហម", pos: adjective, audio: aud_vi_000144_v1, review_status: reviewed_vi }

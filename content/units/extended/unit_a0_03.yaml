@@ -188,3 +188,81 @@ lessons:
         explanation_vi: "Bạn + bao nhiêu + tuổi?"
         context_track: all
         difficulty: 2
+
+  - lesson: les_a0_022
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_022_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Số đếm\": Số từ 1 đến 10, Số từ 11 đến 100, Hỏi số lượng và giá. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"លេខ\"៖ លេខ ១ ដល់ ១០, លេខ ១១ ដល់ ១០០, សួរចំនួន និងតម្លៃ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Chị ơi, cái này bao nhiêu tiền?", example_km: "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?", audio: aud_vi_100206_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_022_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000034_v1
+        options: [ { id: a, text: "một" }, { id: b, text: "hai" }, { id: c, text: "tuổi" } ]
+        answer: [a]
+        explanation_km: "\"một\" = មួយ។"
+        explanation_vi: "\"một\" = មួយ."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000304_v1
+        options: [ { id: a, text: "một trăm" }, { id: b, text: "bảy" }, { id: c, text: "số điện thoại" } ]
+        answer: [a]
+        explanation_km: "\"một trăm\" = មួយរយ។"
+        explanation_vi: "\"một trăm\" = មួយរយ."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_03
+        type: mcq
+        prompt_km: "តើ \"tuổi\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ម្ភៃបួន" }, { id: b, text: "ប៉ុន្មាន" }, { id: c, text: "អាយុ" } ]
+        answer: [c]
+        explanation_km: "\"tuổi\" = អាយុ។"
+        explanation_vi: "\"tuổi\" = អាយុ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_022_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "hai mươi mốt", right: "ម្ភៃមួយ" }
+          - { left: "tiền", right: "លុយ" }
+          - { left: "số điện thoại", right: "លេខទូរស័ព្ទ" }
+          - { left: "mười một", right: "ដប់មួយ" }
+        explanation_km: "hai mươi mốt = ម្ភៃមួយ, tiền = លុយ, số điện thoại = លេខទូរស័ព្ទ, mười một = ដប់មួយ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_022_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បងស្រី របស់នេះថ្លៃប៉ុន្មាន?"
+        audio: aud_vi_100206_v1
+        tokens: ["Chị", "cái", "này", "tiền?", "bao nhiêu", "ơi,"]
+        answer: "Chị ơi, cái này bao nhiêu tiền?"
+        explanation_km: "Chị ơi, cái này bao nhiêu tiền? = បងស្រី របស់នេះថ្លៃប៉ុន្មាន?"
+        explanation_vi: "Chị ơi, cái này bao nhiêu tiền?"
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ អរគុណបង។"
+        audio: aud_vi_100208_v1
+        tokens: ["chị.", "cảm ơn", "Vâng,"]
+        answer: "Vâng, cảm ơn chị."
+        explanation_km: "Vâng, cảm ơn chị. = អរគុណបង។"
+        explanation_vi: "Vâng, cảm ơn chị."
+        context_track: all
+        difficulty: 2

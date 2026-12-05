@@ -40,6 +40,16 @@ lessons:
     content_version: 1
     vocab: [voc_000017, voc_000018, voc_000019, voc_000020, voc_000021]
 
+  - id: les_a0_020
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000015, voc_000020, voc_000011, voc_000007, voc_000013, voc_000016, voc_000018, voc_000021]
+
 vocab:
   - { id: voc_000001, word_vi: "xin chào", meaning_km: "សួស្តី", pos: phrase, audio: aud_vi_000001_v1, image: img_000018 }
   - { id: voc_000002, word_vi: "cảm ơn", meaning_km: "អរគុណ", pos: phrase, audio: aud_vi_000002_v1, image: img_000019 }

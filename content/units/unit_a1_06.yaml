@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000226, voc_000227, voc_000228, voc_000229, voc_000230, voc_000231, voc_000232]
 
+  - id: les_a1_032
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000217, voc_000213, voc_000219, voc_000230, voc_000229, voc_000220, voc_000218, voc_000225]
+
 vocab:
   - { id: voc_000211, word_vi: "đầu", meaning_km: "ក្បាល", pos: noun, audio: aud_vi_000211_v1, image: img_000138, review_status: reviewed_vi }
   - { id: voc_000212, word_vi: "mắt", meaning_km: "ភ្នែក", pos: noun, audio: aud_vi_000212_v1, image: img_000139, review_status: reviewed_vi }
