@@ -113,6 +113,12 @@ fun HomeScreen(
     modifier: Modifier = Modifier,
     onPlayAudio: (AudioRef) -> Unit = {},
     initialTab: HomeTab = HomeTab.Home,
+    /** Opens "Luyện nghe" (full screen, :feature:practice). */
+    onListening: () -> Unit = {},
+    /** Opens the situational phrasebook; null keeps the simple dialogue list of this module. */
+    onPhrases: (() -> Unit)? = null,
+    /** Badges grid shown in "Tôi" (from :feature:practice, given by :app). */
+    badges: (@Composable (Modifier) -> Unit)? = null,
 ) {
     val ui by viewModel.ui.collectAsStateWithLifecycle()
     val library: LibraryViewModel = composeViewModel(key = "home.library") { LibraryViewModel(viewModel.repo) }
@@ -124,7 +130,10 @@ fun HomeScreen(
         if (page != HubPage.None) pageName = HubPage.None.name else tabName = HomeTab.Home.name
     }
     val go = { t: HomeTab -> pageName = HubPage.None.name; tabName = t.name }
-    val open = { p: HubPage -> pageName = p.name }
+    val open: (HubPage) -> Unit = { p ->
+        if (p == HubPage.Phrases && onPhrases != null) { onPhrases() } else { pageName = p.name }
+        Unit
+    }
 
     Column(modifier.fillMaxSize().background(CvTheme.colors.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -133,11 +142,11 @@ fun HomeScreen(
                 ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 page == HubPage.Phrases -> PhrasesPage(library, onPlayAudio, onBack = { pageName = HubPage.None.name })
                 page == HubPage.Culture -> CulturePage(onBack = { pageName = HubPage.None.name })
-                tab == HomeTab.Home -> HubContent(ui, onOpenLesson, onReview, onPlayAudio, go, open)
+                tab == HomeTab.Home -> HubContent(ui, onOpenLesson, onReview, onPlayAudio, go, open, onListening)
                 tab == HomeTab.Learn -> LearnTab(ui, onOpenLesson)
-                tab == HomeTab.Review -> ReviewTab(ui, onReview, onOpenLesson, onPhrases = { open(HubPage.Phrases) })
+                tab == HomeTab.Review -> ReviewTab(ui, onReview, onOpenLesson, onPhrases = { open(HubPage.Phrases) }, onListening = onListening)
                 tab == HomeTab.Dictionary -> DictionaryTab(library, onPlayAudio)
-                tab == HomeTab.Me -> MeTab(ui, onSettings, onCulture = { open(HubPage.Culture) })
+                tab == HomeTab.Me -> MeTab(ui, onSettings, onCulture = { open(HubPage.Culture) }, badges = badges)
             }
         }
         BottomBar(tab, ui.stats?.dueReviews ?: 0, onSelect = go)
@@ -232,6 +241,7 @@ private fun HubContent(
     onPlayAudio: (AudioRef) -> Unit,
     go: (HomeTab) -> Unit,
     open: (HubPage) -> Unit,
+    onListening: () -> Unit,
 ) {
     val stats = ui.stats
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
@@ -240,7 +250,7 @@ private fun HubContent(
         item(key = "continue") { ContinueCard(ui, onOpenLesson, onReview) }
         item(key = "review") { ReviewCard(stats?.dueReviews ?: 0, onReview, Modifier.padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.md)) }
         item(key = "explore.title") { SectionTitle("Khám phá", "ស្វែងយល់") }
-        item(key = "explore") { ShortcutGrid(go, open) }
+        item(key = "explore") { ShortcutGrid(go, open, onListening) }
         ui.wordOfDay?.let { w ->
             item(key = "word.title") { SectionTitle("Từ của ngày", "ពាក្យប្រចាំថ្ងៃ") }
             item(key = "word") { WordOfDayCard(w, onPlayAudio) }
@@ -371,15 +381,15 @@ internal fun ReviewCard(due: Int, onReview: () -> Unit, modifier: Modifier = Mod
 private data class Shortcut(val icon: ImageVector, val vi: String, val km: String, val bg: Color, val fg: Color, val action: () -> Unit)
 
 @Composable
-private fun ShortcutGrid(go: (HomeTab) -> Unit, open: (HubPage) -> Unit) {
+private fun ShortcutGrid(go: (HomeTab) -> Unit, open: (HubPage) -> Unit, onListening: () -> Unit) {
     val dark = CvTheme.colors.isDark
     fun tint(light: Color, darkBg: Color) = if (dark) darkBg else light
     val items = listOf(
         Shortcut(CvIcons.Book, "Bài học", "មេរៀន", tint(CvPalette.Teal90, CvPalette.Teal30), if (dark) CvPalette.Teal95 else CvPalette.Teal40) { go(HomeTab.Learn) },
         Shortcut(CvIcons.Review, "Ôn tập", "រំលឹក", tint(CvPalette.Gold90, CvPalette.Gold30), if (dark) CvPalette.Gold90 else Color(0xFF9A5A00)) { go(HomeTab.Review) },
-        Shortcut(CvIcons.Notebook, "Sổ từ", "សៀវភៅពាក្យ", tint(CvPalette.Indigo90, CvPalette.Indigo30), if (dark) CvPalette.Indigo90 else CvPalette.Indigo40) { go(HomeTab.Dictionary) },
+        Shortcut(CvIcons.Headphones, "Luyện nghe", "ហាត់ស្ដាប់", tint(Color(0xFFFCE1DA), CvPalette.Red30), if (dark) CvPalette.Red95 else Color(0xFFB5462A)) { onListening() },
         Shortcut(CvIcons.Chat, "Câu giao tiếp", "ឃ្លាសន្ទនា", tint(CvPalette.Green90, CvPalette.Green30), if (dark) CvPalette.Green95 else CvPalette.Green40) { open(HubPage.Phrases) },
-        Shortcut(CvIcons.Lotus, "Góc văn hóa", "វប្បធម៌", tint(Color(0xFFFCE1DA), CvPalette.Red30), if (dark) CvPalette.Red95 else Color(0xFFB5462A)) { open(HubPage.Culture) },
+        Shortcut(CvIcons.Notebook, "Sổ từ", "សៀវភៅពាក្យ", tint(CvPalette.Indigo90, CvPalette.Indigo30), if (dark) CvPalette.Indigo90 else CvPalette.Indigo40) { go(HomeTab.Dictionary) },
         Shortcut(CvIcons.Trophy, "Thành tích", "សមិទ្ធផល", tint(Color(0xFFF1E4F7), Color(0xFF4A2A5C)), if (dark) Color(0xFFF1E4F7) else Color(0xFF7A3F94)) { go(HomeTab.Me) },
     )
     Column(Modifier.padding(horizontal = CvSpacing.screen), verticalArrangement = Arrangement.spacedBy(10.dp)) {

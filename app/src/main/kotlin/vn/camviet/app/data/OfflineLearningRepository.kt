@@ -148,7 +148,7 @@ class OfflineLearningRepository(
 }
 
 /** Null when no recording in a voice this app knows exists (text only). */
-private fun List<AudioFileEntity>.toRef(): AudioRef? {
+internal fun List<AudioFileEntity>.toRef(): AudioRef? {
     val files = mapNotNull { f -> Voice.of(f.voice)?.let { AudioFile(it, f.pack, f.path, f.sha256, f.bytes, f.durationMs) } }
     return if (files.isEmpty()) null else AudioRef(first().audioId, files)
 }

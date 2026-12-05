@@ -24,6 +24,12 @@ import vn.camviet.feature.home.HomeViewModel
 import vn.camviet.feature.lesson.StudyMode
 import vn.camviet.feature.lesson.StudyScreen
 import vn.camviet.feature.lesson.StudyViewModel
+import vn.camviet.feature.practice.BadgesSection
+import vn.camviet.feature.practice.BadgesViewModel
+import vn.camviet.feature.practice.ListeningScreen
+import vn.camviet.feature.practice.ListeningViewModel
+import vn.camviet.feature.practice.PhrasebookScreen
+import vn.camviet.feature.practice.PhrasebookViewModel
 import vn.camviet.feature.settings.SettingsScreen
 import vn.camviet.feature.settings.SettingsViewModel
 
@@ -59,7 +65,8 @@ class MainActivity : ComponentActivity() {
     }
 
     /**
-     * Minimal back stack (no navigation library needed): "home", "lesson/<id>/<n>", "review/<n>".
+     * Minimal back stack (no navigation library needed): "home", "lesson/<id>/<n>", "review/<n>",
+     * "listening/<n>", "phrases/<n>".
      * <n> makes every visit a fresh session ViewModel.
      */
     @Composable
@@ -81,8 +88,27 @@ class MainActivity : ComponentActivity() {
                     }
                 })
                 LaunchedEffect(stack.size) { if (stack.size == 1) vm.refresh() }
+                val badges: BadgesViewModel = viewModel(key = "badges", factory = viewModelFactory {
+                    initializer { BadgesViewModel(app.practice) }
+                })
+                LaunchedEffect(stack.size) { if (stack.size == 1) badges.refresh() }
                 HomeScreen(vm, onOpenLesson = { push(Routes.lesson(it)) }, onReview = { push(Routes.review()) }, onSettings = { push(Routes.SETTINGS) },
-                    onPlayAudio = { player.play(it) })
+                    onPlayAudio = { player.play(it) },
+                    onListening = { push(Routes.listening()) },
+                    onPhrases = { push(Routes.phrases()) },
+                    badges = { m -> BadgesSection(badges, m) })
+            }
+            route.startsWith(Routes.LISTENING) -> {
+                val vm: ListeningViewModel = viewModel(key = route, factory = viewModelFactory {
+                    initializer { ListeningViewModel(app.practice, player) }
+                })
+                ListeningScreen(vm, onBack = { player.stop(); back() })
+            }
+            route.startsWith(Routes.PHRASES) -> {
+                val vm: PhrasebookViewModel = viewModel(key = route, factory = viewModelFactory {
+                    initializer { PhrasebookViewModel(app.practice, player, load = { app.phrasebook() }) }
+                })
+                PhrasebookScreen(vm, onBack = { player.stop(); back() })
             }
             route == Routes.SETTINGS -> {
                 val vm: SettingsViewModel = viewModel(key = Routes.SETTINGS, factory = viewModelFactory {
@@ -106,7 +132,11 @@ class MainActivity : ComponentActivity() {
 internal object Routes {
     const val HOME = "home"
     const val SETTINGS = "settings"
+    const val LISTENING = "listening/"
+    const val PHRASES = "phrases/"
     private var counter = 0
+    fun listening() = "$LISTENING${++counter}"
+    fun phrases() = "$PHRASES${++counter}"
     fun lesson(id: String) = "lesson/$id/${++counter}"
     fun review() = "review/${++counter}"
     fun studyMode(route: String): StudyMode? = when {

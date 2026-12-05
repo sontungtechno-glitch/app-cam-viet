@@ -206,7 +206,7 @@ private fun CultureCard(note: CultureNote, modifier: Modifier) {
 // ---------------------------------------------------------------- Ôn tập
 
 @Composable
-internal fun ReviewTab(ui: HomeUi, onReview: () -> Unit, onOpenLesson: (String) -> Unit, onPhrases: () -> Unit) {
+internal fun ReviewTab(ui: HomeUi, onReview: () -> Unit, onOpenLesson: (String) -> Unit, onPhrases: () -> Unit, onListening: () -> Unit = {}) {
     val c = CvTheme.colors
     val due = ui.stats?.dueReviews ?: 0
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
@@ -218,13 +218,25 @@ internal fun ReviewTab(ui: HomeUi, onReview: () -> Unit, onOpenLesson: (String) 
                     role = CvTextRole.Caption, color = c.onSurfaceVariant)
             }
         }
+        item(key = "listening") {
+            HubCard(Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.xs), onClick = onListening) {
+                Row(Modifier.padding(CvSpacing.lg), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                    IconBox(CvIcons.Headphones, c.primaryContainer, c.onPrimaryContainer, size = 48.dp, radius = 16.dp)
+                    Column(Modifier.weight(1f)) {
+                        CvText("Luyện nghe", role = CvTextRole.BodyStrong)
+                        CvText("ហាត់ស្ដាប់ · nghe từ, nghe câu, hội thoại", role = CvTextRole.Caption, color = c.onSurfaceVariant)
+                    }
+                    Icon(CvIcons.ArrowForward, null, tint = c.primary, modifier = Modifier.size(CvSizes.icon))
+                }
+            }
+        }
         item(key = "phrases") {
             HubCard(Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.xs), onClick = onPhrases) {
                 Row(Modifier.padding(CvSpacing.lg), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                     IconBox(CvIcons.Chat, c.successContainer, c.onSuccessContainer, size = 48.dp, radius = 16.dp)
                     Column(Modifier.weight(1f)) {
-                        CvText("Nghe câu giao tiếp", role = CvTextRole.BodyStrong)
-                        CvText("ស្តាប់ឃ្លាសន្ទនា", role = CvTextRole.Caption, color = c.onSurfaceVariant)
+                        CvText("Câu giao tiếp", role = CvTextRole.BodyStrong)
+                        CvText("ឃ្លាសន្ទនា · đi chợ, đi làm, hỏi đường…", role = CvTextRole.Caption, color = c.onSurfaceVariant)
                     }
                     Icon(CvIcons.ArrowForward, null, tint = c.primary, modifier = Modifier.size(CvSizes.icon))
                 }
@@ -348,12 +360,13 @@ internal fun CulturePage(onBack: () -> Unit) {
 // ---------------------------------------------------------------- Tôi
 
 @Composable
-internal fun MeTab(ui: HomeUi, onSettings: () -> Unit, onCulture: () -> Unit) {
+internal fun MeTab(ui: HomeUi, onSettings: () -> Unit, onCulture: () -> Unit, badges: (@Composable (Modifier) -> Unit)? = null) {
     val c = CvTheme.colors
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
         item(key = "header") { TabHeader("Tôi", "ខ្ញុំ") }
         ui.stats?.let { s ->
             item(key = "stats") { Achievements(ui, s, Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.sm)) }
+            if (badges != null) item(key = "badges") { badges(Modifier) }
             item(key = "levels.title") { SectionTitle("Tiến độ theo cấp", "វឌ្ឍនភាពតាមកម្រិត") }
             items(ui.levels, key = { "lv_" + it.levelId }) { level ->
                 val lessons = level.units.flatMap { it.lessons }

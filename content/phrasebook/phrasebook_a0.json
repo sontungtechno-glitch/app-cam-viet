@@ -1,0 +1,439 @@
+{
+ "version": 1,
+ "level": "lvl_a0",
+ "review": {
+  "vi": "draft",
+  "km": "draft_needs_native_review"
+ },
+ "situations": [
+  {
+   "id": "greet",
+   "title_vi": "Chào hỏi, làm quen",
+   "title_km": "ការស្វាគមន៍ និងស្គាល់គ្នា",
+   "icon": "wave",
+   "tone": "teal",
+   "phrases": [
+    {
+     "id": "phr_000001",
+     "vi": "Xin chào!",
+     "km": "សួស្តី!",
+     "audio": "aud_vi_100001_v1",
+     "lesson": "les_a0_001"
+    },
+    {
+     "id": "phr_000002",
+     "vi": "Chào anh! Chào chị ạ!",
+     "km": "ជម្រាបសួរបង!",
+     "audio": "aud_vi_100003_v1",
+     "context_track": "worker",
+     "note_vi": "Gọi người lớn hơn mình một chút là anh (nam) hoặc chị (nữ).",
+     "note_km": "ហៅមនុស្សចាស់ជាងបន្តិចថា anh (ប្រុស) ឬ chị (ស្រី)។",
+     "lesson": "les_a0_001"
+    },
+    {
+     "id": "phr_000003",
+     "vi": "Em chào cô ạ!",
+     "km": "ខ្ញុំជម្រាបសួរអ្នកគ្រូ!",
+     "audio": "aud_vi_100302_v1",
+     "context_track": "student",
+     "note_vi": "Thêm \"ạ\" ở cuối câu để lễ phép với người lớn.",
+     "note_km": "បន្ថែម \"ạ\" នៅចុងប្រយោគ ដើម្បីគួរសមចំពោះមនុស្សចាស់។",
+     "lesson": "les_a0_008"
+    },
+    {
+     "id": "phr_000004",
+     "vi": "Em chào bà ạ.",
+     "km": "ខ្ញុំជម្រាបសួរយាយ។",
+     "audio": "aud_vi_100301_v1",
+     "lesson": "les_a0_008"
+    },
+    {
+     "id": "phr_000005",
+     "vi": "Chào bạn! Bạn tên là gì?",
+     "km": "សួស្តី! តើអ្នកឈ្មោះអ្វី?",
+     "audio": "aud_vi_100013_v1",
+     "lesson": "les_a0_002"
+    },
+    {
+     "id": "phr_000006",
+     "vi": "Tôi tên là Sokha. Tôi là người Campuchia.",
+     "km": "ខ្ញុំឈ្មោះសុខា។ ខ្ញុំជាជនជាតិកម្ពុជា។",
+     "audio": "aud_vi_100009_v1",
+     "lesson": "les_a0_002"
+    },
+    {
+     "id": "phr_000007",
+     "vi": "Rất vui được gặp bạn!",
+     "km": "រីករាយដែលបានជួបអ្នក!",
+     "audio": "aud_vi_100015_v1",
+     "lesson": "les_a0_002"
+    },
+    {
+     "id": "phr_000008",
+     "vi": "Chào bạn! Tạm biệt nhé!",
+     "km": "សួស្តី! លាហើយណា!",
+     "audio": "aud_vi_100006_v1",
+     "lesson": "les_a0_001"
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "title_vi": "Cảm ơn, xin lỗi",
+   "title_km": "អរគុណ និងសុំទោស",
+   "icon": "heart",
+   "tone": "red",
+   "phrases": [
+    {
+     "id": "phr_000009",
+     "vi": "Cảm ơn chị ạ.",
+     "km": "អរគុណបង (ស្រី)។",
+     "audio": "aud_vi_100004_v1",
+     "lesson": "les_a0_001"
+    },
+    {
+     "id": "phr_000010",
+     "vi": "Cảm ơn nhiều!",
+     "km": "អរគុណច្រើន!",
+     "audio": "aud_vi_100024_v1",
+     "lesson": "les_a0_003"
+    },
+    {
+     "id": "phr_000011",
+     "vi": "Không có gì.",
+     "km": "មិនអីទេ។",
+     "audio": "aud_vi_100025_v1",
+     "note_vi": "Trả lời khi người khác cảm ơn mình.",
+     "note_km": "ឆ្លើយពេលគេអរគុណយើង។",
+     "lesson": "les_a0_003"
+    },
+    {
+     "id": "phr_000012",
+     "vi": "Xin lỗi! – Không sao.",
+     "km": "សុំទោស! – មិនអីទេ។",
+     "audio": "aud_vi_100019_v1",
+     "lesson": "les_a0_003"
+    },
+    {
+     "id": "phr_000013",
+     "vi": "Vâng, không sao.",
+     "km": "បាទ មិនអីទេ។",
+     "audio": "aud_vi_100023_v1",
+     "lesson": "les_a0_003"
+    }
+   ]
+  },
+  {
+   "id": "understand",
+   "title_vi": "Khi chưa hiểu",
+   "title_km": "ពេលមិនទាន់យល់",
+   "icon": "ear",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000014",
+     "vi": "Xin lỗi, tôi không hiểu. Làm ơn nhắc lại giúp tôi.",
+     "km": "សុំទោស ខ្ញុំមិនយល់ទេ។ សូមនិយាយម្ដងទៀត។",
+     "audio": "aud_vi_100415_v1",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000015",
+     "vi": "Xin lỗi, làm ơn nói chậm một chút.",
+     "km": "សុំទោស សូមនិយាយយឺតបន្តិច។",
+     "audio": "aud_vi_100022_v1",
+     "lesson": "les_a0_003"
+    },
+    {
+     "id": "phr_000016",
+     "vi": "Thưa cô, em không hiểu ạ.",
+     "km": "អ្នកគ្រូ ខ្ញុំមិនយល់ទេ។",
+     "audio": "aud_vi_100419_v1",
+     "context_track": "student",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000017",
+     "vi": "Anh ơi, em không hiểu. Anh nói chậm một chút được không ạ?",
+     "km": "បង ខ្ញុំមិនយល់ទេ។ បងអាចនិយាយយឺតបន្តិចបានទេ?",
+     "audio": "aud_vi_100417_v1",
+     "context_track": "worker",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000018",
+     "vi": "Cái này là gì?",
+     "km": "នេះជាអ្វី?",
+     "audio": "aud_vi_100413_v1",
+     "lesson": "les_a0_011"
+    },
+    {
+     "id": "phr_000019",
+     "vi": "Tiếng Việt nói thế nào?",
+     "km": "ភាសាវៀតណាមនិយាយយ៉ាងដូចម្ដេច?",
+     "note_vi": "Chỉ vào đồ vật rồi hỏi.",
+     "note_km": "ចង្អុលទៅរបស់ ហើយសួរ។"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title_vi": "Đi chợ, mua sắm",
+   "title_km": "ទៅផ្សារ និងទិញឥវ៉ាន់",
+   "icon": "basket",
+   "tone": "gold",
+   "phrases": [
+    {
+     "id": "phr_000020",
+     "vi": "Chị ơi, cái này bao nhiêu tiền?",
+     "km": "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?",
+     "audio": "aud_vi_100206_v1",
+     "lesson": "les_a0_007"
+    },
+    {
+     "id": "phr_000021",
+     "vi": "Mười nghìn đồng.",
+     "km": "មួយម៉ឺនដុង។",
+     "audio": "aud_vi_100207_v1",
+     "lesson": "les_a0_007"
+    },
+    {
+     "id": "phr_000022",
+     "vi": "Vâng, cảm ơn chị.",
+     "km": "បាទ អរគុណបង។",
+     "audio": "aud_vi_100208_v1",
+     "lesson": "les_a0_007"
+    },
+    {
+     "id": "phr_000023",
+     "vi": "Cho em mua một cân cam.",
+     "km": "ខ្ញុំសុំទិញក្រូចមួយគីឡូ។",
+     "note_vi": "Ở Hà Nội nói \"cân\" (= 1 kg).",
+     "note_km": "នៅហាណូយ គេនិយាយ \"cân\" (= ១ គីឡូក្រាម)។"
+    },
+    {
+     "id": "phr_000024",
+     "vi": "Đắt quá! Chị bớt một chút được không?",
+     "km": "ថ្លៃណាស់! បងអាចចុះថ្លៃបន្តិចបានទេ?"
+    },
+    {
+     "id": "phr_000025",
+     "vi": "Em lấy cái này.",
+     "km": "ខ្ញុំយករបស់នេះ។"
+    },
+    {
+     "id": "phr_000026",
+     "vi": "Em gửi tiền chị.",
+     "km": "ខ្ញុំឲ្យលុយបង។",
+     "note_vi": "Nói khi đưa tiền, lễ phép hơn \"đây\".",
+     "note_km": "និយាយពេលហុចលុយ គួរសមជាង \"đây\"។"
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title_vi": "Ở trường",
+   "title_km": "នៅសាលា",
+   "icon": "school",
+   "tone": "teal",
+   "phrases": [
+    {
+     "id": "phr_000027",
+     "vi": "Bạn học lớp mấy? – Mình học lớp tám.",
+     "km": "តើអ្នករៀនថ្នាក់ទីប៉ុន្មាន? – ខ្ញុំរៀនថ្នាក់ទីប្រាំបី។",
+     "audio": "aud_vi_100204_v1",
+     "context_track": "student",
+     "lesson": "les_a0_007"
+    },
+    {
+     "id": "phr_000028",
+     "vi": "Các em nghe và nhắc lại.",
+     "km": "សិស្សៗ ស្ដាប់ ហើយនិយាយតាម។",
+     "audio": "aud_vi_100416_v1",
+     "context_track": "student",
+     "note_vi": "Câu thầy cô hay nói trong lớp.",
+     "note_km": "ប្រយោគដែលគ្រូនិយាយញឹកញាប់ក្នុងថ្នាក់។",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000029",
+     "vi": "Các em đọc bài một.",
+     "km": "សិស្សៗ អានមេរៀនទីមួយ។",
+     "audio": "aud_vi_100418_v1",
+     "context_track": "student",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000030",
+     "vi": "Đây là quyển sách tiếng Việt.",
+     "km": "នេះជាសៀវភៅភាសាវៀតណាម។",
+     "audio": "aud_vi_100414_v1",
+     "lesson": "les_a0_011"
+    },
+    {
+     "id": "phr_000031",
+     "vi": "Thưa cô, em xin phép vào lớp ạ.",
+     "km": "អ្នកគ្រូ ខ្ញុំសុំអនុញ្ញាតចូលថ្នាក់។",
+     "context_track": "student"
+    },
+    {
+     "id": "phr_000032",
+     "vi": "Em hỏi một câu được không ạ?",
+     "km": "ខ្ញុំសុំសួរសំណួរមួយបានទេ?",
+     "context_track": "student"
+    },
+    {
+     "id": "phr_000033",
+     "vi": "Bạn cho mình mượn bút nhé?",
+     "km": "អ្នកអាចឲ្យខ្ញុំខ្ចីប៊ិចបានទេ?",
+     "context_track": "student"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title_vi": "Đi làm",
+   "title_km": "ទៅធ្វើការ",
+   "icon": "briefcase",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000034",
+     "vi": "Anh ơi, cho em hỏi một chút ạ.",
+     "km": "បង ខ្ញុំសុំសួរបន្តិច។",
+     "audio": "aud_vi_100303_v1",
+     "context_track": "worker",
+     "lesson": "les_a0_008"
+    },
+    {
+     "id": "phr_000035",
+     "vi": "Mấy giờ anh đi làm? – Bảy giờ.",
+     "km": "តើបងទៅធ្វើការម៉ោងប៉ុន្មាន? – ម៉ោងប្រាំពីរ។",
+     "audio": "aud_vi_100205_v1",
+     "context_track": "worker",
+     "lesson": "les_a0_007"
+    },
+    {
+     "id": "phr_000036",
+     "vi": "Em viết tên vào đây nhé.",
+     "km": "ប្អូនសរសេរឈ្មោះនៅទីនេះណា។",
+     "audio": "aud_vi_100421_v1",
+     "context_track": "worker",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000037",
+     "vi": "Xin lỗi chị, chị nói chậm thôi ạ.",
+     "km": "សុំទោសបង សូមបងនិយាយយឺតៗ។",
+     "audio": "aud_vi_100422_v1",
+     "context_track": "worker",
+     "lesson": "les_a0_012"
+    },
+    {
+     "id": "phr_000038",
+     "vi": "Em xin lỗi, em đến muộn.",
+     "km": "សុំទោស ខ្ញុំមកយឺត។",
+     "context_track": "worker"
+    },
+    {
+     "id": "phr_000039",
+     "vi": "Em làm xong rồi ạ.",
+     "km": "ខ្ញុំធ្វើរួចហើយ។",
+     "context_track": "worker"
+    },
+    {
+     "id": "phr_000040",
+     "vi": "Em cần làm gì tiếp ạ?",
+     "km": "តើខ្ញុំត្រូវធ្វើអ្វីបន្តទៀត?",
+     "context_track": "worker"
+    },
+    {
+     "id": "phr_000041",
+     "vi": "Em xin nghỉ một ngày được không ạ?",
+     "km": "ខ្ញុំសុំឈប់សម្រាកមួយថ្ងៃបានទេ?",
+     "context_track": "worker"
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "title_vi": "Hỏi đường",
+   "title_km": "សួរផ្លូវ",
+   "icon": "signpost",
+   "tone": "green",
+   "phrases": [
+    {
+     "id": "phr_000042",
+     "vi": "Xin lỗi, cho tôi hỏi đường một chút.",
+     "km": "សុំទោស ខ្ញុំសុំសួរផ្លូវបន្តិច។"
+    },
+    {
+     "id": "phr_000043",
+     "vi": "Bến xe buýt ở đâu ạ?",
+     "km": "ចំណតឡានក្រុងនៅឯណា?"
+    },
+    {
+     "id": "phr_000044",
+     "vi": "Đi thẳng, rồi rẽ trái.",
+     "km": "ទៅត្រង់ រួចបត់ឆ្វេង។"
+    },
+    {
+     "id": "phr_000045",
+     "vi": "Rẽ phải ở ngã tư.",
+     "km": "បត់ស្ដាំនៅផ្លូវបំបែកបួន។"
+    },
+    {
+     "id": "phr_000046",
+     "vi": "Có xa không ạ?",
+     "km": "តើឆ្ងាយទេ?"
+    },
+    {
+     "id": "phr_000047",
+     "vi": "Đi bộ khoảng năm phút.",
+     "km": "ដើរប្រហែលប្រាំនាទី។"
+    },
+    {
+     "id": "phr_000048",
+     "vi": "Nhà vệ sinh ở đâu ạ?",
+     "km": "បន្ទប់ទឹកនៅឯណា?"
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title_vi": "Sức khỏe, cần giúp đỡ",
+   "title_km": "សុខភាព និងត្រូវការជំនួយ",
+   "icon": "cross",
+   "tone": "red",
+   "phrases": [
+    {
+     "id": "phr_000049",
+     "vi": "Làm ơn giúp tôi!",
+     "km": "សូមជួយខ្ញុំផង!"
+    },
+    {
+     "id": "phr_000050",
+     "vi": "Tôi bị ốm.",
+     "km": "ខ្ញុំឈឺ។"
+    },
+    {
+     "id": "phr_000051",
+     "vi": "Tôi bị đau đầu.",
+     "km": "ខ្ញុំឈឺក្បាល។"
+    },
+    {
+     "id": "phr_000052",
+     "vi": "Hiệu thuốc ở đâu ạ?",
+     "km": "ឱសថស្ថាននៅឯណា?"
+    },
+    {
+     "id": "phr_000053",
+     "vi": "Gọi cấp cứu giúp tôi!",
+     "km": "សូមហៅរថយន្តសង្គ្រោះបន្ទាន់ឲ្យខ្ញុំផង!",
+     "note_vi": "Số khẩn cấp ở Việt Nam: 115 cấp cứu, 113 công an, 114 cứu hỏa.",
+     "note_km": "លេខបន្ទាន់នៅវៀតណាម៖ ១១៥ សង្គ្រោះបន្ទាន់ ១១៣ ប៉ូលិស ១១៤ ពន្លត់អគ្គិភ័យ។"
+    }
+   ]
+  }
+ ]
+}

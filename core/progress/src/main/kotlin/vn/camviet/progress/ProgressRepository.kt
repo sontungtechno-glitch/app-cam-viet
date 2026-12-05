@@ -46,8 +46,22 @@ class ProgressRepository(private val db: ProgressDatabase) {
         dao.pruneEvents(now - EVENT_RETENTION_MS)
     }
 
+    /**
+     * A practice session outside lessons (e.g. listening): one study event, so it counts for the
+     * streak and for badges. Spaced-repetition state is left alone.
+     */
+    suspend fun recordPractice(kind: String, scorePercent: Int, at: Long) = db.withTransaction {
+        dao.insertEvent(StudyEvent(ts = at, lessonId = kind, kind = kind, score = scorePercent))
+        dao.pruneEvents(at - EVENT_RETENTION_MS)
+    }
+
+    /** Sessions of [kind] ("lesson", "review", "listening") in the kept events (last 90 days). */
+    suspend fun countSessions(kind: String, minScore: Int? = null): Int =
+        if (minScore == null) dao.countEvents(kind) else dao.countEventsScored(kind, minScore)
+
     companion object {
         const val REVIEW_EVENT_ID = "review"
+        const val LISTENING_KIND = "listening"
         const val EVENT_RETENTION_MS = 90L * SpacedRepetition.DAY_MS
     }
 }

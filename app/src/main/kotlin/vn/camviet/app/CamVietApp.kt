@@ -13,6 +13,9 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import vn.camviet.app.data.OfflineLearningRepository
+import vn.camviet.app.data.OfflinePracticeRepository
+import vn.camviet.domain.practice.Phrasebook
+import vn.camviet.domain.practice.PracticeRepository
 import vn.camviet.domain.learning.LearningRepository
 import vn.camviet.progress.ProgressRepository
 import vn.camviet.progress.SettingsStore
@@ -63,6 +66,16 @@ class CamVietApp : Application() {
         )
     }
 
+    /** Listening practice, phrasebook and badges (local data only). */
+    val practice: PracticeRepository by lazy {
+        OfflinePracticeRepository(learning, content = { contentRepository() }, progress = { progressRepository() }, settings = settings)
+    }
+
+    /** Situational phrasebook bundled from content/phrasebook (see :feature:practice). */
+    suspend fun phrasebook(): Phrasebook = withContext(Dispatchers.IO) {
+        assets.open(PHRASEBOOK_ASSET).use { Phrasebook.parse(it.reader().readText()) }
+    }
+
     private val progressRepo by lazy { ProgressRepository(progressDb) }
 
     /** Opening progress.db may copy a backup before a migration: never on the main thread. */
@@ -88,6 +101,7 @@ class CamVietApp : Application() {
     companion object {
         /** Fast-follow pack with the male voice (female ships in pack_core). */
         const val MALE_VOICE_PACK = "pack_voice_male"
+        const val PHRASEBOOK_ASSET = "phrasebook_a0.json"
 
         // Sample ID; replaced by the real one via manifest placeholder + BuildConfig at T5-01.
         const val ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"

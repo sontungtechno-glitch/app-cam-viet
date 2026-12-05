@@ -118,4 +118,10 @@ object CvIcons {
     val Settings: ImageVector by lazy {
         icon("cv.settings", strokes = listOf("M12 9a3 3 0 1 1 0 6a3 3 0 1 1 0-6z", "M4 7h3", "M11 7h9", "M4 17h9", "M17 17h3", "M9 5v4", "M15 15v4"))
     }
+    /** "Luyện nghe" (listening practice). */
+    val Headphones: ImageVector by lazy {
+        icon("cv.headphones", strokes = listOf(
+            "M4.5 15.5v-3.5a7.5 7.5 0 0 1 15 0v3.5", "M4.5 15a2 2 0 0 1 2-2h1.5v7H6.5a2 2 0 0 1-2-2z", "M19.5 15a2 2 0 0 0-2-2H16v7h1.5a2 2 0 0 0 2-2z",
+        ))
+    }
 }
