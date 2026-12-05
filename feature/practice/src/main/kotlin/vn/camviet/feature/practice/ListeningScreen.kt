@@ -28,7 +28,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
@@ -221,7 +220,8 @@ private fun DrillView(d: ListenScreen.Drill, ui: ListeningUi, vm: ListeningViewM
     val q = d.question
     val audio = q.item.audio
     val available = audio.audioId !in ui.unavailableAudio
-    LaunchedEffect(d.index, d.total, q.item.id) { vm.play(audio) }
+    // Nothing plays until the learner presses Play; the answers open after that.
+    val locked = !d.listened && available && d.response == null
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(bottom = CvSpacing.xl)) {
         Row(Modifier.fillMaxWidth().padding(start = CvSpacing.sm, end = CvSpacing.screen, top = CvSpacing.md),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
@@ -246,16 +246,21 @@ private fun DrillView(d: ListenScreen.Drill, ui: ListeningUi, vm: ListeningViewM
             RoundButton(PracticeIcons.Turtle, CvLabels.SLOW, { vm.play(audio, slow = true) }, size = 56.dp,
                 bg = c.accentContainer, fg = c.onAccentContainer)
         }
+        if (locked) {
+            CvText("Bấm loa để nghe trước, rồi chọn đáp án · ចុចដើម្បីស្តាប់មុនសិន រួចជ្រើសចម្លើយ",
+                Modifier.fillMaxWidth().padding(horizontal = CvSpacing.screen).padding(bottom = CvSpacing.sm),
+                role = CvTextRole.Caption, color = c.onSurfaceVariant, textAlign = TextAlign.Center)
+        }
         if (!available) {
             CvText("Chưa phát được âm thanh. Đây là câu: ${q.item.vi} · មិនអាចចាក់សំឡេងបានទេ", Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.sm),
                 role = CvTextRole.Caption, color = c.error)
         }
         Column(Modifier.padding(horizontal = CvSpacing.screen), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             when (q.type) {
-                ListenQuestion.Type.PICK_PICTURE -> PictureOptions(d, vm::answer)
-                ListenQuestion.Type.ORDER_WORDS -> OrderWords(d, vm::answer)
+                ListenQuestion.Type.PICK_PICTURE -> PictureOptions(d, locked, vm::answer)
+                ListenQuestion.Type.ORDER_WORDS -> OrderWords(d, locked, vm::answer)
                 else -> q.options.forEach { o ->
-                    AnswerOption(o.text, optionState(d, o.id), onClick = { vm.answer(o.id) })
+                    AnswerOption(o.text, if (locked) AnswerState.Disabled else optionState(d, o.id), onClick = { if (!locked) vm.answer(o.id) })
                 }
             }
         }
@@ -281,7 +286,7 @@ private fun optionState(d: ListenScreen.Drill, id: String): AnswerState = when {
 }
 
 @Composable
-private fun PictureOptions(d: ListenScreen.Drill, onAnswer: (String) -> Unit) {
+private fun PictureOptions(d: ListenScreen.Drill, locked: Boolean, onAnswer: (String) -> Unit) {
     val c = CvTheme.colors
     d.question.options.chunked(2).forEach { row ->
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -295,7 +300,7 @@ private fun PictureOptions(d: ListenScreen.Drill, onAnswer: (String) -> Unit) {
                 val shape = RoundedCornerShape(20.dp)
                 Column(Modifier.weight(1f).clip(shape).background(c.surface)
                     .border(if (state == AnswerState.Correct || state == AnswerState.Incorrect) 3.dp else 1.dp, stroke, shape)
-                    .clickable(enabled = d.response == null, role = Role.Button) { onAnswer(o.id) }
+                    .clickable(enabled = d.response == null && !locked, role = Role.Button) { onAnswer(o.id) }
                     .semantics { contentDescription = if (d.response == null) "Hình ${d.question.options.indexOf(o) + 1}" else o.text }
                     .padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Box(Modifier.fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(14.dp)).background(Color(0xFFFAF4E4))) {
@@ -319,7 +324,7 @@ private fun PictureOptions(d: ListenScreen.Drill, onAnswer: (String) -> Unit) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun OrderWords(d: ListenScreen.Drill, onAnswer: (String) -> Unit) {
+private fun OrderWords(d: ListenScreen.Drill, locked: Boolean, onAnswer: (String) -> Unit) {
     val c = CvTheme.colors
     val tokens = d.question.tokens
     val picked = remember(d.index, d.question.item.id) { mutableStateListOf<Int>() }
@@ -344,7 +349,7 @@ private fun OrderWords(d: ListenScreen.Drill, onAnswer: (String) -> Unit) {
     }
     if (!answered) {
         CvButton("Kiểm tra · ពិនិត្យ", onClick = { onAnswer(picked.joinToString(" ") { tokens[it] }) },
-            modifier = Modifier.fillMaxWidth().padding(top = CvSpacing.sm), enabled = picked.size == tokens.size)
+            modifier = Modifier.fillMaxWidth().padding(top = CvSpacing.sm), enabled = picked.size == tokens.size && !locked)
     }
 }
 

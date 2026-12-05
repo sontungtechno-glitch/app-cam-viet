@@ -1,5 +1,8 @@
 package vn.camviet.feature.quiz
 
+import androidx.compose.material3.Icon
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.background
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -38,7 +41,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateMapOf
@@ -102,6 +104,8 @@ object QuizLabels {
     const val done = "ត្រឡប់ទៅទំព័រដើម · Về trang chủ"
     const val noAudio = "មិនមានសំឡេង · Chưa có âm thanh, xem chữ"
     const val typeHere = "វាយនៅទីនេះ · Gõ ở đây"
+    const val tapToListen = "ចុចដើម្បីស្តាប់ · Bấm để nghe"
+    const val listenFirst = "ស្តាប់មុនសិន រួចជ្រើសចម្លើយ · Nghe trước, rồi chọn đáp án"
 }
 
 
@@ -114,6 +118,8 @@ data class QuizUi(
     val correct: Boolean?,
     /** False when the clip is missing or failed the integrity check. */
     val audioAvailable: Boolean,
+    /** Listening question not played yet: answers stay locked until the learner presses Play. */
+    val mustListenFirst: Boolean = false,
 )
 
 /** State of the shared audio controls (pre-generated clips only). */
@@ -157,11 +163,8 @@ fun QuizQuestionView(
     val q = ui.question
     val c = CvTheme.colors
     val answered = ui.response != null
-    // Listening questions start the clip by themselves.
-    LaunchedEffect(q.id, ui.isRetry) {
-        val a = q.audio
-        if (q.kind.isListening && a != null && ui.audioAvailable) audioActions.play(a)
-    }
+    // Audio never starts by itself: the learner presses Play when ready to listen.
+    val locked = ui.mustListenFirst && !answered
     Column(
         modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = CvSpacing.screen, vertical = CvSpacing.md),
         verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
@@ -179,9 +182,16 @@ fun QuizQuestionView(
                     AssetImage(img.path, img.altVi.ifEmpty { null },
                         Modifier.fillMaxWidth().height(170.dp).clip(RoundedCornerShape(20.dp)).background(CvStyleA.illustrationBg))
                 }
+                val clip = q.audio
+                if (q.kind.isListening && clip != null && ui.audioAvailable) {
+                    BigPlayButton(playing = audio.playingAudioId == clip.audioId, onClick = { audioActions.togglePlay(clip) })
+                    CvText(if (locked) QuizLabels.listenFirst else QuizLabels.tapToListen, role = CvTextRole.Caption,
+                        color = c.onSurfaceVariant, textAlign = TextAlign.Center)
+                }
                 if (!hidePrompt) CvText(q.promptText, Modifier.fillMaxWidth(), role = CvTextRole.Headline, textAlign = TextAlign.Center)
                 q.hintKm?.let { CvText(it, Modifier.fillMaxWidth(), color = c.onSurfaceVariant, textAlign = TextAlign.Center) }
-                if (q.audio != null) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)
+                // Listening: replay and slow once played; other questions: the usual controls.
+                if (q.audio != null && !locked) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)
             }
         }
         when (q.kind) {
@@ -190,6 +200,7 @@ fun QuizQuestionView(
             QuestionKind.FILL_BLANK -> FillInput(q, answered, onAnswer)
             else -> q.options.forEachIndexed { i, o ->
                 val state = when {
+                    locked -> AnswerState.Disabled
                     !answered -> AnswerState.Idle
                     o.id == q.correctOptionId -> AnswerState.Correct
                     o.id == ui.response -> AnswerState.Incorrect
@@ -199,12 +210,23 @@ fun QuizQuestionView(
                     leading = { OptionLetter(i, state) },
                     text = o.text,
                     state = state,
-                    onClick = { onAnswer(o.id) },
+                    onClick = { if (!locked) onAnswer(o.id) },
                     modifier = Modifier.fillMaxWidth(),
                 )
             }
         }
         if (answered) Feedback(q, ui.correct == true, onNext)
+    }
+}
+
+/** The main Play button of a listening question (nothing plays until it is pressed). */
+@Composable
+private fun BigPlayButton(playing: Boolean, onClick: () -> Unit) {
+    val c = CvTheme.colors
+    Box(Modifier.size(96.dp).clip(CircleShape).background(c.primaryContainer).padding(10.dp).clip(CircleShape).background(c.primary)
+        .clickable(role = Role.Button, onClick = onClick)
+        .semantics { contentDescription = QuizLabels.tapToListen }, Alignment.Center) {
+        Icon(if (playing) CvIcons.Pause else CvIcons.Play, null, tint = c.onPrimary, modifier = Modifier.size(40.dp))
     }
 }
 

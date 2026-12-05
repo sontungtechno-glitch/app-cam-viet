@@ -101,6 +101,9 @@ class ScreenshotTour {
             val first = !p.isRetry && kinds.add(p.question.kind)
             val name = "03_quiz_${"%02d".format(++q)}_${p.question.kind.name.lowercase()}"
             if (first) shot(name) else tourFrame()
+            // Listening questions open only after Play (nothing plays by itself).
+            p.question.audio?.let { vm.play(it); idle() }
+            if (first && p.question.kind.isListening) shot(name + "_played")
             val wrong = !missedOnce && p.question.correctOptionId != null
             if (wrong) missedOnce = true
             vm.answer(if (wrong) p.question.options.first { it.id != p.question.correctOptionId }.id else rightAnswer(p.question))
@@ -132,7 +135,7 @@ class ScreenshotTour {
         show { StudyScreen(review, onExit = {}) }
         waitLoaded(review)
         shot("06_review_question")
-        (review.ui.value.phase as? StudySession.Phase.Quiz)?.let { review.answer(rightAnswer(it.question)); idle(); shot("06_review_answered") }
+        (review.ui.value.phase as? StudySession.Phase.Quiz)?.let { it.question.audio?.let(review::play); review.answer(rightAnswer(it.question)); idle(); shot("06_review_answered") }
 
         // 5. Settings: learner context + reading voice.
         runBlocking { app.settings.setVoice(Voice.FEMALE) }
