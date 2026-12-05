@@ -11,10 +11,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -29,7 +26,11 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import vn.camviet.designsystem.CvType
+import vn.camviet.designsystem.CvButton
+import vn.camviet.designsystem.CvButtonVariant
+import vn.camviet.designsystem.CvSpacing
+import vn.camviet.designsystem.CvText
+import vn.camviet.designsystem.CvTextRole
 import vn.camviet.domain.learning.ContextPreference
 
 object SettingsLabels {
@@ -58,10 +59,10 @@ class SettingsViewModel(
 fun SettingsScreen(viewModel: SettingsViewModel, onBack: () -> Unit, modifier: Modifier = Modifier, extra: @Composable () -> Unit = {}) {
     val selected by viewModel.context.collectAsStateWithLifecycle()
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        TextButton(onClick = onBack) { Text("← " + SettingsLabels.back) }
-        Text(SettingsLabels.title, style = MaterialTheme.typography.headlineSmall)
-        Text(SettingsLabels.contextTitle, style = MaterialTheme.typography.titleMedium)
-        Text(SettingsLabels.contextHelp, style = CvType.bodyKm)
+        CvButton("← " + SettingsLabels.back, onClick = onBack, variant = CvButtonVariant.Tertiary)
+        CvText(SettingsLabels.title, role = CvTextRole.Headline)
+        CvText(SettingsLabels.contextTitle, role = CvTextRole.Title)
+        CvText(SettingsLabels.contextHelp)
         Column(Modifier.selectableGroup()) {
             ContextPreference.entries.forEach { p ->
                 Row(
@@ -70,7 +71,7 @@ fun SettingsScreen(viewModel: SettingsViewModel, onBack: () -> Unit, modifier: M
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     RadioButton(selected = selected == p, onClick = null)
-                    Text(SettingsLabels.label(p), style = CvType.bodyKm, modifier = Modifier.padding(start = 12.dp))
+                    CvText(SettingsLabels.label(p), Modifier.padding(start = CvSpacing.md))
                 }
             }
         }

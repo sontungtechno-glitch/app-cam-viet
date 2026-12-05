@@ -1,6 +1,5 @@
 package vn.camviet.feature.quiz
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -16,13 +15,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
-import androidx.compose.material3.LinearProgressIndicator
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -34,18 +28,25 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import vn.camviet.designsystem.CvType
+import vn.camviet.designsystem.AnswerOption
+import vn.camviet.designsystem.AnswerState
+import vn.camviet.designsystem.AudioPlayerControls
+import vn.camviet.designsystem.CvButton
+import vn.camviet.designsystem.CvButtonVariant
+import vn.camviet.designsystem.CvProgressBar
+import vn.camviet.designsystem.CvSpacing
+import vn.camviet.designsystem.CvText
+import vn.camviet.designsystem.CvTextRole
+import vn.camviet.designsystem.FeedbackBanner
+import vn.camviet.designsystem.WordChip
+import vn.camviet.designsystem.WordChipState
 import vn.camviet.domain.learning.Answers
 import vn.camviet.domain.learning.AudioRef
 import vn.camviet.domain.learning.QuestionKind
-import vn.camviet.domain.learning.QuizOption
 import vn.camviet.domain.learning.QuizQuestion
 import vn.camviet.domain.learning.SessionResult
 
@@ -74,6 +75,7 @@ object QuizLabels {
     const val typeHere = "វាយនៅទីនេះ · Gõ ở đây"
 }
 
+
 data class QuizUi(
     val question: QuizQuestion,
     val answeredCount: Int,
@@ -85,18 +87,40 @@ data class QuizUi(
     val audioAvailable: Boolean,
 )
 
-private val CorrectGreen = Color(0xFF2E7D32)
+/** State of the shared audio controls (pre-generated clips only). */
+data class AudioUi(val playingAudioId: String? = null, val slow: Boolean = false)
 
-/** Khmer needs the taller line height of the Khmer styles (DESIGN_SYSTEM §2). */
-private fun isKmStyle(khmer: Boolean) = if (khmer) CvType.titleKm else CvType.titleVi
+class AudioActions(
+    val play: (AudioRef) -> Unit,
+    val togglePlay: (AudioRef) -> Unit,
+    val toggleSlow: () -> Unit,
+)
+
+/** Replay / play-pause / slow, from the design system. Text only when the clip is missing. */
+@Composable
+fun ClipControls(ref: AudioRef?, available: Boolean, audio: AudioUi, actions: AudioActions, modifier: Modifier = Modifier) {
+    if (ref == null || !available) {
+        CvText(QuizLabels.noAudio, modifier, role = CvTextRole.Caption)
+        return
+    }
+    AudioPlayerControls(
+        isPlaying = audio.playingAudioId == ref.audioId,
+        slow = audio.slow,
+        onPlayPause = { actions.togglePlay(ref) },
+        onToggleSlow = actions.toggleSlow,
+        onReplay = { actions.play(ref) },
+        modifier = modifier.fillMaxWidth(),
+    )
+}
 
 /** One question with feedback. Learning screen: no ads, no network. */
 @Composable
 fun QuizQuestionView(
     ui: QuizUi,
+    audio: AudioUi,
+    audioActions: AudioActions,
     onAnswer: (String) -> Unit,
     onNext: () -> Unit,
-    onPlay: (AudioRef, slow: Boolean) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val q = ui.question
@@ -104,36 +128,37 @@ fun QuizQuestionView(
     // Listening questions start the clip by themselves.
     LaunchedEffect(q.id, ui.isRetry) {
         val a = q.audio
-        if (q.kind.isListening && a != null && ui.audioAvailable) onPlay(a, false)
+        if (q.kind.isListening && a != null && ui.audioAvailable) audioActions.play(a)
     }
     Column(
-        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(CvSpacing.lg),
+        verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
     ) {
-        LinearProgressIndicator(progress = { if (ui.total == 0) 1f else ui.answeredCount.toFloat() / ui.total }, modifier = Modifier.fillMaxWidth())
-        Text(instruction(q.kind), style = MaterialTheme.typography.labelLarge)
-        if (ui.isRetry) Text(QuizLabels.retry, style = MaterialTheme.typography.labelMedium)
+        CvProgressBar(progress = if (ui.total == 0) 1f else ui.answeredCount.toFloat() / ui.total, modifier = Modifier.fillMaxWidth())
+        instruction(q.kind).takeIf { it.isNotEmpty() }?.let { CvText(it, role = CvTextRole.Label) }
+        if (ui.isRetry) CvText(QuizLabels.retry, role = CvTextRole.Caption)
         // Generated listening: the word is hidden until answered (unless there is no clip).
         val hidePrompt = q.kind == QuestionKind.LISTEN_PICK_WORD && !answered && ui.audioAvailable
-        if (!hidePrompt) {
-            Text(q.promptText, style = isKmStyle(q.promptIsKhmer), modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-        }
-        q.hintKm?.let { Text(it, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
-        q.audio?.let { a ->
-            if (ui.audioAvailable) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)) {
-                    OutlinedButton(onClick = { onPlay(a, false) }) { Text("🔊 " + QuizLabels.playAgain) }
-                    OutlinedButton(onClick = { onPlay(a, true) }) { Text("🐢 " + QuizLabels.slow) }
-                }
-            } else if (q.kind.isListening) {
-                Text(QuizLabels.noAudio, style = MaterialTheme.typography.labelMedium)
-            }
-        }
+        if (!hidePrompt) CvText(q.promptText, Modifier.fillMaxWidth(), role = CvTextRole.Headline, textAlign = TextAlign.Center)
+        q.hintKm?.let { CvText(it, Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
+        if (q.audio != null) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)
         when (q.kind) {
             QuestionKind.MATCH -> MatchInput(q, answered, onAnswer)
             QuestionKind.ORDER_WORDS -> OrderInput(q, answered, onAnswer)
             QuestionKind.FILL_BLANK -> FillInput(q, answered, onAnswer)
-            else -> q.options.forEachIndexed { i, o -> OptionButton(i, o, ui.response, q.correctOptionId, onAnswer) }
+            else -> q.options.forEach { o ->
+                AnswerOption(
+                    text = o.text,
+                    state = when {
+                        !answered -> AnswerState.Idle
+                        o.id == q.correctOptionId -> AnswerState.Correct
+                        o.id == ui.response -> AnswerState.Incorrect
+                        else -> AnswerState.Disabled
+                    },
+                    onClick = { onAnswer(o.id) },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
         }
         if (answered) Feedback(q, ui.correct == true, onNext)
     }
@@ -151,34 +176,17 @@ private fun instruction(kind: QuestionKind) = when (kind) {
 
 @Composable
 private fun Feedback(q: QuizQuestion, correct: Boolean, onNext: () -> Unit) {
-    Text(
-        if (correct) QuizLabels.right else QuizLabels.wrong,
-        color = if (correct) CorrectGreen else MaterialTheme.colorScheme.error,
-        style = MaterialTheme.typography.titleMedium,
-    )
     // Typed answers accepted without tone marks still show the exact spelling.
-    if (!correct || q.kind == QuestionKind.FILL_BLANK) Text("${QuizLabels.answerIs} ${q.correctAnswerText}", style = MaterialTheme.typography.bodyLarge)
-    q.explanationKm?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
-    q.explanationVi?.let { Text(it, style = MaterialTheme.typography.bodyMedium) }
-    Button(onClick = onNext, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(QuizLabels.next) }
-}
-
-@Composable
-private fun OptionButton(index: Int, o: QuizOption, selected: String?, correctId: String?, onSelect: (String) -> Unit) {
-    val answered = selected != null
-    val border = when {
-        answered && o.id == correctId -> BorderStroke(2.dp, CorrectGreen)
-        answered && o.id == selected -> BorderStroke(2.dp, MaterialTheme.colorScheme.error)
-        else -> BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
-    }
-    OutlinedCard(
-        onClick = { onSelect(o.id) },
-        enabled = !answered,
-        border = border,
-        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).semantics { contentDescription = "${index + 1}: ${o.text}" },
-    ) {
-        Text(o.text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(16.dp))
-    }
+    val answer = if (!correct || q.kind == QuestionKind.FILL_BLANK) "${QuizLabels.answerIs} ${q.correctAnswerText}" else null
+    val detail = listOfNotNull(answer, q.explanationKm, q.explanationVi).joinToString("\n").ifEmpty { null }
+    FeedbackBanner(
+        correct = correct,
+        title = if (correct) QuizLabels.right else QuizLabels.wrong,
+        detail = detail,
+        actionText = QuizLabels.next,
+        onAction = onNext,
+        modifier = Modifier.fillMaxWidth(),
+    )
 }
 
 /** Tap a Vietnamese word, then its Khmer meaning. Submits when every word is paired. */
@@ -186,34 +194,43 @@ private fun OptionButton(index: Int, o: QuizOption, selected: String?, correctId
 private fun MatchInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) -> Unit) {
     val rights = remember(q.id) { q.pairs.map { it.second }.shuffled() }
     val chosen = remember(q.id) { mutableStateMapOf<String, String>() }
-    var left by remember(q.id) { mutableStateOf<String?>(null) }
+    var left by remember(q.id) { mutableStateOf<String?>(q.pairs.firstOrNull()?.first) }
     val correct = q.pairs.toMap()
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
             q.pairs.forEach { (l, _) ->
                 val paired = chosen[l]
-                Chip(
+                WordChip(
                     text = if (paired != null) "$l = $paired" else l,
-                    selected = left == l,
-                    state = if (answered && paired != null) paired == correct[l] else null,
-                    enabled = !answered,
-                ) { left = l; chosen.remove(l) }
+                    state = when {
+                        answered && paired != null -> if (paired == correct[l]) WordChipState.Correct else WordChipState.Incorrect
+                        left == l -> WordChipState.Selected
+                        else -> WordChipState.Idle
+                    },
+                    onClick = { if (!answered) { left = l; chosen.remove(l) } },
+                )
             }
         }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
             rights.forEach { r ->
                 val used = r in chosen.values
-                Chip(text = r, selected = false, state = null, enabled = !answered && !used && left != null) {
-                    val l = left ?: return@Chip
-                    chosen[l] = r
-                    left = q.pairs.map { it.first }.firstOrNull { it !in chosen }
-                }
+                WordChip(
+                    text = r,
+                    state = if (used) WordChipState.Placed else WordChipState.Idle,
+                    onClick = {
+                        val l = left
+                        if (!answered && !used && l != null) {
+                            chosen[l] = r
+                            left = q.pairs.map { it.first }.firstOrNull { it !in chosen }
+                        }
+                    },
+                )
             }
         }
     }
     if (!answered) {
-        Button(onClick = { onAnswer(Answers.encodeMatch(chosen.toMap())) }, enabled = chosen.size == q.pairs.size,
-            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(QuizLabels.check) }
+        CvButton(QuizLabels.check, onClick = { onAnswer(Answers.encodeMatch(chosen.toMap())) },
+            enabled = chosen.size == q.pairs.size, modifier = Modifier.fillMaxWidth())
     }
 }
 
@@ -223,16 +240,22 @@ private fun MatchInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) ->
 private fun OrderInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) -> Unit) {
     val placed = remember(q.id) { mutableStateListOf<Int>() }
     OutlinedCard(Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
-        FlowRow(Modifier.padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            placed.toList().forEach { i -> Chip(q.tokens[i], selected = true, state = null, enabled = !answered) { placed.remove(i) } }
+        FlowRow(Modifier.padding(CvSpacing.sm), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm),
+            verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+            placed.toList().forEach { i ->
+                WordChip(q.tokens[i], state = WordChipState.Selected, onClick = { if (!answered) placed.remove(i) })
+            }
         }
     }
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        q.tokens.forEachIndexed { i, t -> if (i !in placed) Chip(t, selected = false, state = null, enabled = !answered) { placed.add(i) } }
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+        q.tokens.forEachIndexed { i, t ->
+            WordChip(t, state = if (i in placed) WordChipState.Placed else WordChipState.Idle,
+                onClick = { if (!answered && i !in placed) placed.add(i) })
+        }
     }
     if (!answered) {
-        Button(onClick = { onAnswer(placed.joinToString(" ") { q.tokens[it] }) }, enabled = placed.size == q.tokens.size,
-            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(QuizLabels.check) }
+        CvButton(QuizLabels.check, onClick = { onAnswer(placed.joinToString(" ") { q.tokens[it] }) },
+            enabled = placed.size == q.tokens.size, modifier = Modifier.fillMaxWidth())
     }
 }
 
@@ -241,28 +264,12 @@ private fun FillInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) -> 
     var text by rememberSaveable(q.id) { mutableStateOf("") }
     OutlinedTextField(
         value = text, onValueChange = { text = it }, enabled = !answered, singleLine = true,
-        label = { Text(QuizLabels.typeHere) },
+        label = { CvText(QuizLabels.typeHere, role = CvTextRole.Label) },
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None, imeAction = ImeAction.Done, autoCorrectEnabled = false),
         keyboardActions = KeyboardActions(onDone = { if (text.isNotBlank()) onAnswer(text) }),
         modifier = Modifier.fillMaxWidth(),
     )
-    if (!answered) {
-        Button(onClick = { onAnswer(text) }, enabled = text.isNotBlank(), modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
-            Text(QuizLabels.check)
-        }
-    }
-}
-
-@Composable
-private fun Chip(text: String, selected: Boolean, state: Boolean?, enabled: Boolean, onClick: () -> Unit) {
-    val border = when (state) {
-        true -> BorderStroke(2.dp, CorrectGreen)
-        false -> BorderStroke(2.dp, MaterialTheme.colorScheme.error)
-        null -> BorderStroke(if (selected) 2.dp else 1.dp, if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline)
-    }
-    OutlinedCard(onClick = onClick, enabled = enabled, border = border, modifier = Modifier.heightIn(min = 48.dp)) {
-        Text(text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp))
-    }
+    if (!answered) CvButton(QuizLabels.check, onClick = { onAnswer(text) }, enabled = text.isNotBlank(), modifier = Modifier.fillMaxWidth())
 }
 
 /**
@@ -278,21 +285,21 @@ fun SessionResultView(
     modifier: Modifier = Modifier,
 ) {
     Column(
-        modifier.fillMaxSize().padding(24.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        modifier.fillMaxSize().padding(CvSpacing.xl),
+        verticalArrangement = Arrangement.spacedBy(CvSpacing.lg),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Spacer(Modifier.height(32.dp))
-        Text(
+        Spacer(Modifier.height(CvSpacing.xxl))
+        CvText(
             when { result.lessonId == null -> QuizLabels.reviewDone; result.passed -> QuizLabels.passed; else -> QuizLabels.notPassed },
-            style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center,
+            role = CvTextRole.Headline, textAlign = TextAlign.Center,
         )
-        Text("${result.scorePercent}%", style = MaterialTheme.typography.displayMedium)
-        Text("${result.correctFirstTry} / ${result.totalQuestions}", style = MaterialTheme.typography.bodyLarge)
-        Spacer(Modifier.height(16.dp))
-        Button(onClick = onDone, enabled = saved, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(QuizLabels.done) }
+        CvText("${result.scorePercent}%", role = CvTextRole.Display)
+        CvText("${result.correctFirstTry} / ${result.totalQuestions}")
+        Spacer(Modifier.height(CvSpacing.lg))
+        CvButton(QuizLabels.done, onClick = onDone, enabled = saved, modifier = Modifier.fillMaxWidth())
         if (onAgain != null) {
-            OutlinedButton(onClick = onAgain, enabled = saved, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(QuizLabels.again) }
+            CvButton(QuizLabels.again, onClick = onAgain, enabled = saved, variant = CvButtonVariant.Secondary, modifier = Modifier.fillMaxWidth())
         }
     }
 }

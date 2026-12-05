@@ -35,6 +35,10 @@ data class StudyUi(
     val error: String? = null,
     /** Audio ids that could not be played (missing/corrupt): show text only. */
     val unavailableAudio: Set<String> = emptySet(),
+    /** Clip playing now, for the play/pause state of the audio controls. */
+    val playingAudioId: String? = null,
+    /** Slow (0.75×) mode chosen by the learner, kept for the whole session. */
+    val slow: Boolean = false,
 )
 
 /**
@@ -57,13 +61,18 @@ class StudyViewModel(
         start()
         viewModelScope.launch {
             player.state.collect { s ->
-                if (s is PlaybackState.Unavailable) _ui.update { it.copy(unavailableAudio = it.unavailableAudio + s.audioId) }
+                _ui.update {
+                    it.copy(
+                        unavailableAudio = if (s is PlaybackState.Unavailable) it.unavailableAudio + s.audioId else it.unavailableAudio,
+                        playingAudioId = (s as? PlaybackState.Playing)?.audioId,
+                    )
+                }
             }
         }
     }
 
     fun start() {
-        _ui.value = StudyUi(review = mode == StudyMode.Review, loading = true, unavailableAudio = _ui.value.unavailableAudio)
+        _ui.value = StudyUi(review = mode == StudyMode.Review, loading = true, unavailableAudio = _ui.value.unavailableAudio, slow = _ui.value.slow)
         viewModelScope.launch {
             runCatching { load() }
                 .onSuccess { s ->
@@ -101,9 +110,19 @@ class StudyViewModel(
     fun answer(response: String) = act { it.answer(response) }
     fun next() = act { it.next() }
 
+    /** Plays [ref] at the session speed; [slow] forces 0.75× once; [repeat] plays it 3 times. */
     fun play(ref: AudioRef, slow: Boolean = false, repeat: Boolean = false) {
-        player.play(ref, when { repeat -> PlayMode.REPEAT; slow -> PlayMode.SLOW; else -> PlayMode.NORMAL })
+        player.play(ref, when { repeat -> PlayMode.REPEAT; slow || _ui.value.slow -> PlayMode.SLOW; else -> PlayMode.NORMAL })
     }
+
+    /** Play/pause button of the audio controls. */
+    fun togglePlay(ref: AudioRef) {
+        if (_ui.value.playingAudioId == ref.audioId) player.stop() else play(ref)
+    }
+
+    fun toggleSlow() = _ui.update { it.copy(slow = !it.slow) }
+
+    fun stopAudio() = player.stop()
 
     private inline fun act(block: (StudySession) -> Unit) {
         val s = session ?: return
