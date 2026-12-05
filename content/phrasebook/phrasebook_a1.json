@@ -1,0 +1,444 @@
+{
+ "version": 1,
+ "level": "lvl_a1",
+ "review": {
+  "vi": "approved",
+  "km": "draft_needs_native_review"
+ },
+ "situations": [
+  {
+   "id": "time",
+   "title_vi": "Hỏi giờ, hẹn lịch",
+   "title_km": "សួរម៉ោង និងណាត់ពេល",
+   "icon": "review",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000101",
+     "vi": "Mấy giờ rồi? – Bảy giờ rưỡi.",
+     "km": "ម៉ោងប៉ុន្មានហើយ? – ម៉ោងប្រាំពីរកន្លះ។",
+     "audio": "aud_vi_101001_v1",
+     "lesson": "les_a1_001"
+    },
+    {
+     "id": "phr_000102",
+     "vi": "Chị ơi, bây giờ là mấy giờ ạ?",
+     "km": "បង ឥឡូវនេះម៉ោងប៉ុន្មានហើយ?",
+     "audio": "aud_vi_101006_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_001"
+    },
+    {
+     "id": "phr_000103",
+     "vi": "Hôm nay là thứ mấy? – Hôm nay là thứ Tư.",
+     "km": "ថ្ងៃនេះជាថ្ងៃអ្វី? – ថ្ងៃនេះជាថ្ងៃពុធ។",
+     "audio": "aud_vi_101101_v1",
+     "lesson": "les_a1_002"
+    },
+    {
+     "id": "phr_000104",
+     "vi": "Tuần này tôi làm ca sáng, từ sáu giờ đến hai giờ chiều.",
+     "km": "សប្ដាហ៍នេះ ខ្ញុំធ្វើវេនព្រឹក ពីម៉ោងប្រាំមួយដល់ម៉ោងពីររសៀល។",
+     "audio": "aud_vi_101203_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_003"
+    },
+    {
+     "id": "phr_000105",
+     "vi": "Cuối tuần bạn có rảnh không? – Có, tôi rảnh.",
+     "km": "ចុងសប្ដាហ៍អ្នកទំនេរទេ? – បាទ ខ្ញុំទំនេរ។",
+     "audio": "aud_vi_103101_v1",
+     "lesson": "les_a1_021"
+    },
+    {
+     "id": "phr_000106",
+     "vi": "Xin lỗi, hôm nay mình bận. Ngày mai được không?",
+     "km": "សុំទោស ថ្ងៃនេះខ្ញុំរវល់។ ថ្ងៃស្អែកបានទេ?",
+     "audio": "aud_vi_103301_v1",
+     "lesson": "les_a1_023"
+    },
+    {
+     "id": "phr_000107",
+     "vi": "Mình hẹn nhau ở thư viện lúc ba giờ nhé.",
+     "km": "យើងណាត់គ្នានៅបណ្ណាល័យម៉ោងបីណា។",
+     "audio": "aud_vi_103302_v1",
+     "context_track": "student",
+     "lesson": "les_a1_023"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title_vi": "Ăn uống, gọi món",
+   "title_km": "ការហូបចុក និងកុម្ម៉ង់ម្ហូប",
+   "icon": "heart",
+   "tone": "red",
+   "phrases": [
+    {
+     "id": "phr_000108",
+     "vi": "Con muốn ăn gì?",
+     "km": "កូនចង់ញ៉ាំអ្វី?",
+     "audio": "aud_vi_101304_v1",
+     "lesson": "les_a1_004"
+    },
+    {
+     "id": "phr_000109",
+     "vi": "Cho tôi một bát phở bò.",
+     "km": "សុំផឺសាច់គោមួយចាន។",
+     "audio": "aud_vi_101401_v1",
+     "lesson": "les_a1_005"
+    },
+    {
+     "id": "phr_000110",
+     "vi": "Cô ơi, cho em một suất cơm và một cốc nước.",
+     "km": "អ្នកមីង សុំបាយមួយចំណែក និងទឹកមួយកែវ។",
+     "audio": "aud_vi_101402_v1",
+     "context_track": "student",
+     "lesson": "les_a1_005"
+    },
+    {
+     "id": "phr_000111",
+     "vi": "Chị ơi, cho em hai đĩa cơm gà, không cay nhé.",
+     "km": "បង សុំបាយមាន់ពីរចាន កុំហឹរណា។",
+     "audio": "aud_vi_101403_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_005"
+    },
+    {
+     "id": "phr_000112",
+     "vi": "Có ăn cay không?",
+     "km": "ញ៉ាំហឹរទេ?",
+     "audio": "aud_vi_101406_v1",
+     "lesson": "les_a1_005"
+    },
+    {
+     "id": "phr_000113",
+     "vi": "Chị ơi, tính tiền ạ!",
+     "km": "បង គិតលុយ!",
+     "audio": "aud_vi_101504_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_006"
+    },
+    {
+     "id": "phr_000114",
+     "vi": "Chị ơi, tính tiền cho em. Hết bao nhiêu ạ?",
+     "km": "បង សូមគិតលុយឱ្យខ្ញុំ។ អស់ប៉ុន្មាន?",
+     "audio": "aud_vi_101503_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_006"
+    },
+    {
+     "id": "phr_000115",
+     "vi": "Dạ, em gửi chị. Cơm ngon lắm ạ!",
+     "km": "បាទ ខ្ញុំជូនបង។ បាយឆ្ងាញ់ណាស់!",
+     "audio": "aud_vi_101506_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_006"
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "title_vi": "Mua quần áo",
+   "title_km": "ទិញសម្លៀកបំពាក់",
+   "icon": "basket",
+   "tone": "gold",
+   "phrases": [
+    {
+     "id": "phr_000116",
+     "vi": "Áo này màu gì? – Màu xanh.",
+     "km": "អាវនេះពណ៌អ្វី? – ពណ៌ខៀវ។",
+     "audio": "aud_vi_101601_v1",
+     "lesson": "les_a1_007"
+    },
+    {
+     "id": "phr_000117",
+     "vi": "Chị ơi, áo này bao nhiêu tiền?",
+     "km": "បង អាវនេះថ្លៃប៉ុន្មាន?",
+     "audio": "aud_vi_101704_v1",
+     "lesson": "les_a1_008"
+    },
+    {
+     "id": "phr_000118",
+     "vi": "Đắt quá! Bớt cho em một chút được không?",
+     "km": "ថ្លៃណាស់! បញ្ចុះឱ្យខ្ញុំបន្តិចបានទេ?",
+     "audio": "aud_vi_101701_v1",
+     "lesson": "les_a1_008"
+    },
+    {
+     "id": "phr_000119",
+     "vi": "Em mặc thử được không ạ?",
+     "km": "ខ្ញុំសាកពាក់បានទេ?",
+     "audio": "aud_vi_101801_v1",
+     "lesson": "les_a1_009"
+    },
+    {
+     "id": "phr_000120",
+     "vi": "Áo này hơi nhỏ. Có cỡ to hơn không chị?",
+     "km": "អាវនេះតូចបន្តិច។ មានទំហំធំជាងនេះទេបង?",
+     "audio": "aud_vi_101804_v1",
+     "lesson": "les_a1_009"
+    },
+    {
+     "id": "phr_000121",
+     "vi": "Cái này vừa rồi. Em lấy cái này.",
+     "km": "មួយនេះល្មមហើយ។ ខ្ញុំយកមួយនេះ។",
+     "audio": "aud_vi_101806_v1",
+     "lesson": "les_a1_009"
+    },
+    {
+     "id": "phr_000122",
+     "vi": "Anh cho tôi xin hóa đơn được không?",
+     "km": "បងអាចឱ្យវិក្កយបត្រខ្ញុំបានទេ?",
+     "audio": "aud_vi_101803_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_009"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title_vi": "Đi lại, hỏi đường",
+   "title_km": "ការធ្វើដំណើរ និងសួរផ្លូវ",
+   "icon": "signpost",
+   "tone": "green",
+   "phrases": [
+    {
+     "id": "phr_000123",
+     "vi": "Bạn đi bằng gì? – Tôi đi bằng xe buýt.",
+     "km": "អ្នកទៅដោយអ្វី? – ខ្ញុំទៅដោយឡានក្រុង។",
+     "audio": "aud_vi_102001_v1",
+     "lesson": "les_a1_010"
+    },
+    {
+     "id": "phr_000124",
+     "vi": "Nhớ đội mũ bảo hiểm nhé!",
+     "km": "កុំភ្លេចពាក់មួកសុវត្ថិភាពណា!",
+     "audio": "aud_vi_102004_v1",
+     "lesson": "les_a1_010"
+    },
+    {
+     "id": "phr_000125",
+     "vi": "Xin lỗi, bến xe buýt ở đâu ạ?",
+     "km": "សុំទោស ចំណតឡានក្រុងនៅឯណា?",
+     "audio": "aud_vi_102101_v1",
+     "lesson": "les_a1_011"
+    },
+    {
+     "id": "phr_000126",
+     "vi": "Em đi thẳng, đến ngã tư thì rẽ phải.",
+     "km": "ប្អូនទៅត្រង់ ដល់ផ្លូវបំបែកបួនបត់ស្ដាំ។",
+     "audio": "aud_vi_102105_v1",
+     "lesson": "les_a1_011"
+    },
+    {
+     "id": "phr_000127",
+     "vi": "Có xa không ạ?",
+     "km": "ឆ្ងាយទេ?",
+     "audio": "aud_vi_102106_v1",
+     "lesson": "les_a1_011"
+    },
+    {
+     "id": "phr_000128",
+     "vi": "Hiệu thuốc ở bên cạnh siêu thị.",
+     "km": "ឱសថស្ថាននៅក្បែរផ្សារទំនើប។",
+     "audio": "aud_vi_102201_v1",
+     "lesson": "les_a1_012"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title_vi": "Thuê nhà, ở trọ",
+   "title_km": "ជួលផ្ទះ និងបន្ទប់ជួល",
+   "icon": "book",
+   "tone": "plum",
+   "phrases": [
+    {
+     "id": "phr_000129",
+     "vi": "Chào cô, cháu muốn thuê phòng trọ.",
+     "km": "ជម្រាបសួរអ្នកមីង ខ្ញុំចង់ជួលបន្ទប់។",
+     "audio": "aud_vi_102504_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_015"
+    },
+    {
+     "id": "phr_000130",
+     "vi": "Phòng này hai triệu một tháng, tiền điện tính riêng.",
+     "km": "បន្ទប់នេះពីរលានមួយខែ ថ្លៃភ្លើងគិតដាច់ដោយឡែក។",
+     "audio": "aud_vi_102505_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_015"
+    },
+    {
+     "id": "phr_000131",
+     "vi": "Cháu xem phòng được không ạ?",
+     "km": "ខ្ញុំសុំមើលបន្ទប់បានទេ?",
+     "audio": "aud_vi_102506_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_015"
+    },
+    {
+     "id": "phr_000132",
+     "vi": "Phòng có sạch không? – Có, sạch lắm.",
+     "km": "បន្ទប់ស្អាតទេ? – បាទ ស្អាតណាស់។",
+     "audio": "aud_vi_102501_v1",
+     "lesson": "les_a1_015"
+    },
+    {
+     "id": "phr_000133",
+     "vi": "Tiền nhà một tháng bao nhiêu ạ? Có tính tiền điện riêng không?",
+     "km": "ថ្លៃជួលមួយខែប៉ុន្មាន? គិតថ្លៃភ្លើងដាច់ដោយឡែកទេ?",
+     "audio": "aud_vi_102503_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_015"
+    },
+    {
+     "id": "phr_000134",
+     "vi": "Nóng quá, bạn bật quạt giúp mình nhé.",
+     "km": "ក្ដៅណាស់ អ្នកជួយបើកកង្ហារឱ្យខ្ញុំផង។",
+     "audio": "aud_vi_102401_v1",
+     "lesson": "les_a1_014"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title_vi": "Đi khám, mua thuốc",
+   "title_km": "ទៅពិនិត្យ និងទិញថ្នាំ",
+   "icon": "medical",
+   "tone": "red",
+   "phrases": [
+    {
+     "id": "phr_000135",
+     "vi": "Tôi bị đau đầu.",
+     "km": "ខ្ញុំឈឺក្បាល។",
+     "audio": "aud_vi_102601_v1",
+     "lesson": "les_a1_016"
+    },
+    {
+     "id": "phr_000136",
+     "vi": "Tôi bị sốt và ho.",
+     "km": "ខ្ញុំគ្រុនក្ដៅ និងក្អក។",
+     "audio": "aud_vi_102701_v1",
+     "lesson": "les_a1_017"
+    },
+    {
+     "id": "phr_000137",
+     "vi": "Chị ơi, em bị ho và đau họng.",
+     "km": "បង ខ្ញុំក្អក និងឈឺបំពង់ក។",
+     "audio": "aud_vi_102804_v1",
+     "lesson": "les_a1_018"
+    },
+    {
+     "id": "phr_000138",
+     "vi": "Thưa cô, em xin phép nghỉ học hôm nay vì em bị sốt ạ.",
+     "km": "អ្នកគ្រូ ខ្ញុំសុំច្បាប់ឈប់រៀនថ្ងៃនេះ ព្រោះខ្ញុំគ្រុនក្ដៅ។",
+     "audio": "aud_vi_102802_v1",
+     "context_track": "student",
+     "lesson": "les_a1_018"
+    },
+    {
+     "id": "phr_000139",
+     "vi": "Anh ơi, em xin phép nghỉ làm ngày mai để đi khám ạ.",
+     "km": "បង ខ្ញុំសុំច្បាប់ឈប់ធ្វើការថ្ងៃស្អែក ដើម្បីទៅពិនិត្យសុខភាព។",
+     "audio": "aud_vi_102803_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_018"
+    },
+    {
+     "id": "phr_000140",
+     "vi": "Hôm qua bạn bị ốm à? Bạn đỡ chưa?",
+     "km": "ម្សិលមិញអ្នកឈឺមែនទេ? ធូរហើយឬនៅ?",
+     "audio": "aud_vi_102702_v1",
+     "context_track": "student",
+     "lesson": "les_a1_017"
+    }
+   ]
+  },
+  {
+   "id": "hobby",
+   "title_vi": "Sở thích, thời tiết",
+   "title_km": "ចំណូលចិត្ត និងអាកាសធាតុ",
+   "icon": "smile",
+   "tone": "teal",
+   "phrases": [
+    {
+     "id": "phr_000141",
+     "vi": "Bạn thích làm gì? – Tôi thích nấu ăn.",
+     "km": "អ្នកចូលចិត្តធ្វើអ្វី? – ខ្ញុំចូលចិត្តចម្អិនម្ហូប។",
+     "audio": "aud_vi_102901_v1",
+     "lesson": "les_a1_019"
+    },
+    {
+     "id": "phr_000142",
+     "vi": "Bạn có thích xem phim không?",
+     "km": "អ្នកចូលចិត្តមើលភាពយន្តទេ?",
+     "audio": "aud_vi_102904_v1",
+     "lesson": "les_a1_019"
+    },
+    {
+     "id": "phr_000143",
+     "vi": "Hôm nay trời thế nào? – Trời nắng, nóng quá!",
+     "km": "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច? – ថ្ងៃក្ដៅ ក្ដៅណាស់!",
+     "audio": "aud_vi_103001_v1",
+     "lesson": "les_a1_020"
+    },
+    {
+     "id": "phr_000144",
+     "vi": "Ở Hà Nội bây giờ có lạnh không?",
+     "km": "នៅហាណូយឥឡូវនេះត្រជាក់ទេ?",
+     "audio": "aud_vi_103004_v1",
+     "lesson": "les_a1_020"
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title_vi": "Gọi điện, nhắn tin",
+   "title_km": "និយាយទូរស័ព្ទ និងផ្ញើសារ",
+   "icon": "ear",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000145",
+     "vi": "A lô, Sokha nghe ạ. Ai đấy ạ?",
+     "km": "អាឡូ សុខាកំពុងស្ដាប់។ នរណានោះ?",
+     "audio": "aud_vi_103401_v1",
+     "lesson": "les_a1_024"
+    },
+    {
+     "id": "phr_000146",
+     "vi": "Anh chờ một chút, tôi gọi điện lại ngay.",
+     "km": "បងរង់ចាំបន្តិច ខ្ញុំទូរស័ព្ទទៅវិញភ្លាម។",
+     "audio": "aud_vi_103403_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_024"
+    },
+    {
+     "id": "phr_000147",
+     "vi": "Hôm nay em bị ốm, em xin phép nghỉ làm ạ.",
+     "km": "ថ្ងៃនេះខ្ញុំឈឺ ខ្ញុំសុំច្បាប់ឈប់ធ្វើការ។",
+     "audio": "aud_vi_103406_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_024"
+    },
+    {
+     "id": "phr_000148",
+     "vi": "Ừ, em nghỉ ngơi đi nhé. Mau khỏe nhé!",
+     "km": "អើ ប្អូនសម្រាកទៅ។ ឆាប់ជាសះស្បើយណា!",
+     "audio": "aud_vi_103407_v1",
+     "context_track": "worker",
+     "lesson": "les_a1_024"
+    },
+    {
+     "id": "phr_000149",
+     "vi": "A lô, mẹ ơi, con nghe không rõ.",
+     "km": "អាឡូ ម្ដាយ កូនស្ដាប់មិនច្បាស់ទេ។",
+     "audio": "aud_vi_103408_v1",
+     "lesson": "les_a1_024"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+# EXTENDED · A1 Unit 3. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_03
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_007
+    objectives_vi:
+      - "Nói màu sắc của quần áo, đồ vật: áo màu trắng, quần màu đen."
+    objectives_km:
+      - "និយាយពណ៌នៃសម្លៀកបំពាក់ និងរបស់របរ៖ អាវពណ៌ស ខោពណ៌ខ្មៅ។"
+    knowledge_points:
+      - id: kp_a1_007_01
+        type: grammar
+        explanation_vi: "Đồ vật + (màu) + tên màu: áo màu trắng = áo trắng. Hỏi: Áo này màu gì?"
+        explanation_km: "របស់ + (màu) + ឈ្មោះពណ៌៖ áo màu trắng = áo trắng (អាវស)។ សួរ៖ Áo này màu gì? (អាវនេះពណ៌អ្វី?)"
+        variants:
+          - { context_track: all, example_vi: "Áo này màu gì? – Màu xanh.", example_km: "អាវនេះពណ៌អ្វី? – ពណ៌ខៀវ។", audio: aud_vi_101601_v1 }
+          - { context_track: student, example_vi: "Đồng phục của mình là áo trắng, quần xanh.", example_km: "ឯកសណ្ឋានរបស់ខ្ញុំ គឺអាវស ខោខៀវ។", audio: aud_vi_101602_v1 }
+          - { context_track: worker, example_vi: "Ở công ty, chúng tôi mặc áo màu vàng.", example_km: "នៅក្រុមហ៊ុន យើងពាក់អាវពណ៌លឿង។", audio: aud_vi_101603_v1 }
+    dialogues:
+      - id: dlg_a1_007_01
+        scenario: market
+        context_track: all
+        lines:
+          - { speaker: "Người bán", text_vi: "Em thích màu nào?", text_km: "ប្អូនចូលចិត្តពណ៌ណា?", audio: aud_vi_101604_v1 }
+          - { speaker: "Sokha", text_vi: "Em thích áo màu đỏ ạ.", text_km: "ខ្ញុំចូលចិត្តអាវពណ៌ក្រហម។", audio: aud_vi_101605_v1 }
+    questions:
+      - id: q_a1_007_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពណ៌"
+        pairs:
+          - { left: "đỏ", right: "ក្រហម" }
+          - { left: "trắng", right: "ស" }
+          - { left: "đen", right: "ខ្មៅ" }
+          - { left: "vàng", right: "លឿង" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_007_02
+        type: fill_blank
+        prompt_vi: "Áo này màu ____? (អ្វី)"
+        answer: "gì"
+        explanation_km: "សួរពណ៌៖ màu gì?"
+        explanation_vi: "Hỏi màu: màu gì?"
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_008
+    objectives_vi:
+      - "Hỏi giá, nói đắt / rẻ và mặc cả nhẹ nhàng, lịch sự."
+    objectives_km:
+      - "សួរតម្លៃ និយាយថា ថ្លៃ / ថោក ហើយតថ្លៃដោយគួរសម។"
+    knowledge_points:
+      - id: kp_a1_008_01
+        type: culture
+        explanation_vi: "Ở chợ có thể mặc cả nhẹ nhàng: \"Bớt cho em một chút được không?\". Ở siêu thị và cửa hàng có giá niêm yết thì không mặc cả."
+        explanation_km: "នៅផ្សារ អាចតថ្លៃបន្តិចដោយគួរសម៖ \"Bớt cho em một chút được không?\"។ នៅផ្សារទំនើប និងហាងដែលបិទតម្លៃ មិនតថ្លៃទេ។"
+        variants:
+          - { context_track: all, example_vi: "Đắt quá! Bớt cho em một chút được không?", example_km: "ថ្លៃណាស់! បញ្ចុះឱ្យខ្ញុំបន្តិចបានទេ?", audio: aud_vi_101701_v1 }
+          - { context_track: student, example_vi: "Quyển vở này năm nghìn, rẻ quá!", example_km: "សៀវភៅសរសេរនេះប្រាំពាន់ ថោកណាស់!", audio: aud_vi_101702_v1 }
+          - { context_track: worker, example_vi: "Tôi hay mua đồ ăn ở chợ gần nhà.", example_km: "ខ្ញុំតែងទិញម្ហូបនៅផ្សារជិតផ្ទះ។", audio: aud_vi_101703_v1 }
+    dialogues:
+      - id: dlg_a1_008_01
+        scenario: market
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Chị ơi, áo này bao nhiêu tiền?", text_km: "បង អាវនេះថ្លៃប៉ុន្មាន?", audio: aud_vi_101704_v1 }
+          - { speaker: "Người bán", text_vi: "Hai trăm nghìn em ạ.", text_km: "ពីររយពាន់ ប្អូន។", audio: aud_vi_101705_v1 }
+          - { speaker: "Vanna", text_vi: "Đắt quá! Một trăm rưỡi được không chị?", text_km: "ថ្លៃណាស់! មួយរយហាសិបពាន់បានទេបង?", audio: aud_vi_101706_v1 }
+          - { speaker: "Người bán", text_vi: "Thôi, chị bán cho em một trăm tám mươi nghìn.", text_km: "អញ្ចឹង បងលក់ឱ្យប្អូនមួយរយប៉ែតសិបពាន់។", audio: aud_vi_101707_v1 }
+    questions:
+      - id: q_a1_008_01
+        type: mcq
+        prompt_km: "\"rẻ\" មានន័យថា៖"
+        options: [ { id: a, text: "ថ្លៃ" }, { id: b, text: "ថោក" }, { id: c, text: "ធំ" } ]
+        answer: [b]
+        explanation_km: "\"rẻ\" = ថោក, \"đắt\" = ថ្លៃ។"
+        explanation_vi: "\"rẻ\" trái nghĩa với \"đắt\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_008_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
+        audio: aud_vi_101705_v1
+        options: [ { id: a, text: "20.000 đ" }, { id: b, text: "200.000 đ" }, { id: c, text: "2.000 đ" } ]
+        answer: [b]
+        explanation_km: "\"Hai trăm nghìn\" = ២០០.០០០ ដុង។"
+        explanation_vi: "Hai trăm nghìn = 200.000 đồng."
+        context_track: all
+        difficulty: 3
+      - id: q_a1_008_03
+        type: mcq
+        prompt_km: "តើកន្លែងណាដែលគេមិនតថ្លៃ?"
+        options: [ { id: a, text: "chợ" }, { id: b, text: "siêu thị" } ]
+        answer: [b]
+        explanation_km: "នៅផ្សារទំនើប តម្លៃបិទរួចហើយ។"
+        explanation_vi: "Siêu thị có giá niêm yết."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_009
+    objectives_vi:
+      - "Hỏi cỡ, xin mặc thử và đổi hàng khi không vừa."
+    objectives_km:
+      - "សួរទំហំ សុំសាកពាក់ និងប្ដូរទំនិញពេលមិនត្រូវខ្នាត។"
+    knowledge_points:
+      - id: kp_a1_009_01
+        type: grammar
+        explanation_vi: "\"…được không?\" ở cuối câu dùng để xin phép, nhờ vả: Em mặc thử được không? Đổi cỡ khác được không?"
+        explanation_km: "\"…được không?\" នៅចុងប្រយោគ ប្រើសុំការអនុញ្ញាត ឬសុំជំនួយ៖ Em mặc thử được không? (ខ្ញុំសាកពាក់បានទេ?)"
+        variants:
+          - { context_track: all, example_vi: "Em mặc thử được không ạ?", example_km: "ខ្ញុំសាកពាក់បានទេ?", audio: aud_vi_101801_v1 }
+          - { context_track: student, example_vi: "Cho em đổi cái bút này được không ạ? Nó hỏng rồi.", example_km: "ខ្ញុំសុំប្ដូរប៊ិចនេះបានទេ? វាខូចហើយ។", audio: aud_vi_101802_v1 }
+          - { context_track: worker, example_vi: "Anh cho tôi xin hóa đơn được không?", example_km: "បងអាចឱ្យវិក្កយបត្រខ្ញុំបានទេ?", audio: aud_vi_101803_v1 }
+    dialogues:
+      - id: dlg_a1_009_01
+        scenario: market
+        context_track: all
+        lines:
+          - { speaker: "Dara", text_vi: "Áo này hơi nhỏ. Có cỡ to hơn không chị?", text_km: "អាវនេះតូចបន្តិច។ មានទំហំធំជាងនេះទេបង?", audio: aud_vi_101804_v1 }
+          - { speaker: "Người bán", text_vi: "Có, cỡ L đây. Em mặc thử đi.", text_km: "មាន នេះទំហំ L។ ប្អូនសាកពាក់មើល។", audio: aud_vi_101805_v1 }
+          - { speaker: "Dara", text_vi: "Cái này vừa rồi. Em lấy cái này.", text_km: "មួយនេះល្មមហើយ។ ខ្ញុំយកមួយនេះ។", audio: aud_vi_101806_v1 }
+    questions:
+      - id: q_a1_009_01
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំសាកពាក់បានទេ"
+        tokens: ["được không", "Em", "mặc thử"]
+        answer: "Em mặc thử được không"
+        explanation_km: "សកម្មភាព + được không? = សុំការអនុញ្ញាត។"
+        explanation_vi: "Hành động + được không? để xin phép."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_009_02
+        type: mcq
+        prompt_km: "\"vừa\" (ពេលសាកអាវ) មានន័យថា៖"
+        options: [ { id: a, text: "ល្មម / ត្រូវខ្នាត" }, { id: b, text: "តូចពេក" }, { id: c, text: "ថ្លៃពេក" } ]
+        answer: [a]
+        explanation_km: "\"vừa\" = ល្មម ត្រូវខ្នាត។"
+        explanation_vi: "\"vừa\" là không to, không nhỏ."
+        context_track: all
+        difficulty: 2

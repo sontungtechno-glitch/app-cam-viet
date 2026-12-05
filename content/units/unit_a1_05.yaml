@@ -1,0 +1,64 @@
+# A1 · Unit 5 – Nơi ở. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a1_05.yaml
+unit:
+  id: unit_a1_05
+  level: lvl_a1
+  title_km: "កន្លែងស្នាក់នៅ"
+  title_vi: "Nơi ở"
+  order: 5
+  topics: [home, daily]
+
+lessons:
+  - id: les_a1_013
+    order: 1
+    title_km: "បន្ទប់ក្នុងផ្ទះ"
+    title_vi: "Phòng trong nhà"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000189, voc_000190, voc_000191, voc_000192, voc_000193, voc_000194, voc_000195]
+
+  - id: les_a1_014
+    order: 2
+    title_km: "គ្រឿងសង្ហារិម"
+    title_vi: "Đồ đạc"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000196, voc_000197, voc_000198, voc_000199, voc_000200, voc_000201, voc_000202]
+
+  - id: les_a1_015
+    order: 3
+    title_km: "ជួលកន្លែងស្នាក់នៅ"
+    title_vi: "Thuê chỗ ở"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000203, voc_000204, voc_000205, voc_000206, voc_000207, voc_000208, voc_000209, voc_000210]
+
+vocab:
+  - { id: voc_000189, word_vi: "phòng", meaning_km: "បន្ទប់", pos: noun, audio: aud_vi_000189_v1, review_status: reviewed_vi }
+  - { id: voc_000190, word_vi: "phòng ngủ", meaning_km: "បន្ទប់គេង", pos: noun, audio: aud_vi_000190_v1, image: img_000127, review_status: reviewed_vi }
+  - { id: voc_000191, word_vi: "bếp", meaning_km: "ផ្ទះបាយ", pos: noun, audio: aud_vi_000191_v1, image: img_000128, review_status: reviewed_vi }
+  - { id: voc_000192, word_vi: "nhà vệ sinh", meaning_km: "បន្ទប់ទឹក", pos: noun, audio: aud_vi_000192_v1, review_status: reviewed_vi }
+  - { id: voc_000193, word_vi: "cửa", meaning_km: "ទ្វារ", pos: noun, audio: aud_vi_000193_v1, review_status: reviewed_vi }
+  - { id: voc_000194, word_vi: "cửa sổ", meaning_km: "បង្អួច", pos: noun, audio: aud_vi_000194_v1, image: img_000129, review_status: reviewed_vi }
+  - { id: voc_000195, word_vi: "tầng", meaning_km: "ជាន់", pos: noun, audio: aud_vi_000195_v1, review_status: reviewed_vi }
+  - { id: voc_000196, word_vi: "giường", meaning_km: "គ្រែ", pos: noun, audio: aud_vi_000196_v1, image: img_000130, review_status: reviewed_vi }
+  - { id: voc_000197, word_vi: "ghế", meaning_km: "កៅអី", pos: noun, audio: aud_vi_000197_v1, image: img_000131, review_status: reviewed_vi }
+  - { id: voc_000198, word_vi: "tủ", meaning_km: "ទូ", pos: noun, audio: aud_vi_000198_v1, image: img_000132, review_status: reviewed_vi }
+  - { id: voc_000199, word_vi: "quạt", meaning_km: "កង្ហារ", pos: noun, audio: aud_vi_000199_v1, image: img_000133, review_status: reviewed_vi }
+  - { id: voc_000200, word_vi: "điều hòa", meaning_km: "ម៉ាស៊ីនត្រជាក់", pos: noun, audio: aud_vi_000200_v1, image: img_000134, review_status: reviewed_vi }
+  - { id: voc_000201, word_vi: "đèn", meaning_km: "ភ្លើង / អំពូល", pos: noun, audio: aud_vi_000201_v1, image: img_000135, review_status: reviewed_vi }
+  - { id: voc_000202, word_vi: "chìa khóa", meaning_km: "សោ", pos: noun, audio: aud_vi_000202_v1, image: img_000136, review_status: reviewed_vi }
+  - { id: voc_000203, word_vi: "thuê", meaning_km: "ជួល", pos: verb, audio: aud_vi_000203_v1, review_status: reviewed_vi }
+  - { id: voc_000204, word_vi: "phòng trọ", meaning_km: "បន្ទប់ជួល", pos: noun, context_track: worker, audio: aud_vi_000204_v1, review_status: reviewed_vi }
+  - { id: voc_000205, word_vi: "ký túc xá", meaning_km: "អន្តេវាសិកដ្ឋាន", pos: noun, context_track: student, audio: aud_vi_000205_v1, image: img_000137, review_status: reviewed_vi }
+  - { id: voc_000206, word_vi: "tiền nhà", meaning_km: "ថ្លៃជួលផ្ទះ", pos: noun, audio: aud_vi_000206_v1, review_status: reviewed_vi }
+  - { id: voc_000207, word_vi: "tiền điện", meaning_km: "ថ្លៃភ្លើង", pos: noun, audio: aud_vi_000207_v1, review_status: reviewed_vi }
+  - { id: voc_000208, word_vi: "sạch", meaning_km: "ស្អាត", pos: adjective, audio: aud_vi_000208_v1, review_status: reviewed_vi }
+  - { id: voc_000209, word_vi: "rộng", meaning_km: "ធំទូលាយ", pos: adjective, audio: aud_vi_000209_v1, review_status: reviewed_vi }
+  - { id: voc_000210, word_vi: "chủ nhà", meaning_km: "ម្ចាស់ផ្ទះ", pos: noun, audio: aud_vi_000210_v1, review_status: reviewed_vi }

@@ -1,0 +1,168 @@
+# EXTENDED · A1 Unit 1. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_01
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_001
+    objectives_vi:
+      - "Hỏi và nói giờ: Mấy giờ rồi? Bây giờ là bảy giờ rưỡi."
+      - "Phân biệt sáng, trưa, chiều, tối."
+    objectives_km:
+      - "សួរ និងប្រាប់ម៉ោង៖ Mấy giờ rồi? Bây giờ là bảy giờ rưỡi។"
+      - "បែងចែក ព្រឹក ថ្ងៃត្រង់ រសៀល និងល្ងាច។"
+    knowledge_points:
+      - id: kp_a1_001_01
+        type: grammar
+        explanation_vi: "Nói giờ: số + giờ (+ số + phút). 30 phút nói là \"rưỡi\". Thêm sáng / chiều / tối sau giờ để rõ hơn."
+        explanation_km: "ប្រាប់ម៉ោង៖ លេខ + giờ (+ លេខ + phút)។ ៣០ នាទី និយាយថា \"rưỡi\"។ បន្ថែម sáng / chiều / tối ពីក្រោយម៉ោង ដើម្បីឱ្យច្បាស់។"
+        variants:
+          - { context_track: all, example_vi: "Mấy giờ rồi? – Bảy giờ rưỡi.", example_km: "ម៉ោងប៉ុន្មានហើយ? – ម៉ោងប្រាំពីរកន្លះ។", audio: aud_vi_101001_v1 }
+          - { context_track: student, example_vi: "Bảy giờ sáng mình vào lớp.", example_km: "ម៉ោងប្រាំពីរព្រឹក ខ្ញុំចូលរៀន។", audio: aud_vi_101002_v1 }
+          - { context_track: worker, example_vi: "Năm giờ chiều tôi hết ca.", example_km: "ម៉ោងប្រាំរសៀល ខ្ញុំចេញវេន។", audio: aud_vi_101003_v1 }
+    dialogues:
+      - id: dlg_a1_001_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Sokha", text_vi: "Lan ơi, mấy giờ rồi?", text_km: "ឡាន ម៉ោងប៉ុន្មានហើយ?", audio: aud_vi_101004_v1 }
+          - { speaker: "Lan", text_vi: "Bảy giờ kém năm. Nhanh lên, sắp vào lớp rồi!", text_km: "ម៉ោងប្រាំពីរខ្វះប្រាំនាទី។ ប្រញាប់ឡើង ជិតចូលរៀនហើយ!", audio: aud_vi_101005_v1 }
+      - id: dlg_a1_001_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Dara", text_vi: "Chị ơi, bây giờ là mấy giờ ạ?", text_km: "បង ឥឡូវនេះម៉ោងប៉ុន្មានហើយ?", audio: aud_vi_101006_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Mười một giờ rưỡi. Mười hai giờ mình nghỉ trưa.", text_km: "ម៉ោងដប់មួយកន្លះ។ ម៉ោងដប់ពីរ យើងសម្រាកថ្ងៃត្រង់។", audio: aud_vi_101007_v1 }
+    questions:
+      - id: q_a1_001_01
+        type: mcq
+        prompt_km: "\"bảy giờ rưỡi\" គឺម៉ោងប៉ុន្មាន?"
+        options: [ { id: a, text: "7:00" }, { id: b, text: "7:30" }, { id: c, text: "8:30" } ]
+        answer: [b]
+        explanation_km: "\"rưỡi\" = កន្លះ (៣០ នាទី)។"
+        explanation_vi: "\"rưỡi\" là 30 phút."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_001_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000106_v1
+        options: [ { id: a, text: "ព្រឹក" }, { id: b, text: "រសៀល" }, { id: c, text: "យប់" } ]
+        answer: [b]
+        explanation_km: "\"chiều\" = រសៀល។"
+        explanation_vi: "\"chiều\" = រសៀល."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_001_03
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ឥឡូវនេះម៉ោងប្រាំបី"
+        tokens: ["giờ", "Bây giờ", "tám", "là"]
+        answer: "Bây giờ là tám giờ"
+        explanation_km: "Bây giờ là + លេខ + giờ។"
+        explanation_vi: "Bây giờ là + số + giờ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_002
+    objectives_vi:
+      - "Nói các ngày trong tuần, hôm nay, hôm qua, ngày mai."
+    objectives_km:
+      - "និយាយថ្ងៃក្នុងសប្ដាហ៍ ថ្ងៃនេះ ម្សិលមិញ និងថ្ងៃស្អែក។"
+    knowledge_points:
+      - id: kp_a1_002_01
+        type: vocab
+        explanation_vi: "Thứ trong tuần đếm bằng số: thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy. Riêng ngày cuối là Chủ nhật. Chú ý: không nói \"thứ Một\"; thứ Tư dùng \"Tư\", không dùng \"Bốn\"."
+        explanation_km: "ថ្ងៃក្នុងសប្ដាហ៍រាប់ជាលេខ៖ thứ Hai (ចន្ទ), thứ Ba (អង្គារ), thứ Tư (ពុធ), thứ Năm (ព្រហស្បតិ៍), thứ Sáu (សុក្រ), thứ Bảy (សៅរ៍)។ ថ្ងៃចុងក្រោយគឺ Chủ nhật (អាទិត្យ)។ ចំណាំ៖ គ្មាន \"thứ Một\" ទេ ហើយថ្ងៃពុធប្រើ \"Tư\" មិនមែន \"Bốn\"។"
+        variants:
+          - { context_track: all, example_vi: "Hôm nay là thứ mấy? – Hôm nay là thứ Tư.", example_km: "ថ្ងៃនេះជាថ្ងៃអ្វី? – ថ្ងៃនេះជាថ្ងៃពុធ។", audio: aud_vi_101101_v1 }
+          - { context_track: student, example_vi: "Thứ Bảy mình không phải đi học.", example_km: "ថ្ងៃសៅរ៍ ខ្ញុំមិនចាំបាច់ទៅរៀនទេ។", audio: aud_vi_101102_v1 }
+          - { context_track: worker, example_vi: "Tôi làm từ thứ Hai đến thứ Bảy.", example_km: "ខ្ញុំធ្វើការពីថ្ងៃចន្ទដល់ថ្ងៃសៅរ៍។", audio: aud_vi_101103_v1 }
+    dialogues:
+      - id: dlg_a1_002_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "A", text_vi: "Ngày mai là thứ mấy?", text_km: "ថ្ងៃស្អែកជាថ្ងៃអ្វី?", audio: aud_vi_101104_v1 }
+          - { speaker: "B", text_vi: "Ngày mai là Chủ nhật. Cuối tuần rồi!", text_km: "ថ្ងៃស្អែកជាថ្ងៃអាទិត្យ។ ចុងសប្ដាហ៍ហើយ!", audio: aud_vi_101105_v1 }
+    questions:
+      - id: q_a1_002_01
+        type: match
+        prompt_km: "ផ្គូផ្គងថ្ងៃ"
+        pairs:
+          - { left: "thứ Hai", right: "ថ្ងៃចន្ទ" }
+          - { left: "thứ Tư", right: "ថ្ងៃពុធ" }
+          - { left: "Chủ nhật", right: "ថ្ងៃអាទិត្យ" }
+        context_track: all
+        difficulty: 2
+      - id: q_a1_002_02
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"ម្សិលមិញ\"?"
+        options: [ { id: a, text: "hôm nay" }, { id: b, text: "hôm qua" }, { id: c, text: "ngày mai" } ]
+        answer: [b]
+        explanation_km: "\"hôm qua\" = ម្សិលមិញ។"
+        explanation_vi: "\"hôm qua\" là ngày trước hôm nay."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_002_03
+        type: fill_blank
+        prompt_vi: "Hôm nay là thứ ____? (ថ្ងៃអ្វី)"
+        answer: "mấy"
+        explanation_km: "សួរថ្ងៃ ប្រើ \"thứ mấy\"។"
+        explanation_vi: "Hỏi ngày trong tuần dùng \"thứ mấy\"."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_003
+    objectives_vi:
+      - "Kể lịch một ngày của mình với \"lúc\" + giờ."
+    objectives_km:
+      - "រៀបរាប់ទម្លាប់មួយថ្ងៃរបស់ខ្លួន ដោយប្រើ \"lúc\" + ម៉ោង។"
+    knowledge_points:
+      - id: kp_a1_003_01
+        type: grammar
+        explanation_vi: "Mẫu câu: Chủ ngữ + hành động + lúc + giờ. Ví dụ: Tôi thức dậy lúc sáu giờ. Có thể đưa giờ lên đầu câu: Sáu giờ, tôi thức dậy."
+        explanation_km: "គំរូប្រយោគ៖ ប្រធាន + សកម្មភាព + lúc + ម៉ោង។ ឧ. Tôi thức dậy lúc sáu giờ។ អាចដាក់ម៉ោងនៅដើមប្រយោគ៖ Sáu giờ, tôi thức dậy។"
+        variants:
+          - { context_track: all, example_vi: "Tôi thức dậy lúc sáu giờ sáng.", example_km: "ខ្ញុំភ្ញាក់ពីគេងនៅម៉ោងប្រាំមួយព្រឹក។", audio: aud_vi_101201_v1 }
+          - { context_track: student, example_vi: "Theo thời khóa biểu, thứ Hai mình có tiết Toán.", example_km: "តាមកាលវិភាគ ថ្ងៃចន្ទខ្ញុំមានម៉ោងគណិតវិទ្យា។", audio: aud_vi_101202_v1 }
+          - { context_track: worker, example_vi: "Tuần này tôi làm ca sáng, từ sáu giờ đến hai giờ chiều.", example_km: "សប្ដាហ៍នេះ ខ្ញុំធ្វើវេនព្រឹក ពីម៉ោងប្រាំមួយដល់ម៉ោងពីររសៀល។", audio: aud_vi_101203_v1 }
+    dialogues:
+      - id: dlg_a1_003_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Mấy giờ bạn về nhà?", text_km: "តើអ្នកត្រឡប់ទៅផ្ទះម៉ោងប៉ុន្មាន?", audio: aud_vi_101204_v1 }
+          - { speaker: "Sokha", text_vi: "Mình về nhà lúc năm giờ chiều, sau giờ học thêm.", text_km: "ខ្ញុំត្រឡប់ទៅផ្ទះនៅម៉ោងប្រាំរសៀល ក្រោយរៀនបន្ថែម។", audio: aud_vi_101205_v1 }
+      - id: dlg_a1_003_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Anh Minh", text_vi: "Tuần sau em làm ca nào?", text_km: "សប្ដាហ៍ក្រោយ ប្អូនធ្វើវេនណា?", audio: aud_vi_101206_v1 }
+          - { speaker: "Vanna", text_vi: "Em làm ca chiều ạ. Em nghỉ Chủ nhật.", text_km: "ខ្ញុំធ្វើវេនរសៀល។ ខ្ញុំឈប់សម្រាកថ្ងៃអាទិត្យ។", audio: aud_vi_101207_v1 }
+    questions:
+      - id: q_a1_003_01
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំញ៉ាំអាហារពេលព្រឹកនៅម៉ោងប្រាំពីរ"
+        tokens: ["lúc", "Tôi", "bảy giờ", "ăn sáng"]
+        answer: "Tôi ăn sáng lúc bảy giờ"
+        explanation_km: "ប្រធាន + សកម្មភាព + lúc + ម៉ោង។"
+        explanation_vi: "Chủ ngữ + hành động + lúc + giờ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_003_02
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"វេនការងារ\"?"
+        options: [ { id: a, text: "ca làm" }, { id: b, text: "nghỉ trưa" }, { id: c, text: "về nhà" } ]
+        answer: [a]
+        explanation_km: "\"ca làm\" = វេនការងារ។"
+        explanation_vi: "\"ca làm\" là khoảng giờ làm việc."
+        context_track: worker
+        difficulty: 1
+      - id: q_a1_003_03
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"កាលវិភាគសិក្សា\"?"
+        options: [ { id: a, text: "thời khóa biểu" }, { id: b, text: "cuối tuần" }, { id: c, text: "thức dậy" } ]
+        answer: [a]
+        explanation_km: "\"thời khóa biểu\" = កាលវិភាគសិក្សា។"
+        explanation_vi: "\"thời khóa biểu\" ghi các tiết học trong tuần."
+        context_track: student
+        difficulty: 1
