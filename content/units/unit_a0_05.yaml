@@ -11,7 +11,7 @@ unit:
 lessons:
   - id: les_a0_010
     order: 1
-    title_km: "ខ្ញុំជាសិស្ស ខ្ញុំធ្វើការ"
+    title_km: "ខ្ញុំទៅរៀន ខ្ញុំទៅធ្វើការ"
     title_vi: "Tôi đi học, tôi đi làm"
     context_track: all
     review_status: draft
@@ -31,7 +31,7 @@ lessons:
 
   - id: les_a0_012
     order: 3
-    title_km: "ពាក្យប្រើក្នុងថ្នាក់ និងកន្លែងធ្វើការ"
+    title_km: "ប្រយោគប្រើក្នុងថ្នាក់ និងកន្លែងធ្វើការ"
     title_vi: "Câu dùng trong lớp và nơi làm việc"
     context_track: all
     review_status: draft

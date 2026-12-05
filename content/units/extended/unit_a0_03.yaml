@@ -71,7 +71,7 @@ lessons:
         lines:
           - { speaker: "Khách", text_vi: "Chị ơi, cái này bao nhiêu tiền?", text_km: "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?", audio: aud_vi_100206_v1 }
           - { speaker: "Người bán", text_vi: "Mười nghìn đồng.", text_km: "មួយម៉ឺនដុង។", audio: aud_vi_100207_v1 }
-          - { speaker: "Khách", text_vi: "Vâng, cảm ơn chị.", text_km: "បាទ អរគុណបង។", audio: aud_vi_100208_v1 }
+          - { speaker: "Khách", text_vi: "Vâng, cảm ơn chị.", text_km: "អរគុណបង។", audio: aud_vi_100208_v1 }
     questions:
       - id: q_a0_007_01
         type: mcq

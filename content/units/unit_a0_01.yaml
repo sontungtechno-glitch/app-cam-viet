@@ -4,7 +4,7 @@
 unit:
   id: unit_a0_01
   level: lvl_a0
-  title_km: "ការស្វាគមន៍"
+  title_km: "ការជម្រាបសួរ"
   title_vi: "Chào hỏi"
   order: 1
   topics: [daily, greeting]
