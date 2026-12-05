@@ -69,7 +69,7 @@ lessons:
         explanation_vi: "nh và ng có âm gần giống ញ và ង trong tiếng Khmer. ph đọc như f. đ khác d: ở Hà Nội d đọc như z."
         explanation_km: "nh និង ng មានសំឡេងស្រដៀងនឹង ញ និង ង ក្នុងភាសាខ្មែរ។ ph អានដូច f។ đ ខុសពី d៖ នៅហាណូយ d អានដូច z។"
         variants:
-          - { context_track: all, example_vi: "nhà – ngủ – phở – đi", example_km: "ផ្ទះ – គេង – ផឺ – ទៅ", audio: aud_vi_100104_v1 }
+          - { context_track: all, example_vi: "nhà – ngủ – phở – đi", example_km: "ផ្ទះ – គេង – ហ្វើ – ទៅ", audio: aud_vi_100104_v1 }
       - id: kp_a0_005_02
         type: pronunciation
         explanation_vi: "ơ và ư là hai nguyên âm không tròn môi. Giữ môi thả lỏng: cơm, sữa."

@@ -5,7 +5,7 @@ img_000103,img_000103.webp,តែទឹកកក,trà đá,planned,all,flat_vect
 img_000104,img_000104.webp,កាហ្វេ,cà phê,planned,all,flat_vector_v1,Cốc cà phê phin,voc_000126
 img_000105,img_000105.webp,បន្លែ,rau,planned,all,flat_vector_v1,Bó rau xanh tươi,voc_000127
 img_000106,img_000106.webp,មាន់,gà,planned,all,flat_vector_v1,"Con gà (gà sống, đứng nghiêng)",voc_000129
-img_000107,img_000107.webp,ចាន (ចានគោម),bát,planned,all,flat_vector_v1,Cái bát (chén) và đôi đũa,voc_000136
+img_000107,img_000107.webp,ចាន,bát,planned,all,flat_vector_v1,Cái bát (chén) và đôi đũa,voc_000136
 img_000108,img_000108.webp,អាហារដ្ឋានសាលា,căng tin,planned,student,flat_vector_v1,"Căng tin trường trung học, học sinh xếp hàng lấy cơm",voc_000139
 img_000109,img_000109.webp,ហាងបាយ,quán cơm,planned,worker,flat_vector_v1,"Quán cơm bình dân, tủ kính món ăn",voc_000140
 img_000110,img_000110.webp,អាវ,áo,planned,all,flat_vector_v1,Cái áo phông,voc_000149
@@ -23,7 +23,7 @@ img_000121,img_000121.webp,បត់ឆ្វេង,rẽ trái,planned,all,flat_
 img_000122,img_000122.webp,បត់ស្ដាំ,rẽ phải,planned,all,flat_vector_v1,Biển chỉ đường mũi tên rẽ phải,voc_000176
 img_000123,img_000123.webp,ទៅត្រង់,đi thẳng,planned,all,flat_vector_v1,Mũi tên đi thẳng trên đường,voc_000177
 img_000124,img_000124.webp,ចំណតឡានក្រុង,bến xe buýt,planned,all,flat_vector_v1,Bến xe buýt có mái che,voc_000186
-img_000125,img_000125.webp,ច្រកទ្វារសាលា,cổng trường,planned,student,flat_vector_v1,Cổng trường trung học,voc_000187
+img_000125,img_000125.webp,ទ្វារសាលា,cổng trường,planned,student,flat_vector_v1,Cổng trường trung học,voc_000187
 img_000126,img_000126.webp,ក្រុមហ៊ុន,công ty,planned,worker,flat_vector_v1,Tòa nhà văn phòng công ty,voc_000188
 img_000127,img_000127.webp,បន្ទប់គេង,phòng ngủ,planned,all,flat_vector_v1,Phòng ngủ gọn gàng có giường,voc_000190
 img_000128,img_000128.webp,ផ្ទះបាយ,bếp,planned,all,flat_vector_v1,Gian bếp nhỏ,voc_000191
@@ -53,9 +53,9 @@ img_000151,img_000151.webp,តន្ត្រី,âm nhạc,planned,all,flat_vec
 img_000152,img_000152.webp,ចម្អិនម្ហូប,nấu ăn,planned,all,flat_vector_v1,Người đang nấu ăn bên bếp,voc_000237
 img_000153,img_000153.webp,ហែលទឹក,bơi,planned,all,flat_vector_v1,Người đang bơi,voc_000239
 img_000154,img_000154.webp,ភ្លៀង,mưa,planned,all,flat_vector_v1,"Trời mưa, ô che",voc_000243
-img_000155,img_000155.webp,ថ្ងៃក្ដៅ (មានពន្លឺថ្ងៃ),nắng,planned,all,flat_vector_v1,Mặt trời nắng to,voc_000244
+img_000155,img_000155.webp,មានពន្លឺថ្ងៃ (ថ្ងៃក្ដៅ),nắng,planned,all,flat_vector_v1,Mặt trời nắng to,voc_000244
 img_000156,img_000156.webp,ខ្យល់,gió,planned,all,flat_vector_v1,Cây nghiêng trong gió,voc_000245
 img_000157,img_000157.webp,រដូវក្ដៅ,mùa hè,planned,all,flat_vector_v1,"Mùa hè: nắng, hoa phượng đỏ",voc_000248
 img_000158,img_000158.webp,រដូវរងា,mùa đông,planned,all,flat_vector_v1,"Mùa đông: người mặc áo ấm, khăn quàng",voc_000249
-img_000159,img_000159.webp,ទូរស័ព្ទទៅ,gọi điện,planned,all,flat_vector_v1,Người đang gọi điện thoại,voc_000264
+img_000159,img_000159.webp,ហៅទូរស័ព្ទ,gọi điện,planned,all,flat_vector_v1,Người đang gọi điện thoại,voc_000264
 img_000160,img_000160.webp,ផ្ញើសារ,nhắn tin,planned,all,flat_vector_v1,Màn hình điện thoại có tin nhắn,voc_000265

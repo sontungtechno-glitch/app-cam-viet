@@ -113,7 +113,7 @@ lessons:
         explanation_vi: "Nghe máy: A lô, … nghe ạ. Hỏi người gọi: Ai đấy ạ? Nhờ đợi: Bạn chờ một chút nhé. Nghe không rõ: Bạn nói to hơn được không?"
         explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ (អាឡូ ខ្ញុំ … និយាយ)។ សួរអ្នកហៅ៖ Ai đấy ạ? (នរណានោះ?) សុំឱ្យរង់ចាំ៖ Bạn chờ một chút nhé។ ស្ដាប់មិនច្បាស់៖ Bạn nói to hơn được không? (និយាយខ្លាំងជាងនេះបានទេ?)"
         variants:
-          - { context_track: all, example_vi: "A lô, Sokha nghe ạ. Ai đấy ạ?", example_km: "អាឡូ ខ្ញុំសុខា។ សុំទោស នរណានោះ?", audio: aud_vi_103401_v1 }
+          - { context_track: all, example_vi: "A lô, Sokha nghe ạ. Ai đấy ạ?", example_km: "អាឡូ ខ្ញុំសុខា។ សុំទោស អ្នកណាគេហ្នឹង?", audio: aud_vi_103401_v1 }
           - { context_track: student, example_vi: "Mình nhắn giờ học thêm cho bạn rồi nhé.", example_km: "ខ្ញុំបានផ្ញើសារប្រាប់អ្នកពីម៉ោងរៀនបន្ថែមហើយណា។", audio: aud_vi_103402_v1 }
           - { context_track: worker, example_vi: "Anh chờ một chút, tôi gọi điện lại ngay.", example_km: "បងរង់ចាំបន្តិច ខ្ញុំហៅទៅបងវិញភ្លាម។", audio: aud_vi_103403_v1 }
     dialogues:

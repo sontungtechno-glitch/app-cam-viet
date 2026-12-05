@@ -57,7 +57,7 @@ lessons:
         explanation_vi: "Trời + tính từ: Trời nóng. Trời mưa. Hỏi: Hôm nay trời thế nào? Thêm \"quá\" hoặc \"lắm\" để nhấn mạnh: Nóng quá!"
         explanation_km: "Trời + គុណនាម៖ Trời nóng (ក្ដៅ)។ Trời mưa (ភ្លៀង)។ សួរ៖ Hôm nay trời thế nào? (ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច?) បន្ថែម \"quá\" ឬ \"lắm\" ដើម្បីសង្កត់ន័យ៖ Nóng quá! (ក្ដៅណាស់!)"
         variants:
-          - { context_track: all, example_vi: "Hôm nay trời thế nào? – Trời nắng, nóng quá!", example_km: "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច? – ថ្ងៃចាំង ក្ដៅណាស់!", audio: aud_vi_103001_v1 }
+          - { context_track: all, example_vi: "Hôm nay trời thế nào? – Trời nắng, nóng quá!", example_km: "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េច? – មានពន្លឺថ្ងៃ ក្ដៅណាស់!", audio: aud_vi_103001_v1 }
           - { context_track: student, example_vi: "Trời mưa to, mình mang áo mưa đi học.", example_km: "ភ្លៀងខ្លាំង ខ្ញុំយកអាវភ្លៀងទៅរៀន។", audio: aud_vi_103002_v1 }
           - { context_track: worker, example_vi: "Trời mưa nên đường đông, tôi đi làm sớm hơn.", example_km: "ភ្លៀង ផ្លូវស្ទះ ដូច្នេះខ្ញុំចេញទៅធ្វើការលឿនជាងមុន។", audio: aud_vi_103003_v1 }
     dialogues:
@@ -99,7 +99,7 @@ lessons:
         explanation_km: "\"Sẽ\" ដាក់ពីមុខកិរិយាសព្ទ ដើម្បីនិយាយពីអនាគត៖ Chủ nhật tôi sẽ đi chơi (ថ្ងៃអាទិត្យ ខ្ញុំនឹងទៅដើរលេង)។ សួរថាទំនេរឬទេ៖ Cuối tuần bạn có rảnh không?"
         variants:
           - { context_track: all, example_vi: "Cuối tuần bạn có rảnh không? – Có, tôi rảnh.", example_km: "ចុងសប្ដាហ៍អ្នកទំនេរទេ? – ទំនេរ ខ្ញុំទំនេរ។", audio: aud_vi_103101_v1 }
-          - { context_track: student, example_vi: "Thứ Bảy này câu lạc bộ tiếng Anh sẽ đi dã ngoại.", example_km: "ថ្ងៃសៅរ៍នេះ ក្លឹបភាសាអង់គ្លេសនឹងទៅដើរកម្សាន្ត។", audio: aud_vi_103102_v1 }
+          - { context_track: student, example_vi: "Thứ Bảy này câu lạc bộ tiếng Anh sẽ đi dã ngoại.", example_km: "ថ្ងៃសៅរ៍នេះ ក្លឹបភាសាអង់គ្លេសនឹងទៅដើរកម្សាន្តក្រៅទីក្រុង។", audio: aud_vi_103102_v1 }
           - { context_track: worker, example_vi: "Chủ nhật tôi sẽ đưa gia đình đi công viên.", example_km: "ថ្ងៃអាទិត្យ ខ្ញុំនឹងនាំគ្រួសារទៅសួនច្បារ។", audio: aud_vi_103103_v1 }
     dialogues:
       - id: dlg_a1_021_01

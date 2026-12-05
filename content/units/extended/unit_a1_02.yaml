@@ -12,7 +12,7 @@ lessons:
       - id: kp_a1_004_01
         type: grammar
         explanation_vi: "Tính từ đứng SAU danh từ, giống tiếng Khmer: phở ngon, trà đá, cơm gà."
-        explanation_km: "គុណនាមនៅពីក្រោយនាម ដូចភាសាខ្មែរ៖ phở ngon (ផឺឆ្ងាញ់), trà đá (តែទឹកកក), cơm gà (បាយមាន់)។"
+        explanation_km: "គុណនាមនៅពីក្រោយនាម ដូចភាសាខ្មែរ៖ phở ngon (ហ្វើឆ្ងាញ់), trà đá (តែទឹកកក), cơm gà (បាយមាន់)។"
         variants:
           - { context_track: all, example_vi: "Bánh mì ở đây rất ngon.", example_km: "នំបុ័ងនៅទីនេះឆ្ងាញ់ណាស់។", audio: aud_vi_101301_v1 }
           - { context_track: student, example_vi: "Buổi trưa mình ăn cơm gà ở căng tin.", example_km: "ពេលថ្ងៃត្រង់ ខ្ញុំញ៉ាំបាយមាន់នៅអាហារដ្ឋានសាលា។", audio: aud_vi_101302_v1 }
@@ -56,7 +56,7 @@ lessons:
         explanation_vi: "Gọi món: Cho tôi + số + đơn vị + món. Đơn vị hay gặp: bát (phở, bún), cốc (nước, trà), đĩa (cơm), suất (một phần ăn). Người nhỏ tuổi hơn nói \"Cho em…\" cho lịch sự."
         explanation_km: "កុម្ម៉ង់ម្ហូប៖ Cho tôi + ចំនួន + ឯកតា + ម្ហូប។ ឯកតាញឹកញាប់៖ bát (ចាន), cốc (កែវ), đĩa (ចាន), suất (មួយចំណែក)។ អ្នកក្មេងជាង និយាយ \"Cho em…\" ដើម្បីគួរសម។"
         variants:
-          - { context_track: all, example_vi: "Cho tôi một bát phở bò.", example_km: "សុំផឺសាច់គោមួយចាន។", audio: aud_vi_101401_v1 }
+          - { context_track: all, example_vi: "Cho tôi một bát phở bò.", example_km: "សុំហ្វើសាច់គោមួយចាន។", audio: aud_vi_101401_v1 }
           - { context_track: student, example_vi: "Cô ơi, cho em một suất cơm và một cốc nước.", example_km: "អ្នកមីង សុំបាយមួយចំណែក និងទឹកមួយកែវ។", audio: aud_vi_101402_v1 }
           - { context_track: worker, example_vi: "Chị ơi, cho em hai đĩa cơm gà, không cay nhé.", example_km: "បង សុំបាយមាន់ពីរចាន កុំហឹរណា។", audio: aud_vi_101403_v1 }
     dialogues:
