@@ -10,7 +10,7 @@ unit:
 
 lessons:
   - id: les_a1_007
-    order: 1
+    order: 2
     title_km: "ពណ៌ និងសម្លៀកបំពាក់"
     title_vi: "Màu sắc và quần áo"
     context_track: all
@@ -20,7 +20,7 @@ lessons:
     vocab: [voc_000143, voc_000144, voc_000145, voc_000146, voc_000147, voc_000148, voc_000149, voc_000150]
 
   - id: les_a1_008
-    order: 2
+    order: 3
     title_km: "សួរតម្លៃ និងតថ្លៃ"
     title_vi: "Hỏi giá, mặc cả"
     context_track: all
@@ -30,7 +30,7 @@ lessons:
     vocab: [voc_000151, voc_000152, voc_000153, voc_000154, voc_000155, voc_000156, voc_000157, voc_000158]
 
   - id: les_a1_009
-    order: 3
+    order: 4
     title_km: "ទំហំ និងការប្ដូរទំនិញ"
     title_vi: "Kích cỡ, đổi hàng"
     context_track: all
@@ -38,6 +38,16 @@ lessons:
     safety_checked: false
     content_version: 1
     vocab: [voc_000159, voc_000160, voc_000161, voc_000162, voc_000163, voc_000164, voc_000165, voc_000166]
+
+  - id: les_a1_026
+    order: 1
+    title_km: "លុយវៀតណាម"
+    title_vi: "Tiền Việt Nam"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000274, voc_000275, voc_000276, voc_000277, voc_000278, voc_000279, voc_000280, voc_000281, voc_000282]
 
 vocab:
   - { id: voc_000143, word_vi: "màu", meaning_km: "ពណ៌", pos: noun, audio: aud_vi_000143_v1, review_status: reviewed_vi }
@@ -64,3 +74,12 @@ vocab:
   - { id: voc_000164, word_vi: "đổi", meaning_km: "ប្ដូរ", pos: verb, audio: aud_vi_000164_v1, review_status: reviewed_vi }
   - { id: voc_000165, word_vi: "đồ dùng học tập", meaning_km: "សម្ភារៈសិក្សា", pos: noun, context_track: student, audio: aud_vi_000165_v1, image: img_000114, review_status: reviewed_vi }
   - { id: voc_000166, word_vi: "hóa đơn", meaning_km: "វិក្កយបត្រ", pos: noun, context_track: worker, audio: aud_vi_000166_v1, image: img_000115, review_status: reviewed_vi }
+  - { id: voc_000274, word_vi: "tờ", meaning_km: "សន្លឹក", pos: noun, note: "ពាក្យរាប់ក្រដាសប្រាក់៖ một tờ năm mươi nghìn = ក្រដាស ៥០ ពាន់ មួយសន្លឹក។", audio: aud_vi_000274_v1, review_status: reviewed_vi }
+  - { id: voc_000275, word_vi: "tiền mặt", meaning_km: "សាច់ប្រាក់ / លុយសុទ្ធ", pos: noun, audio: aud_vi_000275_v1, review_status: reviewed_vi }
+  - { id: voc_000276, word_vi: "tiền lẻ", meaning_km: "លុយរាយ", pos: noun, note: "Anh có tiền lẻ không? = បងមានលុយរាយទេ?", audio: aud_vi_000276_v1, review_status: reviewed_vi }
+  - { id: voc_000277, word_vi: "tiền thừa", meaning_km: "លុយអាប់", pos: noun, audio: aud_vi_000277_v1, review_status: reviewed_vi }
+  - { id: voc_000278, word_vi: "trả", meaning_km: "បង់ / សង", pos: verb, note: "trả tiền = បង់លុយ; trả lại = អាប់ឱ្យវិញ។", audio: aud_vi_000278_v1, review_status: reviewed_vi }
+  - { id: voc_000279, word_vi: "chuyển khoản", meaning_km: "ផ្ទេរប្រាក់", pos: verb, note: "នៅវៀតណាម មនុស្សច្រើនបង់ដោយស្កេន QR តាមកម្មវិធីធនាគារ។", audio: aud_vi_000279_v1, review_status: reviewed_vi }
+  - { id: voc_000280, word_vi: "quét mã", meaning_km: "ស្កេនកូដ (QR)", pos: verb, audio: aud_vi_000280_v1, review_status: reviewed_vi }
+  - { id: voc_000281, word_vi: "ví", meaning_km: "កាបូបលុយ", pos: noun, audio: aud_vi_000281_v1, review_status: reviewed_vi }
+  - { id: voc_000282, word_vi: "triệu", meaning_km: "លាន", pos: number, note: "១.០០០.០០០ = một triệu។ វៀតណាមប្រើចំណុច (.) បំបែកខ្ទង់ពាន់។", audio: aud_vi_000282_v1, review_status: reviewed_vi }

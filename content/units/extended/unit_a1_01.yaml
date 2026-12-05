@@ -166,3 +166,85 @@ lessons:
         explanation_vi: "\"thời khóa biểu\" ghi các tiết học trong tuần."
         context_track: student
         difficulty: 1
+
+  - lesson: les_a1_025
+    objectives_vi:
+      - "Nói ngày, tháng, năm theo thứ tự ngày – tháng – năm."
+      - "Nói giờ kém (7 giờ kém 15) và giờ đúng."
+      - "Hỏi và nói ngày sinh nhật."
+    objectives_km:
+      - "និយាយថ្ងៃ ខែ ឆ្នាំ តាមលំដាប់ ថ្ងៃ – ខែ – ឆ្នាំ។"
+      - "និយាយម៉ោងខ្វះ (7 giờ kém 15) និងម៉ោងគត់។"
+      - "សួរ និងប្រាប់ថ្ងៃកំណើត។"
+    knowledge_points:
+      - id: kp_a1_025_01
+        type: grammar
+        explanation_vi: "Thứ tự giống tiếng Khmer: ngày – tháng – năm. 15/4/2026 = ngày mười lăm tháng Tư năm hai nghìn không trăm hai mươi sáu. Ngày 1–10 thường nói 'mùng': mùng một, mùng mười."
+        explanation_km: "លំដាប់ដូចភាសាខ្មែរ៖ ថ្ងៃ – ខែ – ឆ្នាំ។ 15/4/2026 = ngày mười lăm tháng Tư năm hai nghìn không trăm hai mươi sáu។ ថ្ងៃទី ១–១០ ច្រើននិយាយថា 'mùng'៖ mùng một, mùng mười។"
+        variants:
+          - { context_track: all, example_vi: "Hôm nay là ngày mười lăm tháng Tư.", example_km: "ថ្ងៃនេះជាថ្ងៃទី ១៥ ខែមេសា។", audio: aud_vi_103501_v1 }
+          - { context_track: all, example_vi: "Hôm nay là mùng một tháng Sáu.", example_km: "ថ្ងៃនេះជាថ្ងៃទី ១ ខែមិថុនា។", audio: aud_vi_103502_v1 }
+      - id: kp_a1_025_02
+        type: vocab
+        explanation_vi: "Tháng gọi bằng số: tháng Một … tháng Mười Hai. Riêng tháng 4 nói 'tháng Tư' (không nói tháng Bốn). Hỏi ngày: Hôm nay là ngày bao nhiêu? Hỏi tháng: Bây giờ là tháng mấy?"
+        explanation_km: "ខែហៅតាមលេខ៖ tháng Một … tháng Mười Hai។ ខែ ៤ និយាយថា 'tháng Tư' (មិននិយាយ tháng Bốn ទេ)។ សួរថ្ងៃ៖ Hôm nay là ngày bao nhiêu? សួរខែ៖ Bây giờ là tháng mấy?"
+        variants:
+          - { context_track: all, example_vi: "Hôm nay là ngày bao nhiêu?", example_km: "ថ្ងៃនេះថ្ងៃទីប៉ុន្មាន?", audio: aud_vi_103503_v1 }
+      - id: kp_a1_025_03
+        type: grammar
+        explanation_vi: "Giờ kém: khi gần đến giờ sau, người Việt nói 'giờ sau + kém + số phút còn thiếu'. 6:45 = bảy giờ kém mười lăm. 8:00 = tám giờ đúng."
+        explanation_km: "ម៉ោងខ្វះ៖ ពេលជិតដល់ម៉ោងបន្ទាប់ ជនជាតិវៀតណាមនិយាយ 'ម៉ោងបន្ទាប់ + kém + នាទីដែលនៅខ្វះ'។ ៦:៤៥ = bảy giờ kém mười lăm (ម៉ោង ៧ ខ្វះ ១៥)។ ៨:០០ = tám giờ đúng (ម៉ោង ៨ គត់)។"
+        variants:
+          - { context_track: student, example_vi: "Bảy giờ kém mười lăm tôi đến trường.", example_km: "ម៉ោង ៦:៤៥ ខ្ញុំទៅដល់សាលា។", audio: aud_vi_103504_v1 }
+          - { context_track: worker, example_vi: "Tám giờ đúng tôi bắt đầu làm việc.", example_km: "ម៉ោង ៨ គត់ ខ្ញុំចាប់ផ្ដើមធ្វើការ។", audio: aud_vi_103505_v1 }
+    dialogues:
+      - id: dlg_a1_025_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Sinh nhật bạn là ngày nào?", text_km: "ថ្ងៃកំណើតរបស់អ្នកជាថ្ងៃណា?", audio: aud_vi_103506_v1 }
+          - { speaker: "Vanna", text_vi: "Ngày hai mươi tháng Tư. Còn bạn?", text_km: "ថ្ងៃទី ២០ ខែមេសា។ ចុះអ្នកវិញ?", audio: aud_vi_103507_v1 }
+          - { speaker: "Lan", text_vi: "Mùng năm tháng Mười.", text_km: "ថ្ងៃទី ៥ ខែតុលា។", audio: aud_vi_103508_v1 }
+      - id: dlg_a1_025_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Anh Nam", text_vi: "Mấy giờ mình họp?", text_km: "យើងប្រជុំម៉ោងប៉ុន្មាន?", audio: aud_vi_103509_v1 }
+          - { speaker: "Dara", text_vi: "Chín giờ kém mười lăm anh ạ.", text_km: "ម៉ោង ៨:៤៥ បង។", audio: aud_vi_103510_v1 }
+    questions:
+      - id: q_a1_025_01
+        type: mcq
+        prompt_km: "តើ 'bảy giờ kém mười lăm' ជាម៉ោងប៉ុន្មាន?"
+        options: [ { id: a, text: "7:15" }, { id: b, text: "6:45" }, { id: c, text: "7:45" } ]
+        answer: [b]
+        explanation_km: "kém = ខ្វះ។ ម៉ោង ៧ ខ្វះ ១៥ នាទី = ៦:៤៥។"
+        explanation_vi: "Bảy giờ kém mười lăm = 6:45."
+        context_track: all
+        difficulty: 3
+      - id: q_a1_025_02
+        type: mcq
+        prompt_km: "តើ 'ខែ ៤' និយាយជាភាសាវៀតណាមដូចម្ដេច?"
+        options: [ { id: a, text: "tháng Bốn" }, { id: b, text: "tháng Tư" }, { id: c, text: "tháng Tứ" } ]
+        answer: [b]
+        explanation_km: "ខែ ៤ និយាយថា tháng Tư។"
+        explanation_vi: "Tháng 4 = tháng Tư."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_025_03
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ថ្ងៃនេះជាថ្ងៃទីប៉ុន្មាន?"
+        tokens: ["là", "Hôm nay", "bao nhiêu?", "ngày"]
+        answer: "Hôm nay là ngày bao nhiêu?"
+        explanation_km: "Hôm nay (ថ្ងៃនេះ) + là (ជា) + ngày bao nhiêu? (ថ្ងៃទីប៉ុន្មាន?)។"
+        explanation_vi: "Hôm nay là ngày bao nhiêu?"
+        context_track: all
+        difficulty: 2
+      - id: q_a1_025_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ៖ ម៉ោង ៨ គត់"
+        prompt_vi: "Tám giờ ____."
+        answer: "đúng"
+        explanation_km: "đúng = គត់៖ tám giờ đúng = ម៉ោង ៨ គត់។"
+        explanation_vi: "Tám giờ đúng."
+        context_track: all
+        difficulty: 2

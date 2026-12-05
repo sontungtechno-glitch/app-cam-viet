@@ -30,7 +30,7 @@ lessons:
     vocab: [voc_000108, voc_000109, voc_000110, voc_000111, voc_000112, voc_000113, voc_000114]
 
   - id: les_a1_003
-    order: 3
+    order: 4
     title_km: "ទម្លាប់ប្រចាំថ្ងៃ"
     title_vi: "Lịch hằng ngày"
     context_track: all
@@ -38,6 +38,16 @@ lessons:
     safety_checked: false
     content_version: 1
     vocab: [voc_000115, voc_000116, voc_000117, voc_000118, voc_000119, voc_000120, voc_000121]
+
+  - id: les_a1_025
+    order: 3
+    title_km: "ថ្ងៃខែ និងម៉ោងខ្វះ"
+    title_vi: "Ngày tháng và giờ kém"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000268, voc_000269, voc_000270, voc_000271, voc_000272, voc_000273]
 
 vocab:
   - { id: voc_000101, word_vi: "bây giờ", meaning_km: "ឥឡូវនេះ", pos: adverb, audio: aud_vi_000101_v1, review_status: reviewed_vi }
@@ -61,3 +71,9 @@ vocab:
   - { id: voc_000119, word_vi: "ca làm", meaning_km: "វេនធ្វើការ", pos: noun, context_track: worker, note: "ca sáng, ca chiều, ca đêm", audio: aud_vi_000119_v1, review_status: reviewed_vi }
   - { id: voc_000120, word_vi: "nghỉ trưa", meaning_km: "សម្រាកថ្ងៃត្រង់", pos: verb, audio: aud_vi_000120_v1, review_status: reviewed_vi }
   - { id: voc_000121, word_vi: "lúc", meaning_km: "នៅម៉ោង / នៅពេល", pos: preposition, note: "Tôi thức dậy lúc sáu giờ.", audio: aud_vi_000121_v1, review_status: reviewed_vi }
+  - { id: voc_000268, word_vi: "ngày", meaning_km: "ថ្ងៃ / ថ្ងៃទី", pos: noun, note: "ngày mười lăm = ថ្ងៃទី ១៥។ ថ្ងៃទី ១–១០ និយាយថា mùng (mùng một, mùng mười)។", audio: aud_vi_000268_v1, review_status: reviewed_vi }
+  - { id: voc_000269, word_vi: "tháng", meaning_km: "ខែ", pos: noun, note: "ខែហៅតាមលេខ៖ tháng Một (ខែ ១) … tháng Mười Hai (ខែ ១២)។ ខែ ៤ និយាយថា tháng Tư។", audio: aud_vi_000269_v1, review_status: reviewed_vi }
+  - { id: voc_000270, word_vi: "năm nay", meaning_km: "ឆ្នាំនេះ", pos: noun, note: "năm = ឆ្នាំ (ដូចពាក្យលេខ ៥)។ năm nay = ឆ្នាំនេះ, năm sau = ឆ្នាំក្រោយ។", audio: aud_vi_000270_v1, review_status: reviewed_vi }
+  - { id: voc_000271, word_vi: "sinh nhật", meaning_km: "ថ្ងៃកំណើត", pos: noun, audio: aud_vi_000271_v1, review_status: reviewed_vi }
+  - { id: voc_000272, word_vi: "kém", meaning_km: "ខ្វះ (ម៉ោង)", pos: adverb, note: "7 giờ kém 15 = ខ្វះ ១៥ នាទី ដល់ម៉ោង ៧ = ៦:៤៥។", audio: aud_vi_000272_v1, review_status: reviewed_vi }
+  - { id: voc_000273, word_vi: "đúng", meaning_km: "គត់ / ត្រឹមត្រូវ", pos: adjective, note: "8 giờ đúng = ម៉ោង ៨ គត់។", audio: aud_vi_000273_v1, review_status: reviewed_vi }
