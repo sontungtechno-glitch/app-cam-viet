@@ -20,7 +20,7 @@ lessons:
     vocab: [voc_000034, voc_000035, voc_000022, voc_000036, voc_000037, voc_000038, voc_000039, voc_000040, voc_000041, voc_000042]
 
   - id: les_a0_007
-    order: 2
+    order: 3
     title_km: "សួរចំនួន និងតម្លៃ"
     title_vi: "Hỏi số lượng và giá"
     context_track: all
@@ -28,6 +28,16 @@ lessons:
     safety_checked: false
     content_version: 1
     vocab: [voc_000043, voc_000044, voc_000045, voc_000046, voc_000047, voc_000048, voc_000049, voc_000050]
+
+  - id: les_a0_017
+    order: 2
+    title_km: "លេខ ១១ ដល់ ១០០"
+    title_vi: "Số từ 11 đến 100"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000098, voc_000099, voc_000100, voc_000301, voc_000302, voc_000303, voc_000304, voc_000305]
 
 vocab:
   - { id: voc_000034, word_vi: "một", meaning_km: "មួយ", pos: number, audio: aud_vi_000034_v1, image: img_000045 }
@@ -47,3 +57,11 @@ vocab:
   - { id: voc_000048, word_vi: "số điện thoại", meaning_km: "លេខទូរស័ព្ទ", pos: noun, audio: aud_vi_000048_v1, image: img_000059 }
   - { id: voc_000049, word_vi: "lớp", meaning_km: "ថ្នាក់", pos: noun, context_track: student, audio: aud_vi_000049_v1, image: img_000060 }
   - { id: voc_000050, word_vi: "giờ", meaning_km: "ម៉ោង", pos: noun, context_track: worker, note: "Mấy giờ? = ម៉ោងប៉ុន្មាន?", audio: aud_vi_000050_v1, image: img_000061 }
+  - { id: voc_000098, word_vi: "mười một", meaning_km: "ដប់មួយ", pos: number, note: "១១ = mười + một។ ដូចភាសាខ្មែរ៖ ដប់ + មួយ។", audio: aud_vi_000098_v1, review_status: reviewed_vi }
+  - { id: voc_000099, word_vi: "mười lăm", meaning_km: "ដប់ប្រាំ", pos: number, note: "បន្ទាប់ពី mười/mươi លេខ ៥ អានថា lăm មិនមែន năm ទេ។", audio: aud_vi_000099_v1, review_status: reviewed_vi }
+  - { id: voc_000100, word_vi: "hai mươi", meaning_km: "ម្ភៃ", pos: number, note: "ពី ២០ ឡើងទៅ 'ដប់' អានថា mươi (សូរស្មើ)៖ hai mươi, ba mươi។", audio: aud_vi_000100_v1, review_status: reviewed_vi }
+  - { id: voc_000301, word_vi: "hai mươi mốt", meaning_km: "ម្ភៃមួយ", pos: number, note: "បន្ទាប់ពី mươi លេខ ១ អានថា mốt៖ ២១ = hai mươi mốt។", audio: aud_vi_000301_v1, review_status: reviewed_vi }
+  - { id: voc_000302, word_vi: "hai mươi tư", meaning_km: "ម្ភៃបួន", pos: number, note: "បន្ទាប់ពី mươi លេខ ៤ ច្រើនអានថា tư៖ ២៤ = hai mươi tư។", audio: aud_vi_000302_v1, review_status: reviewed_vi }
+  - { id: voc_000303, word_vi: "năm mươi", meaning_km: "ហាសិប", pos: number, audio: aud_vi_000303_v1, review_status: reviewed_vi }
+  - { id: voc_000304, word_vi: "một trăm", meaning_km: "មួយរយ", pos: number, audio: aud_vi_000304_v1, review_status: reviewed_vi }
+  - { id: voc_000305, word_vi: "tuổi", meaning_km: "អាយុ", pos: noun, note: "សួរអាយុ៖ Bạn bao nhiêu tuổi?", audio: aud_vi_000305_v1, review_status: reviewed_vi }

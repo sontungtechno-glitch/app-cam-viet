@@ -1,0 +1,67 @@
+# A0 · Unit 0 – Làm quen với chữ và âm tiếng Việt (học trước Unit 1).
+# Dành cho người chưa biết gì về tiếng Việt. Mọi ghi chú cho người học viết bằng tiếng Khmer.
+# Tiếng Việt: approved (AI reviewer, PO giao). Khmer: BẢN NHÁP, BẮT BUỘC người bản ngữ Khmer duyệt.
+# Nội dung mở rộng: extended/unit_a0_00.yaml. Luyện từng âm: content/pronunciation/pronunciation_a0.json.
+unit:
+  id: unit_a0_00
+  level: lvl_a0
+  title_km: "ស្គាល់អក្សរ និងសំឡេងវៀតណាម"
+  title_vi: "Làm quen chữ và âm"
+  order: 0
+  topics: [alphabet, pronunciation]
+
+lessons:
+  - id: les_a0_013
+    order: 1
+    title_km: "អក្សរវៀតណាម"
+    title_vi: "Chữ cái tiếng Việt"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000085, voc_000086, voc_000087]
+
+  - id: les_a0_014
+    order: 2
+    title_km: "ព្យាង្គមួយមានអ្វីខ្លះ"
+    title_vi: "Một tiếng gồm những gì"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000088, voc_000089, voc_000090]
+
+  - id: les_a0_015
+    order: 3
+    title_km: "សញ្ញាសូរ"
+    title_vi: "Dấu thanh"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000091, voc_000092, voc_000093, voc_000094]
+
+  - id: les_a0_016
+    order: 4
+    title_km: "ព្យញ្ជនៈចុង"
+    title_vi: "Âm cuối"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000095, voc_000096, voc_000097]
+
+vocab:
+  - { id: voc_000085, word_vi: "chữ cái", meaning_km: "តួអក្សរ", pos: noun, note: "ch អានស្រដៀង ច។ ư អានដោយមិនមូលបបូរមាត់។", audio: aud_vi_000085_v1, review_status: reviewed_vi }
+  - { id: voc_000086, word_vi: "tiếng Việt", meaning_km: "ភាសាវៀតណាម", pos: noun, note: "ពីរព្យាង្គ៖ tiếng + Việt។ ព្យាង្គនីមួយៗសរសេរដាច់ពីគ្នា។", audio: aud_vi_000086_v1, review_status: reviewed_vi }
+  - { id: voc_000087, word_vi: "tiếng Khmer", meaning_km: "ភាសាខ្មែរ", pos: noun, note: "kh អានស្រដៀង ខ ប៉ុន្តែមានខ្យល់ចេញពីបំពង់ក។", audio: aud_vi_000087_v1, review_status: reviewed_vi }
+  - { id: voc_000088, word_vi: "kẹo", meaning_km: "ស្ករគ្រាប់", pos: noun, note: "k ប្រើនៅមុខ i, e, ê។ អានដូច c (ក)។", audio: aud_vi_000088_v1, review_status: reviewed_vi }
+  - { id: voc_000089, word_vi: "quả", meaning_km: "ផ្លែឈើ", pos: noun, note: "q តែងតែមក u ជាប់ជាមួយ៖ qu អានស្រដៀង គួ។", audio: aud_vi_000089_v1, review_status: reviewed_vi }
+  - { id: voc_000090, word_vi: "ghi", meaning_km: "កត់ត្រា", pos: verb, note: "gh ប្រើនៅមុខ i, e, ê។ អានដូច g។", audio: aud_vi_000090_v1, review_status: reviewed_vi }
+  - { id: voc_000091, word_vi: "lá", meaning_km: "ស្លឹកឈើ", pos: noun, note: "សញ្ញា sắc (´)៖ សំឡេងឡើងលើ។", audio: aud_vi_000091_v1, review_status: reviewed_vi }
+  - { id: voc_000092, word_vi: "lạ", meaning_km: "ចម្លែក / មិនស្គាល់", pos: adjective, note: "សញ្ញា nặng (.) សរសេរនៅក្រោមស្រៈ៖ សំឡេងខ្លី ធ្ងន់ ចុះក្រោម។", audio: aud_vi_000092_v1, review_status: reviewed_vi }
+  - { id: voc_000093, word_vi: "hoa", meaning_km: "ផ្កា", pos: noun, note: "គ្មានសញ្ញា៖ សំឡេងស្មើ។", audio: aud_vi_000093_v1, review_status: reviewed_vi }
+  - { id: voc_000094, word_vi: "của", meaning_km: "របស់", pos: preposition, note: "សញ្ញា hỏi (ˀ) សរសេរលើ u៖ សំឡេងចុះ ហើយឡើងវិញ។", audio: aud_vi_000094_v1, review_status: reviewed_vi }
+  - { id: voc_000095, word_vi: "học", meaning_km: "រៀន", pos: verb, note: "c នៅចុង៖ បិទបំពង់កភ្លាម មិនបញ្ចេញខ្យល់ (ស្រដៀង ក ចុងក្នុងភាសាខ្មែរ)។", audio: aud_vi_000095_v1, review_status: reviewed_vi }
+  - { id: voc_000096, word_vi: "đẹp", meaning_km: "ស្អាត", pos: adjective, note: "p នៅចុង៖ បិទបបូរមាត់ មិនបញ្ចេញខ្យល់។", audio: aud_vi_000096_v1, review_status: reviewed_vi }
+  - { id: voc_000097, word_vi: "cam", meaning_km: "ក្រូច", pos: noun, note: "m នៅចុង៖ បិទបបូរមាត់ ហើយបន្លឺក្នុងច្រមុះបន្តិច។", audio: aud_vi_000097_v1, review_status: reviewed_vi }

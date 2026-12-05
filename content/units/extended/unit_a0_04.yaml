@@ -96,3 +96,72 @@ lessons:
         explanation_vi: "Tôi + có + số + người thân."
         context_track: all
         difficulty: 2
+
+  - lesson: les_a0_018
+    objectives_vi:
+      - "Gọi đúng người lớn tuổi: ông, bà, bác, chú, cô."
+      - "Biết tự xưng 'cháu' với người lớn tuổi, 'con' với bố mẹ, 'em' với thầy cô."
+    objectives_km:
+      - "ហៅមនុស្សចាស់ឱ្យត្រូវ៖ ông, bà, bác, chú, cô។"
+      - "ដឹងហៅខ្លួនឯងថា 'cháu' ជាមួយមនុស្សចាស់, 'con' ជាមួយឪពុកម្ដាយ, 'em' ជាមួយគ្រូ។"
+    knowledge_points:
+      - id: kp_a0_018_01
+        type: culture
+        explanation_vi: "Người Việt gọi nhau như người trong gia đình. Với người lớn tuổi hơn bố mẹ mình: bác. Người nam trẻ hơn bố mình: chú. Người nữ trạc tuổi mẹ: cô. Người già: ông, bà. Giống tiếng Khmer: អ៊ំ, ពូ, មីង, តា, យាយ."
+        explanation_km: "ជនជាតិវៀតណាមហៅគ្នាដូចសមាជិកគ្រួសារ។ មនុស្សចាស់ជាងឪពុកម្ដាយយើង៖ bác។ បុរសក្មេងជាងឪពុកយើង៖ chú។ ស្ត្រីវ័យប្រហែលម្ដាយ៖ cô។ មនុស្សចាស់ជរា៖ ông, bà។ ស្រដៀងភាសាខ្មែរ៖ អ៊ំ, ពូ, មីង, តា, យាយ។"
+        variants:
+          - { context_track: all, example_vi: "Cháu chào bác ạ!", example_km: "ជម្រាបសួរអ៊ំ!", audio: aud_vi_100801_v1 }
+          - { context_track: all, example_vi: "Cháu chào chú ạ!", example_km: "ជម្រាបសួរពូ!", audio: aud_vi_100802_v1 }
+      - id: kp_a0_018_02
+        type: grammar
+        explanation_vi: "Tự xưng thay đổi theo người nghe: với ông, bà, bác, chú, cô (người ngoài) → cháu; với bố mẹ → con; với thầy cô giáo → em. Thêm 'ạ' ở cuối câu để lễ phép."
+        explanation_km: "ការហៅខ្លួនឯងប្ដូរតាមអ្នកស្ដាប់៖ ជាមួយ ông, bà, bác, chú, cô (អ្នកក្រៅ) → cháu; ជាមួយឪពុកម្ដាយ → con; ជាមួយគ្រូ → em។ បន្ថែម 'ạ' នៅចុងប្រយោគ ដើម្បីគួរសម។"
+        variants:
+          - { context_track: all, example_vi: "Con chào mẹ ạ!", example_km: "ជម្រាបសួរម៉ាក់!", audio: aud_vi_100803_v1 }
+          - { context_track: student, example_vi: "Em chào thầy ạ!", example_km: "ជម្រាបសួរលោកគ្រូ!", audio: aud_vi_100804_v1 }
+          - { context_track: worker, example_vi: "Cháu chào bác ạ! Cháu là Dara.", example_km: "ជម្រាបសួរអ៊ំ! ខ្ញុំឈ្មោះដារ៉ា។", audio: aud_vi_100805_v1 }
+    dialogues:
+      - id: dlg_a0_018_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Sokha", text_vi: "Cháu chào bác ạ!", text_km: "ជម្រាបសួរអ៊ំ!", audio: aud_vi_100801_v1 }
+          - { speaker: "Bác Minh", text_vi: "Chào cháu! Cháu tên là gì?", text_km: "សួស្តីក្មួយ! ក្មួយឈ្មោះអ្វី?", audio: aud_vi_100806_v1 }
+          - { speaker: "Sokha", text_vi: "Cháu tên là Sokha ạ.", text_km: "ខ្ញុំឈ្មោះសុខា។", audio: aud_vi_100807_v1 }
+      - id: dlg_a0_018_02
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Sokha", text_vi: "Em chào thầy ạ!", text_km: "ជម្រាបសួរលោកគ្រូ!", audio: aud_vi_100804_v1 }
+          - { speaker: "Thầy Nam", text_vi: "Chào em! Em vào lớp đi.", text_km: "សួស្តីប្អូន! ចូលថ្នាក់ទៅ។", audio: aud_vi_100808_v1 }
+    questions:
+      - id: q_a0_018_01
+        type: mcq
+        prompt_km: "អ្នកជួបបុរសម្នាក់ដែលចាស់ជាងឪពុករបស់អ្នក។ តើអ្នកនិយាយអ្វី?"
+        options: [ { id: a, text: "Cháu chào bác ạ!" }, { id: b, text: "Chào em!" }, { id: c, text: "Con chào mẹ ạ!" } ]
+        answer: [a]
+        explanation_km: "មនុស្សចាស់ជាងឪពុកម្ដាយយើង ហៅថា bác ហើយយើងហៅខ្លួនឯងថា cháu។"
+        explanation_vi: "Người lớn hơn bố mẹ: bác; tự xưng: cháu."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_018_02
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "bác", right: "អ៊ំ" }
+          - { left: "chú", right: "ពូ" }
+          - { left: "cháu", right: "ចៅ / ក្មួយ" }
+          - { left: "thầy", right: "លោកគ្រូ" }
+        explanation_km: "bác អ៊ំ, chú ពូ, cháu ចៅ/ក្មួយ, thầy លោកគ្រូ។"
+        explanation_vi: "bác, chú, cháu, thầy."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_018_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ៖ កូននិយាយជាមួយម្ដាយ"
+        prompt_vi: "____ chào mẹ ạ!"
+        answer: "Con"
+        explanation_km: "កូនហៅខ្លួនឯងថា con ពេលនិយាយជាមួយឪពុកម្ដាយ។"
+        explanation_vi: "Con chào mẹ ạ!"
+        context_track: all
+        difficulty: 2
