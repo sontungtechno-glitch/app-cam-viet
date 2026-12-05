@@ -71,9 +71,10 @@ class CamVietApp : Application() {
         OfflinePracticeRepository(learning, content = { contentRepository() }, progress = { progressRepository() }, settings = settings)
     }
 
-    /** Situational phrasebook bundled from content/phrasebook (see :feature:practice). */
-    suspend fun phrasebook(): Phrasebook = withContext(Dispatchers.IO) {
-        assets.open(PHRASEBOOK_ASSET).use { Phrasebook.parse(it.reader().readText()) }
+    /** Situational phrasebooks bundled from content/phrasebook (see :feature:practice), one per level, A0 first. */
+    suspend fun phrasebooks(): List<Phrasebook> = withContext(Dispatchers.IO) {
+        assets.list("").orEmpty().filter { it.startsWith(PHRASEBOOK_PREFIX) && it.endsWith(".json") }.sorted()
+            .map { name -> assets.open(name).use { Phrasebook.parse(it.reader().readText()) } }
     }
 
     private val progressRepo by lazy { ProgressRepository(progressDb) }
@@ -101,7 +102,7 @@ class CamVietApp : Application() {
     companion object {
         /** Fast-follow pack with the male voice (female ships in pack_core). */
         const val MALE_VOICE_PACK = "pack_voice_male"
-        const val PHRASEBOOK_ASSET = "phrasebook_a0.json"
+        const val PHRASEBOOK_PREFIX = "phrasebook_"
 
         // Sample ID; replaced by the real one via manifest placeholder + BuildConfig at T5-01.
         const val ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"

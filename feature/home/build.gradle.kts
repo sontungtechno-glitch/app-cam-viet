@@ -14,6 +14,13 @@ android {
     buildFeatures { compose = true }
 }
 
+// "Góc văn hóa" ships as app assets straight from /content/culture (one file per level).
+androidComponents {
+    onVariants { variant ->
+        variant.sources.assets?.addStaticSourceDirectory(rootProject.file("content/culture").path)
+    }
+}
+
 // Home may later host the banner, but through :app only; this module itself stays ad-free.
 dependencies {
     implementation(project(":core:designsystem"))

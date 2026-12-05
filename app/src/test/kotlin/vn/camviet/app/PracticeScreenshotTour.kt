@@ -9,7 +9,10 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performScrollToNode
 import com.github.takahirom.roborazzi.captureRoboImage
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -115,7 +118,7 @@ class PracticeScreenshotTour {
         }
 
         // 4. Phrasebook: situations, then "Đi chợ" and "Hỏi đường".
-        val phrases = PhrasebookViewModel(app.practice, SilentPlayer, load = { app.phrasebook() })
+        val phrases = PhrasebookViewModel(app.practice, SilentPlayer, load = { app.phrasebooks() })
         show { PhrasebookScreen(phrases, onBack = {}) }
         waitFor { !phrases.ui.value.loading }
         shot("p08_phrasebook")
@@ -132,6 +135,25 @@ class PracticeScreenshotTour {
         waitFor { !me.ui.value.loading && !badges.ui.value.loading }
         Thread.sleep(800); idle()
         shot("p10_me_badges")
+    }
+
+    /** Tab "Học" scrolled to the A1 level, with its culture card. */
+    @Test fun learnA1() {
+        assumeTrue("run with -Pscreenshots", System.getProperty("camviet.screenshots") == "true")
+        runBlocking { app.contentRepository(); app.progressRepository() }
+        compose.setContent {
+            CamVietTheme(dark = false) {
+                Surface(Modifier.fillMaxSize().safeDrawingPadding(), color = CvTheme.colors.background) { screen() }
+            }
+        }
+        val vm = HomeViewModel(app.learning)
+        show { HomeScreen(vm, onOpenLesson = {}, onReview = {}, onSettings = {}, initialTab = HomeTab.Learn) }
+        waitFor { !vm.ui.value.loading }
+        Thread.sleep(800); idle()
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Sơ cấp A1"))
+        idle(); shot("p11_learn_a1")
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Buổi sáng sớm quanh hồ"))
+        idle(); shot("p12_learn_a1_culture")
     }
 
     /** "Tôi" in one tall picture, to see the whole badges grid. */

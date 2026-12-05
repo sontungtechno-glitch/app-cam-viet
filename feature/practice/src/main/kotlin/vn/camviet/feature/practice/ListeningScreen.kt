@@ -162,7 +162,7 @@ private fun ListenBanner(fromStudied: Boolean, words: Int, sentences: Int) {
             CvText("Nghe kỹ, chọn đáp án đúng", role = CvTextRole.Title, color = CvPalette.Ink)
             CvText("ស្ដាប់ឲ្យបានច្បាស់ ហើយជ្រើសចម្លើយត្រឹមត្រូវ", role = CvTextRole.Caption, color = CvPalette.Slate60)
             Row(horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm), modifier = Modifier.padding(top = 6.dp)) {
-                BannerChip(if (fromStudied) "Từ bài đã học" else "Toàn bộ A0")
+                BannerChip(if (fromStudied) "Từ bài đã học" else "Cả khóa học")
                 BannerChip("$words từ · $sentences câu")
             }
         }

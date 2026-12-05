@@ -13,7 +13,9 @@ import kotlin.random.Random
 
 class PhrasebookFileTest {
     private val root: File = generateSequence(File("").absoluteFile) { it.parentFile }.first { File(it, "content/phrasebook").isDirectory }
-    private val book = Phrasebook.parse(File(root, "content/phrasebook/phrasebook_a0.json").readText())
+    private val books = File(root, "content/phrasebook").listFiles { f -> f.extension == "json" }!!.sortedBy { it.name }
+        .associate { it.name to Phrasebook.parse(it.readText()) }
+    private val book = books.getValue("phrasebook_a0.json")
 
     @Test fun everyPhraseIsComplete() {
         assertTrue(book.situations.size >= 6)
@@ -30,14 +32,41 @@ class PhrasebookFileTest {
         assertEquals("draft_needs_native_review", book.review.km)
     }
 
+    @Test fun everyLevelFileIsComplete() {
+        assertTrue("A0 and A1", books.size >= 2)
+        val all = books.values.flatMap { it.phrases }
+        assertEquals("phrase ids are unique across levels", all.size, all.map { it.id }.toSet().size)
+        for ((name, b) in books) {
+            assertEquals(name, "phrasebook_" + b.level.removePrefix("lvl_") + ".json", name)
+            assertTrue(name, b.phrases.all { it.vi.isNotBlank() && it.km.isNotBlank() && it.contextTrack in setOf("all", "student", "worker") })
+        }
+        val icons = setOf("headphones", "ear", "wave", "smile", "heart", "basket", "school", "briefcase", "signpost", "cross", "medical",
+            "sprout", "book", "notebook", "flame", "trophy", "review", "chat")
+        val tones = setOf("teal", "gold", "indigo", "green", "red", "plum")
+        for (s in books.values.flatMap { it.situations }) {
+            assertTrue("${s.id}: icon ${s.icon}", s.icon in icons)
+            assertTrue("${s.id}: tone ${s.tone}", s.tone in tones)
+        }
+    }
+
+    @Test fun cultureFilesParse() {
+        val files = File(root, "content/culture").listFiles { f -> f.extension == "json" }!!.sortedBy { it.name }
+        val corners = files.map { CultureCorner.parse(it.readText()) }
+        assertEquals(listOf("lvl_a0", "lvl_a1"), corners.map { it.level })
+        val notes = corners.flatMap { it.notes }
+        assertEquals("one scene per unit", notes.size, notes.map { it.unit }.toSet().size)
+        assertTrue(notes.all { it.titleVi.isNotBlank() && it.textVi.isNotBlank() && it.imageKey.matches(Regex("[a-z0-9_]+")) })
+    }
+
     @Test fun clipsExistAndSayTheSameSentence() {
         val registry = File(root, "content/audio_registry.csv").readLines().drop(1)
             .map { csvFields(it) }.associate { it[0] to it[1] }
-        for (p in book.phrases) {
+        for ((name, b) in books) for (p in b.phrases) {
             val a = p.audio ?: continue
             val text = registry[a]
-            assertNotNull("${p.id}: $a not in audio_registry.csv", text)
-            assertEquals("${p.id}: clip $a says something else", norm(p.vi), norm(text!!))
+            // A0 is recorded; a higher level may name clips that are not recorded yet (text only until then).
+            if (name == "phrasebook_a0.json") assertNotNull("${p.id}: $a not in audio_registry.csv", text)
+            if (text != null) assertEquals("${p.id}: clip $a says something else", norm(p.vi), norm(text))
         }
     }
 
@@ -136,9 +165,12 @@ class BadgeRulesTest {
         assertEquals(1, states.first { it.badge == Badge.FIVE_LESSONS }.progress)
     }
 
-    @Test fun allLessonsNeedsContent() {
+    @Test fun levelBadges() {
         assertFalse(Badge.ALL_LESSONS.reached(AchievementFacts()))
-        assertTrue(Badge.ALL_LESSONS.reached(AchievementFacts(completedLessons = 12, totalLessons = 12)))
+        val a0 = AchievementFacts(completedLessons = 12, totalLessons = 36, levelsDone = setOf("lvl_a0"))
+        assertTrue(Badge.ALL_LESSONS.reached(a0))
+        assertFalse(Badge.LEVEL_A1.reached(a0))
+        assertTrue(Badge.LEVEL_A1.reached(a0.copy(levelsDone = setOf("lvl_a0", "lvl_a1"))))
     }
 
     @Test fun encodeDecode() {

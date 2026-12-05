@@ -130,6 +130,7 @@ fun HomeScreen(
         if (page != HubPage.None) pageName = HubPage.None.name else tabName = HomeTab.Home.name
     }
     val go = { t: HomeTab -> pageName = HubPage.None.name; tabName = t.name }
+    val culture = rememberCultureNotes()
     val open: (HubPage) -> Unit = { p ->
         if (p == HubPage.Phrases && onPhrases != null) { onPhrases() } else { pageName = p.name }
         Unit
@@ -141,9 +142,9 @@ fun HomeScreen(
                 ui.error != null -> CvText("${HomeLabels.broken} (${ui.error})", Modifier.padding(CvSpacing.lg))
                 ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 page == HubPage.Phrases -> PhrasesPage(library, onPlayAudio, onBack = { pageName = HubPage.None.name })
-                page == HubPage.Culture -> CulturePage(onBack = { pageName = HubPage.None.name })
-                tab == HomeTab.Home -> HubContent(ui, onOpenLesson, onReview, onPlayAudio, go, open, onListening)
-                tab == HomeTab.Learn -> LearnTab(ui, onOpenLesson)
+                page == HubPage.Culture -> CulturePage(onBack = { pageName = HubPage.None.name }, culture = culture)
+                tab == HomeTab.Home -> HubContent(ui, onOpenLesson, onReview, onPlayAudio, go, open, onListening, culture)
+                tab == HomeTab.Learn -> LearnTab(ui, onOpenLesson, culture)
                 tab == HomeTab.Review -> ReviewTab(ui, onReview, onOpenLesson, onPhrases = { open(HubPage.Phrases) }, onListening = onListening)
                 tab == HomeTab.Dictionary -> DictionaryTab(library, onPlayAudio)
                 tab == HomeTab.Me -> MeTab(ui, onSettings, onCulture = { open(HubPage.Culture) }, badges = badges)
@@ -242,8 +243,11 @@ private fun HubContent(
     go: (HomeTab) -> Unit,
     open: (HubPage) -> Unit,
     onListening: () -> Unit,
+    culture: List<CultureNote>,
 ) {
     val stats = ui.stats
+    // The hub teaser shows scenes that already have their picture.
+    val teasers = culture.filter { it.image != null }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
         item(key = "greeting") { Greeting() }
         item(key = "lan") { LanCard(stats, allDone = ui.nextLessonId == null) }
@@ -255,8 +259,8 @@ private fun HubContent(
             item(key = "word.title") { SectionTitle("Từ của ngày", "ពាក្យប្រចាំថ្ងៃ") }
             item(key = "word") { WordOfDayCard(w, onPlayAudio) }
         }
-        item(key = "culture") {
-            val note = cultureNotes[(ui.day % cultureNotes.size).toInt()]
+        if (teasers.isNotEmpty()) item(key = "culture") {
+            val note = teasers[(ui.day % teasers.size).toInt()]
             CultureTeaser(note, onClick = { open(HubPage.Culture) })
         }
         stats?.let { s ->
@@ -441,8 +445,8 @@ private fun CultureTeaser(note: CultureNote, onClick: () -> Unit) {
     val shape = RoundedCornerShape(24.dp)
     Box(Modifier.padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.md).fillMaxWidth().height(200.dp)
         .clip(shape).background(Color(0xFFFAF4E4)).clickable(role = Role.Button, onClick = onClick)) {
-        Image(painterResource(note.image), contentDescription = null, contentScale = ContentScale.Crop,
-            modifier = Modifier.align(Alignment.CenterEnd).fillMaxHeight().fillMaxWidth(0.68f))
+        note.image?.let { Image(painterResource(it), contentDescription = null, contentScale = ContentScale.Crop,
+            modifier = Modifier.align(Alignment.CenterEnd).fillMaxHeight().fillMaxWidth(0.68f)) }
         Box(Modifier.fillMaxSize().background(Brush.horizontalGradient(
             0f to CvPalette.Teal30, 0.42f to CvPalette.Teal30.copy(alpha = 0.92f), 0.72f to CvPalette.Teal30.copy(alpha = 0f))))
         Column(Modifier.fillMaxHeight().width(210.dp).padding(18.dp)) {

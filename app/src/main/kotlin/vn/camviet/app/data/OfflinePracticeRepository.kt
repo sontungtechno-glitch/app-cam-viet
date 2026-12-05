@@ -74,7 +74,12 @@ class OfflinePracticeRepository(
 
     override suspend fun achievementFacts(now: Long): AchievementFacts {
         val stats = learning.homeStats(now)
-        val lessons = learning.catalog().flatMap { l -> l.units.flatMap { it.lessons } }
+        val catalog = learning.catalog()
+        val lessons = catalog.flatMap { l -> l.units.flatMap { it.lessons } }
+        val levelsDone = catalog.filter { l ->
+            val ls = l.units.flatMap { it.lessons }
+            ls.isNotEmpty() && ls.all { it.status == LessonStatus.COMPLETED }
+        }.map { it.levelId }.toSet()
         val p = progress()
         return AchievementFacts(
             completedLessons = stats.completedLessons,
@@ -85,6 +90,7 @@ class OfflinePracticeRepository(
             perfectListening = p.countSessions(ProgressRepository.LISTENING_KIND, minScore = 100),
             reviewSessions = p.countSessions("review"),
             situationsOpened = settings.situationsOpened().size,
+            levelsDone = levelsDone,
         )
     }
 
