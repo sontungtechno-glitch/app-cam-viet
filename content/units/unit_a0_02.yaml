@@ -30,15 +30,15 @@ lessons:
     vocab: [voc_000028, voc_000029, voc_000030, voc_000031, voc_000032, voc_000033]
 
 vocab:
-  - { id: voc_000022, word_vi: "ba", meaning_km: "បី", pos: number, note: "Thanh ngang (không dấu): giọng bằng, giữ cao", audio: aud_vi_000022_v1 }
+  - { id: voc_000022, word_vi: "ba", meaning_km: "បី", pos: number, note: "Thanh ngang (không dấu): giọng bằng, giữ cao", audio: aud_vi_000022_v1, image: img_000039 }
   - { id: voc_000023, word_vi: "cá", meaning_km: "ត្រី", pos: noun, note: "Thanh sắc (´): giọng đi lên", audio: aud_vi_000023_v1, image: img_000001 }
-  - { id: voc_000024, word_vi: "bà", meaning_km: "យាយ / ជីដូន", pos: noun, note: "Thanh huyền (`): giọng thấp, đi xuống nhẹ", audio: aud_vi_000024_v1 }
-  - { id: voc_000025, word_vi: "cả", meaning_km: "ទាំងអស់", pos: adverb, note: "Thanh hỏi (ˀ): xuống rồi lên", audio: aud_vi_000025_v1 }
+  - { id: voc_000024, word_vi: "bà", meaning_km: "យាយ / ជីដូន", pos: noun, note: "Thanh huyền (`): giọng thấp, đi xuống nhẹ", audio: aud_vi_000024_v1, image: img_000040 }
+  - { id: voc_000025, word_vi: "cả", meaning_km: "ទាំងអស់", pos: adverb, note: "Thanh hỏi (ˀ): xuống rồi lên", audio: aud_vi_000025_v1, image: img_000041 }
   - { id: voc_000026, word_vi: "mũ", meaning_km: "មួក", pos: noun, note: "Thanh ngã (~): lên, ngắt giữa chừng", audio: aud_vi_000026_v1, image: img_000002 }
-  - { id: voc_000027, word_vi: "mẹ", meaning_km: "ម្ដាយ", pos: noun, note: "Thanh nặng (.): ngắn, thấp, dừng gấp", audio: aud_vi_000027_v1 }
-  - { id: voc_000028, word_vi: "đi", meaning_km: "ទៅ", pos: verb, note: "Âm đ: đầu lưỡi chạm lợi, khác d (đọc như z ở Hà Nội)", audio: aud_vi_000028_v1 }
+  - { id: voc_000027, word_vi: "mẹ", meaning_km: "ម្ដាយ", pos: noun, note: "Thanh nặng (.): ngắn, thấp, dừng gấp", audio: aud_vi_000027_v1, image: img_000042 }
+  - { id: voc_000028, word_vi: "đi", meaning_km: "ទៅ", pos: verb, note: "Âm đ: đầu lưỡi chạm lợi, khác d (đọc như z ở Hà Nội)", audio: aud_vi_000028_v1, image: img_000043 }
   - { id: voc_000029, word_vi: "nhà", meaning_km: "ផ្ទះ", pos: noun, note: "Âm nh gần với ញ trong tiếng Khmer", audio: aud_vi_000029_v1, image: img_000003 }
-  - { id: voc_000030, word_vi: "ngủ", meaning_km: "គេង", pos: verb, note: "Âm ng gần với ង trong tiếng Khmer", audio: aud_vi_000030_v1 }
+  - { id: voc_000030, word_vi: "ngủ", meaning_km: "គេង", pos: verb, note: "Âm ng gần với ង trong tiếng Khmer", audio: aud_vi_000030_v1, image: img_000044 }
   - { id: voc_000031, word_vi: "cơm", meaning_km: "បាយ", pos: noun, note: "Nguyên âm ơ", audio: aud_vi_000031_v1, image: img_000004 }
   - { id: voc_000032, word_vi: "sữa", meaning_km: "ទឹកដោះគោ", pos: noun, note: "Nguyên âm ư; thanh ngã", audio: aud_vi_000032_v1, image: img_000005 }
   - { id: voc_000033, word_vi: "phở", meaning_km: "ផឺ (គុយទាវវៀតណាម)", pos: noun, note: "Âm ph: hai môi gần nhau, thổi hơi (giống f)", audio: aud_vi_000033_v1, image: img_000006 }
