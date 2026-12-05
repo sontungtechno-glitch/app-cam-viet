@@ -1,0 +1,2 @@
+# Python 3.11+ (tomllib). Also needs ffmpeg + ffprobe with libopus on PATH.
+PyYAML>=6.0
