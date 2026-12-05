@@ -32,9 +32,13 @@ tasks.register<JavaExec>("buildContent") {
         "--out-db", root.dir("app/src/main/assets/content").asFile.path,
         "--out-pack", root.dir("asset_packs/pack_core/src/main/assets").asFile.path,
         "--pack-version", "0.1.0-dev",
+        // Female (default voice) install-time in pack_core, male voice in a fast-follow pack (PO decision, two voices).
+        "--voice-pack", "male=pack_voice_male",
+        "--pack-dir", "pack_voice_male=" + root.dir("asset_packs/pack_voice_male/src/main/assets").asFile.path,
         "--dev",
     )
     inputs.dir(root.dir("content"))
     outputs.dir(root.dir("app/src/main/assets/content"))
     outputs.dir(root.dir("asset_packs/pack_core/src/main/assets"))
+    outputs.dir(root.dir("asset_packs/pack_voice_male/src/main/assets"))
 }

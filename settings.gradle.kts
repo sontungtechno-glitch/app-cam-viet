@@ -47,6 +47,13 @@ if (hasAndroidSdk) {
     include(":core:assets")
     include(":core:ads")
     include(":asset_packs:pack_core")
+    // Learning engine + offline (T4-01)
+    include(":core:audio")
+    include(":feature:home")
+    include(":feature:lesson")
+    include(":feature:quiz")
+    include(":feature:settings")
+    include(":asset_packs:pack_voice_male")
 } else {
     logger.lifecycle("Android SDK not found: building JVM modules only (:core:domain, :tools:content-builder).")
 }

@@ -1,0 +1,66 @@
+# A1 · Unit 3 – Mua sắm. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a1_03.yaml
+unit:
+  id: unit_a1_03
+  level: lvl_a1
+  title_km: "ការទិញទំនិញ"
+  title_vi: "Mua sắm"
+  order: 3
+  topics: [shopping, market]
+
+lessons:
+  - id: les_a1_007
+    order: 1
+    title_km: "ពណ៌ និងសម្លៀកបំពាក់"
+    title_vi: "Màu sắc và quần áo"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000143, voc_000144, voc_000145, voc_000146, voc_000147, voc_000148, voc_000149, voc_000150]
+
+  - id: les_a1_008
+    order: 2
+    title_km: "សួរតម្លៃ និងតថ្លៃ"
+    title_vi: "Hỏi giá, mặc cả"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000151, voc_000152, voc_000153, voc_000154, voc_000155, voc_000156, voc_000157, voc_000158]
+
+  - id: les_a1_009
+    order: 3
+    title_km: "ទំហំ និងការប្ដូរទំនិញ"
+    title_vi: "Kích cỡ, đổi hàng"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000159, voc_000160, voc_000161, voc_000162, voc_000163, voc_000164, voc_000165, voc_000166]
+
+vocab:
+  - { id: voc_000143, word_vi: "màu", meaning_km: "ពណ៌", pos: noun, audio: aud_vi_000143_v1, review_status: reviewed_vi }
+  - { id: voc_000144, word_vi: "đỏ", meaning_km: "ក្រហម", pos: adjective, audio: aud_vi_000144_v1, review_status: reviewed_vi }
+  - { id: voc_000145, word_vi: "xanh", meaning_km: "ខៀវ / បៃតង", pos: adjective, note: "xanh dương = xanh da trời (ខៀវ); xanh lá cây (បៃតង)", audio: aud_vi_000145_v1, review_status: reviewed_vi }
+  - { id: voc_000146, word_vi: "trắng", meaning_km: "ស", pos: adjective, audio: aud_vi_000146_v1, review_status: reviewed_vi }
+  - { id: voc_000147, word_vi: "đen", meaning_km: "ខ្មៅ", pos: adjective, audio: aud_vi_000147_v1, review_status: reviewed_vi }
+  - { id: voc_000148, word_vi: "vàng", meaning_km: "លឿង", pos: adjective, audio: aud_vi_000148_v1, review_status: reviewed_vi }
+  - { id: voc_000149, word_vi: "áo", meaning_km: "អាវ", pos: noun, audio: aud_vi_000149_v1, image: img_000110, review_status: reviewed_vi }
+  - { id: voc_000150, word_vi: "quần", meaning_km: "ខោ", pos: noun, audio: aud_vi_000150_v1, image: img_000111, review_status: reviewed_vi }
+  - { id: voc_000151, word_vi: "đắt", meaning_km: "ថ្លៃ", pos: adjective, audio: aud_vi_000151_v1, review_status: reviewed_vi }
+  - { id: voc_000152, word_vi: "rẻ", meaning_km: "ថោក", pos: adjective, audio: aud_vi_000152_v1, review_status: reviewed_vi }
+  - { id: voc_000153, word_vi: "bớt", meaning_km: "ចុះថ្លៃ / បញ្ចុះតម្លៃ", pos: verb, note: "Bớt cho em một chút được không?", audio: aud_vi_000153_v1, review_status: reviewed_vi }
+  - { id: voc_000154, word_vi: "trăm", meaning_km: "រយ", pos: number, audio: aud_vi_000154_v1, review_status: reviewed_vi }
+  - { id: voc_000155, word_vi: "chợ", meaning_km: "ផ្សារ", pos: noun, audio: aud_vi_000155_v1, image: img_000112, review_status: reviewed_vi }
+  - { id: voc_000156, word_vi: "siêu thị", meaning_km: "ផ្សារទំនើប", pos: noun, audio: aud_vi_000156_v1, image: img_000113, review_status: reviewed_vi }
+  - { id: voc_000157, word_vi: "mua", meaning_km: "ទិញ", pos: verb, audio: aud_vi_000157_v1, review_status: reviewed_vi }
+  - { id: voc_000158, word_vi: "bán", meaning_km: "លក់", pos: verb, audio: aud_vi_000158_v1, review_status: reviewed_vi }
+  - { id: voc_000159, word_vi: "to", meaning_km: "ធំ", pos: adjective, audio: aud_vi_000159_v1, review_status: reviewed_vi }
+  - { id: voc_000160, word_vi: "nhỏ", meaning_km: "តូច", pos: adjective, audio: aud_vi_000160_v1, review_status: reviewed_vi }
+  - { id: voc_000161, word_vi: "cỡ", meaning_km: "ទំហំ / ខ្នាត", pos: noun, note: "cỡ S, cỡ M, cỡ L", audio: aud_vi_000161_v1, review_status: reviewed_vi }
+  - { id: voc_000162, word_vi: "mặc thử", meaning_km: "សាកពាក់", pos: verb, audio: aud_vi_000162_v1, review_status: reviewed_vi }
+  - { id: voc_000163, word_vi: "vừa", meaning_km: "ល្មម / ត្រូវខ្នាត", pos: adjective, audio: aud_vi_000163_v1, review_status: reviewed_vi }
+  - { id: voc_000164, word_vi: "đổi", meaning_km: "ប្ដូរ", pos: verb, audio: aud_vi_000164_v1, review_status: reviewed_vi }
+  - { id: voc_000165, word_vi: "đồ dùng học tập", meaning_km: "សម្ភារៈសិក្សា", pos: noun, context_track: student, audio: aud_vi_000165_v1, image: img_000114, review_status: reviewed_vi }
+  - { id: voc_000166, word_vi: "hóa đơn", meaning_km: "វិក្កយបត្រ", pos: noun, context_track: worker, audio: aud_vi_000166_v1, image: img_000115, review_status: reviewed_vi }

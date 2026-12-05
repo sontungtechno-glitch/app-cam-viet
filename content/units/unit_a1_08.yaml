@@ -1,0 +1,56 @@
+# A1 · Unit 8 – Ôn tập và giao tiếp tổng hợp. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp (T2-02).
+# Nội dung mở rộng: extended/unit_a1_08.yaml
+unit:
+  id: unit_a1_08
+  level: lvl_a1
+  title_km: "រំលឹក និងការសន្ទនារួម"
+  title_vi: "Ôn tập và giao tiếp tổng hợp"
+  order: 8
+  topics: [review, daily]
+
+lessons:
+  - id: les_a1_022
+    order: 1
+    title_km: "មួយថ្ងៃរបស់ខ្ញុំ"
+    title_vi: "Một ngày của tôi"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000254, voc_000255, voc_000256, voc_000257]
+
+  - id: les_a1_023
+    order: 2
+    title_km: "ណាត់ជួប"
+    title_vi: "Hẹn gặp"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000258, voc_000259, voc_000260, voc_000261, voc_000262]
+
+  - id: les_a1_024
+    order: 3
+    title_km: "និយាយទូរស័ព្ទ និងផ្ញើសារ"
+    title_vi: "Gọi điện, nhắn tin"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000263, voc_000264, voc_000265, voc_000266, voc_000267]
+
+vocab:
+  - { id: voc_000254, word_vi: "thường", meaning_km: "ជាធម្មតា / តែងតែ", pos: adverb, audio: aud_vi_000254_v1, review_status: reviewed_vi }
+  - { id: voc_000255, word_vi: "rồi", meaning_km: "រួច / ហើយ", pos: adverb, note: "Tôi ăn rồi. = ខ្ញុំញ៉ាំហើយ", audio: aud_vi_000255_v1, review_status: reviewed_vi }
+  - { id: voc_000256, word_vi: "sau đó", meaning_km: "បន្ទាប់មក", pos: adverb, audio: aud_vi_000256_v1, review_status: reviewed_vi }
+  - { id: voc_000257, word_vi: "trước khi", meaning_km: "មុនពេល", pos: conjunction, audio: aud_vi_000257_v1, review_status: reviewed_vi }
+  - { id: voc_000258, word_vi: "hẹn", meaning_km: "ណាត់", pos: verb, audio: aud_vi_000258_v1, review_status: reviewed_vi }
+  - { id: voc_000259, word_vi: "gặp", meaning_km: "ជួប", pos: verb, audio: aud_vi_000259_v1, review_status: reviewed_vi }
+  - { id: voc_000260, word_vi: "bận", meaning_km: "រវល់", pos: adjective, audio: aud_vi_000260_v1, review_status: reviewed_vi }
+  - { id: voc_000261, word_vi: "được không?", meaning_km: "បានទេ?", pos: phrase, audio: aud_vi_000261_v1, review_status: reviewed_vi }
+  - { id: voc_000262, word_vi: "hẹn gặp lại", meaning_km: "ជួបគ្នាពេលក្រោយ", pos: phrase, audio: aud_vi_000262_v1, review_status: reviewed_vi }
+  - { id: voc_000263, word_vi: "a lô", meaning_km: "អាឡូ", pos: phrase, audio: aud_vi_000263_v1, review_status: reviewed_vi }
+  - { id: voc_000264, word_vi: "gọi điện", meaning_km: "ហៅទូរស័ព្ទ", pos: verb, audio: aud_vi_000264_v1, image: img_000159, review_status: reviewed_vi }
+  - { id: voc_000265, word_vi: "nhắn tin", meaning_km: "ផ្ញើសារ", pos: verb, audio: aud_vi_000265_v1, image: img_000160, review_status: reviewed_vi }
+  - { id: voc_000266, word_vi: "đợi", meaning_km: "រង់ចាំ", pos: verb, audio: aud_vi_000266_v1, review_status: reviewed_vi }
+  - { id: voc_000267, word_vi: "chờ một chút", meaning_km: "សូមរង់ចាំបន្តិច", pos: phrase, audio: aud_vi_000267_v1, review_status: reviewed_vi }

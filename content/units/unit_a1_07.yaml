@@ -1,0 +1,63 @@
+# A1 · Unit 7 – Sở thích và thời tiết. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp (T2-02).
+# Nội dung mở rộng: extended/unit_a1_07.yaml
+unit:
+  id: unit_a1_07
+  level: lvl_a1
+  title_km: "ចំណូលចិត្ត និងអាកាសធាតុ"
+  title_vi: "Sở thích và thời tiết"
+  order: 7
+  topics: [hobbies, weather]
+
+lessons:
+  - id: les_a1_019
+    order: 1
+    title_km: "ចំណូលចិត្ត"
+    title_vi: "Sở thích"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000233, voc_000234, voc_000235, voc_000236, voc_000237, voc_000238, voc_000239]
+
+  - id: les_a1_020
+    order: 2
+    title_km: "អាកាសធាតុ"
+    title_vi: "Thời tiết"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000240, voc_000241, voc_000242, voc_000243, voc_000244, voc_000245, voc_000246]
+
+  - id: les_a1_021
+    order: 3
+    title_km: "រដូវ និងគម្រោងចុងសប្ដាហ៍"
+    title_vi: "Mùa và kế hoạch cuối tuần"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000247, voc_000248, voc_000249, voc_000250, voc_000251, voc_000252, voc_000253]
+
+vocab:
+  - { id: voc_000233, word_vi: "thích", meaning_km: "ចូលចិត្ត", pos: verb, audio: aud_vi_000233_v1, review_status: reviewed_vi }
+  - { id: voc_000234, word_vi: "bóng đá", meaning_km: "បាល់ទាត់", pos: noun, audio: aud_vi_000234_v1, image: img_000150, review_status: reviewed_vi }
+  - { id: voc_000235, word_vi: "âm nhạc", meaning_km: "តន្ត្រី", pos: noun, audio: aud_vi_000235_v1, image: img_000151, review_status: reviewed_vi }
+  - { id: voc_000236, word_vi: "đọc sách", meaning_km: "អានសៀវភៅ", pos: verb, audio: aud_vi_000236_v1, review_status: reviewed_vi }
+  - { id: voc_000237, word_vi: "nấu ăn", meaning_km: "ចម្អិនម្ហូប", pos: verb, audio: aud_vi_000237_v1, image: img_000152, review_status: reviewed_vi }
+  - { id: voc_000238, word_vi: "xem phim", meaning_km: "មើលភាពយន្ត", pos: verb, audio: aud_vi_000238_v1, review_status: reviewed_vi }
+  - { id: voc_000239, word_vi: "bơi", meaning_km: "ហែលទឹក", pos: verb, audio: aud_vi_000239_v1, image: img_000153, review_status: reviewed_vi }
+  - { id: voc_000240, word_vi: "trời", meaning_km: "មេឃ / អាកាសធាតុ", pos: noun, note: "Trời nóng. = អាកាសធាតុក្ដៅ", audio: aud_vi_000240_v1, review_status: reviewed_vi }
+  - { id: voc_000241, word_vi: "nóng", meaning_km: "ក្ដៅ", pos: adjective, audio: aud_vi_000241_v1, review_status: reviewed_vi }
+  - { id: voc_000242, word_vi: "lạnh", meaning_km: "ត្រជាក់ / រងា", pos: adjective, audio: aud_vi_000242_v1, review_status: reviewed_vi }
+  - { id: voc_000243, word_vi: "mưa", meaning_km: "ភ្លៀង", pos: noun, audio: aud_vi_000243_v1, image: img_000154, review_status: reviewed_vi }
+  - { id: voc_000244, word_vi: "nắng", meaning_km: "មានពន្លឺថ្ងៃ (ថ្ងៃក្ដៅ)", pos: adjective, audio: aud_vi_000244_v1, image: img_000155, review_status: reviewed_vi }
+  - { id: voc_000245, word_vi: "gió", meaning_km: "ខ្យល់", pos: noun, audio: aud_vi_000245_v1, image: img_000156, review_status: reviewed_vi }
+  - { id: voc_000246, word_vi: "mát", meaning_km: "ត្រជាក់ស្រួល", pos: adjective, audio: aud_vi_000246_v1, review_status: reviewed_vi }
+  - { id: voc_000247, word_vi: "mùa", meaning_km: "រដូវ", pos: noun, audio: aud_vi_000247_v1, review_status: reviewed_vi }
+  - { id: voc_000248, word_vi: "mùa hè", meaning_km: "រដូវក្ដៅ", pos: noun, audio: aud_vi_000248_v1, image: img_000157, review_status: reviewed_vi }
+  - { id: voc_000249, word_vi: "mùa đông", meaning_km: "រដូវរងា", pos: noun, audio: aud_vi_000249_v1, image: img_000158, review_status: reviewed_vi }
+  - { id: voc_000250, word_vi: "câu lạc bộ", meaning_km: "ក្លឹប", pos: noun, context_track: student, audio: aud_vi_000250_v1, review_status: reviewed_vi }
+  - { id: voc_000251, word_vi: "rảnh", meaning_km: "ទំនេរ", pos: adjective, audio: aud_vi_000251_v1, review_status: reviewed_vi }
+  - { id: voc_000252, word_vi: "đi chơi", meaning_km: "ដើរលេង", pos: verb, audio: aud_vi_000252_v1, review_status: reviewed_vi }
+  - { id: voc_000253, word_vi: "sẽ", meaning_km: "នឹង", pos: adverb, note: "Ngày mai tôi sẽ đi chơi.", audio: aud_vi_000253_v1, review_status: reviewed_vi }

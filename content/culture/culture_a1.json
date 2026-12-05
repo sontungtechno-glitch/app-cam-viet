@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "level": "lvl_a1",
+ "review": {
+  "vi": "approved",
+  "km": "draft_needs_native_review"
+ },
+ "note": "Góc văn hóa A1, mỗi unit một cảnh. image_key: tên ảnh dự kiến (cv_culture_<key>), vẽ theo phong cách minh họa văn hóa đã duyệt.",
+ "notes": [
+  {
+   "unit": "unit_a1_01",
+   "image_key": "morning_lake",
+   "title_vi": "Buổi sáng sớm quanh hồ",
+   "title_km": "ព្រឹកព្រលឹមជុំវិញបឹង",
+   "text_vi": "Từ năm, sáu giờ sáng, nhiều người Hà Nội ra quanh Hồ Gươm đi bộ, chạy, tập thể dục. Đến bảy, tám giờ, phố xá đông dần vì mọi người đi học, đi làm.",
+   "text_km": "ចាប់ពីម៉ោងប្រាំ ប្រាំមួយព្រឹក អ្នកហាណូយជាច្រើនចេញទៅដើរ រត់ និងហាត់ប្រាណជុំវិញបឹងហ្វានគៀម (Hồ Gươm)។ ដល់ម៉ោងប្រាំពីរ ប្រាំបី ផ្លូវចាប់ផ្ដើមមមាញឹក ព្រោះមនុស្សទៅរៀន ទៅធ្វើការ។",
+   "image_brief_vi": "Bình minh ở Hồ Gươm: người lớn tuổi tập thể dục, thanh niên chạy bộ, tháp Rùa trong sương sớm"
+  },
+  {
+   "unit": "unit_a1_02",
+   "image_key": "street_breakfast",
+   "title_vi": "Ăn sáng vỉa hè",
+   "title_km": "អាហារពេលព្រឹកតាមចិញ្ចើមផ្លូវ",
+   "text_vi": "Nhiều người Việt ăn sáng ở quán nhỏ bên đường: bánh mì, phở, xôi. Khách ngồi ghế nhựa thấp, uống trà đá hoặc cà phê rồi mới đi làm.",
+   "text_km": "ជនជាតិវៀតណាមជាច្រើនញ៉ាំអាហារពេលព្រឹកនៅហាងតូចៗតាមផ្លូវ៖ នំបុ័ង ហ្វើ បាយដំណើប។ ភ្ញៀវអង្គុយលើកៅអីប្លាស្ទិកទាប ផឹកតែទឹកកក ឬកាហ្វេ រួចទើបទៅធ្វើការ។",
+   "image_brief_vi": "Góc phố buổi sáng: quán bánh mì, ghế nhựa đỏ thấp, cốc trà đá, người mặc đồng phục và áo công sở"
+  },
+  {
+   "unit": "unit_a1_03",
+   "image_key": "dong_xuan_market",
+   "title_vi": "Chợ Đồng Xuân",
+   "title_km": "ផ្សារដុងសួន",
+   "text_vi": "Chợ Đồng Xuân là chợ lớn nhất ở phố cổ Hà Nội, có hơn một trăm năm tuổi. Ở đây bán quần áo, vải, đồ dùng gia đình. Ở chợ có thể mặc cả nhẹ nhàng, lịch sự.",
+   "text_km": "ផ្សារដុងសួន គឺជាផ្សារធំជាងគេនៅតំបន់ផ្លូវចាស់ហាណូយ មានអាយុជាងមួយរយឆ្នាំ។ នៅទីនេះលក់សម្លៀកបំពាក់ ក្រណាត់ និងរបស់ប្រើប្រាស់ក្នុងផ្ទះ។ នៅផ្សារ អាចតថ្លៃបន្តិចដោយគួរសម។",
+   "image_brief_vi": "Mặt tiền chợ Đồng Xuân với mái vòm cổ, sạp vải nhiều màu, người mua và người bán trao đổi vui vẻ"
+  },
+  {
+   "unit": "unit_a1_04",
+   "image_key": "motorbike_city",
+   "title_vi": "Thành phố xe máy",
+   "title_km": "ទីក្រុងម៉ូតូ",
+   "text_vi": "Xe máy là phương tiện phổ biến nhất ở Việt Nam. Đi xe máy phải đội mũ bảo hiểm. Khi sang đường, hãy đi chậm, đều tay, và nhìn xe; đừng chạy hay dừng đột ngột.",
+   "text_km": "ម៉ូតូជាមធ្យោបាយធ្វើដំណើរពេញនិយមបំផុតនៅវៀតណាម។ ជិះម៉ូតូត្រូវពាក់មួកសុវត្ថិភាព។ ពេលឆ្លងផ្លូវ ត្រូវដើរយឺតៗ ស្មើៗ ហើយមើលយានយន្ត កុំរត់ ឬឈប់ភ្លាមៗ។",
+   "image_brief_vi": "Ngã tư đông xe máy, mọi người đội mũ bảo hiểm, một người đi bộ sang đường bình tĩnh trên vạch kẻ"
+  },
+  {
+   "unit": "unit_a1_05",
+   "image_key": "tube_house",
+   "title_vi": "Nhà ống",
+   "title_km": "ផ្ទះបំពង់",
+   "text_vi": "Nhà phố ở Việt Nam thường hẹp, sâu và cao nhiều tầng, gọi là nhà ống. Tầng một hay dùng để bán hàng hoặc để xe. Người Việt thường cởi giày dép trước khi vào nhà.",
+   "text_km": "ផ្ទះតាមផ្លូវនៅវៀតណាម ច្រើនតែតូចចង្អៀត វែង និងខ្ពស់ច្រើនជាន់ ហៅថា ផ្ទះបំពង់។ ជាន់ទីមួយច្រើនប្រើសម្រាប់លក់ដូរ ឬទុកម៉ូតូ។ ជនជាតិវៀតណាមតែងដោះស្បែកជើងមុនចូលផ្ទះ។",
+   "image_brief_vi": "Dãy nhà ống nhiều màu, ban công có cây xanh, đôi dép để ngoài cửa"
+  },
+  {
+   "unit": "unit_a1_06",
+   "image_key": "visit_when_sick",
+   "title_vi": "Hỏi thăm người ốm",
+   "title_km": "សួរសុខទុក្ខអ្នកឈឺ",
+   "text_vi": "Khi bạn bè hay đồng nghiệp bị ốm, người Việt thường gọi điện hỏi thăm hoặc mang hoa quả đến. Lời chúc hay dùng: \"Mau khỏe nhé!\"",
+   "text_km": "ពេលមិត្តភក្តិ ឬមិត្តរួមការងារឈឺ ជនជាតិវៀតណាមតែងទូរស័ព្ទសួរសុខទុក្ខ ឬយកផ្លែឈើទៅជូន។ ពាក្យជូនពរញឹកញាប់៖ \"Mau khỏe nhé!\" (ឆាប់ជាសះស្បើយណា!)",
+   "image_brief_vi": "Hai người bạn mang giỏ hoa quả đến thăm một người đang nghỉ ở nhà, không khí ấm áp"
+  },
+  {
+   "unit": "unit_a1_07",
+   "image_key": "four_seasons",
+   "title_vi": "Bốn mùa miền Bắc",
+   "title_km": "រដូវទាំងបួននៅភាគខាងជើង",
+   "text_vi": "Miền Bắc Việt Nam có bốn mùa: xuân, hạ, thu, đông. Mùa đông Hà Nội khá lạnh. Miền Nam chỉ có mùa mưa và mùa khô, giống Campuchia.",
+   "text_km": "ភាគខាងជើងវៀតណាមមានរដូវបួន៖ រដូវផ្ការីក រដូវក្ដៅ រដូវស្លឹកឈើជ្រុះ និងរដូវរងា។ រដូវរងានៅហាណូយត្រជាក់គួរសម។ ភាគខាងត្បូងមានតែរដូវភ្លៀង និងរដូវប្រាំង ដូចកម្ពុជា។",
+   "image_brief_vi": "Bốn ô nhỏ cùng một con phố Hà Nội qua bốn mùa: hoa đào xuân, nắng hè, lá vàng thu, người mặc áo ấm mùa đông"
+  },
+  {
+   "unit": "unit_a1_08",
+   "image_key": "ao_dai",
+   "title_vi": "Áo dài",
+   "title_km": "អាវដាយ",
+   "text_vi": "Áo dài là trang phục truyền thống của Việt Nam. Nhiều nữ sinh trung học mặc áo dài trắng đến trường; người lớn mặc áo dài vào ngày Tết và ngày lễ.",
+   "text_km": "អាវដាយ គឺជាសម្លៀកបំពាក់ប្រពៃណីរបស់វៀតណាម។ សិស្សស្រីវិទ្យាល័យជាច្រើនពាក់អាវដាយពណ៌សទៅសាលា មនុស្សពេញវ័យពាក់អាវដាយនៅបុណ្យតេត (ចូលឆ្នាំវៀតណាម) និងថ្ងៃបុណ្យផ្សេងៗ។",
+   "image_brief_vi": "Nhóm nữ sinh trung học mặc áo dài trắng đạp xe trên đường có hàng cây, phong cách trưởng thành, không trẻ con"
+  }
+ ]
+}

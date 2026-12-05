@@ -1,0 +1,83 @@
+# Cấu hình Vbee Audio Factory (ARCHITECTURE §9). KHÔNG ghi khóa API vào file này.
+# Khóa đọc từ biến môi trường VBEE_APP_ID và VBEE_ACCESS_TOKEN, hoặc file --env-file
+# (mặc định ~/.config/camviet/vbee.env, nằm ngoài git).
+
+# Hai giọng: người học chọn trong app (Giọng nữ / Giọng nam). Khóa [voices.<voice>] = giá trị
+# cột `voice` trong registry. Giọng nào để trống voice_code thì lệnh generate với Vbee bỏ qua
+# (hoặc dừng nếu được chọn bằng --voice).
+default_voice = "female"
+
+[voices.female]
+# PO chọn 2026-12-04: HN - Mai Phương.
+voice_code = "hn_female_maiphuong_vdts_48k-fhg"
+# Nhãn ổn định ghi vào registry; đổi khi đổi giọng hoặc tốc độ: vbee_hn_<tên>_v1
+voice_id = "vbee_hn_maiphuong_v1"
+# Tốc độ đọc khi tạo (Vbee 0.25–1.9). PO chọn 0.9 cho cả 2 giọng sau khi nghe mẫu (2026-12-04).
+speed = 0.9
+approved_by = "Son Tung (PO)"
+approved_on = "2026-12-04"
+
+[voices.male]
+# PO chọn 2026-12-04: HN - Phú Thắng.
+voice_code = "hn_male_phuthang_stor80dt_48k-fhg"
+voice_id = "vbee_hn_phuthang_v1"
+speed = 0.9
+approved_by = "Son Tung (PO)"
+approved_on = "2026-12-04"
+
+[synthesis]
+api_base = "https://api.vbee.vn"
+# async: Batch API + hỏi trạng thái (gói Vbee hiện tại của PO không có Realtime: "not supported in user package").
+# sync: Realtime API, ≤ 300 ký tự, trả audio ngay (cần gói có Realtime).
+mode = "async"
+# Vbee bắt buộc trường này ở async; công cụ không dùng callback mà tự hỏi trạng thái.
+# example.com là tên miền dành riêng (RFC 2606), không ai nhận được callback.
+webhook_url = "https://example.com/camviet-vbee-callback"
+output_format = "wav"    # bản gốc lưu trữ: WAV
+# 0 = tần số cao nhất giọng hỗ trợ (Mai Phương chỉ nhận 8000/16000/22050 dù tên có "48k").
+sample_rate = 0
+requests_per_minute = 90
+max_retries = 4
+timeout_s = 60
+
+[slow]
+# P-007: mặc định nghe chậm bằng tốc độ phát của trình phát (0.75x). Bật nếu nghe thử thấy kém.
+# speed ở đây là hệ số nhân với tốc độ của từng giọng (0.9 × 0.75 ≈ 0.68).
+enabled = false
+speed = 0.75
+
+[loudness]
+target_lufs = -16.0
+true_peak_db = -1.5
+tolerance_lu = 1.0
+silence_threshold_db = -50
+lead_ms = 100
+tail_ms = 250
+
+[encode]
+codec = "libopus"
+bitrate_kbps = 24
+sample_rate = 48000
+extension = "opus"
+
+[qc]
+min_duration_ms = 250
+max_internal_silence_s = 1.5
+min_syllables_per_s = 0.8
+max_syllables_per_s = 7.0
+
+[paths]
+# Đường dẫn tương đối tính từ thư mục chứa file cấu hình này.
+content_dir = "../../content"
+lexicon = "lexicon.csv"
+# Kho bản gốc (WAV + thông tin yêu cầu), NGOÀI git. Sao lưu riêng (ổ ngoài / Drive).
+masters_dir = "~/CamViet/audio_masters"
+work_dir = "build"
+
+[compliance]
+# D-011: lưu tên gói trả phí, ảnh chụp điều khoản và hóa đơn tại thời điểm tạo audio phát hành.
+# Bản lưu nằm ở thư mục dự án chung (project files) app-cam-viet/vbee-records/.
+plan_name = "Vbee AIVoice Studio - VIP - Năm, 2.497.000đ, hạn 22/09/2027 (ảnh chụp gói: vbee-records/vbee_plan_VIP-Nam_2026-12-04.png)"
+# Ảnh chụp điều khoản (sửa đổi lần cuối 01/07/2026), chụp 2026-12-04. Đổi đường dẫn nếu chạy ở máy khác.
+terms_snapshot = "/mnt/project-files/app-cam-viet/vbee-records/vbee_terms_2026-12-04.pdf"
+invoices = ["/mnt/project-files/app-cam-viet/vbee-records/vbee_order_Studio-VIP-Nam_receipt.png"]  # email xác nhận đơn hàng Vbee

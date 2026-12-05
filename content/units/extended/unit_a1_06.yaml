@@ -1,0 +1,137 @@
+# EXTENDED · A1 Unit 6. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+# An toàn: chỉ triệu chứng nhẹ, thường gặp; luôn khuyên đi khám bác sĩ; không nêu tên hay liều thuốc.
+unit: unit_a1_06
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_016
+    objectives_vi:
+      - "Gọi tên các bộ phận cơ thể thường gặp."
+    objectives_km:
+      - "ហៅឈ្មោះផ្នែកនៃរាងកាយដែលប្រើញឹកញាប់។"
+    knowledge_points:
+      - id: kp_a1_016_01
+        type: vocab
+        explanation_vi: "Đau + bộ phận cơ thể: đau đầu, đau bụng, đau chân. Giống tiếng Khmer, \"đau\" đứng trước."
+        explanation_km: "Đau + ផ្នែករាងកាយ៖ đau đầu (ឈឺក្បាល), đau bụng (ឈឺពោះ), đau chân (ឈឺជើង)។ ដូចភាសាខ្មែរ \"ឈឺ\" នៅខាងមុខ។"
+        variants:
+          - { context_track: all, example_vi: "Tôi bị đau đầu.", example_km: "ខ្ញុំឈឺក្បាល។", audio: aud_vi_102601_v1 }
+          - { context_track: student, example_vi: "Đá bóng xong, mình bị đau chân.", example_km: "ទាត់បាល់រួច ខ្ញុំឈឺជើង។", audio: aud_vi_102602_v1 }
+          - { context_track: worker, example_vi: "Nhìn máy tính nhiều, tôi bị đau mắt.", example_km: "មើលកុំព្យូទ័រច្រើន ខ្ញុំឈឺភ្នែក។", audio: aud_vi_102603_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_016_01
+        type: match
+        prompt_km: "ផ្គូផ្គងផ្នែករាងកាយ"
+        pairs:
+          - { left: "đầu", right: "ក្បាល" }
+          - { left: "tay", right: "ដៃ" }
+          - { left: "chân", right: "ជើង" }
+          - { left: "bụng", right: "ពោះ" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_016_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000218_v1
+        options: [ { id: a, text: "ធ្មេញ" }, { id: b, text: "ត្រចៀក" }, { id: c, text: "មាត់" } ]
+        answer: [a]
+        explanation_km: "\"răng\" = ធ្មេញ។"
+        explanation_vi: "\"răng\" = ធ្មេញ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_017
+    objectives_vi:
+      - "Nói mình bị ốm, bị sốt, bị ho, và hỏi thăm sức khỏe người khác."
+    objectives_km:
+      - "និយាយថាខ្លួនឈឺ គ្រុនក្ដៅ ក្អក ហើយសួរសុខទុក្ខអ្នកដទៃ។"
+    knowledge_points:
+      - id: kp_a1_017_01
+        type: grammar
+        explanation_vi: "\"Bị\" đứng trước điều không tốt xảy ra với mình: bị ốm, bị sốt, bị cảm. Hỏi thăm: Bạn có khỏe không? / Bạn đỡ chưa?"
+        explanation_km: "\"Bị\" ដាក់ពីមុខរឿងមិនល្អដែលកើតមានចំពោះខ្លួន៖ bị ốm (ឈឺ), bị sốt (គ្រុនក្ដៅ), bị cảm (ផ្ដាសាយ)។ សួរសុខទុក្ខ៖ Bạn có khỏe không? / Bạn đỡ chưa? (ធូរហើយឬនៅ?)"
+        variants:
+          - { context_track: all, example_vi: "Tôi bị sốt và ho.", example_km: "ខ្ញុំគ្រុនក្ដៅ និងក្អក។", audio: aud_vi_102701_v1 }
+          - { context_track: student, example_vi: "Hôm qua bạn bị ốm à? Bạn đỡ chưa?", example_km: "ម្សិលមិញអ្នកឈឺមែនទេ? ធូរហើយឬនៅ?", audio: aud_vi_102702_v1 }
+          - { context_track: worker, example_vi: "Chị trông mệt quá. Chị có khỏe không?", example_km: "បងមើលទៅហត់ណាស់។ បងស្រួលខ្លួនទេ?", audio: aud_vi_102703_v1 }
+    dialogues:
+      - id: dlg_a1_017_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Mẹ", text_vi: "Con sao thế? Con bị ốm à?", text_km: "កូនយ៉ាងម៉េចហើយ? កូនឈឺមែនទេ?", audio: aud_vi_102704_v1 }
+          - { speaker: "Dara", text_vi: "Con bị cảm, hơi sốt một chút ạ.", text_km: "កូនផ្ដាសាយ ក្ដៅខ្លួនបន្តិច។", audio: aud_vi_102705_v1 }
+          - { speaker: "Mẹ", text_vi: "Con nghỉ ngơi và uống nhiều nước nhé.", text_km: "កូនសម្រាក ហើយផឹកទឹកឱ្យបានច្រើនណា។", audio: aud_vi_102706_v1 }
+    questions:
+      - id: q_a1_017_01
+        type: fill_blank
+        prompt_vi: "Tôi ____ sốt. (រឿងមិនល្អកើតមាន)"
+        answer: "bị"
+        explanation_km: "\"bị\" ដាក់ពីមុខរឿងមិនល្អ។"
+        explanation_vi: "\"bị\" đứng trước điều không tốt."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_017_02
+        type: mcq
+        prompt_km: "\"Bạn có khỏe không?\" មានន័យថា៖"
+        options: [ { id: a, text: "អ្នកសុខសប្បាយទេ?" }, { id: b, text: "អ្នកឈឺក្បាលទេ?" }, { id: c, text: "អ្នកទៅណា?" } ]
+        answer: [a]
+        explanation_km: "\"khỏe\" = សុខសប្បាយ មាំមួន។"
+        explanation_vi: "Câu hỏi thăm sức khỏe."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_018
+    objectives_vi:
+      - "Đi khám bác sĩ, mua thuốc ở hiệu thuốc."
+      - "Xin phép nghỉ học hoặc nghỉ làm khi bị ốm."
+    objectives_km:
+      - "ទៅពិនិត្យជាមួយគ្រូពេទ្យ និងទិញថ្នាំនៅឱសថស្ថាន។"
+      - "សុំច្បាប់ឈប់រៀន ឬឈប់ធ្វើការពេលឈឺ។"
+    knowledge_points:
+      - id: kp_a1_018_01
+        type: grammar
+        explanation_vi: "Xin phép lịch sự: Em xin phép + việc + ạ. Nói lý do bằng \"vì\": Em xin phép nghỉ học hôm nay vì em bị sốt ạ."
+        explanation_km: "សុំច្បាប់ដោយគួរសម៖ Em xin phép + រឿង + ạ។ ប្រាប់មូលហេតុដោយប្រើ \"vì\" (ព្រោះ)៖ Em xin phép nghỉ học hôm nay vì em bị sốt ạ។"
+        variants:
+          - { context_track: all, example_vi: "Nếu sốt cao, bạn nên đi khám bác sĩ.", example_km: "បើគ្រុនក្ដៅខ្លាំង អ្នកគួរទៅពិនិត្យជាមួយគ្រូពេទ្យ។", audio: aud_vi_102801_v1 }
+          - { context_track: student, example_vi: "Thưa cô, em xin phép nghỉ học hôm nay vì em bị sốt ạ.", example_km: "អ្នកគ្រូ ខ្ញុំសុំច្បាប់ឈប់រៀនថ្ងៃនេះ ព្រោះខ្ញុំគ្រុនក្ដៅ។", audio: aud_vi_102802_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, em xin phép nghỉ làm ngày mai để đi khám ạ.", example_km: "បង ខ្ញុំសុំច្បាប់ឈប់ធ្វើការថ្ងៃស្អែក ដើម្បីទៅពិនិត្យសុខភាព។", audio: aud_vi_102803_v1 }
+    dialogues:
+      - id: dlg_a1_018_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Chị ơi, em bị ho và đau họng.", text_km: "បង ខ្ញុំក្អក និងឈឺបំពង់ក។", audio: aud_vi_102804_v1 }
+          - { speaker: "Dược sĩ", text_vi: "Em bị lâu chưa? Có sốt không?", text_km: "ប្អូនឈឺយូរហើយឬនៅ? មានគ្រុនក្ដៅទេ?", audio: aud_vi_102805_v1 }
+          - { speaker: "Vanna", text_vi: "Hai ngày rồi ạ. Em không sốt.", text_km: "ពីរថ្ងៃហើយ។ ខ្ញុំមិនគ្រុនក្ដៅទេ។", audio: aud_vi_102806_v1 }
+          - { speaker: "Dược sĩ", text_vi: "Nếu ba ngày nữa chưa đỡ thì em đi khám bác sĩ nhé.", text_km: "បើបីថ្ងៃទៀតមិនទាន់ធូរ ប្អូនទៅពិនិត្យជាមួយគ្រូពេទ្យណា។", audio: aud_vi_102807_v1 }
+    questions:
+      - id: q_a1_018_01
+        type: mcq
+        prompt_km: "តើកន្លែងណាលក់ថ្នាំ?"
+        options: [ { id: a, text: "hiệu thuốc" }, { id: b, text: "siêu thị" }, { id: c, text: "căng tin" } ]
+        answer: [a]
+        explanation_km: "\"hiệu thuốc\" = ឱសថស្ថាន។"
+        explanation_vi: "Mua thuốc ở hiệu thuốc."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_018_02
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំសុំច្បាប់ឈប់រៀន"
+        tokens: ["xin phép", "Em", "nghỉ học"]
+        answer: "Em xin phép nghỉ học"
+        explanation_km: "Em xin phép + រឿង។"
+        explanation_vi: "Em xin phép + việc."
+        context_track: student
+        difficulty: 2
+      - id: q_a1_018_03
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំសុំច្បាប់ឈប់ធ្វើការ"
+        tokens: ["xin phép", "Em", "nghỉ làm"]
+        answer: "Em xin phép nghỉ làm"
+        explanation_km: "Em xin phép + រឿង។"
+        explanation_vi: "Em xin phép + việc."
+        context_track: worker
+        difficulty: 2

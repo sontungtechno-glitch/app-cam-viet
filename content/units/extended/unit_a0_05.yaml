@@ -130,7 +130,7 @@ lessons:
         lines:
           - { speaker: "Cô giáo", text_vi: "Các em đọc bài một.", text_km: "សិស្សៗ អានមេរៀនទីមួយ។", audio: aud_vi_100418_v1 }
           - { speaker: "Sokha", text_vi: "Thưa cô, em không hiểu ạ.", text_km: "អ្នកគ្រូ ខ្ញុំមិនយល់ទេ។", audio: aud_vi_100419_v1 }
-          - { speaker: "Cô giáo", text_vi: "Không sao. Cô nhắc lại nhé.", text_km: "មិនអីទេ។ អ្នកគ្រូនិយាយម្ដងទៀត។", audio: aud_vi_100420_v1 }
+          - { speaker: "Cô giáo", text_vi: "Không sao. Cô nhắc lại nhé.", text_km: "មិនអីទេ។ អ្នកគ្រូនិយាយម្ដងទៀតណា។", audio: aud_vi_100420_v1 }
       - id: dlg_a0_012_02
         scenario: work
         context_track: worker

@@ -57,6 +57,12 @@ interface ProgressDao {
     @Upsert suspend fun upsertItem(m: ItemMemory)
     @Query("DELETE FROM item_memory WHERE item_id = :id") suspend fun deleteItem(id: String)
 
+    @Query("SELECT * FROM item_memory WHERE item_id IN (:ids)") suspend fun itemsByIds(ids: List<String>): List<ItemMemory>
+    @Query("SELECT * FROM item_memory WHERE hidden = 0 AND due_at <= :now ORDER BY due_at LIMIT :limit")
+    suspend fun dueItems(now: Long, limit: Int): List<ItemMemory>
+    @Query("SELECT COUNT(*) FROM item_memory WHERE hidden = 0 AND due_at <= :now") suspend fun countDue(now: Long): Int
+    @Query("SELECT ts FROM study_event WHERE ts >= :since") suspend fun eventTimesSince(since: Long): List<Long>
+
     @Insert(onConflict = OnConflictStrategy.ABORT) suspend fun insertEvent(e: StudyEvent)
     @Query("DELETE FROM study_event WHERE ts < :before") suspend fun pruneEvents(before: Long)
 }
