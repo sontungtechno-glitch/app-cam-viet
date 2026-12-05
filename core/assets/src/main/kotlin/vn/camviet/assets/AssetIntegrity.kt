@@ -36,7 +36,9 @@ class AssetIntegrity(private val context: Context, private val locator: PackLoca
     fun isPlayable(pack: String, file: ManifestFile): Boolean {
         val key = "$pack/${file.path}"
         if (key in verifiedThisRun) return true
-        val problem = verifier(pack)?.checkFile(file) ?: return false.also { }
+        // Pack not on the device: not playable. Otherwise null from checkFile means the file is fine.
+        val verifier = verifier(pack) ?: return false
+        val problem = verifier.checkFile(file)
         return if (problem == null) { verifiedThisRun += key; true } else { record(listOf(problem)); false }
     }
 

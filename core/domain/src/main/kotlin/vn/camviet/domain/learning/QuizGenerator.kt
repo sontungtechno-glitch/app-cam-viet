@@ -51,6 +51,8 @@ data class QuizQuestion(
     val explanationVi: String? = null,
     /** True when the outcome feeds spaced repetition (generated vocabulary questions). */
     val srsItem: Boolean = false,
+    /** Picture shown with the prompt (word-for-meaning questions on illustrated words). */
+    val image: ImageRef? = null,
 ) {
     /** The answer to show after a miss. */
     val correctAnswerText: String
@@ -163,6 +165,8 @@ class QuizGenerator(private val random: Random = Random.Default, private val opt
             options = options,
             correctOptionId = options.first { it.text == correct }.id,
             srsItem = true,
+            // The picture shows the meaning, so it only helps where the meaning is the prompt.
+            image = if (kind == QuestionKind.WORD_FOR_MEANING) card.image else null,
         )
     }
 

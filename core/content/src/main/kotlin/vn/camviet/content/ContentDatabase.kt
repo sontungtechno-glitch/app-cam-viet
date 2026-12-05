@@ -71,6 +71,9 @@ interface ContentDao {
     @Query("SELECT * FROM question WHERE lesson_id = :lessonId ORDER BY ord")
     suspend fun questions(lessonId: String): List<QuestionEntity>
 
+    @Query("SELECT * FROM image_asset WHERE image_id IN (:ids)")
+    suspend fun images(ids: List<String>): List<ImageAssetEntity>
+
     @Query("SELECT * FROM audio_asset WHERE audio_id = :audioId")
     suspend fun audio(audioId: String): AudioAssetEntity?
 

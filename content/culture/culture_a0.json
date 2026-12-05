@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "level": "lvl_a0",
+ "review": {
+  "vi": "approved",
+  "km": "draft_needs_native_review"
+ },
+ "note": "Góc văn hóa A0 (trước đây viết cứng trong app). image_key: ảnh cv_culture_<key> trong app.",
+ "notes": [
+  {
+   "unit": "unit_a0_01",
+   "image_key": "greeting",
+   "title_vi": "Khoanh tay chào người lớn",
+   "title_km": "អោបដៃជម្រាបសួរមនុស្សចាស់",
+   "text_vi": "Ở Việt Nam, trẻ em và học sinh thường khoanh tay, hơi cúi đầu khi chào ông bà, thầy cô.",
+   "text_km": "នៅវៀតណាម កុមារ និងសិស្សតែងអោបដៃ ហើយឱនក្បាលបន្តិច ពេលជម្រាបសួរជីដូនជីតា និងគ្រូ។"
+  },
+  {
+   "unit": "unit_a0_02",
+   "image_key": "family_meal",
+   "title_vi": "Bữa cơm gia đình",
+   "title_km": "អាហាររួមគ្រួសារ",
+   "text_vi": "Cả nhà quây quần bên mâm cơm. Con cháu mời và xới cơm cho ông bà trước, bằng hai tay.",
+   "text_km": "សមាជិកគ្រួសារជួបជុំគ្នាជុំវិញថាសបាយ។ កូនចៅអញ្ជើញ និងដួសបាយជូនជីដូនជីតាមុនគេ ដោយប្រើដៃទាំងពីរ។"
+  },
+  {
+   "unit": "unit_a0_03",
+   "image_key": "floating_market",
+   "title_vi": "Chợ nổi miền Tây",
+   "title_km": "ផ្សារលើទឹក តំបន់ដីសណ្ដមេគង្គ",
+   "text_vi": "Ở chợ nổi, mỗi ghe treo hàng mẫu lên cây sào cao (cây bẹo) để người mua nhìn từ xa biết ghe bán gì.",
+   "text_km": "នៅផ្សារលើទឹក ទូកនីមួយៗព្យួរទំនិញគំរូលើបង្គោលខ្ពស់ (cây bẹo) ដើម្បីឲ្យអ្នកទិញមើលពីចម្ងាយដឹងថាទូកនោះលក់អ្វី។"
+  },
+  {
+   "unit": "unit_a0_04",
+   "image_key": "tet",
+   "title_vi": "Chúc Tết và lì xì",
+   "title_km": "ជូនពរឆ្នាំថ្មី និងអាំងប៉ាវ",
+   "text_vi": "Sáng mùng Một Tết, con cháu chúc Tết ông bà; ông bà mừng tuổi bằng phong bao đỏ (lì xì).",
+   "text_km": "ព្រឹកថ្ងៃទីមួយនៃបុណ្យតេត កូនចៅជូនពរជីដូនជីតា ហើយជីដូនជីតាឲ្យលុយក្នុងស្រោមក្រហម (lì xì)។"
+  },
+  {
+   "unit": "unit_a0_05",
+   "image_key": "teachers_day",
+   "title_vi": "Ngày Nhà giáo Việt Nam (20/11)",
+   "title_km": "ទិវាគ្រូបង្រៀនវៀតណាម (២០ វិច្ឆិកា)",
+   "text_vi": "Ngày 20 tháng 11, học sinh tặng hoa và chúc mừng thầy cô.",
+   "text_km": "នៅថ្ងៃទី ២០ ខែវិច្ឆិកា សិស្សជូនផ្កា និងជូនពរដល់គ្រូ។"
+  }
+ ]
+}

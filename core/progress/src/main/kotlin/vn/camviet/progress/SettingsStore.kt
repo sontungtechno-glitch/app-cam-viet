@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
@@ -34,11 +35,27 @@ class SettingsStore(private val store: DataStore<Preferences>) {
         store.edit { it[CONTEXT] = value.track }
     }
 
+    /** Earned badges as "id:millis" (kept for good; part of Auto Backup with the rest of this file). */
+    suspend fun badges(): Set<String> = store.data.first()[BADGES].orEmpty()
+
+    suspend fun addBadges(values: Set<String>) {
+        store.edit { it[BADGES] = it[BADGES].orEmpty() + values }
+    }
+
+    /** Phrasebook situations the learner has opened (badge "Tự tin giao tiếp"). */
+    suspend fun situationsOpened(): Set<String> = store.data.first()[SITUATIONS].orEmpty()
+
+    suspend fun markSituationOpened(id: String) {
+        store.edit { it[SITUATIONS] = it[SITUATIONS].orEmpty() + id }
+    }
+
     companion object {
         /** Must stay "settings": the backup rules name datastore/settings.preferences_pb. */
         const val FILE = "settings"
         private val CONTEXT = stringPreferencesKey("context_preference")
         private val VOICE = stringPreferencesKey("voice")
+        private val BADGES = stringSetPreferencesKey("badges")
+        private val SITUATIONS = stringSetPreferencesKey("phrase_situations_opened")
         private val Context.settingsDataStore by preferencesDataStore(FILE)
 
         fun of(context: Context) = SettingsStore(context.applicationContext.settingsDataStore)
