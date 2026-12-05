@@ -4,6 +4,18 @@ import android.app.Application
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+import vn.camviet.domain.learning.Voice
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import vn.camviet.app.data.OfflineLearningRepository
+import vn.camviet.domain.learning.LearningRepository
+import vn.camviet.progress.ProgressRepository
+import vn.camviet.progress.SettingsStore
 import vn.camviet.ads.AdsGateway
 import vn.camviet.assets.AssetIntegrity
 import vn.camviet.assets.PackLocator
@@ -32,13 +44,39 @@ class CamVietApp : Application() {
     val progressDb by lazy { ProgressDbFactory.open(this) }
     val packLocator by lazy { PackLocator(this) }
     val assetIntegrity by lazy { AssetIntegrity(this, packLocator) }
+    val settings by lazy { SettingsStore.of(this) }
+
+    /** Reading voice for the player (main thread reads it on every play). */
+    val voice: StateFlow<Voice> by lazy {
+        settings.voice
+            .onEach { if (it == Voice.MALE) withContext(Dispatchers.IO) { packLocator.requestIfMissing(MALE_VOICE_PACK) } }
+            .stateIn(appScope, SharingStarted.Eagerly, Voice.DEFAULT)
+    }
     val ads by lazy { AdsGateway(this, ADMOB_APP_ID, appScope) }
 
+    /** Offline learning data for every screen (content.db + progress.db). */
+    val learning: LearningRepository by lazy {
+        OfflineLearningRepository(
+            content = { contentRepository() },
+            progress = { progressRepository() },
+            contextPreference = { settings.contextPreference() },
+        )
+    }
+
+    private val progressRepo by lazy { ProgressRepository(progressDb) }
+
+    /** Opening progress.db may copy a backup before a migration: never on the main thread. */
+    suspend fun progressRepository(): ProgressRepository = withContext(Dispatchers.IO) { progressRepo }
+
     @Volatile private var content: ContentRepository? = null
+    private val contentLock = Mutex()
 
     /** TECH_DESIGN_PHASE1 §2.3 – runs on IO; never touches the network. */
-    suspend fun contentRepository(): ContentRepository {
-        content?.let { return it }
+    suspend fun contentRepository(): ContentRepository = content ?: contentLock.withLock {
+        content ?: withContext(Dispatchers.IO) { installContent() }
+    }
+
+    private suspend fun installContent(): ContentRepository {
         val result = contentInstaller.ensureActive(BundledContentDbSource(this))
         val repo = ContentRepository(ContentDatabase.open(this, result.dbFile.toFile()))
         if (result is InstallResult.Installed) ProgressReconciler(progressDb).reconcile(repo.idRemapper())
@@ -48,6 +86,9 @@ class CamVietApp : Application() {
     }
 
     companion object {
+        /** Fast-follow pack with the male voice (female ships in pack_core). */
+        const val MALE_VOICE_PACK = "pack_voice_male"
+
         // Sample ID; replaced by the real one via manifest placeholder + BuildConfig at T5-01.
         const val ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"
     }
