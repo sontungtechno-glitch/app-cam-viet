@@ -114,9 +114,11 @@ class StudyViewModelTest {
 
     @Test fun `listening question - no auto-play, answer only after Play`() {
         var checked = 0
+        // Every word has a clip, so the generator makes listening questions.
+        val voiced = cards.mapIndexed { i, c -> c.copy(audio = AudioRef.single("aud_vi_00000${i + 1}_v1", "pack_core", "audio/01/$i.opus", "x", 1, 900)) }
         for (seed in 1..30) {
             val player = FakePlayer()
-            val vm = StudyViewModel(FakeRepo(cards), player, StudyMode.Lesson("les_a0_001"), random = Random(seed))
+            val vm = StudyViewModel(FakeRepo(voiced), player, StudyMode.Lesson("les_a0_001"), random = Random(seed))
             vm.startQuiz()
             while (true) {
                 val p = vm.ui.value.phase as? StudySession.Phase.Quiz ?: break
