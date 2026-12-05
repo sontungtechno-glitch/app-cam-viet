@@ -1,85 +1,85 @@
 image_id,file,alt_km,alt_vi,review_status,context_track,style,brief_vi
-img_000001,img_000001.webp,ត្រី,con cá,planned,all,flat_vector_v1,"Một con cá tươi trên đĩa, nhìn nghiêng, nền trơn"
-img_000002,img_000002.webp,មួក,cái mũ,planned,all,flat_vector_v1,"Mũ lưỡi trai đơn giản, màu trung tính"
-img_000003,img_000003.webp,ផ្ទះ,ngôi nhà,planned,all,flat_vector_v1,"Nhà phố Việt Nam hai tầng, mặt tiền"
-img_000004,img_000004.webp,បាយ,bát cơm,planned,all,flat_vector_v1,"Bát cơm trắng với đôi đũa"
-img_000005,img_000005.webp,ទឹកដោះគោ,hộp sữa,planned,all,flat_vector_v1,"Hộp sữa giấy và ly sữa"
-img_000006,img_000006.webp,ផឺ,bát phở,planned,all,flat_vector_v1,"Bát phở bò có rau thơm, nhìn từ trên xuống"
-img_000007,img_000007.webp,គ្រួសារ,gia đình,planned,all,flat_vector_v1,"Gia đình bốn người (bố, mẹ, hai con tuổi teen), phong cách trưởng thành, không trẻ con"
-img_000008,img_000008.webp,សិស្ស,học sinh,planned,student,flat_vector_v1,"Học sinh trung học (15-17 tuổi) đeo ba lô, đồng phục áo trắng"
-img_000009,img_000009.webp,គ្រូបង្រៀន,giáo viên,planned,all,flat_vector_v1,"Giáo viên đứng cạnh bảng, tay cầm sách"
-img_000010,img_000010.webp,កម្មករ,công nhân,planned,worker,flat_vector_v1,"Công nhân nhà máy đội mũ bảo hộ, áo phản quang"
-img_000011,img_000011.webp,បុគ្គលិក,nhân viên,planned,worker,flat_vector_v1,"Nhân viên văn phòng ngồi bàn làm việc với máy tính"
-img_000012,img_000012.webp,សៀវភៅ,quyển sách,planned,all,flat_vector_v1,"Quyển sách đóng, bìa một màu"
-img_000013,img_000013.webp,ប៊ិច,cái bút,planned,all,flat_vector_v1,"Bút bi"
-img_000014,img_000014.webp,សៀវភៅសរសេរ,quyển vở,planned,student,flat_vector_v1,"Quyển vở kẻ ô mở ra"
-img_000015,img_000015.webp,តុ,cái bàn,planned,all,flat_vector_v1,"Bàn gỗ đơn giản"
-img_000016,img_000016.webp,កុំព្យូទ័រ,máy tính,planned,all,flat_vector_v1,"Máy tính xách tay mở"
-img_000017,img_000017.webp,ទូរស័ព្ទ,điện thoại,planned,all,flat_vector_v1,"Điện thoại thông minh, màn hình trống"
-img_000018,img_000018.webp,សួស្តី,xin chào,planned,all,flat_vector_v1,Minh họa cho từ: xin chào
-img_000019,img_000019.webp,អរគុណ,cảm ơn,planned,all,flat_vector_v1,Minh họa cho từ: cảm ơn
-img_000020,img_000020.webp,លាហើយ,tạm biệt,planned,all,flat_vector_v1,Minh họa cho từ: tạm biệt
-img_000021,img_000021.webp,បាទ / ចាស,vâng,planned,all,flat_vector_v1,Minh họa cho từ: vâng
-img_000022,img_000022.webp,ទេ,không,planned,all,flat_vector_v1,Minh họa cho từ: không
-img_000023,img_000023.webp,ជម្រាបសួរបង (ប្រុស),chào anh,planned,all,flat_vector_v1,Minh họa cho từ: chào anh
-img_000024,img_000024.webp,ជម្រាបសួរបង (ស្រី),chào chị,planned,all,flat_vector_v1,Minh họa cho từ: chào chị
-img_000025,img_000025.webp,សួស្តីប្អូន,chào em,planned,all,flat_vector_v1,Minh họa cho từ: chào em
-img_000026,img_000026.webp,ខ្ញុំ,tôi,planned,all,flat_vector_v1,Minh họa cho từ: tôi
-img_000027,img_000027.webp,អ្នក / មិត្ត,bạn,planned,all,flat_vector_v1,Minh họa cho từ: bạn
-img_000028,img_000028.webp,ឈ្មោះ,tên,planned,all,flat_vector_v1,Minh họa cho từ: tên
-img_000029,img_000029.webp,គឺ / ជា,là,planned,all,flat_vector_v1,Minh họa cho từ: là
-img_000030,img_000030.webp,ជនជាតិកម្ពុជា,người Campuchia,planned,all,flat_vector_v1,Minh họa cho từ: người Campuchia
-img_000031,img_000031.webp,ជនជាតិវៀតណាម,người Việt Nam,planned,all,flat_vector_v1,Minh họa cho từ: người Việt Nam
-img_000032,img_000032.webp,រីករាយដែលបានជួបអ្នក,rất vui được gặp bạn,planned,all,flat_vector_v1,Minh họa cho từ: rất vui được gặp bạn
-img_000033,img_000033.webp,តើអ្នកឈ្មោះអ្វី?,tên bạn là gì?,planned,all,flat_vector_v1,Minh họa cho từ: tên bạn là gì?
-img_000034,img_000034.webp,សុំទោស,xin lỗi,planned,all,flat_vector_v1,Minh họa cho từ: xin lỗi
-img_000035,img_000035.webp,មិនអីទេ,không sao,planned,all,flat_vector_v1,Minh họa cho từ: không sao
-img_000036,img_000036.webp,អរគុណច្រើន,cảm ơn nhiều,planned,all,flat_vector_v1,Minh họa cho từ: cảm ơn nhiều
-img_000037,img_000037.webp,មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ),không có gì,planned,all,flat_vector_v1,Minh họa cho từ: không có gì
-img_000038,img_000038.webp,សូម / សូមមេត្តា,làm ơn,planned,all,flat_vector_v1,Minh họa cho từ: làm ơn
-img_000039,img_000039.webp,បី,ba,planned,all,flat_vector_v1,Minh họa cho từ: ba
-img_000040,img_000040.webp,យាយ / ជីដូន,bà,planned,all,flat_vector_v1,Minh họa cho từ: bà
-img_000041,img_000041.webp,ទាំងអស់,cả,planned,all,flat_vector_v1,Minh họa cho từ: cả
-img_000042,img_000042.webp,ម្ដាយ,mẹ,planned,all,flat_vector_v1,Minh họa cho từ: mẹ
-img_000043,img_000043.webp,ទៅ,đi,planned,all,flat_vector_v1,Minh họa cho từ: đi
-img_000044,img_000044.webp,គេង,ngủ,planned,all,flat_vector_v1,Minh họa cho từ: ngủ
-img_000045,img_000045.webp,មួយ,một,planned,all,flat_vector_v1,Minh họa cho từ: một
-img_000046,img_000046.webp,ពីរ,hai,planned,all,flat_vector_v1,Minh họa cho từ: hai
-img_000047,img_000047.webp,បួន,bốn,planned,all,flat_vector_v1,Minh họa cho từ: bốn
-img_000048,img_000048.webp,ប្រាំ,năm,planned,all,flat_vector_v1,Minh họa cho từ: năm
-img_000049,img_000049.webp,ប្រាំមួយ,sáu,planned,all,flat_vector_v1,Minh họa cho từ: sáu
-img_000050,img_000050.webp,ប្រាំពីរ,bảy,planned,all,flat_vector_v1,Minh họa cho từ: bảy
-img_000051,img_000051.webp,ប្រាំបី,tám,planned,all,flat_vector_v1,Minh họa cho từ: tám
-img_000052,img_000052.webp,ប្រាំបួន,chín,planned,all,flat_vector_v1,Minh họa cho từ: chín
-img_000053,img_000053.webp,ដប់,mười,planned,all,flat_vector_v1,Minh họa cho từ: mười
-img_000054,img_000054.webp,ប៉ុន្មាន,bao nhiêu,planned,all,flat_vector_v1,Minh họa cho từ: bao nhiêu
-img_000055,img_000055.webp,ប៉ុន្មាន (ចំនួនតិច),mấy,planned,all,flat_vector_v1,Minh họa cho từ: mấy
-img_000056,img_000056.webp,លុយ,tiền,planned,all,flat_vector_v1,Minh họa cho từ: tiền
-img_000057,img_000057.webp,ពាន់,nghìn,planned,all,flat_vector_v1,Minh họa cho từ: nghìn
-img_000058,img_000058.webp,ដុង (រូបិយប័ណ្ណវៀតណាម),đồng,planned,all,flat_vector_v1,Minh họa cho từ: đồng
-img_000059,img_000059.webp,លេខទូរស័ព្ទ,số điện thoại,planned,all,flat_vector_v1,Minh họa cho từ: số điện thoại
-img_000060,img_000060.webp,ថ្នាក់,lớp,planned,student,flat_vector_v1,Minh họa cho từ: lớp
-img_000061,img_000061.webp,ម៉ោង,giờ,planned,worker,flat_vector_v1,Minh họa cho từ: giờ
-img_000062,img_000062.webp,បង (ប្រុស),anh,planned,all,flat_vector_v1,Minh họa cho từ: anh
-img_000063,img_000063.webp,បង (ស្រី),chị,planned,all,flat_vector_v1,Minh họa cho từ: chị
-img_000064,img_000064.webp,ប្អូន,em,planned,all,flat_vector_v1,Minh họa cho từ: em
-img_000065,img_000065.webp,តា / លោក,ông,planned,all,flat_vector_v1,Minh họa cho từ: ông
-img_000066,img_000066.webp,អ្នកគ្រូ (ស្រី) / មីង,cô,planned,all,flat_vector_v1,Minh họa cho từ: cô
-img_000067,img_000067.webp,ឪពុក,bố,planned,all,flat_vector_v1,Minh họa cho từ: bố
-img_000068,img_000068.webp,បងប្រុស,anh trai,planned,all,flat_vector_v1,Minh họa cho từ: anh trai
-img_000069,img_000069.webp,បងស្រី,chị gái,planned,all,flat_vector_v1,Minh họa cho từ: chị gái
-img_000070,img_000070.webp,ប្អូនប្រុស,em trai,planned,all,flat_vector_v1,Minh họa cho từ: em trai
-img_000071,img_000071.webp,ប្អូនស្រី,em gái,planned,all,flat_vector_v1,Minh họa cho từ: em gái
-img_000072,img_000072.webp,មាន,có,planned,all,flat_vector_v1,Minh họa cho từ: có
-img_000073,img_000073.webp,និស្សិត,sinh viên,planned,student,flat_vector_v1,Minh họa cho từ: sinh viên
-img_000074,img_000074.webp,ទៅរៀន,đi học,planned,student,flat_vector_v1,Minh họa cho từ: đi học
-img_000075,img_000075.webp,ទៅធ្វើការ,đi làm,planned,worker,flat_vector_v1,Minh họa cho từ: đi làm
-img_000076,img_000076.webp,តើអ្នកធ្វើការងារអ្វី?,bạn làm nghề gì?,planned,all,flat_vector_v1,Minh họa cho từ: bạn làm nghề gì?
-img_000077,img_000077.webp,នេះជាអ្វី?,cái này là gì?,planned,all,flat_vector_v1,Minh họa cho từ: cái này là gì?
-img_000078,img_000078.webp,ស្ដាប់,nghe,planned,all,flat_vector_v1,Minh họa cho từ: nghe
-img_000079,img_000079.webp,និយាយ,nói,planned,all,flat_vector_v1,Minh họa cho từ: nói
-img_000080,img_000080.webp,អាន,đọc,planned,all,flat_vector_v1,Minh họa cho từ: đọc
-img_000081,img_000081.webp,សរសេរ,viết,planned,all,flat_vector_v1,Minh họa cho từ: viết
-img_000082,img_000082.webp,និយាយម្ដងទៀត,nhắc lại,planned,all,flat_vector_v1,Minh họa cho từ: nhắc lại
-img_000083,img_000083.webp,ខ្ញុំមិនយល់ទេ,tôi không hiểu,planned,all,flat_vector_v1,Minh họa cho từ: tôi không hiểu
-img_000084,img_000084.webp,សូមនិយាយយឺតៗ,nói chậm thôi,planned,all,flat_vector_v1,Minh họa cho từ: nói chậm thôi
+img_000001,img_000001.webp,ត្រី,con cá,generated,all,flat_vector_v1,"Một con cá tươi trên đĩa, nhìn nghiêng, nền trơn"
+img_000002,img_000002.webp,មួក,cái mũ,generated,all,flat_vector_v1,"Mũ lưỡi trai đơn giản, màu trung tính"
+img_000003,img_000003.webp,ផ្ទះ,ngôi nhà,generated,all,flat_vector_v1,"Nhà phố Việt Nam hai tầng, mặt tiền"
+img_000004,img_000004.webp,បាយ,bát cơm,generated,all,flat_vector_v1,"Bát cơm trắng với đôi đũa"
+img_000005,img_000005.webp,ទឹកដោះគោ,hộp sữa,generated,all,flat_vector_v1,"Hộp sữa giấy và ly sữa"
+img_000006,img_000006.webp,ផឺ,bát phở,generated,all,flat_vector_v1,"Bát phở bò có rau thơm, nhìn từ trên xuống"
+img_000007,img_000007.webp,គ្រួសារ,gia đình,generated,all,flat_vector_v1,"Gia đình bốn người (bố, mẹ, hai con tuổi teen), phong cách trưởng thành, không trẻ con"
+img_000008,img_000008.webp,សិស្ស,học sinh,generated,student,flat_vector_v1,"Học sinh trung học (15-17 tuổi) đeo ba lô, đồng phục áo trắng"
+img_000009,img_000009.webp,គ្រូបង្រៀន,giáo viên,generated,all,flat_vector_v1,"Giáo viên đứng cạnh bảng, tay cầm sách"
+img_000010,img_000010.webp,កម្មករ,công nhân,generated,worker,flat_vector_v1,"Công nhân nhà máy đội mũ bảo hộ, áo phản quang"
+img_000011,img_000011.webp,បុគ្គលិក,nhân viên,generated,worker,flat_vector_v1,"Nhân viên văn phòng ngồi bàn làm việc với máy tính"
+img_000012,img_000012.webp,សៀវភៅ,quyển sách,generated,all,flat_vector_v1,"Quyển sách đóng, bìa một màu"
+img_000013,img_000013.webp,ប៊ិច,cái bút,generated,all,flat_vector_v1,"Bút bi"
+img_000014,img_000014.webp,សៀវភៅសរសេរ,quyển vở,generated,student,flat_vector_v1,"Quyển vở kẻ ô mở ra"
+img_000015,img_000015.webp,តុ,cái bàn,generated,all,flat_vector_v1,"Bàn gỗ đơn giản"
+img_000016,img_000016.webp,កុំព្យូទ័រ,máy tính,generated,all,flat_vector_v1,"Máy tính xách tay mở"
+img_000017,img_000017.webp,ទូរស័ព្ទ,điện thoại,generated,all,flat_vector_v1,"Điện thoại thông minh, màn hình trống"
+img_000018,img_000018.webp,សួស្តី,xin chào,generated,all,flat_vector_v1,Minh họa cho từ: xin chào
+img_000019,img_000019.webp,អរគុណ,cảm ơn,generated,all,flat_vector_v1,Minh họa cho từ: cảm ơn
+img_000020,img_000020.webp,លាហើយ,tạm biệt,generated,all,flat_vector_v1,Minh họa cho từ: tạm biệt
+img_000021,img_000021.webp,បាទ / ចាស,vâng,generated,all,flat_vector_v1,Minh họa cho từ: vâng
+img_000022,img_000022.webp,ទេ,không,generated,all,flat_vector_v1,Minh họa cho từ: không
+img_000023,img_000023.webp,ជម្រាបសួរបង (ប្រុស),chào anh,generated,all,flat_vector_v1,Minh họa cho từ: chào anh
+img_000024,img_000024.webp,ជម្រាបសួរបង (ស្រី),chào chị,generated,all,flat_vector_v1,Minh họa cho từ: chào chị
+img_000025,img_000025.webp,សួស្តីប្អូន,chào em,generated,all,flat_vector_v1,Minh họa cho từ: chào em
+img_000026,img_000026.webp,ខ្ញុំ,tôi,generated,all,flat_vector_v1,Minh họa cho từ: tôi
+img_000027,img_000027.webp,អ្នក / មិត្ត,bạn,generated,all,flat_vector_v1,Minh họa cho từ: bạn
+img_000028,img_000028.webp,ឈ្មោះ,tên,generated,all,flat_vector_v1,Minh họa cho từ: tên
+img_000029,img_000029.webp,គឺ / ជា,là,generated,all,flat_vector_v1,Minh họa cho từ: là
+img_000030,img_000030.webp,ជនជាតិកម្ពុជា,người Campuchia,generated,all,flat_vector_v1,Minh họa cho từ: người Campuchia
+img_000031,img_000031.webp,ជនជាតិវៀតណាម,người Việt Nam,generated,all,flat_vector_v1,Minh họa cho từ: người Việt Nam
+img_000032,img_000032.webp,រីករាយដែលបានជួបអ្នក,rất vui được gặp bạn,generated,all,flat_vector_v1,Minh họa cho từ: rất vui được gặp bạn
+img_000033,img_000033.webp,តើអ្នកឈ្មោះអ្វី?,tên bạn là gì?,generated,all,flat_vector_v1,Minh họa cho từ: tên bạn là gì?
+img_000034,img_000034.webp,សុំទោស,xin lỗi,generated,all,flat_vector_v1,Minh họa cho từ: xin lỗi
+img_000035,img_000035.webp,មិនអីទេ,không sao,generated,all,flat_vector_v1,Minh họa cho từ: không sao
+img_000036,img_000036.webp,អរគុណច្រើន,cảm ơn nhiều,generated,all,flat_vector_v1,Minh họa cho từ: cảm ơn nhiều
+img_000037,img_000037.webp,មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ),không có gì,generated,all,flat_vector_v1,Minh họa cho từ: không có gì
+img_000038,img_000038.webp,សូម / សូមមេត្តា,làm ơn,generated,all,flat_vector_v1,Minh họa cho từ: làm ơn
+img_000039,img_000039.webp,បី,ba,generated,all,flat_vector_v1,Minh họa cho từ: ba
+img_000040,img_000040.webp,យាយ / ជីដូន,bà,generated,all,flat_vector_v1,Minh họa cho từ: bà
+img_000041,img_000041.webp,ទាំងអស់,cả,generated,all,flat_vector_v1,Minh họa cho từ: cả
+img_000042,img_000042.webp,ម្ដាយ,mẹ,generated,all,flat_vector_v1,Minh họa cho từ: mẹ
+img_000043,img_000043.webp,ទៅ,đi,generated,all,flat_vector_v1,Minh họa cho từ: đi
+img_000044,img_000044.webp,គេង,ngủ,generated,all,flat_vector_v1,Minh họa cho từ: ngủ
+img_000045,img_000045.webp,មួយ,một,generated,all,flat_vector_v1,Minh họa cho từ: một
+img_000046,img_000046.webp,ពីរ,hai,generated,all,flat_vector_v1,Minh họa cho từ: hai
+img_000047,img_000047.webp,បួន,bốn,generated,all,flat_vector_v1,Minh họa cho từ: bốn
+img_000048,img_000048.webp,ប្រាំ,năm,generated,all,flat_vector_v1,Minh họa cho từ: năm
+img_000049,img_000049.webp,ប្រាំមួយ,sáu,generated,all,flat_vector_v1,Minh họa cho từ: sáu
+img_000050,img_000050.webp,ប្រាំពីរ,bảy,generated,all,flat_vector_v1,Minh họa cho từ: bảy
+img_000051,img_000051.webp,ប្រាំបី,tám,generated,all,flat_vector_v1,Minh họa cho từ: tám
+img_000052,img_000052.webp,ប្រាំបួន,chín,generated,all,flat_vector_v1,Minh họa cho từ: chín
+img_000053,img_000053.webp,ដប់,mười,generated,all,flat_vector_v1,Minh họa cho từ: mười
+img_000054,img_000054.webp,ប៉ុន្មាន,bao nhiêu,generated,all,flat_vector_v1,Minh họa cho từ: bao nhiêu
+img_000055,img_000055.webp,ប៉ុន្មាន (ចំនួនតិច),mấy,generated,all,flat_vector_v1,Minh họa cho từ: mấy
+img_000056,img_000056.webp,លុយ,tiền,generated,all,flat_vector_v1,Minh họa cho từ: tiền
+img_000057,img_000057.webp,ពាន់,nghìn,generated,all,flat_vector_v1,Minh họa cho từ: nghìn
+img_000058,img_000058.webp,ដុង (រូបិយប័ណ្ណវៀតណាម),đồng,generated,all,flat_vector_v1,Minh họa cho từ: đồng
+img_000059,img_000059.webp,លេខទូរស័ព្ទ,số điện thoại,generated,all,flat_vector_v1,Minh họa cho từ: số điện thoại
+img_000060,img_000060.webp,ថ្នាក់,lớp,generated,student,flat_vector_v1,Minh họa cho từ: lớp
+img_000061,img_000061.webp,ម៉ោង,giờ,generated,worker,flat_vector_v1,Minh họa cho từ: giờ
+img_000062,img_000062.webp,បង (ប្រុស),anh,generated,all,flat_vector_v1,Minh họa cho từ: anh
+img_000063,img_000063.webp,បង (ស្រី),chị,generated,all,flat_vector_v1,Minh họa cho từ: chị
+img_000064,img_000064.webp,ប្អូន,em,generated,all,flat_vector_v1,Minh họa cho từ: em
+img_000065,img_000065.webp,តា / លោក,ông,generated,all,flat_vector_v1,Minh họa cho từ: ông
+img_000066,img_000066.webp,អ្នកគ្រូ (ស្រី) / មីង,cô,generated,all,flat_vector_v1,Minh họa cho từ: cô
+img_000067,img_000067.webp,ឪពុក,bố,generated,all,flat_vector_v1,Minh họa cho từ: bố
+img_000068,img_000068.webp,បងប្រុស,anh trai,generated,all,flat_vector_v1,Minh họa cho từ: anh trai
+img_000069,img_000069.webp,បងស្រី,chị gái,generated,all,flat_vector_v1,Minh họa cho từ: chị gái
+img_000070,img_000070.webp,ប្អូនប្រុស,em trai,generated,all,flat_vector_v1,Minh họa cho từ: em trai
+img_000071,img_000071.webp,ប្អូនស្រី,em gái,generated,all,flat_vector_v1,Minh họa cho từ: em gái
+img_000072,img_000072.webp,មាន,có,generated,all,flat_vector_v1,Minh họa cho từ: có
+img_000073,img_000073.webp,និស្សិត,sinh viên,generated,student,flat_vector_v1,Minh họa cho từ: sinh viên
+img_000074,img_000074.webp,ទៅរៀន,đi học,generated,student,flat_vector_v1,Minh họa cho từ: đi học
+img_000075,img_000075.webp,ទៅធ្វើការ,đi làm,generated,worker,flat_vector_v1,Minh họa cho từ: đi làm
+img_000076,img_000076.webp,តើអ្នកធ្វើការងារអ្វី?,bạn làm nghề gì?,generated,all,flat_vector_v1,Minh họa cho từ: bạn làm nghề gì?
+img_000077,img_000077.webp,នេះជាអ្វី?,cái này là gì?,generated,all,flat_vector_v1,Minh họa cho từ: cái này là gì?
+img_000078,img_000078.webp,ស្ដាប់,nghe,generated,all,flat_vector_v1,Minh họa cho từ: nghe
+img_000079,img_000079.webp,និយាយ,nói,generated,all,flat_vector_v1,Minh họa cho từ: nói
+img_000080,img_000080.webp,អាន,đọc,generated,all,flat_vector_v1,Minh họa cho từ: đọc
+img_000081,img_000081.webp,សរសេរ,viết,generated,all,flat_vector_v1,Minh họa cho từ: viết
+img_000082,img_000082.webp,និយាយម្ដងទៀត,nhắc lại,generated,all,flat_vector_v1,Minh họa cho từ: nhắc lại
+img_000083,img_000083.webp,ខ្ញុំមិនយល់ទេ,tôi không hiểu,generated,all,flat_vector_v1,Minh họa cho từ: tôi không hiểu
+img_000084,img_000084.webp,សូមនិយាយយឺតៗ,nói chậm thôi,generated,all,flat_vector_v1,Minh họa cho từ: nói chậm thôi
