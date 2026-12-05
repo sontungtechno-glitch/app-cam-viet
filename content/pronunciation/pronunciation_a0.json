@@ -1,0 +1,2901 @@
+{
+ "section": {
+  "id": "pronunciation",
+  "title_vi": "Phát âm",
+  "title_km": "ការបញ្ចេញសំឡេង",
+  "level": "lvl_a0",
+  "review": {
+   "vi": "approved",
+   "km": "draft_needs_native_review"
+  },
+  "note_vi": "Đánh vần kiểu lớp 1: mỗi bước một file audio, phát lần lượt. Không có hình minh họa."
+ },
+ "groups": [
+  {
+   "id": "prg_01",
+   "title_vi": "Nguyên âm",
+   "title_km": "ស្រៈ",
+   "tip_vi": "Tiếng Việt có 12 nguyên âm: a, ă, â, e, ê, i, o, ô, ơ, u, ư, y. Khi đánh vần, ă đọc như \"á\", â đọc như \"ớ\", y đọc như \"i\". ơ và ư đọc không tròn môi.",
+   "tip_km": "ភាសាវៀតណាមមានស្រៈ ១២៖ a, ă, â, e, ê, i, o, ô, ơ, u, ư, y។ ពេលប្រកប ă អានដូច \"á\", â អានដូច \"ớ\", y អានដូច \"i\"។ ơ និង ư អានដោយមិនមូលបបូរមាត់។",
+   "items": [
+    {
+     "id": "prn_000001",
+     "word_vi": "ba",
+     "meaning_km": "បី",
+     "syllables": [
+      {
+       "text": "ba",
+       "steps": [
+        {
+         "show": "b",
+         "say": "bờ",
+         "audio": "aud_vi_200001_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ba",
+         "say": "ba",
+         "audio": "aud_vi_200003_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ba",
+      "say": "ba",
+      "audio": "aud_vi_200003_v1"
+     }
+    },
+    {
+     "id": "prn_000002",
+     "word_vi": "ăn",
+     "meaning_km": "ញ៉ាំ",
+     "syllables": [
+      {
+       "text": "ăn",
+       "steps": [
+        {
+         "show": "ă",
+         "say": "á",
+         "audio": "aud_vi_200004_v1"
+        },
+        {
+         "show": "n",
+         "say": "nờ",
+         "audio": "aud_vi_200005_v1"
+        },
+        {
+         "show": "ăn",
+         "say": "ăn",
+         "audio": "aud_vi_200006_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ăn",
+      "say": "ăn",
+      "audio": "aud_vi_200006_v1"
+     }
+    },
+    {
+     "id": "prn_000003",
+     "word_vi": "cân",
+     "meaning_km": "ថ្លឹង",
+     "syllables": [
+      {
+       "text": "cân",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "ân",
+         "say": "ân",
+         "audio": "aud_vi_200008_v1"
+        },
+        {
+         "show": "cân",
+         "say": "cân",
+         "audio": "aud_vi_200009_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "cân",
+      "say": "cân",
+      "audio": "aud_vi_200009_v1"
+     }
+    },
+    {
+     "id": "prn_000004",
+     "word_vi": "xe",
+     "meaning_km": "យានជំនិះ (រថយន្ត / ម៉ូតូ)",
+     "syllables": [
+      {
+       "text": "xe",
+       "steps": [
+        {
+         "show": "x",
+         "say": "xờ",
+         "audio": "aud_vi_200010_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "xe",
+         "say": "xe",
+         "audio": "aud_vi_200012_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "xe",
+      "say": "xe",
+      "audio": "aud_vi_200012_v1"
+     }
+    },
+    {
+     "id": "prn_000005",
+     "word_vi": "lê",
+     "meaning_km": "ផ្លែសារី",
+     "syllables": [
+      {
+       "text": "lê",
+       "steps": [
+        {
+         "show": "l",
+         "say": "lờ",
+         "audio": "aud_vi_200013_v1"
+        },
+        {
+         "show": "ê",
+         "say": "ê",
+         "audio": "aud_vi_200014_v1"
+        },
+        {
+         "show": "lê",
+         "say": "lê",
+         "audio": "aud_vi_200015_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "lê",
+      "say": "lê",
+      "audio": "aud_vi_200015_v1"
+     }
+    },
+    {
+     "id": "prn_000006",
+     "word_vi": "đi",
+     "meaning_km": "ទៅ",
+     "syllables": [
+      {
+       "text": "đi",
+       "steps": [
+        {
+         "show": "đ",
+         "say": "đờ",
+         "audio": "aud_vi_200016_v1"
+        },
+        {
+         "show": "i",
+         "say": "i",
+         "audio": "aud_vi_200017_v1"
+        },
+        {
+         "show": "đi",
+         "say": "đi",
+         "audio": "aud_vi_200018_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "đi",
+      "say": "đi",
+      "audio": "aud_vi_200018_v1"
+     }
+    },
+    {
+     "id": "prn_000007",
+     "word_vi": "to",
+     "meaning_km": "ធំ",
+     "syllables": [
+      {
+       "text": "to",
+       "steps": [
+        {
+         "show": "t",
+         "say": "tờ",
+         "audio": "aud_vi_200019_v1"
+        },
+        {
+         "show": "o",
+         "say": "o",
+         "audio": "aud_vi_200020_v1"
+        },
+        {
+         "show": "to",
+         "say": "to",
+         "audio": "aud_vi_200021_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "to",
+      "say": "to",
+      "audio": "aud_vi_200021_v1"
+     }
+    },
+    {
+     "id": "prn_000008",
+     "word_vi": "cô",
+     "meaning_km": "អ្នកគ្រូ (ស្រី)",
+     "syllables": [
+      {
+       "text": "cô",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "ô",
+         "say": "ô",
+         "audio": "aud_vi_200022_v1"
+        },
+        {
+         "show": "cô",
+         "say": "cô",
+         "audio": "aud_vi_200023_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "cô",
+      "say": "cô",
+      "audio": "aud_vi_200023_v1"
+     }
+    },
+    {
+     "id": "prn_000009",
+     "word_vi": "mơ",
+     "meaning_km": "សុបិន",
+     "syllables": [
+      {
+       "text": "mơ",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "ơ",
+         "say": "ơ",
+         "audio": "aud_vi_200025_v1"
+        },
+        {
+         "show": "mơ",
+         "say": "mơ",
+         "audio": "aud_vi_200026_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mơ",
+      "say": "mơ",
+      "audio": "aud_vi_200026_v1"
+     }
+    },
+    {
+     "id": "prn_000010",
+     "word_vi": "thu",
+     "meaning_km": "រដូវស្លឹកឈើជ្រុះ",
+     "syllables": [
+      {
+       "text": "thu",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "u",
+         "say": "u",
+         "audio": "aud_vi_200028_v1"
+        },
+        {
+         "show": "thu",
+         "say": "thu",
+         "audio": "aud_vi_200029_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "thu",
+      "say": "thu",
+      "audio": "aud_vi_200029_v1"
+     }
+    },
+    {
+     "id": "prn_000011",
+     "word_vi": "thư",
+     "meaning_km": "សំបុត្រ",
+     "syllables": [
+      {
+       "text": "thư",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "ư",
+         "say": "ư",
+         "audio": "aud_vi_200030_v1"
+        },
+        {
+         "show": "thư",
+         "say": "thư",
+         "audio": "aud_vi_200031_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "thư",
+      "say": "thư",
+      "audio": "aud_vi_200031_v1"
+     }
+    },
+    {
+     "id": "prn_000012",
+     "word_vi": "ly",
+     "meaning_km": "កែវ",
+     "syllables": [
+      {
+       "text": "ly",
+       "steps": [
+        {
+         "show": "l",
+         "say": "lờ",
+         "audio": "aud_vi_200013_v1"
+        },
+        {
+         "show": "y",
+         "say": "i",
+         "audio": "aud_vi_200017_v1"
+        },
+        {
+         "show": "ly",
+         "say": "ly",
+         "audio": "aud_vi_200032_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ly",
+      "say": "ly",
+      "audio": "aud_vi_200032_v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prg_02",
+   "title_vi": "Phụ âm",
+   "title_km": "ព្យញ្ជនៈ",
+   "tip_vi": "Khi đánh vần, phụ âm đọc kèm \"ờ\": b → \"bờ\". c, k, q đều đọc \"cờ\"; g và gh đọc \"gờ\"; ng và ngh đọc \"ngờ\"; gi đọc \"di\". Ở Hà Nội, d, gi và r đọc gần giống nhau.",
+   "tip_km": "ពេលប្រកប ព្យញ្ជនៈអានភ្ជាប់ \"ờ\"៖ b → \"bờ\"។ c, k, q អាន \"cờ\" ដូចគ្នា; g និង gh អាន \"gờ\"; ng និង ngh អាន \"ngờ\"; gi អាន \"di\"។ នៅហាណូយ d, gi និង r អានស្រដៀងគ្នា។",
+   "items": [
+    {
+     "id": "prn_000013",
+     "word_vi": "ca",
+     "meaning_km": "វេនធ្វើការ",
+     "syllables": [
+      {
+       "text": "ca",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ca",
+         "say": "ca",
+         "audio": "aud_vi_200033_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ca",
+      "say": "ca",
+      "audio": "aud_vi_200033_v1"
+     }
+    },
+    {
+     "id": "prn_000014",
+     "word_vi": "kem",
+     "meaning_km": "ការ៉េម",
+     "syllables": [
+      {
+       "text": "kem",
+       "steps": [
+        {
+         "show": "k",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "em",
+         "say": "em",
+         "audio": "aud_vi_200034_v1"
+        },
+        {
+         "show": "kem",
+         "say": "kem",
+         "audio": "aud_vi_200035_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "kem",
+      "say": "kem",
+      "audio": "aud_vi_200035_v1"
+     }
+    },
+    {
+     "id": "prn_000015",
+     "word_vi": "chè",
+     "meaning_km": "បង្អែម",
+     "syllables": [
+      {
+       "text": "chè",
+       "steps": [
+        {
+         "show": "ch",
+         "say": "chờ",
+         "audio": "aud_vi_200036_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "che",
+         "say": "che",
+         "audio": "aud_vi_200037_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "chè",
+         "say": "chè",
+         "audio": "aud_vi_200039_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "chè",
+      "say": "chè",
+      "audio": "aud_vi_200039_v1"
+     }
+    },
+    {
+     "id": "prn_000016",
+     "word_vi": "da",
+     "meaning_km": "ស្បែក",
+     "syllables": [
+      {
+       "text": "da",
+       "steps": [
+        {
+         "show": "d",
+         "say": "dờ",
+         "audio": "aud_vi_200040_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "da",
+         "say": "da",
+         "audio": "aud_vi_200041_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "da",
+      "say": "da",
+      "audio": "aud_vi_200041_v1"
+     }
+    },
+    {
+     "id": "prn_000017",
+     "word_vi": "đỏ",
+     "meaning_km": "ក្រហម",
+     "syllables": [
+      {
+       "text": "đỏ",
+       "steps": [
+        {
+         "show": "đ",
+         "say": "đờ",
+         "audio": "aud_vi_200016_v1"
+        },
+        {
+         "show": "o",
+         "say": "o",
+         "audio": "aud_vi_200020_v1"
+        },
+        {
+         "show": "đo",
+         "say": "đo",
+         "audio": "aud_vi_200042_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "đỏ",
+         "say": "đỏ",
+         "audio": "aud_vi_200044_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "đỏ",
+      "say": "đỏ",
+      "audio": "aud_vi_200044_v1"
+     }
+    },
+    {
+     "id": "prn_000018",
+     "word_vi": "ga",
+     "meaning_km": "ស្ថានីយ៍រថភ្លើង",
+     "syllables": [
+      {
+       "text": "ga",
+       "steps": [
+        {
+         "show": "g",
+         "say": "gờ",
+         "audio": "aud_vi_200045_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ga",
+         "say": "ga",
+         "audio": "aud_vi_200046_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ga",
+      "say": "ga",
+      "audio": "aud_vi_200046_v1"
+     }
+    },
+    {
+     "id": "prn_000019",
+     "word_vi": "ghế",
+     "meaning_km": "កៅអី",
+     "syllables": [
+      {
+       "text": "ghế",
+       "steps": [
+        {
+         "show": "gh",
+         "say": "gờ",
+         "audio": "aud_vi_200045_v1"
+        },
+        {
+         "show": "ê",
+         "say": "ê",
+         "audio": "aud_vi_200014_v1"
+        },
+        {
+         "show": "ghê",
+         "say": "ghê",
+         "audio": "aud_vi_200047_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "ghế",
+         "say": "ghế",
+         "audio": "aud_vi_200049_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ghế",
+      "say": "ghế",
+      "audio": "aud_vi_200049_v1"
+     }
+    },
+    {
+     "id": "prn_000020",
+     "word_vi": "gió",
+     "meaning_km": "ខ្យល់",
+     "syllables": [
+      {
+       "text": "gió",
+       "steps": [
+        {
+         "show": "gi",
+         "say": "di",
+         "audio": "aud_vi_200050_v1"
+        },
+        {
+         "show": "o",
+         "say": "o",
+         "audio": "aud_vi_200020_v1"
+        },
+        {
+         "show": "gio",
+         "say": "gio",
+         "audio": "aud_vi_200051_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "gió",
+         "say": "gió",
+         "audio": "aud_vi_200052_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "gió",
+      "say": "gió",
+      "audio": "aud_vi_200052_v1"
+     }
+    },
+    {
+     "id": "prn_000021",
+     "word_vi": "hoa",
+     "meaning_km": "ផ្កា",
+     "syllables": [
+      {
+       "text": "hoa",
+       "steps": [
+        {
+         "show": "h",
+         "say": "hờ",
+         "audio": "aud_vi_200053_v1"
+        },
+        {
+         "show": "oa",
+         "say": "oa",
+         "audio": "aud_vi_200054_v1"
+        },
+        {
+         "show": "hoa",
+         "say": "hoa",
+         "audio": "aud_vi_200055_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "hoa",
+      "say": "hoa",
+      "audio": "aud_vi_200055_v1"
+     }
+    },
+    {
+     "id": "prn_000022",
+     "word_vi": "khỉ",
+     "meaning_km": "ស្វា",
+     "syllables": [
+      {
+       "text": "khỉ",
+       "steps": [
+        {
+         "show": "kh",
+         "say": "khờ",
+         "audio": "aud_vi_200056_v1"
+        },
+        {
+         "show": "i",
+         "say": "i",
+         "audio": "aud_vi_200017_v1"
+        },
+        {
+         "show": "khi",
+         "say": "khi",
+         "audio": "aud_vi_200057_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "khỉ",
+         "say": "khỉ",
+         "audio": "aud_vi_200058_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "khỉ",
+      "say": "khỉ",
+      "audio": "aud_vi_200058_v1"
+     }
+    },
+    {
+     "id": "prn_000023",
+     "word_vi": "lá",
+     "meaning_km": "ស្លឹកឈើ",
+     "syllables": [
+      {
+       "text": "lá",
+       "steps": [
+        {
+         "show": "l",
+         "say": "lờ",
+         "audio": "aud_vi_200013_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "la",
+         "say": "la",
+         "audio": "aud_vi_200059_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "lá",
+         "say": "lá",
+         "audio": "aud_vi_200060_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "lá",
+      "say": "lá",
+      "audio": "aud_vi_200060_v1"
+     }
+    },
+    {
+     "id": "prn_000024",
+     "word_vi": "mẹ",
+     "meaning_km": "ម្ដាយ",
+     "syllables": [
+      {
+       "text": "mẹ",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "me",
+         "say": "me",
+         "audio": "aud_vi_200061_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "mẹ",
+         "say": "mẹ",
+         "audio": "aud_vi_200063_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mẹ",
+      "say": "mẹ",
+      "audio": "aud_vi_200063_v1"
+     }
+    },
+    {
+     "id": "prn_000025",
+     "word_vi": "no",
+     "meaning_km": "ឆ្អែត",
+     "syllables": [
+      {
+       "text": "no",
+       "steps": [
+        {
+         "show": "n",
+         "say": "nờ",
+         "audio": "aud_vi_200005_v1"
+        },
+        {
+         "show": "o",
+         "say": "o",
+         "audio": "aud_vi_200020_v1"
+        },
+        {
+         "show": "no",
+         "say": "no",
+         "audio": "aud_vi_200064_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "no",
+      "say": "no",
+      "audio": "aud_vi_200064_v1"
+     }
+    },
+    {
+     "id": "prn_000026",
+     "word_vi": "ngủ",
+     "meaning_km": "គេង",
+     "syllables": [
+      {
+       "text": "ngủ",
+       "steps": [
+        {
+         "show": "ng",
+         "say": "ngờ",
+         "audio": "aud_vi_200065_v1"
+        },
+        {
+         "show": "u",
+         "say": "u",
+         "audio": "aud_vi_200028_v1"
+        },
+        {
+         "show": "ngu",
+         "say": "ngu",
+         "audio": "aud_vi_200066_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "ngủ",
+         "say": "ngủ",
+         "audio": "aud_vi_200067_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ngủ",
+      "say": "ngủ",
+      "audio": "aud_vi_200067_v1"
+     }
+    },
+    {
+     "id": "prn_000027",
+     "word_vi": "nghe",
+     "meaning_km": "ស្ដាប់",
+     "syllables": [
+      {
+       "text": "nghe",
+       "steps": [
+        {
+         "show": "ngh",
+         "say": "ngờ",
+         "audio": "aud_vi_200065_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "nghe",
+         "say": "nghe",
+         "audio": "aud_vi_200068_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "nghe",
+      "say": "nghe",
+      "audio": "aud_vi_200068_v1"
+     }
+    },
+    {
+     "id": "prn_000028",
+     "word_vi": "nhà",
+     "meaning_km": "ផ្ទះ",
+     "syllables": [
+      {
+       "text": "nhà",
+       "steps": [
+        {
+         "show": "nh",
+         "say": "nhờ",
+         "audio": "aud_vi_200069_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "nha",
+         "say": "nha",
+         "audio": "aud_vi_200070_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "nhà",
+         "say": "nhà",
+         "audio": "aud_vi_200071_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "nhà",
+      "say": "nhà",
+      "audio": "aud_vi_200071_v1"
+     }
+    },
+    {
+     "id": "prn_000029",
+     "word_vi": "phở",
+     "meaning_km": "ហ្វើ",
+     "syllables": [
+      {
+       "text": "phở",
+       "steps": [
+        {
+         "show": "ph",
+         "say": "phờ",
+         "audio": "aud_vi_200072_v1"
+        },
+        {
+         "show": "ơ",
+         "say": "ơ",
+         "audio": "aud_vi_200025_v1"
+        },
+        {
+         "show": "phơ",
+         "say": "phơ",
+         "audio": "aud_vi_200073_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "phở",
+         "say": "phở",
+         "audio": "aud_vi_200074_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "phở",
+      "say": "phở",
+      "audio": "aud_vi_200074_v1"
+     }
+    },
+    {
+     "id": "prn_000030",
+     "word_vi": "quê",
+     "meaning_km": "ស្រុកកំណើត",
+     "syllables": [
+      {
+       "text": "quê",
+       "steps": [
+        {
+         "show": "qu",
+         "say": "quờ",
+         "audio": "aud_vi_200075_v1"
+        },
+        {
+         "show": "ê",
+         "say": "ê",
+         "audio": "aud_vi_200014_v1"
+        },
+        {
+         "show": "quê",
+         "say": "quê",
+         "audio": "aud_vi_200076_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "quê",
+      "say": "quê",
+      "audio": "aud_vi_200076_v1"
+     }
+    },
+    {
+     "id": "prn_000031",
+     "word_vi": "rau",
+     "meaning_km": "បន្លែ",
+     "syllables": [
+      {
+       "text": "rau",
+       "steps": [
+        {
+         "show": "r",
+         "say": "rờ",
+         "audio": "aud_vi_200077_v1"
+        },
+        {
+         "show": "au",
+         "say": "au",
+         "audio": "aud_vi_200078_v1"
+        },
+        {
+         "show": "rau",
+         "say": "rau",
+         "audio": "aud_vi_200079_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "rau",
+      "say": "rau",
+      "audio": "aud_vi_200079_v1"
+     }
+    },
+    {
+     "id": "prn_000032",
+     "word_vi": "sữa",
+     "meaning_km": "ទឹកដោះគោ",
+     "syllables": [
+      {
+       "text": "sữa",
+       "steps": [
+        {
+         "show": "s",
+         "say": "sờ",
+         "audio": "aud_vi_200080_v1"
+        },
+        {
+         "show": "ưa",
+         "say": "ưa",
+         "audio": "aud_vi_200081_v1"
+        },
+        {
+         "show": "sưa",
+         "say": "sưa",
+         "audio": "aud_vi_200082_v1"
+        },
+        {
+         "show": "ngã",
+         "say": "ngã",
+         "audio": "aud_vi_200083_v1"
+        },
+        {
+         "show": "sữa",
+         "say": "sữa",
+         "audio": "aud_vi_200084_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "sữa",
+      "say": "sữa",
+      "audio": "aud_vi_200084_v1"
+     }
+    },
+    {
+     "id": "prn_000033",
+     "word_vi": "tay",
+     "meaning_km": "ដៃ",
+     "syllables": [
+      {
+       "text": "tay",
+       "steps": [
+        {
+         "show": "t",
+         "say": "tờ",
+         "audio": "aud_vi_200019_v1"
+        },
+        {
+         "show": "ay",
+         "say": "ay",
+         "audio": "aud_vi_200085_v1"
+        },
+        {
+         "show": "tay",
+         "say": "tay",
+         "audio": "aud_vi_200086_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "tay",
+      "say": "tay",
+      "audio": "aud_vi_200086_v1"
+     }
+    },
+    {
+     "id": "prn_000034",
+     "word_vi": "thơ",
+     "meaning_km": "កំណាព្យ",
+     "syllables": [
+      {
+       "text": "thơ",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "ơ",
+         "say": "ơ",
+         "audio": "aud_vi_200025_v1"
+        },
+        {
+         "show": "thơ",
+         "say": "thơ",
+         "audio": "aud_vi_200087_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "thơ",
+      "say": "thơ",
+      "audio": "aud_vi_200087_v1"
+     }
+    },
+    {
+     "id": "prn_000035",
+     "word_vi": "trà",
+     "meaning_km": "តែ",
+     "syllables": [
+      {
+       "text": "trà",
+       "steps": [
+        {
+         "show": "tr",
+         "say": "trờ",
+         "audio": "aud_vi_200088_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "tra",
+         "say": "tra",
+         "audio": "aud_vi_200089_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "trà",
+         "say": "trà",
+         "audio": "aud_vi_200090_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "trà",
+      "say": "trà",
+      "audio": "aud_vi_200090_v1"
+     }
+    },
+    {
+     "id": "prn_000036",
+     "word_vi": "về",
+     "meaning_km": "ត្រឡប់ទៅវិញ",
+     "syllables": [
+      {
+       "text": "về",
+       "steps": [
+        {
+         "show": "v",
+         "say": "vờ",
+         "audio": "aud_vi_200091_v1"
+        },
+        {
+         "show": "ê",
+         "say": "ê",
+         "audio": "aud_vi_200014_v1"
+        },
+        {
+         "show": "vê",
+         "say": "vê",
+         "audio": "aud_vi_200092_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "về",
+         "say": "về",
+         "audio": "aud_vi_200093_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "về",
+      "say": "về",
+      "audio": "aud_vi_200093_v1"
+     }
+    },
+    {
+     "id": "prn_000037",
+     "word_vi": "xin",
+     "meaning_km": "សុំ",
+     "syllables": [
+      {
+       "text": "xin",
+       "steps": [
+        {
+         "show": "x",
+         "say": "xờ",
+         "audio": "aud_vi_200010_v1"
+        },
+        {
+         "show": "in",
+         "say": "in",
+         "audio": "aud_vi_200094_v1"
+        },
+        {
+         "show": "xin",
+         "say": "xin",
+         "audio": "aud_vi_200095_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "xin",
+      "say": "xin",
+      "audio": "aud_vi_200095_v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prg_03",
+   "title_vi": "Sáu thanh",
+   "title_km": "សូរទាំង ៦",
+   "tip_vi": "Cùng một âm \"ma\" nhưng 6 thanh là 6 từ khác nhau. Đánh vần: đọc âm không dấu trước, rồi đọc tên dấu, rồi đọc cả tiếng: \"ma – sắc – má\".",
+   "tip_km": "សំឡេង \"ma\" ដូចគ្នា ប៉ុន្តែសូរ ៦ ជាពាក្យ ៦ ផ្សេងគ្នា។ ពេលប្រកប៖ អានសំឡេងគ្មានសញ្ញាមុន រួចអានឈ្មោះសញ្ញា ហើយអានពាក្យទាំងមូល៖ \"ma – sắc – má\"។",
+   "items": [
+    {
+     "id": "prn_000038",
+     "word_vi": "ma",
+     "meaning_km": "ខ្មោច",
+     "syllables": [
+      {
+       "text": "ma",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ma",
+      "say": "ma",
+      "audio": "aud_vi_200096_v1"
+     }
+    },
+    {
+     "id": "prn_000039",
+     "word_vi": "má",
+     "meaning_km": "ថ្ពាល់",
+     "syllables": [
+      {
+       "text": "má",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "má",
+         "say": "má",
+         "audio": "aud_vi_200097_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "má",
+      "say": "má",
+      "audio": "aud_vi_200097_v1"
+     }
+    },
+    {
+     "id": "prn_000040",
+     "word_vi": "mà",
+     "meaning_km": "ប៉ុន្តែ",
+     "syllables": [
+      {
+       "text": "mà",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "mà",
+         "say": "mà",
+         "audio": "aud_vi_200098_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mà",
+      "say": "mà",
+      "audio": "aud_vi_200098_v1"
+     }
+    },
+    {
+     "id": "prn_000041",
+     "word_vi": "mả",
+     "meaning_km": "ផ្នូរ",
+     "syllables": [
+      {
+       "text": "mả",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "mả",
+         "say": "mả",
+         "audio": "aud_vi_200099_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mả",
+      "say": "mả",
+      "audio": "aud_vi_200099_v1"
+     }
+    },
+    {
+     "id": "prn_000042",
+     "word_vi": "mã",
+     "meaning_km": "កូដ / លេខកូដ",
+     "syllables": [
+      {
+       "text": "mã",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        },
+        {
+         "show": "ngã",
+         "say": "ngã",
+         "audio": "aud_vi_200083_v1"
+        },
+        {
+         "show": "mã",
+         "say": "mã",
+         "audio": "aud_vi_200100_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mã",
+      "say": "mã",
+      "audio": "aud_vi_200100_v1"
+     }
+    },
+    {
+     "id": "prn_000043",
+     "word_vi": "mạ",
+     "meaning_km": "សំណាបស្រូវ",
+     "syllables": [
+      {
+       "text": "mạ",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "ma",
+         "say": "ma",
+         "audio": "aud_vi_200096_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "mạ",
+         "say": "mạ",
+         "audio": "aud_vi_200101_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mạ",
+      "say": "mạ",
+      "audio": "aud_vi_200101_v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prg_04",
+   "title_vi": "Âm cuối",
+   "title_km": "ព្យញ្ជនៈចុង",
+   "tip_vi": "Âm cuối c, ch, p, t đọc ngắn và tắt, không bật hơi, giống âm cuối trong tiếng Khmer (ក់, ប់, ត់). Sau nh và ch, miệng hơi cười như khi nói \"i\".",
+   "tip_km": "ព្យញ្ជនៈចុង c, ch, p, t អានខ្លី និងបិទ មិនបញ្ចេញខ្យល់ ដូចព្យញ្ជនៈចុងក្នុងភាសាខ្មែរ (ក់, ប់, ត់)។ ក្រោយ nh និង ch មាត់ញញឹមបន្តិច ដូចពេលនិយាយ \"i\"។",
+   "items": [
+    {
+     "id": "prn_000044",
+     "word_vi": "học",
+     "meaning_km": "រៀន",
+     "syllables": [
+      {
+       "text": "học",
+       "steps": [
+        {
+         "show": "h",
+         "say": "hờ",
+         "audio": "aud_vi_200053_v1"
+        },
+        {
+         "show": "oc",
+         "say": "oc",
+         "audio": "aud_vi_200102_v1"
+        },
+        {
+         "show": "hoc",
+         "say": "hoc",
+         "audio": "aud_vi_200103_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "học",
+         "say": "học",
+         "audio": "aud_vi_200104_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "học",
+      "say": "học",
+      "audio": "aud_vi_200104_v1"
+     }
+    },
+    {
+     "id": "prn_000045",
+     "word_vi": "sách",
+     "meaning_km": "សៀវភៅ",
+     "syllables": [
+      {
+       "text": "sách",
+       "steps": [
+        {
+         "show": "s",
+         "say": "sờ",
+         "audio": "aud_vi_200080_v1"
+        },
+        {
+         "show": "ach",
+         "say": "ach",
+         "audio": "aud_vi_200105_v1"
+        },
+        {
+         "show": "sach",
+         "say": "sach",
+         "audio": "aud_vi_200106_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "sách",
+         "say": "sách",
+         "audio": "aud_vi_200107_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "sách",
+      "say": "sách",
+      "audio": "aud_vi_200107_v1"
+     }
+    },
+    {
+     "id": "prn_000046",
+     "word_vi": "cam",
+     "meaning_km": "ក្រូច",
+     "syllables": [
+      {
+       "text": "cam",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "am",
+         "say": "am",
+         "audio": "aud_vi_200108_v1"
+        },
+        {
+         "show": "cam",
+         "say": "cam",
+         "audio": "aud_vi_200109_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "cam",
+      "say": "cam",
+      "audio": "aud_vi_200109_v1"
+     }
+    },
+    {
+     "id": "prn_000047",
+     "word_vi": "bàn",
+     "meaning_km": "តុ",
+     "syllables": [
+      {
+       "text": "bàn",
+       "steps": [
+        {
+         "show": "b",
+         "say": "bờ",
+         "audio": "aud_vi_200001_v1"
+        },
+        {
+         "show": "an",
+         "say": "an",
+         "audio": "aud_vi_200110_v1"
+        },
+        {
+         "show": "ban",
+         "say": "ban",
+         "audio": "aud_vi_200111_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "bàn",
+         "say": "bàn",
+         "audio": "aud_vi_200112_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "bàn",
+      "say": "bàn",
+      "audio": "aud_vi_200112_v1"
+     }
+    },
+    {
+     "id": "prn_000048",
+     "word_vi": "ông",
+     "meaning_km": "លោកតា",
+     "syllables": [
+      {
+       "text": "ông",
+       "steps": [
+        {
+         "show": "ô",
+         "say": "ô",
+         "audio": "aud_vi_200022_v1"
+        },
+        {
+         "show": "ng",
+         "say": "ngờ",
+         "audio": "aud_vi_200065_v1"
+        },
+        {
+         "show": "ông",
+         "say": "ông",
+         "audio": "aud_vi_200113_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "ông",
+      "say": "ông",
+      "audio": "aud_vi_200113_v1"
+     }
+    },
+    {
+     "id": "prn_000049",
+     "word_vi": "anh",
+     "meaning_km": "បង (ប្រុស)",
+     "syllables": [
+      {
+       "text": "anh",
+       "steps": [
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "nh",
+         "say": "nhờ",
+         "audio": "aud_vi_200069_v1"
+        },
+        {
+         "show": "anh",
+         "say": "anh",
+         "audio": "aud_vi_200114_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "anh",
+      "say": "anh",
+      "audio": "aud_vi_200114_v1"
+     }
+    },
+    {
+     "id": "prn_000050",
+     "word_vi": "đẹp",
+     "meaning_km": "ស្អាត",
+     "syllables": [
+      {
+       "text": "đẹp",
+       "steps": [
+        {
+         "show": "đ",
+         "say": "đờ",
+         "audio": "aud_vi_200016_v1"
+        },
+        {
+         "show": "ep",
+         "say": "ep",
+         "audio": "aud_vi_200115_v1"
+        },
+        {
+         "show": "đep",
+         "say": "đep",
+         "audio": "aud_vi_200116_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "đẹp",
+         "say": "đẹp",
+         "audio": "aud_vi_200117_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "đẹp",
+      "say": "đẹp",
+      "audio": "aud_vi_200117_v1"
+     }
+    },
+    {
+     "id": "prn_000051",
+     "word_vi": "mắt",
+     "meaning_km": "ភ្នែក",
+     "syllables": [
+      {
+       "text": "mắt",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "ăt",
+         "say": "ăt",
+         "audio": "aud_vi_200118_v1"
+        },
+        {
+         "show": "măt",
+         "say": "măt",
+         "audio": "aud_vi_200119_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "mắt",
+         "say": "mắt",
+         "audio": "aud_vi_200120_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "mắt",
+      "say": "mắt",
+      "audio": "aud_vi_200120_v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prg_05",
+   "title_vi": "Âm dễ nhầm",
+   "title_km": "សំឡេងងាយច្រឡំ",
+   "tip_vi": "Từng cặp chỉ khác một âm. Nghe kỹ rồi đọc theo: đ khác d, nh khác ng, ơ khác ư, tr khác ch, thanh hỏi khác thanh ngã.",
+   "tip_km": "គូនីមួយៗខុសគ្នាតែមួយសំឡេង។ ស្ដាប់ឱ្យច្បាស់ រួចអានតាម៖ đ ខុសពី d, nh ខុសពី ng, ơ ខុសពី ư, tr ខុសពី ch, សូរ hỏi ខុសពីសូរ ngã។",
+   "items": [
+    {
+     "id": "prn_000052",
+     "word_vi": "đa – da",
+     "meaning_km": "ដើមជ្រៃ – ស្បែក",
+     "syllables": [
+      {
+       "text": "đa",
+       "steps": [
+        {
+         "show": "đ",
+         "say": "đờ",
+         "audio": "aud_vi_200016_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "đa",
+         "say": "đa",
+         "audio": "aud_vi_200121_v1"
+        }
+       ]
+      },
+      {
+       "text": "da",
+       "steps": [
+        {
+         "show": "d",
+         "say": "dờ",
+         "audio": "aud_vi_200040_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "da",
+         "say": "da",
+         "audio": "aud_vi_200041_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "đa – da",
+      "say": "đa, da",
+      "audio": "aud_vi_200122_v1"
+     }
+    },
+    {
+     "id": "prn_000053",
+     "word_vi": "nhà – ngà",
+     "meaning_km": "ផ្ទះ – ភ្លុក",
+     "syllables": [
+      {
+       "text": "nhà",
+       "steps": [
+        {
+         "show": "nh",
+         "say": "nhờ",
+         "audio": "aud_vi_200069_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "nha",
+         "say": "nha",
+         "audio": "aud_vi_200070_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "nhà",
+         "say": "nhà",
+         "audio": "aud_vi_200071_v1"
+        }
+       ]
+      },
+      {
+       "text": "ngà",
+       "steps": [
+        {
+         "show": "ng",
+         "say": "ngờ",
+         "audio": "aud_vi_200065_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "nga",
+         "say": "nga",
+         "audio": "aud_vi_200123_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "ngà",
+         "say": "ngà",
+         "audio": "aud_vi_200124_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "nhà – ngà",
+      "say": "nhà, ngà",
+      "audio": "aud_vi_200125_v1"
+     }
+    },
+    {
+     "id": "prn_000054",
+     "word_vi": "thơ – thư",
+     "meaning_km": "កំណាព្យ – សំបុត្រ",
+     "syllables": [
+      {
+       "text": "thơ",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "ơ",
+         "say": "ơ",
+         "audio": "aud_vi_200025_v1"
+        },
+        {
+         "show": "thơ",
+         "say": "thơ",
+         "audio": "aud_vi_200087_v1"
+        }
+       ]
+      },
+      {
+       "text": "thư",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "ư",
+         "say": "ư",
+         "audio": "aud_vi_200030_v1"
+        },
+        {
+         "show": "thư",
+         "say": "thư",
+         "audio": "aud_vi_200031_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "thơ – thư",
+      "say": "thơ, thư",
+      "audio": "aud_vi_200126_v1"
+     }
+    },
+    {
+     "id": "prn_000055",
+     "word_vi": "trà – chà",
+     "meaning_km": "តែ – ដុស",
+     "syllables": [
+      {
+       "text": "trà",
+       "steps": [
+        {
+         "show": "tr",
+         "say": "trờ",
+         "audio": "aud_vi_200088_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "tra",
+         "say": "tra",
+         "audio": "aud_vi_200089_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "trà",
+         "say": "trà",
+         "audio": "aud_vi_200090_v1"
+        }
+       ]
+      },
+      {
+       "text": "chà",
+       "steps": [
+        {
+         "show": "ch",
+         "say": "chờ",
+         "audio": "aud_vi_200036_v1"
+        },
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "cha",
+         "say": "cha",
+         "audio": "aud_vi_200127_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "chà",
+         "say": "chà",
+         "audio": "aud_vi_200128_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "trà – chà",
+      "say": "trà, chà",
+      "audio": "aud_vi_200129_v1"
+     }
+    },
+    {
+     "id": "prn_000056",
+     "word_vi": "vẻ – vẽ",
+     "meaning_km": "រូបរាង – គូរ",
+     "syllables": [
+      {
+       "text": "vẻ",
+       "steps": [
+        {
+         "show": "v",
+         "say": "vờ",
+         "audio": "aud_vi_200091_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "ve",
+         "say": "ve",
+         "audio": "aud_vi_200130_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "vẻ",
+         "say": "vẻ",
+         "audio": "aud_vi_200131_v1"
+        }
+       ]
+      },
+      {
+       "text": "vẽ",
+       "steps": [
+        {
+         "show": "v",
+         "say": "vờ",
+         "audio": "aud_vi_200091_v1"
+        },
+        {
+         "show": "e",
+         "say": "e",
+         "audio": "aud_vi_200011_v1"
+        },
+        {
+         "show": "ve",
+         "say": "ve",
+         "audio": "aud_vi_200130_v1"
+        },
+        {
+         "show": "ngã",
+         "say": "ngã",
+         "audio": "aud_vi_200083_v1"
+        },
+        {
+         "show": "vẽ",
+         "say": "vẽ",
+         "audio": "aud_vi_200132_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "vẻ – vẽ",
+      "say": "vẻ, vẽ",
+      "audio": "aud_vi_200133_v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prg_06",
+   "title_vi": "Từ hai tiếng",
+   "title_km": "ពាក្យពីរព្យាង្គ",
+   "tip_vi": "Đánh vần từng tiếng, rồi đọc cả từ. Mỗi tiếng tiếng Việt viết cách nhau một dấu cách.",
+   "tip_km": "ប្រកបម្ដងមួយព្យាង្គ រួចអានពាក្យទាំងមូល។ ក្នុងភាសាវៀតណាម ព្យាង្គនីមួយៗសរសេរដាច់ពីគ្នាដោយដកឃ្លា។",
+   "items": [
+    {
+     "id": "prn_000057",
+     "word_vi": "anh trai",
+     "meaning_km": "បងប្រុស",
+     "syllables": [
+      {
+       "text": "anh",
+       "steps": [
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        },
+        {
+         "show": "nh",
+         "say": "nhờ",
+         "audio": "aud_vi_200069_v1"
+        },
+        {
+         "show": "anh",
+         "say": "anh",
+         "audio": "aud_vi_200114_v1"
+        }
+       ]
+      },
+      {
+       "text": "trai",
+       "steps": [
+        {
+         "show": "tr",
+         "say": "trờ",
+         "audio": "aud_vi_200088_v1"
+        },
+        {
+         "show": "ai",
+         "say": "ai",
+         "audio": "aud_vi_200134_v1"
+        },
+        {
+         "show": "trai",
+         "say": "trai",
+         "audio": "aud_vi_200135_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "anh trai",
+      "say": "anh trai",
+      "audio": "aud_vi_200136_v1"
+     }
+    },
+    {
+     "id": "prn_000058",
+     "word_vi": "xin chào",
+     "meaning_km": "សួស្ដី",
+     "syllables": [
+      {
+       "text": "xin",
+       "steps": [
+        {
+         "show": "x",
+         "say": "xờ",
+         "audio": "aud_vi_200010_v1"
+        },
+        {
+         "show": "in",
+         "say": "in",
+         "audio": "aud_vi_200094_v1"
+        },
+        {
+         "show": "xin",
+         "say": "xin",
+         "audio": "aud_vi_200095_v1"
+        }
+       ]
+      },
+      {
+       "text": "chào",
+       "steps": [
+        {
+         "show": "ch",
+         "say": "chờ",
+         "audio": "aud_vi_200036_v1"
+        },
+        {
+         "show": "ao",
+         "say": "ao",
+         "audio": "aud_vi_200137_v1"
+        },
+        {
+         "show": "chao",
+         "say": "chao",
+         "audio": "aud_vi_200138_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "chào",
+         "say": "chào",
+         "audio": "aud_vi_200139_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "xin chào",
+      "say": "xin chào",
+      "audio": "aud_vi_200140_v1"
+     }
+    },
+    {
+     "id": "prn_000059",
+     "word_vi": "cảm ơn",
+     "meaning_km": "អរគុណ",
+     "syllables": [
+      {
+       "text": "cảm",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "am",
+         "say": "am",
+         "audio": "aud_vi_200108_v1"
+        },
+        {
+         "show": "cam",
+         "say": "cam",
+         "audio": "aud_vi_200109_v1"
+        },
+        {
+         "show": "hỏi",
+         "say": "hỏi",
+         "audio": "aud_vi_200043_v1"
+        },
+        {
+         "show": "cảm",
+         "say": "cảm",
+         "audio": "aud_vi_200141_v1"
+        }
+       ]
+      },
+      {
+       "text": "ơn",
+       "steps": [
+        {
+         "show": "ơ",
+         "say": "ơ",
+         "audio": "aud_vi_200025_v1"
+        },
+        {
+         "show": "n",
+         "say": "nờ",
+         "audio": "aud_vi_200005_v1"
+        },
+        {
+         "show": "ơn",
+         "say": "ơn",
+         "audio": "aud_vi_200142_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "cảm ơn",
+      "say": "cảm ơn",
+      "audio": "aud_vi_200143_v1"
+     }
+    },
+    {
+     "id": "prn_000060",
+     "word_vi": "tạm biệt",
+     "meaning_km": "លាហើយ",
+     "syllables": [
+      {
+       "text": "tạm",
+       "steps": [
+        {
+         "show": "t",
+         "say": "tờ",
+         "audio": "aud_vi_200019_v1"
+        },
+        {
+         "show": "am",
+         "say": "am",
+         "audio": "aud_vi_200108_v1"
+        },
+        {
+         "show": "tam",
+         "say": "tam",
+         "audio": "aud_vi_200144_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "tạm",
+         "say": "tạm",
+         "audio": "aud_vi_200145_v1"
+        }
+       ]
+      },
+      {
+       "text": "biệt",
+       "steps": [
+        {
+         "show": "b",
+         "say": "bờ",
+         "audio": "aud_vi_200001_v1"
+        },
+        {
+         "show": "iêt",
+         "say": "iêt",
+         "audio": "aud_vi_200146_v1"
+        },
+        {
+         "show": "biêt",
+         "say": "biêt",
+         "audio": "aud_vi_200147_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "biệt",
+         "say": "biệt",
+         "audio": "aud_vi_200148_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "tạm biệt",
+      "say": "tạm biệt",
+      "audio": "aud_vi_200149_v1"
+     }
+    },
+    {
+     "id": "prn_000061",
+     "word_vi": "Việt Nam",
+     "meaning_km": "វៀតណាម",
+     "syllables": [
+      {
+       "text": "Việt",
+       "steps": [
+        {
+         "show": "v",
+         "say": "vờ",
+         "audio": "aud_vi_200091_v1"
+        },
+        {
+         "show": "iêt",
+         "say": "iêt",
+         "audio": "aud_vi_200146_v1"
+        },
+        {
+         "show": "viêt",
+         "say": "viêt",
+         "audio": "aud_vi_200150_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "việt",
+         "say": "việt",
+         "audio": "aud_vi_200151_v1"
+        }
+       ]
+      },
+      {
+       "text": "Nam",
+       "steps": [
+        {
+         "show": "n",
+         "say": "nờ",
+         "audio": "aud_vi_200005_v1"
+        },
+        {
+         "show": "am",
+         "say": "am",
+         "audio": "aud_vi_200108_v1"
+        },
+        {
+         "show": "nam",
+         "say": "nam",
+         "audio": "aud_vi_200152_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "Việt Nam",
+      "say": "Việt Nam",
+      "audio": "aud_vi_200153_v1"
+     }
+    },
+    {
+     "id": "prn_000062",
+     "word_vi": "học sinh",
+     "meaning_km": "សិស្ស",
+     "syllables": [
+      {
+       "text": "học",
+       "steps": [
+        {
+         "show": "h",
+         "say": "hờ",
+         "audio": "aud_vi_200053_v1"
+        },
+        {
+         "show": "oc",
+         "say": "oc",
+         "audio": "aud_vi_200102_v1"
+        },
+        {
+         "show": "hoc",
+         "say": "hoc",
+         "audio": "aud_vi_200103_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "học",
+         "say": "học",
+         "audio": "aud_vi_200104_v1"
+        }
+       ]
+      },
+      {
+       "text": "sinh",
+       "steps": [
+        {
+         "show": "s",
+         "say": "sờ",
+         "audio": "aud_vi_200080_v1"
+        },
+        {
+         "show": "inh",
+         "say": "inh",
+         "audio": "aud_vi_200154_v1"
+        },
+        {
+         "show": "sinh",
+         "say": "sinh",
+         "audio": "aud_vi_200155_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "học sinh",
+      "say": "học sinh",
+      "audio": "aud_vi_200156_v1"
+     }
+    },
+    {
+     "id": "prn_000063",
+     "word_vi": "công nhân",
+     "meaning_km": "កម្មករ",
+     "syllables": [
+      {
+       "text": "công",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "ông",
+         "say": "ông",
+         "audio": "aud_vi_200113_v1"
+        },
+        {
+         "show": "công",
+         "say": "công",
+         "audio": "aud_vi_200157_v1"
+        }
+       ]
+      },
+      {
+       "text": "nhân",
+       "steps": [
+        {
+         "show": "nh",
+         "say": "nhờ",
+         "audio": "aud_vi_200069_v1"
+        },
+        {
+         "show": "ân",
+         "say": "ân",
+         "audio": "aud_vi_200008_v1"
+        },
+        {
+         "show": "nhân",
+         "say": "nhân",
+         "audio": "aud_vi_200158_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "công nhân",
+      "say": "công nhân",
+      "audio": "aud_vi_200159_v1"
+     }
+    },
+    {
+     "id": "prn_000064",
+     "word_vi": "bánh mì",
+     "meaning_km": "នំបុ័ង",
+     "syllables": [
+      {
+       "text": "bánh",
+       "steps": [
+        {
+         "show": "b",
+         "say": "bờ",
+         "audio": "aud_vi_200001_v1"
+        },
+        {
+         "show": "anh",
+         "say": "anh",
+         "audio": "aud_vi_200114_v1"
+        },
+        {
+         "show": "banh",
+         "say": "banh",
+         "audio": "aud_vi_200160_v1"
+        },
+        {
+         "show": "sắc",
+         "say": "sắc",
+         "audio": "aud_vi_200048_v1"
+        },
+        {
+         "show": "bánh",
+         "say": "bánh",
+         "audio": "aud_vi_200161_v1"
+        }
+       ]
+      },
+      {
+       "text": "mì",
+       "steps": [
+        {
+         "show": "m",
+         "say": "mờ",
+         "audio": "aud_vi_200024_v1"
+        },
+        {
+         "show": "i",
+         "say": "i",
+         "audio": "aud_vi_200017_v1"
+        },
+        {
+         "show": "mi",
+         "say": "mi",
+         "audio": "aud_vi_200162_v1"
+        },
+        {
+         "show": "huyền",
+         "say": "huyền",
+         "audio": "aud_vi_200038_v1"
+        },
+        {
+         "show": "mì",
+         "say": "mì",
+         "audio": "aud_vi_200163_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "bánh mì",
+      "say": "bánh mì",
+      "audio": "aud_vi_200164_v1"
+     }
+    },
+    {
+     "id": "prn_000065",
+     "word_vi": "điện thoại",
+     "meaning_km": "ទូរស័ព្ទ",
+     "syllables": [
+      {
+       "text": "điện",
+       "steps": [
+        {
+         "show": "đ",
+         "say": "đờ",
+         "audio": "aud_vi_200016_v1"
+        },
+        {
+         "show": "iên",
+         "say": "iên",
+         "audio": "aud_vi_200165_v1"
+        },
+        {
+         "show": "điên",
+         "say": "điên",
+         "audio": "aud_vi_200166_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "điện",
+         "say": "điện",
+         "audio": "aud_vi_200167_v1"
+        }
+       ]
+      },
+      {
+       "text": "thoại",
+       "steps": [
+        {
+         "show": "th",
+         "say": "thờ",
+         "audio": "aud_vi_200027_v1"
+        },
+        {
+         "show": "oai",
+         "say": "oai",
+         "audio": "aud_vi_200168_v1"
+        },
+        {
+         "show": "thoai",
+         "say": "thoai",
+         "audio": "aud_vi_200169_v1"
+        },
+        {
+         "show": "nặng",
+         "say": "nặng",
+         "audio": "aud_vi_200062_v1"
+        },
+        {
+         "show": "thoại",
+         "say": "thoại",
+         "audio": "aud_vi_200170_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "điện thoại",
+      "say": "điện thoại",
+      "audio": "aud_vi_200171_v1"
+     }
+    },
+    {
+     "id": "prn_000066",
+     "word_vi": "Campuchia",
+     "meaning_km": "កម្ពុជា",
+     "syllables": [
+      {
+       "text": "Cam",
+       "steps": [
+        {
+         "show": "c",
+         "say": "cờ",
+         "audio": "aud_vi_200007_v1"
+        },
+        {
+         "show": "am",
+         "say": "am",
+         "audio": "aud_vi_200108_v1"
+        },
+        {
+         "show": "cam",
+         "say": "cam",
+         "audio": "aud_vi_200109_v1"
+        }
+       ]
+      },
+      {
+       "text": "pu",
+       "steps": [
+        {
+         "show": "p",
+         "say": "pờ",
+         "audio": "aud_vi_200172_v1"
+        },
+        {
+         "show": "u",
+         "say": "u",
+         "audio": "aud_vi_200028_v1"
+        },
+        {
+         "show": "pu",
+         "say": "pu",
+         "audio": "aud_vi_200173_v1"
+        }
+       ]
+      },
+      {
+       "text": "chi",
+       "steps": [
+        {
+         "show": "ch",
+         "say": "chờ",
+         "audio": "aud_vi_200036_v1"
+        },
+        {
+         "show": "i",
+         "say": "i",
+         "audio": "aud_vi_200017_v1"
+        },
+        {
+         "show": "chi",
+         "say": "chi",
+         "audio": "aud_vi_200174_v1"
+        }
+       ]
+      },
+      {
+       "text": "a",
+       "steps": [
+        {
+         "show": "a",
+         "say": "a",
+         "audio": "aud_vi_200002_v1"
+        }
+       ]
+      }
+     ],
+     "whole": {
+      "show": "Campuchia",
+      "say": "Campuchia",
+      "audio": "aud_vi_200175_v1"
+     }
+    }
+   ]
+  }
+ ]
+}

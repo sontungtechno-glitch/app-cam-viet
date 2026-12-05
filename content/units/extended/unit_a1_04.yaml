@@ -33,7 +33,7 @@ lessons:
     questions:
       - id: q_a1_010_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000168_v1
         options: [ { id: a, text: "xe đạp" }, { id: b, text: "xe máy" }, { id: c, text: "xe buýt" } ]
         answer: [a]
@@ -43,6 +43,7 @@ lessons:
         difficulty: 2
       - id: q_a1_010_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi đi làm ____ xe máy. (ដោយ)"
         answer: "bằng"
         explanation_km: "đi + bằng + មធ្យោបាយ។"
@@ -81,6 +82,7 @@ lessons:
           - { left: "rẽ trái", right: "បត់ឆ្វេង" }
           - { left: "rẽ phải", right: "បត់ស្ដាំ" }
           - { left: "đi thẳng", right: "ទៅត្រង់" }
+        explanation_km: "rẽ trái = បត់ឆ្វេង, rẽ phải = បត់ស្ដាំ, đi thẳng = ទៅត្រង់។"
         context_track: all
         difficulty: 1
       - id: q_a1_011_02
@@ -137,5 +139,83 @@ lessons:
         answer: "Bến xe buýt ở trước chợ"
         explanation_km: "A ở + ទីតាំង + B។"
         explanation_vi: "A ở + vị trí + B."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_030
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_030_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Đi lại\": Phương tiện, Hỏi đường, Vị trí. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការធ្វើដំណើរ\"៖ មធ្យោបាយធ្វើដំណើរ, សួរផ្លូវ, ទីតាំង។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Bạn đến đây bằng gì?", example_km: "អ្នកជិះអ្វីមកទីនេះ?", audio: aud_vi_102005_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_030_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000171_v1
+        options: [ { id: a, text: "đi bộ" }, { id: b, text: "rẽ phải" }, { id: c, text: "xe ôm" } ]
+        answer: [a]
+        explanation_km: "\"đi bộ\" = ដើរ។"
+        explanation_vi: "Ôn lại từ \"đi bộ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_030_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000172_v1
+        options: [ { id: a, text: "xe ôm" }, { id: b, text: "bằng" }, { id: c, text: "xe máy" } ]
+        answer: [b]
+        explanation_km: "\"bằng\" = ដោយ / ជិះ (មធ្យោបាយ)។"
+        explanation_vi: "Ôn lại từ \"bằng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_030_03
+        type: mcq
+        prompt_km: "តើ \"bên cạnh\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ឡានក្រុង" }, { id: b, text: "ក្បែរ / ជាប់" }, { id: c, text: "ម៉ូតូ" } ]
+        answer: [b]
+        explanation_km: "\"bên cạnh\" = ក្បែរ / ជាប់។"
+        explanation_vi: "Ôn lại từ \"bên cạnh\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_030_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "rẽ phải", right: "បត់ស្ដាំ" }
+          - { left: "bến xe buýt", right: "ចំណតឡានក្រុង" }
+          - { left: "đường", right: "ផ្លូវ" }
+          - { left: "ngoài", right: "ក្រៅ" }
+        explanation_km: "rẽ phải = បត់ស្ដាំ, bến xe buýt = ចំណតឡានក្រុង, đường = ផ្លូវ, ngoài = ក្រៅ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_030_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ អ្នកជិះអ្វីមកទីនេះ?"
+        audio: aud_vi_102005_v1
+        tokens: ["bằng", "đến", "đây", "gì?", "Bạn"]
+        answer: "Bạn đến đây bằng gì?"
+        explanation_km: "Bạn đến đây bằng gì? = អ្នកជិះអ្វីមកទីនេះ?"
+        explanation_vi: "Bạn đến đây bằng gì?"
+        context_track: all
+        difficulty: 2
+      - id: q_a1_030_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ឆ្ងាយទេ?"
+        audio: aud_vi_102106_v1
+        tokens: ["xa", "Có", "không", "ạ?"]
+        answer: "Có xa không ạ?"
+        explanation_km: "Có xa không ạ? = ឆ្ងាយទេ?"
+        explanation_vi: "Có xa không ạ?"
         context_track: all
         difficulty: 2

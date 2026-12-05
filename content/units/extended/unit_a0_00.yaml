@@ -1,0 +1,331 @@
+# EXTENDED · Unit 0 – Làm quen chữ và âm. Dành cho người học từ con số 0.
+# Tiếng Việt: approved (AI reviewer, PO giao 2026-12-05). MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt.
+# Audio câu: khối 1006xx. Câu hỏi nghe dùng lại clip đánh vần 2000xx của mục Phát âm.
+# App: câu nghe KHÔNG tự phát; người học bấm Play.
+unit: unit_a0_00
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_013
+    objectives_vi:
+      - "Biết tiếng Việt viết bằng chữ cái Latinh, có 29 chữ cái."
+      - "Nhận ra 7 chữ riêng của tiếng Việt: ă, â, đ, ê, ô, ơ, ư."
+    objectives_km:
+      - "ដឹងថាភាសាវៀតណាមសរសេរដោយអក្សរឡាតាំង មាន ២៩ តួអក្សរ។"
+      - "ស្គាល់អក្សរពិសេស ៧ របស់ភាសាវៀតណាម៖ ă, â, đ, ê, ô, ơ, ư។"
+    knowledge_points:
+      - id: kp_a0_013_01
+        type: pronunciation
+        explanation_vi: "Tiếng Việt dùng chữ cái Latinh (giống tiếng Anh), viết từ trái sang phải. Có 29 chữ cái. Chữ viết gần với cách đọc: thấy chữ là đọc được."
+        explanation_km: "ភាសាវៀតណាមប្រើអក្សរឡាតាំង (ដូចភាសាអង់គ្លេស) សរសេរពីឆ្វេងទៅស្ដាំ។ មាន ២៩ តួអក្សរ។ អក្សរសរសេរជិតនឹងសំឡេងអាន៖ ឃើញអក្សរ គឺអានបាន។ គ្មានជើងអក្សរ ឬអក្សរជាន់គ្នាដូចភាសាខ្មែរទេ។"
+        variants:
+          - { context_track: all, example_vi: "a, ă, â, b, c, d, đ, e, ê", example_km: "អក្សរ ៩ តួដំបូង", audio: aud_vi_100601_v1 }
+          - { context_track: all, example_vi: "tiếng Việt", example_km: "ភាសាវៀតណាម", audio: aud_vi_000086_v1 }
+      - id: kp_a0_013_02
+        type: pronunciation
+        explanation_vi: "7 chữ có thêm nét riêng: ă, â, đ, ê, ô, ơ, ư. Nét này làm đổi âm, không phải dấu thanh. Các chữ f, j, w, z không có trong bảng chữ cái, chỉ gặp trong từ nước ngoài như wifi, pizza."
+        explanation_km: "មានអក្សរ ៧ ដែលមានសញ្ញាបន្ថែម៖ ă, â, đ, ê, ô, ơ, ư។ សញ្ញានេះប្ដូរសំឡេង មិនមែនជាសញ្ញាសូរទេ។ អក្សរ f, j, w, z មិនមាននៅក្នុងតារាងអក្សរទេ ឃើញតែក្នុងពាក្យបរទេស ដូចជា wifi, pizza។"
+        variants:
+          - { context_track: all, example_vi: "ă, â, đ, ê, ô, ơ, ư", example_km: "អក្សរពិសេសទាំង ៧", audio: aud_vi_100602_v1 }
+      - id: kp_a0_013_03
+        type: pronunciation
+        explanation_vi: "Khi đánh vần, phụ âm được gọi bằng âm của nó cộng 'ờ': b là 'bờ', đ là 'đờ', m là 'mờ'. Vào mục Phát âm để nghe từng chữ."
+        explanation_km: "ពេលប្រកប ព្យញ្ជនៈហៅតាមសំឡេងរបស់វា បូក 'ờ'៖ b ហៅថា 'bờ', đ ហៅថា 'đờ', m ហៅថា 'mờ'។ ចូលទៅផ្នែក \"ការបញ្ចេញសំឡេង\" ដើម្បីស្ដាប់អក្សរនីមួយៗ។"
+        variants:
+          - { context_track: all, example_vi: "bờ, cờ, dờ, đờ", example_km: "b, c, d, đ ពេលប្រកប", audio: aud_vi_100603_v1 }
+    dialogues:
+      - id: dlg_a0_013_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Sokha", text_vi: "Đây là chữ gì?", text_km: "នេះជាអក្សរអ្វី?", audio: aud_vi_100604_v1 }
+          - { speaker: "Lan", text_vi: "Đây là chữ đ. Đọc là đờ.", text_km: "នេះជាអក្សរ đ។ អានថា đờ។", audio: aud_vi_100605_v1 }
+    questions:
+      - id: q_a0_013_01
+        type: mcq
+        prompt_km: "តើអក្សរណាមិនមាននៅក្នុងតារាងអក្សរវៀតណាម?"
+        options: [ { id: a, text: "đ" }, { id: b, text: "ơ" }, { id: c, text: "f" } ]
+        answer: [c]
+        explanation_km: "f មិនមាននៅក្នុងតារាងអក្សរទេ។ ឃើញតែក្នុងពាក្យបរទេស។"
+        explanation_vi: "f không có trong bảng chữ cái, chỉ gặp trong từ nước ngoài."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_013_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសអក្សរដែលអ្នកឮ"
+        audio: aud_vi_200016_v1
+        options: [ { id: a, text: "b" }, { id: b, text: "d" }, { id: c, text: "đ" } ]
+        answer: [c]
+        explanation_km: "អ្នកឮ 'đờ' គឺអក្សរ đ។ អក្សរ d អានថា 'dờ' (ស្រដៀង z)។"
+        explanation_vi: "Âm nghe được là 'đờ', chữ đ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_013_03
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "chữ cái", right: "តួអក្សរ" }
+          - { left: "tiếng Việt", right: "ភាសាវៀតណាម" }
+          - { left: "tiếng Khmer", right: "ភាសាខ្មែរ" }
+        explanation_km: "tiếng = ភាសា។ tiếng Việt = ភាសាវៀតណាម។"
+        explanation_vi: "tiếng = ngôn ngữ."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_014
+    objectives_vi:
+      - "Biết một tiếng gồm âm đầu, vần và thanh."
+      - "Biết mỗi tiếng viết cách nhau và các cặp chữ c/k/q, g/gh, ng/ngh."
+    objectives_km:
+      - "ដឹងថាព្យាង្គមួយមាន ព្យញ្ជនៈដើម ស្រៈ/ចុង និងសូរ។"
+      - "ដឹងថាព្យាង្គនីមួយៗសរសេរដាច់គ្នា និងស្គាល់ c/k/q, g/gh, ng/ngh។"
+    knowledge_points:
+      - id: kp_a0_014_01
+        type: pronunciation
+        explanation_vi: "Mỗi tiếng có 3 phần: âm đầu + vần + thanh. Ví dụ: trai = tr + ai. Khi đánh vần, ta đọc từng phần rồi ghép lại: trờ - ai - trai."
+        explanation_km: "ព្យាង្គនីមួយៗមាន ៣ ផ្នែក៖ ព្យញ្ជនៈដើម + ស្រៈ (និងចុង) + សូរ។ ឧទាហរណ៍៖ trai = tr + ai។ ពេលប្រកប យើងអានផ្នែកនីមួយៗ រួចផ្គុំគ្នា៖ trờ - ai - trai។"
+        variants:
+          - { context_track: all, example_vi: "trờ - ai - trai", example_km: "ប្រកប trai", audio: aud_vi_100606_v1 }
+      - id: kp_a0_014_02
+        type: grammar
+        explanation_vi: "Tiếng Việt viết cách mỗi tiếng một khoảng trắng. 'tiếng Việt' là 2 tiếng nhưng là 1 từ. Tiếng Khmer viết liền, nên người học Khmer cần chú ý: khoảng trắng không có nghĩa là hết từ."
+        explanation_km: "ភាសាវៀតណាមដកឃ្លារវាងព្យាង្គនីមួយៗ។ 'tiếng Việt' មាន ២ ព្យាង្គ ប៉ុន្តែជាពាក្យ ១។ ភាសាខ្មែរសរសេរជាប់គ្នា ដូច្នេះត្រូវចាំ៖ ការដកឃ្លា មិនមែនមានន័យថាចប់ពាក្យទេ។"
+        variants:
+          - { context_track: all, example_vi: "tiếng Việt, anh trai, xin chào", example_km: "ពាក្យពីរព្យាង្គ", audio: aud_vi_100607_v1 }
+      - id: kp_a0_014_03
+        type: pronunciation
+        explanation_vi: "Âm 'cờ' viết là k trước i, e, ê (kẹo); viết qu khi có u đi kèm (quả); còn lại viết c (cá). Tương tự: gh, ngh trước i, e, ê (ghi, nghe); còn lại viết g, ng (gà, ngủ)."
+        explanation_km: "សំឡេង 'cờ' សរសេរ k នៅមុខ i, e, ê (kẹo), សរសេរ qu ពេលមាន u តាម (quả), ក្រៅពីនេះសរសេរ c (cá)។ ដូចគ្នាដែរ៖ gh, ngh នៅមុខ i, e, ê (ghi, nghe), ក្រៅពីនេះសរសេរ g, ng (gà, ngủ)។"
+        variants:
+          - { context_track: all, example_vi: "cá – kẹo – quả", example_km: "ត្រី – ស្ករគ្រាប់ – ផ្លែឈើ", audio: aud_vi_100608_v1 }
+          - { context_track: all, example_vi: "gà – ghi, ngủ – nghe", example_km: "មាន់ – កត់ត្រា, គេង – ស្ដាប់", audio: aud_vi_100609_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_014_01
+        type: mcq
+        prompt_km: "តើ 'anh trai' មានប៉ុន្មានព្យាង្គ?"
+        options: [ { id: a, text: "1" }, { id: b, text: "2" }, { id: c, text: "3" } ]
+        answer: [b]
+        explanation_km: "anh + trai = ២ ព្យាង្គ ប៉ុន្តែជាពាក្យ ១ (បងប្រុស)។"
+        explanation_vi: "anh + trai = 2 tiếng, 1 từ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_014_02
+        type: fill_blank
+        prompt_km: "បំពេញអក្សរដែលខ្វះ (ស្ករគ្រាប់)"
+        prompt_vi: "____ẹo"
+        answer: "k"
+        explanation_km: "នៅមុខ e យើងសរសេរ k៖ kẹo។"
+        explanation_vi: "Trước e viết k: kẹo."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_014_03
+        type: mcq
+        prompt_km: "តើពាក្យណាសរសេរត្រឹមត្រូវ? (ន័យ៖ ស្ដាប់)"
+        options: [ { id: a, text: "nge" }, { id: b, text: "nghe" }, { id: c, text: "nhe" } ]
+        answer: [b]
+        explanation_km: "នៅមុខ e យើងសរសេរ ngh៖ nghe។"
+        explanation_vi: "Trước e viết ngh: nghe."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_015
+    objectives_vi:
+      - "Nhận ra 5 dấu thanh trên chữ và đọc được tiếng có dấu."
+      - "Biết dấu thanh làm đổi nghĩa của tiếng."
+    objectives_km:
+      - "ស្គាល់សញ្ញាសូរទាំង ៥ លើអក្សរ និងអានព្យាង្គដែលមានសញ្ញាបាន។"
+      - "ដឹងថាសញ្ញាសូរប្ដូរន័យរបស់ព្យាង្គ។"
+    knowledge_points:
+      - id: kp_a0_015_01
+        type: pronunciation
+        explanation_vi: "Có 5 dấu thanh: sắc (á), huyền (à), hỏi (ả), ngã (ã), nặng (ạ). Không có dấu là thanh ngang (a). Dấu nặng viết dưới chữ, các dấu khác viết trên chữ. Bạn sẽ luyện nghe kỹ 6 thanh ở Unit 2."
+        explanation_km: "មានសញ្ញាសូរ ៥៖ sắc (á), huyền (à), hỏi (ả), ngã (ã), nặng (ạ)។ គ្មានសញ្ញា គឺសូរ ngang (a)។ សញ្ញា nặng សរសេរនៅក្រោមអក្សរ សញ្ញាផ្សេងទៀតសរសេរនៅលើ។ អ្នកនឹងហ្វឹកហាត់ស្ដាប់សូរទាំង ៦ ឱ្យច្បាស់នៅមេរៀនទី ២។"
+        variants:
+          - { context_track: all, example_vi: "ma, má, mà, mả, mã, mạ", example_km: "សូរទាំង ៦ លើព្យាង្គ ma", audio: aud_vi_100610_v1 }
+      - id: kp_a0_015_02
+        type: pronunciation
+        explanation_vi: "Dấu thanh nằm trên (hoặc dưới) nguyên âm chính của tiếng: lá, của, nước. Khi đọc, bạn chỉ cần nhìn tiếng đó có dấu gì, rồi đọc cả tiếng với thanh ấy."
+        explanation_km: "សញ្ញាសូរនៅលើ (ឬក្រោម) ស្រៈសំខាន់នៃព្យាង្គ៖ lá, của, nước។ ពេលអាន គ្រាន់តែមើលថាព្យាង្គនោះមានសញ្ញាអ្វី រួចអានព្យាង្គទាំងមូលតាមសូរនោះ។"
+        variants:
+          - { context_track: all, example_vi: "lá – của – nước", example_km: "ស្លឹកឈើ – របស់ – ទឹក", audio: aud_vi_100611_v1 }
+      - id: kp_a0_015_03
+        type: vocab
+        explanation_vi: "Đổi dấu là đổi nghĩa: là (là), lá (lá cây), lạ (lạ, chưa quen)."
+        explanation_km: "ប្ដូរសញ្ញា គឺប្ដូរន័យ៖ là (គឺ), lá (ស្លឹកឈើ), lạ (ចម្លែក/មិនស្គាល់)។"
+        variants:
+          - { context_track: all, example_vi: "là – lá – lạ", example_km: "គឺ – ស្លឹកឈើ – ចម្លែក", audio: aud_vi_100612_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_015_01
+        type: mcq
+        prompt_km: "តើអក្សរណាមានសញ្ញា huyền?"
+        options: [ { id: a, text: "á" }, { id: b, text: "à" }, { id: c, text: "ả" } ]
+        answer: [b]
+        explanation_km: "សញ្ញា huyền (`) ទាញចុះពីឆ្វេងទៅស្ដាំ៖ à។"
+        explanation_vi: "Dấu huyền: à."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_015_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសព្យាង្គដែលអ្នកឮ"
+        audio: aud_vi_200101_v1
+        options: [ { id: a, text: "ma" }, { id: b, text: "mạ" }, { id: c, text: "má" } ]
+        answer: [b]
+        explanation_km: "សំឡេងខ្លី ធ្ងន់ ចុះក្រោម៖ សញ្ញា nặng (mạ)។"
+        explanation_vi: "Thanh nặng: mạ."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_015_03
+        type: match
+        prompt_km: "ផ្គូផ្គងសញ្ញា និងឈ្មោះរបស់វា"
+        pairs:
+          - { left: "á", right: "sắc" }
+          - { left: "à", right: "huyền" }
+          - { left: "ã", right: "ngã" }
+          - { left: "ạ", right: "nặng" }
+        explanation_km: "á sắc, à huyền, ả hỏi, ã ngã, ạ nặng។"
+        explanation_vi: "á sắc, à huyền, ả hỏi, ã ngã, ạ nặng."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_016
+    objectives_vi:
+      - "Biết 8 âm cuối: c, ch, m, n, ng, nh, p, t."
+      - "Đọc đúng âm cuối c, ch, p, t: ngậm lại, không bật hơi."
+    objectives_km:
+      - "ស្គាល់ព្យញ្ជនៈចុង ៨៖ c, ch, m, n, ng, nh, p, t។"
+      - "អានព្យញ្ជនៈចុង c, ch, p, t ឱ្យត្រូវ៖ បិទ មិនបញ្ចេញខ្យល់។"
+    knowledge_points:
+      - id: kp_a0_016_01
+        type: pronunciation
+        explanation_vi: "Tiếng Việt có 8 âm cuối. Với c, ch, p, t ở cuối, bạn đóng miệng hoặc cuống họng lại ngay, không bật hơi ra: học, sách, đẹp, mắt. Cách này giống âm cuối trong tiếng Khmer."
+        explanation_km: "ភាសាវៀតណាមមានព្យញ្ជនៈចុង ៨។ ចំពោះ c, ch, p, t នៅចុង ត្រូវបិទមាត់ ឬបំពង់កភ្លាម មិនបញ្ចេញខ្យល់៖ học, sách, đẹp, mắt។ របៀបនេះស្រដៀងនឹងព្យញ្ជនៈចុងក្នុងភាសាខ្មែរ។"
+        variants:
+          - { context_track: all, example_vi: "học – sách – đẹp – mắt", example_km: "រៀន – សៀវភៅ – ស្អាត – ភ្នែក", audio: aud_vi_100613_v1 }
+      - id: kp_a0_016_02
+        type: pronunciation
+        explanation_vi: "m, n, ng, nh ở cuối là âm mũi, có thể kéo dài: cam, bàn, ông, anh. Sau o, ô, u, âm ng ở cuối thì ngậm môi lại (ông, ung)."
+        explanation_km: "m, n, ng, nh នៅចុង ជាសំឡេងច្រមុះ អាចទាញវែងបាន៖ cam, bàn, ông, anh។ បន្ទាប់ពី o, ô, u, សំឡេង ng នៅចុង ត្រូវបិទបបូរមាត់ (ông, ung)។"
+        variants:
+          - { context_track: all, example_vi: "cam – bàn – ông – anh", example_km: "ក្រូច – តុ – លោកតា – បង", audio: aud_vi_100614_v1 }
+      - id: kp_a0_016_03
+        type: pronunciation
+        explanation_vi: "Mẹo: tiếng kết thúc bằng c, ch, p, t chỉ có thanh sắc hoặc thanh nặng: học, sách, đẹp, mắt."
+        explanation_km: "គន្លឹះ៖ ព្យាង្គដែលបញ្ចប់ដោយ c, ch, p, t មានតែសូរ sắc ឬ nặng ប៉ុណ្ណោះ៖ học, sách, đẹp, mắt។"
+        variants:
+          - { context_track: all, example_vi: "Tôi học tiếng Việt.", example_km: "ខ្ញុំរៀនភាសាវៀតណាម។", audio: aud_vi_100615_v1 }
+    dialogues:
+      - id: dlg_a0_016_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn học gì?", text_km: "តើអ្នករៀនអ្វី?", audio: aud_vi_100616_v1 }
+          - { speaker: "Dara", text_vi: "Tôi học tiếng Việt.", text_km: "ខ្ញុំរៀនភាសាវៀតណាម។", audio: aud_vi_100615_v1 }
+    questions:
+      - id: q_a0_016_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_200109_v1
+        options: [ { id: a, text: "cam" }, { id: b, text: "can" }, { id: c, text: "cang" } ]
+        answer: [a]
+        explanation_km: "cam បញ្ចប់ដោយ m៖ បិទបបូរមាត់។ cam = ក្រូច។"
+        explanation_vi: "cam kết thúc bằng m."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_016_02
+        type: mcq
+        prompt_km: "តើពាក្យណាបញ្ចប់ដោយ p?"
+        options: [ { id: a, text: "đẹp" }, { id: b, text: "mắt" }, { id: c, text: "học" } ]
+        answer: [a]
+        explanation_km: "đẹp (ស្អាត) បញ្ចប់ដោយ p។"
+        explanation_vi: "đẹp kết thúc bằng p."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_016_03
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំរៀនភាសាវៀតណាម"
+        tokens: ["học", "Tôi", "Việt", "tiếng"]
+        answer: "Tôi học tiếng Việt"
+        explanation_km: "លំដាប់៖ Tôi (ខ្ញុំ) + học (រៀន) + tiếng Việt (ភាសាវៀតណាម)។ ដូចលំដាប់ភាសាខ្មែរ។"
+        explanation_vi: "Tôi + học + tiếng Việt."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_019
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_019_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Làm quen chữ và âm\": Chữ cái tiếng Việt, Một tiếng gồm những gì, Dấu thanh, Âm cuối. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ស្គាល់អក្សរ និងសំឡេងវៀតណាម\"៖ អក្សរវៀតណាម, ព្យាង្គមួយមានអ្វីខ្លះ, សញ្ញាសូរ, ព្យញ្ជនៈចុង។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Bạn học gì?", example_km: "តើអ្នករៀនអ្វី?", audio: aud_vi_100616_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_019_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000097_v1
+        options: [ { id: a, text: "tiếng Khmer" }, { id: b, text: "cam" }, { id: c, text: "hoa" } ]
+        answer: [b]
+        explanation_km: "\"cam\" = ក្រូច។"
+        explanation_vi: "Ôn lại từ \"cam\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000096_v1
+        options: [ { id: a, text: "học" }, { id: b, text: "đẹp" }, { id: c, text: "hoa" } ]
+        answer: [b]
+        explanation_km: "\"đẹp\" = ស្អាត។"
+        explanation_vi: "Ôn lại từ \"đẹp\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_03
+        type: mcq
+        prompt_km: "តើ \"quả\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ក្រូច" }, { id: b, text: "ស្ករគ្រាប់" }, { id: c, text: "ផ្លែឈើ" } ]
+        answer: [c]
+        explanation_km: "\"quả\" = ផ្លែឈើ។"
+        explanation_vi: "Ôn lại từ \"quả\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_019_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "lạ", right: "ចម្លែក / មិនស្គាល់" }
+          - { left: "của", right: "របស់" }
+          - { left: "tiếng Khmer", right: "ភាសាខ្មែរ" }
+          - { left: "hoa", right: "ផ្កា" }
+        explanation_km: "lạ = ចម្លែក / មិនស្គាល់, của = របស់, tiếng Khmer = ភាសាខ្មែរ, hoa = ផ្កា។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_019_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ តើអ្នករៀនអ្វី?"
+        audio: aud_vi_100616_v1
+        tokens: ["Bạn", "gì?", "học"]
+        answer: "Bạn học gì?"
+        explanation_km: "Bạn học gì? = តើអ្នករៀនអ្វី?"
+        explanation_vi: "Bạn học gì?"
+        context_track: all
+        difficulty: 2
+      - id: q_a0_019_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំរៀនភាសាវៀតណាម។"
+        audio: aud_vi_100615_v1
+        tokens: ["học", "Tôi", "tiếng Việt."]
+        answer: "Tôi học tiếng Việt."
+        explanation_km: "Tôi học tiếng Việt. = ខ្ញុំរៀនភាសាវៀតណាម។"
+        explanation_vi: "Tôi học tiếng Việt."
+        context_track: all
+        difficulty: 2

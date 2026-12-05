@@ -28,16 +28,17 @@ lessons:
           - { left: "tay", right: "ដៃ" }
           - { left: "chân", right: "ជើង" }
           - { left: "bụng", right: "ពោះ" }
+        explanation_km: "đầu = ក្បាល, tay = ដៃ, chân = ជើង, bụng = ពោះ។"
         context_track: all
         difficulty: 1
       - id: q_a1_016_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000218_v1
         options: [ { id: a, text: "ធ្មេញ" }, { id: b, text: "ត្រចៀក" }, { id: c, text: "មាត់" } ]
         answer: [a]
         explanation_km: "\"răng\" = ធ្មេញ។"
-        explanation_vi: "\"răng\" = ធ្មេញ."
+        explanation_vi: "Ôn lại từ \"răng\"."
         context_track: all
         difficulty: 2
 
@@ -66,6 +67,7 @@ lessons:
     questions:
       - id: q_a1_017_01
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi ____ sốt. (រឿងមិនល្អកើតមាន)"
         answer: "bị"
         explanation_km: "\"bị\" ដាក់ពីមុខរឿងមិនល្អ។"
@@ -134,4 +136,82 @@ lessons:
         explanation_km: "Em xin phép + រឿង។"
         explanation_vi: "Em xin phép + việc."
         context_track: worker
+        difficulty: 2
+
+  - lesson: les_a1_032
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_032_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Sức khỏe\": Cơ thể, Bị ốm, Đi khám, xin nghỉ. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"សុខភាព\"៖ រាងកាយ, ពេលឈឺ, ទៅពិនិត្យ និងសុំច្បាប់។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Em bị lâu chưa? Có sốt không?", example_km: "ប្អូនឈឺយូរហើយឬនៅ? មានគ្រុនក្ដៅទេ?", audio: aud_vi_102805_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_032_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000217_v1
+        options: [ { id: a, text: "bụng" }, { id: b, text: "mệt" }, { id: c, text: "bác sĩ" } ]
+        answer: [a]
+        explanation_km: "\"bụng\" = ពោះ។"
+        explanation_vi: "Ôn lại từ \"bụng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_032_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000213_v1
+        options: [ { id: a, text: "đau" }, { id: b, text: "bác sĩ" }, { id: c, text: "tai" } ]
+        answer: [c]
+        explanation_km: "\"tai\" = ត្រចៀក។"
+        explanation_vi: "Ôn lại từ \"tai\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_032_03
+        type: mcq
+        prompt_km: "តើ \"đau\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ឈឺ" }, { id: b, text: "សុខសប្បាយ / មាំមួន" }, { id: c, text: "ក្បាល" } ]
+        answer: [a]
+        explanation_km: "\"đau\" = ឈឺ។"
+        explanation_vi: "Ôn lại từ \"đau\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_032_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "xin phép", right: "សុំការអនុញ្ញាត / សុំច្បាប់" }
+          - { left: "thuốc", right: "ថ្នាំ" }
+          - { left: "sốt", right: "គ្រុនក្ដៅ" }
+          - { left: "răng", right: "ធ្មេញ" }
+        explanation_km: "xin phép = សុំការអនុញ្ញាត / សុំច្បាប់, thuốc = ថ្នាំ, sốt = គ្រុនក្ដៅ, răng = ធ្មេញ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_032_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ប្អូនឈឺយូរហើយឬនៅ? មានគ្រុនក្ដៅទេ?"
+        audio: aud_vi_102805_v1
+        tokens: ["sốt", "Có", "chưa?", "Em", "bị", "không?", "lâu"]
+        answer: "Em bị lâu chưa? Có sốt không?"
+        explanation_km: "Em bị lâu chưa? Có sốt không? = ប្អូនឈឺយូរហើយឬនៅ? មានគ្រុនក្ដៅទេ?"
+        explanation_vi: "Em bị lâu chưa? Có sốt không?"
+        context_track: all
+        difficulty: 2
+      - id: q_a1_032_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ពីរថ្ងៃហើយ។ ខ្ញុំមិនគ្រុនក្ដៅទេ។"
+        audio: aud_vi_102806_v1
+        tokens: ["Em", "ạ.", "Hai", "ngày", "không", "sốt.", "rồi"]
+        answer: "Hai ngày rồi ạ. Em không sốt."
+        explanation_km: "Hai ngày rồi ạ. Em không sốt. = ពីរថ្ងៃហើយ។ ខ្ញុំមិនគ្រុនក្ដៅទេ។"
+        explanation_vi: "Hai ngày rồi ạ. Em không sốt."
+        context_track: all
         difficulty: 2

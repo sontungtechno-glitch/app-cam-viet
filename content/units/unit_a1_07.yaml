@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000247, voc_000248, voc_000249, voc_000250, voc_000251, voc_000252, voc_000253]
 
+  - id: les_a1_033
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000247, voc_000236, voc_000248, voc_000237, voc_000243, voc_000238, voc_000239, voc_000242]
+
 vocab:
   - { id: voc_000233, word_vi: "thích", meaning_km: "ចូលចិត្ត", pos: verb, audio: aud_vi_000233_v1, review_status: reviewed_vi }
   - { id: voc_000234, word_vi: "bóng đá", meaning_km: "បាល់ទាត់", pos: noun, audio: aud_vi_000234_v1, image: img_000150, review_status: reviewed_vi }
@@ -60,4 +70,4 @@ vocab:
   - { id: voc_000250, word_vi: "câu lạc bộ", meaning_km: "ក្លឹប", pos: noun, context_track: student, audio: aud_vi_000250_v1, review_status: reviewed_vi }
   - { id: voc_000251, word_vi: "rảnh", meaning_km: "ទំនេរ", pos: adjective, audio: aud_vi_000251_v1, review_status: reviewed_vi }
   - { id: voc_000252, word_vi: "đi chơi", meaning_km: "ដើរលេង", pos: verb, audio: aud_vi_000252_v1, review_status: reviewed_vi }
-  - { id: voc_000253, word_vi: "sẽ", meaning_km: "នឹង", pos: adverb, note: "Ngày mai tôi sẽ đi chơi.", audio: aud_vi_000253_v1, review_status: reviewed_vi }
+  - { id: voc_000253, word_vi: "sẽ", meaning_km: "នឹង", pos: adverb, note: "Ngày mai tôi sẽ đi chơi. = ថ្ងៃស្អែកខ្ញុំនឹងទៅដើរលេង។", audio: aud_vi_000253_v1, review_status: reviewed_vi }
