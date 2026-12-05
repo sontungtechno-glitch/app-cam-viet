@@ -51,7 +51,7 @@ vocab:
   - { id: voc_000241, word_vi: "nóng", meaning_km: "ក្ដៅ", pos: adjective, audio: aud_vi_000241_v1, review_status: reviewed_vi }
   - { id: voc_000242, word_vi: "lạnh", meaning_km: "ត្រជាក់ / រងា", pos: adjective, audio: aud_vi_000242_v1, review_status: reviewed_vi }
   - { id: voc_000243, word_vi: "mưa", meaning_km: "ភ្លៀង", pos: noun, audio: aud_vi_000243_v1, image: img_000154, review_status: reviewed_vi }
-  - { id: voc_000244, word_vi: "nắng", meaning_km: "ថ្ងៃក្ដៅ (មានពន្លឺថ្ងៃ)", pos: adjective, audio: aud_vi_000244_v1, image: img_000155, review_status: reviewed_vi }
+  - { id: voc_000244, word_vi: "nắng", meaning_km: "ថ្ងៃចាំង (មានពន្លឺថ្ងៃ)", pos: adjective, audio: aud_vi_000244_v1, image: img_000155, review_status: reviewed_vi }
   - { id: voc_000245, word_vi: "gió", meaning_km: "ខ្យល់", pos: noun, audio: aud_vi_000245_v1, image: img_000156, review_status: reviewed_vi }
   - { id: voc_000246, word_vi: "mát", meaning_km: "ត្រជាក់ស្រួល", pos: adjective, audio: aud_vi_000246_v1, review_status: reviewed_vi }
   - { id: voc_000247, word_vi: "mùa", meaning_km: "រដូវ", pos: noun, audio: aud_vi_000247_v1, review_status: reviewed_vi }

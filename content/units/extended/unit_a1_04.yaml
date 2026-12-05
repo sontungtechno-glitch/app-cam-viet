@@ -12,11 +12,11 @@ lessons:
       - id: kp_a1_010_01
         type: grammar
         explanation_vi: "Đi + bằng + phương tiện: đi bằng xe buýt. Hỏi: Bạn đi bằng gì? Riêng đi bộ thì không dùng \"bằng\"."
-        explanation_km: "Đi + bằng + មធ្យោបាយ៖ đi bằng xe buýt (ទៅដោយឡានក្រុង)។ សួរ៖ Bạn đi bằng gì? ចំពោះ đi bộ (ដើរ) មិនប្រើ \"bằng\" ទេ។"
+        explanation_km: "Đi + bằng + មធ្យោបាយ៖ đi bằng xe buýt (ជិះឡានក្រុងទៅ)។ សួរ៖ Bạn đi bằng gì? ចំពោះ đi bộ (ដើរ) មិនប្រើ \"bằng\" ទេ។"
         variants:
-          - { context_track: all, example_vi: "Bạn đi bằng gì? – Tôi đi bằng xe buýt.", example_km: "អ្នកទៅដោយអ្វី? – ខ្ញុំទៅដោយឡានក្រុង។", audio: aud_vi_102001_v1 }
-          - { context_track: student, example_vi: "Mình đi học bằng xe đạp.", example_km: "ខ្ញុំទៅរៀនដោយកង់។", audio: aud_vi_102002_v1 }
-          - { context_track: worker, example_vi: "Tôi đi làm bằng xe máy, mất hai mươi phút.", example_km: "ខ្ញុំទៅធ្វើការដោយម៉ូតូ ចំណាយពេលម្ភៃនាទី។", audio: aud_vi_102003_v1 }
+          - { context_track: all, example_vi: "Bạn đi bằng gì? – Tôi đi bằng xe buýt.", example_km: "អ្នកជិះអ្វីទៅ? – ខ្ញុំជិះឡានក្រុងទៅ។", audio: aud_vi_102001_v1 }
+          - { context_track: student, example_vi: "Mình đi học bằng xe đạp.", example_km: "ខ្ញុំជិះកង់ទៅរៀន។", audio: aud_vi_102002_v1 }
+          - { context_track: worker, example_vi: "Tôi đi làm bằng xe máy, mất hai mươi phút.", example_km: "ខ្ញុំជិះម៉ូតូទៅធ្វើការ ចំណាយពេលម្ភៃនាទី។", audio: aud_vi_102003_v1 }
       - id: kp_a1_010_02
         type: culture
         explanation_vi: "Ở Việt Nam, đi xe máy và xe đạp điện bắt buộc đội mũ bảo hiểm."
@@ -28,7 +28,7 @@ lessons:
         scenario: travel
         context_track: all
         lines:
-          - { speaker: "Lan", text_vi: "Bạn đến đây bằng gì?", text_km: "អ្នកមកទីនេះដោយអ្វី?", audio: aud_vi_102005_v1 }
+          - { speaker: "Lan", text_vi: "Bạn đến đây bằng gì?", text_km: "អ្នកជិះអ្វីមកទីនេះ?", audio: aud_vi_102005_v1 }
           - { speaker: "Sokha", text_vi: "Mình đi xe buýt, rồi đi bộ một chút.", text_km: "ខ្ញុំជិះឡានក្រុង រួចដើរបន្តិច។", audio: aud_vi_102006_v1 }
     questions:
       - id: q_a1_010_01
@@ -63,14 +63,14 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Xin lỗi, bến xe buýt ở đâu ạ?", example_km: "សុំទោស ចំណតឡានក្រុងនៅឯណា?", audio: aud_vi_102101_v1 }
           - { context_track: student, example_vi: "Thư viện ở đâu hả bạn?", example_km: "បណ្ណាល័យនៅឯណា មិត្ត?", audio: aud_vi_102102_v1 }
-          - { context_track: worker, example_vi: "Anh ơi, cổng số hai của nhà máy ở đâu ạ?", example_km: "បង ច្រកទ្វារលេខពីររបស់រោងចក្រនៅឯណា?", audio: aud_vi_102103_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, cổng số hai của nhà máy ở đâu ạ?", example_km: "បង ទ្វារលេខពីររបស់រោងចក្រនៅឯណា?", audio: aud_vi_102103_v1 }
     dialogues:
       - id: dlg_a1_011_01
         scenario: travel
         context_track: all
         lines:
           - { speaker: "Vanna", text_vi: "Xin lỗi chị, hiệu thuốc ở đâu ạ?", text_km: "សុំទោសបង ឱសថស្ថាននៅឯណា?", audio: aud_vi_102104_v1 }
-          - { speaker: "Người đi đường", text_vi: "Em đi thẳng, đến ngã tư thì rẽ phải.", text_km: "ប្អូនទៅត្រង់ ដល់ផ្លូវបំបែកបួនបត់ស្ដាំ។", audio: aud_vi_102105_v1 }
+          - { speaker: "Người đi đường", text_vi: "Em đi thẳng, đến ngã tư thì rẽ phải.", text_km: "ប្អូនទៅត្រង់ ដល់ផ្លូវបំបែក ហើយបត់ស្ដាំ។", audio: aud_vi_102105_v1 }
           - { speaker: "Vanna", text_vi: "Có xa không ạ?", text_km: "ឆ្ងាយទេ?", audio: aud_vi_102106_v1 }
           - { speaker: "Người đi đường", text_vi: "Không xa, gần lắm. Đi bộ năm phút thôi.", text_km: "មិនឆ្ងាយទេ ជិតណាស់។ ដើរតែប្រាំនាទីទេ។", audio: aud_vi_102107_v1 }
     questions:
@@ -105,7 +105,7 @@ lessons:
         explanation_km: "A ở + ទីតាំង + B៖ Hiệu thuốc ở bên cạnh siêu thị (ឱសថស្ថាននៅក្បែរផ្សារទំនើប)។"
         variants:
           - { context_track: all, example_vi: "Hiệu thuốc ở bên cạnh siêu thị.", example_km: "ឱសថស្ថាននៅក្បែរផ្សារទំនើប។", audio: aud_vi_102201_v1 }
-          - { context_track: student, example_vi: "Bến xe buýt ở trước cổng trường.", example_km: "ចំណតឡានក្រុងនៅមុខច្រកទ្វារសាលា។", audio: aud_vi_102202_v1 }
+          - { context_track: student, example_vi: "Bến xe buýt ở trước cổng trường.", example_km: "ចំណតឡានក្រុងនៅមុខទ្វារសាលា។", audio: aud_vi_102202_v1 }
           - { context_track: worker, example_vi: "Nhà xe ở sau công ty.", example_km: "កន្លែងផ្ញើម៉ូតូនៅក្រោយក្រុមហ៊ុន។", audio: aud_vi_102203_v1 }
     dialogues:
       - id: dlg_a1_012_01
@@ -119,7 +119,7 @@ lessons:
         context_track: student
         lines:
           - { speaker: "Sokha", text_vi: "Bạn đợi mình ở đâu?", text_km: "អ្នករង់ចាំខ្ញុំនៅឯណា?", audio: aud_vi_102206_v1 }
-          - { speaker: "Lan", text_vi: "Mình đợi ở ngoài cổng trường nhé.", text_km: "ខ្ញុំរង់ចាំនៅក្រៅច្រកទ្វារសាលាណា។", audio: aud_vi_102207_v1 }
+          - { speaker: "Lan", text_vi: "Mình đợi ở ngoài cổng trường nhé.", text_km: "ខ្ញុំរង់ចាំនៅក្រៅទ្វារសាលាណា។", audio: aud_vi_102207_v1 }
     questions:
       - id: q_a1_012_01
         type: mcq

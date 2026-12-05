@@ -79,7 +79,7 @@ lessons:
         context_track: worker
         lines:
           - { speaker: "Chị Hoa", text_vi: "Thứ Sáu này cả phòng đi ăn trưa. Em đi được không?", text_km: "ថ្ងៃសុក្រនេះ ក្រុមការងារទាំងមូលទៅញ៉ាំអាហារថ្ងៃត្រង់។ ប្អូនទៅបានទេ?", audio: aud_vi_103307_v1 }
-          - { speaker: "Vanna", text_vi: "Dạ được ạ. Mình gặp nhau ở đâu chị?", text_km: "បាទ បាន។ យើងជួបគ្នានៅឯណាបង?", audio: aud_vi_103308_v1 }
+          - { speaker: "Vanna", text_vi: "Dạ được ạ. Mình gặp nhau ở đâu chị?", text_km: "ចាស បាន។ យើងជួបគ្នានៅឯណាបង?", audio: aud_vi_103308_v1 }
           - { speaker: "Chị Hoa", text_vi: "Mười hai giờ ở quán cơm bên cạnh công ty nhé.", text_km: "ម៉ោងដប់ពីរ នៅហាងបាយក្បែរក្រុមហ៊ុនណា។", audio: aud_vi_103309_v1 }
     questions:
       - id: q_a1_023_01
@@ -111,17 +111,17 @@ lessons:
       - id: kp_a1_024_01
         type: vocab
         explanation_vi: "Nghe máy: A lô, … nghe ạ. Hỏi người gọi: Ai đấy ạ? Nhờ đợi: Bạn chờ một chút nhé. Nghe không rõ: Bạn nói to hơn được không?"
-        explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ (អាឡូ … កំពុងស្ដាប់)។ សួរអ្នកហៅ៖ Ai đấy ạ? (នរណានោះ?) សុំឱ្យរង់ចាំ៖ Bạn chờ một chút nhé។ ស្ដាប់មិនច្បាស់៖ Bạn nói to hơn được không? (និយាយខ្លាំងជាងនេះបានទេ?)"
+        explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ (អាឡូ ខ្ញុំ … និយាយ)។ សួរអ្នកហៅ៖ Ai đấy ạ? (នរណានោះ?) សុំឱ្យរង់ចាំ៖ Bạn chờ một chút nhé។ ស្ដាប់មិនច្បាស់៖ Bạn nói to hơn được không? (និយាយខ្លាំងជាងនេះបានទេ?)"
         variants:
-          - { context_track: all, example_vi: "A lô, Sokha nghe ạ. Ai đấy ạ?", example_km: "អាឡូ សុខាកំពុងស្ដាប់។ នរណានោះ?", audio: aud_vi_103401_v1 }
+          - { context_track: all, example_vi: "A lô, Sokha nghe ạ. Ai đấy ạ?", example_km: "អាឡូ ខ្ញុំសុខា។ សុំទោស នរណានោះ?", audio: aud_vi_103401_v1 }
           - { context_track: student, example_vi: "Mình nhắn giờ học thêm cho bạn rồi nhé.", example_km: "ខ្ញុំបានផ្ញើសារប្រាប់អ្នកពីម៉ោងរៀនបន្ថែមហើយណា។", audio: aud_vi_103402_v1 }
-          - { context_track: worker, example_vi: "Anh chờ một chút, tôi gọi điện lại ngay.", example_km: "បងរង់ចាំបន្តិច ខ្ញុំទូរស័ព្ទទៅវិញភ្លាម។", audio: aud_vi_103403_v1 }
+          - { context_track: worker, example_vi: "Anh chờ một chút, tôi gọi điện lại ngay.", example_km: "បងរង់ចាំបន្តិច ខ្ញុំហៅទៅបងវិញភ្លាម។", audio: aud_vi_103403_v1 }
     dialogues:
       - id: dlg_a1_024_01
         scenario: work
         context_track: worker
         lines:
-          - { speaker: "Dara", text_vi: "A lô, em chào chị Hoa. Em là Dara ạ.", text_km: "អាឡូ ជម្រាបសួរបងហ័រ។ ខ្ញុំឈ្មោះដារ៉ា។", audio: aud_vi_103404_v1 }
+          - { speaker: "Dara", text_vi: "A lô, em chào chị Hoa. Em là Dara ạ.", text_km: "អាឡូ ជម្រាបសួរបងហ័រ។ ខ្ញុំដារ៉ា។", audio: aud_vi_103404_v1 }
           - { speaker: "Chị Hoa", text_vi: "Chào em. Có việc gì không em?", text_km: "សួស្តីប្អូន។ មានការអ្វីទេប្អូន?", audio: aud_vi_103405_v1 }
           - { speaker: "Dara", text_vi: "Hôm nay em bị ốm, em xin phép nghỉ làm ạ.", text_km: "ថ្ងៃនេះខ្ញុំឈឺ ខ្ញុំសុំច្បាប់ឈប់ធ្វើការ។", audio: aud_vi_103406_v1 }
           - { speaker: "Chị Hoa", text_vi: "Ừ, em nghỉ ngơi đi nhé. Mau khỏe nhé!", text_km: "អើ ប្អូនសម្រាកទៅ។ ឆាប់ជាសះស្បើយណា!", audio: aud_vi_103407_v1 }
@@ -146,7 +146,7 @@ lessons:
         type: match
         prompt_km: "ផ្គូផ្គងពាក្យ"
         pairs:
-          - { left: "gọi điện", right: "ទូរស័ព្ទទៅ" }
+          - { left: "gọi điện", right: "ហៅទូរស័ព្ទ" }
           - { left: "nhắn tin", right: "ផ្ញើសារ" }
           - { left: "đợi", right: "រង់ចាំ" }
         context_track: all
