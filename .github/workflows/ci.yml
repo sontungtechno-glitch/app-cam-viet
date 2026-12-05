@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          lfs: false
+          lfs: true  # content/audio/**/*.opus are Git LFS files
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          lfs: false
+          lfs: true  # content/audio/**/*.opus are Git LFS files
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

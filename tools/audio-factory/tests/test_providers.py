@@ -123,6 +123,26 @@ class VbeeProviderTest(unittest.TestCase):
         self.assertEqual(res.request_id, "r1")
         self.assertEqual(len(res.audio), 500)
 
+    def test_async_download_retries_after_reset(self):
+        calls = {"n": 0}
+
+        def opener(req, timeout):
+            if req.full_url.startswith("https://cdn/"):
+                calls["n"] += 1
+                if calls["n"] == 1:
+                    raise urllib.error.URLError(ConnectionResetError(104, "Connection reset by peer"))
+                return FakeResponse(b"\0" * 500, "audio/wav")
+            if req.get_method() == "POST":
+                return FakeResponse(b'{"requestId":"r1","status":"PROCESSING"}', "application/json")
+            return FakeResponse(b'{"requestId":"r1","status":"COMPLETED","audioLink":"https://cdn/x.wav"}', "application/json")
+
+        c = cfg()
+        c.set("synthesis", "mode", "async")
+        c.set("synthesis", "webhook_url", "https://example.org/hook")
+        p = VbeeProvider(c, SECRETS, opener=opener, sleep=lambda s: None)
+        self.assertEqual(len(p.synthesize("Chào.", 1.0, VOICE).audio), 500)
+        self.assertEqual(calls["n"], 2)
+
     def test_needs_voice_and_secrets(self):
         p = VbeeProvider(cfg(), SECRETS, opener=lambda r, timeout: None, sleep=lambda s: None)
         with self.assertRaises(ProviderError):

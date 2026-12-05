@@ -1,61 +1,61 @@
 image_id,file,alt_km,alt_vi,review_status,context_track,style,brief_vi,vocab_id
-img_000101,img_000101.webp,នំបុ័ង,bánh mì,planned,all,flat_vector_v1,"Ổ bánh mì Việt Nam kẹp thịt, rau",voc_000122
-img_000102,img_000102.webp,បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ),bún chả,planned,all,flat_vector_v1,"Suất bún chả Hà Nội: bát nước chấm có chả, đĩa bún, rau sống",voc_000123
-img_000103,img_000103.webp,តែទឹកកក,trà đá,planned,all,flat_vector_v1,Cốc trà đá trên bàn nhựa,voc_000125
-img_000104,img_000104.webp,កាហ្វេ,cà phê,planned,all,flat_vector_v1,Cốc cà phê phin,voc_000126
-img_000105,img_000105.webp,បន្លែ,rau,planned,all,flat_vector_v1,Bó rau xanh tươi,voc_000127
-img_000106,img_000106.webp,មាន់,gà,planned,all,flat_vector_v1,"Con gà (gà sống, đứng nghiêng)",voc_000129
-img_000107,img_000107.webp,ចាន (ចានគោម),bát,planned,all,flat_vector_v1,Cái bát (chén) và đôi đũa,voc_000136
-img_000108,img_000108.webp,អាហារដ្ឋានសាលា,căng tin,planned,student,flat_vector_v1,"Căng tin trường trung học, học sinh xếp hàng lấy cơm",voc_000139
-img_000109,img_000109.webp,ហាងបាយ,quán cơm,planned,worker,flat_vector_v1,"Quán cơm bình dân, tủ kính món ăn",voc_000140
-img_000110,img_000110.webp,អាវ,áo,planned,all,flat_vector_v1,Cái áo phông,voc_000149
-img_000111,img_000111.webp,ខោ,quần,planned,all,flat_vector_v1,Cái quần dài,voc_000150
-img_000112,img_000112.webp,ផ្សារ,chợ,planned,all,flat_vector_v1,"Sạp chợ có rau, hoa quả",voc_000155
-img_000113,img_000113.webp,ផ្សារទំនើប,siêu thị,planned,all,flat_vector_v1,Lối đi trong siêu thị có kệ hàng và xe đẩy,voc_000156
-img_000114,img_000114.webp,សម្ភារៈសិក្សា,đồ dùng học tập,planned,student,flat_vector_v1,"Bộ đồ dùng học tập: thước, bút, vở, cặp",voc_000165
-img_000115,img_000115.webp,វិក្កយបត្រ,hóa đơn,planned,worker,flat_vector_v1,Tờ hóa đơn bán lẻ,voc_000166
-img_000116,img_000116.webp,ម៉ូតូ,xe máy,planned,all,flat_vector_v1,Xe máy tay ga,voc_000167
-img_000117,img_000117.webp,កង់,xe đạp,planned,all,flat_vector_v1,Xe đạp,voc_000168
-img_000118,img_000118.webp,ឡានក្រុង,xe buýt,planned,all,flat_vector_v1,Xe buýt thành phố,voc_000169
-img_000119,img_000119.webp,ម៉ូតូឌុប,xe ôm,planned,all,flat_vector_v1,Người chạy xe ôm công nghệ đội mũ bảo hiểm có áo đồng phục (không ghi tên hãng thật),voc_000170
-img_000120,img_000120.webp,មួកសុវត្ថិភាព,mũ bảo hiểm,planned,all,flat_vector_v1,Mũ bảo hiểm,voc_000173
-img_000121,img_000121.webp,បត់ឆ្វេង,rẽ trái,planned,all,flat_vector_v1,Biển chỉ đường mũi tên rẽ trái,voc_000175
-img_000122,img_000122.webp,បត់ស្ដាំ,rẽ phải,planned,all,flat_vector_v1,Biển chỉ đường mũi tên rẽ phải,voc_000176
-img_000123,img_000123.webp,ទៅត្រង់,đi thẳng,planned,all,flat_vector_v1,Mũi tên đi thẳng trên đường,voc_000177
-img_000124,img_000124.webp,ចំណតឡានក្រុង,bến xe buýt,planned,all,flat_vector_v1,Bến xe buýt có mái che,voc_000186
-img_000125,img_000125.webp,ច្រកទ្វារសាលា,cổng trường,planned,student,flat_vector_v1,Cổng trường trung học,voc_000187
-img_000126,img_000126.webp,ក្រុមហ៊ុន,công ty,planned,worker,flat_vector_v1,Tòa nhà văn phòng công ty,voc_000188
-img_000127,img_000127.webp,បន្ទប់គេង,phòng ngủ,planned,all,flat_vector_v1,Phòng ngủ gọn gàng có giường,voc_000190
-img_000128,img_000128.webp,ផ្ទះបាយ,bếp,planned,all,flat_vector_v1,Gian bếp nhỏ,voc_000191
-img_000129,img_000129.webp,បង្អួច,cửa sổ,planned,all,flat_vector_v1,Cửa sổ mở,voc_000194
-img_000130,img_000130.webp,គ្រែ,giường,planned,all,flat_vector_v1,Cái giường,voc_000196
-img_000131,img_000131.webp,កៅអី,ghế,planned,all,flat_vector_v1,Cái ghế,voc_000197
-img_000132,img_000132.webp,ទូ,tủ,planned,all,flat_vector_v1,Cái tủ quần áo,voc_000198
-img_000133,img_000133.webp,កង្ហារ,quạt,planned,all,flat_vector_v1,Quạt điện đứng,voc_000199
-img_000134,img_000134.webp,ម៉ាស៊ីនត្រជាក់,điều hòa,planned,all,flat_vector_v1,Máy điều hòa treo tường,voc_000200
-img_000135,img_000135.webp,ភ្លើង / អំពូល,đèn,planned,all,flat_vector_v1,Đèn bàn,voc_000201
-img_000136,img_000136.webp,សោ,chìa khóa,planned,all,flat_vector_v1,Chùm chìa khóa,voc_000202
-img_000137,img_000137.webp,អន្តេវាសិកដ្ឋាន,ký túc xá,planned,student,flat_vector_v1,Ký túc xá sinh viên nhiều tầng,voc_000205
-img_000138,img_000138.webp,ក្បាល,đầu,planned,all,flat_vector_v1,Hình người chỉ vào đầu (sơ đồ cơ thể đơn giản),voc_000211
-img_000139,img_000139.webp,ភ្នែក,mắt,planned,all,flat_vector_v1,Con mắt,voc_000212
-img_000140,img_000140.webp,ត្រចៀក,tai,planned,all,flat_vector_v1,Cái tai,voc_000213
-img_000141,img_000141.webp,ដៃ,tay,planned,all,flat_vector_v1,Bàn tay,voc_000215
-img_000142,img_000142.webp,ជើង,chân,planned,all,flat_vector_v1,Bàn chân,voc_000216
-img_000143,img_000143.webp,ធ្មេញ,răng,planned,all,flat_vector_v1,Hàm răng trắng khi cười,voc_000218
-img_000144,img_000144.webp,គ្រុនក្ដៅ,sốt,planned,all,flat_vector_v1,"Nhiệt kế, người đang sốt chườm khăn",voc_000220
-img_000145,img_000145.webp,ក្អក,ho,planned,all,flat_vector_v1,"Người đang ho, che miệng bằng khuỷu tay",voc_000221
-img_000146,img_000146.webp,វេជ្ជបណ្ឌិត / គ្រូពេទ្យ,bác sĩ,planned,all,flat_vector_v1,Bác sĩ mặc áo blouse trắng,voc_000226
-img_000147,img_000147.webp,មន្ទីរពេទ្យ,bệnh viện,planned,all,flat_vector_v1,Tòa nhà bệnh viện có dấu chữ thập,voc_000227
-img_000148,img_000148.webp,ឱសថស្ថាន,hiệu thuốc,planned,all,flat_vector_v1,Hiệu thuốc có biển chữ thập xanh,voc_000228
-img_000149,img_000149.webp,ថ្នាំ,thuốc,planned,all,flat_vector_v1,Vỉ thuốc và lọ thuốc (không ghi tên thuốc),voc_000229
-img_000150,img_000150.webp,បាល់ទាត់,bóng đá,planned,all,flat_vector_v1,Quả bóng đá,voc_000234
-img_000151,img_000151.webp,តន្ត្រី,âm nhạc,planned,all,flat_vector_v1,Tai nghe và nốt nhạc,voc_000235
-img_000152,img_000152.webp,ចម្អិនម្ហូប,nấu ăn,planned,all,flat_vector_v1,Người đang nấu ăn bên bếp,voc_000237
-img_000153,img_000153.webp,ហែលទឹក,bơi,planned,all,flat_vector_v1,Người đang bơi,voc_000239
-img_000154,img_000154.webp,ភ្លៀង,mưa,planned,all,flat_vector_v1,"Trời mưa, ô che",voc_000243
-img_000155,img_000155.webp,ថ្ងៃក្ដៅ (មានពន្លឺថ្ងៃ),nắng,planned,all,flat_vector_v1,Mặt trời nắng to,voc_000244
-img_000156,img_000156.webp,ខ្យល់,gió,planned,all,flat_vector_v1,Cây nghiêng trong gió,voc_000245
-img_000157,img_000157.webp,រដូវក្ដៅ,mùa hè,planned,all,flat_vector_v1,"Mùa hè: nắng, hoa phượng đỏ",voc_000248
-img_000158,img_000158.webp,រដូវរងា,mùa đông,planned,all,flat_vector_v1,"Mùa đông: người mặc áo ấm, khăn quàng",voc_000249
-img_000159,img_000159.webp,ទូរស័ព្ទទៅ,gọi điện,planned,all,flat_vector_v1,Người đang gọi điện thoại,voc_000264
-img_000160,img_000160.webp,ផ្ញើសារ,nhắn tin,planned,all,flat_vector_v1,Màn hình điện thoại có tin nhắn,voc_000265
+img_000101,img_000101.webp,នំបុ័ង,bánh mì,approved,all,flat_vector_v1,"Ổ bánh mì Việt Nam kẹp thịt, rau",voc_000122
+img_000102,img_000102.webp,បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ),bún chả,approved,all,flat_vector_v1,"Suất bún chả Hà Nội: bát nước chấm có chả, đĩa bún, rau sống",voc_000123
+img_000103,img_000103.webp,តែទឹកកក,trà đá,approved,all,flat_vector_v1,Cốc trà đá trên bàn nhựa,voc_000125
+img_000104,img_000104.webp,កាហ្វេ,cà phê,approved,all,flat_vector_v1,Cốc cà phê phin,voc_000126
+img_000105,img_000105.webp,បន្លែ,rau,approved,all,flat_vector_v1,Bó rau xanh tươi,voc_000127
+img_000106,img_000106.webp,មាន់,gà,approved,all,flat_vector_v1,"Con gà (gà sống, đứng nghiêng)",voc_000129
+img_000107,img_000107.webp,ចាន,bát,approved,all,flat_vector_v1,Cái bát (chén) và đôi đũa,voc_000136
+img_000108,img_000108.webp,អាហារដ្ឋានសាលា,căng tin,approved,student,flat_vector_v1,"Căng tin trường trung học, học sinh xếp hàng lấy cơm",voc_000139
+img_000109,img_000109.webp,ហាងបាយ,quán cơm,approved,worker,flat_vector_v1,"Quán cơm bình dân, tủ kính món ăn",voc_000140
+img_000110,img_000110.webp,អាវ,áo,approved,all,flat_vector_v1,Cái áo phông,voc_000149
+img_000111,img_000111.webp,ខោ,quần,approved,all,flat_vector_v1,Cái quần dài,voc_000150
+img_000112,img_000112.webp,ផ្សារ,chợ,approved,all,flat_vector_v1,"Sạp chợ có rau, hoa quả",voc_000155
+img_000113,img_000113.webp,ផ្សារទំនើប,siêu thị,approved,all,flat_vector_v1,Lối đi trong siêu thị có kệ hàng và xe đẩy,voc_000156
+img_000114,img_000114.webp,សម្ភារៈសិក្សា,đồ dùng học tập,approved,student,flat_vector_v1,"Bộ đồ dùng học tập: thước, bút, vở, cặp",voc_000165
+img_000115,img_000115.webp,វិក្កយបត្រ,hóa đơn,approved,worker,flat_vector_v1,Tờ hóa đơn bán lẻ,voc_000166
+img_000116,img_000116.webp,ម៉ូតូ,xe máy,approved,all,flat_vector_v1,Xe máy tay ga,voc_000167
+img_000117,img_000117.webp,កង់,xe đạp,approved,all,flat_vector_v1,Xe đạp,voc_000168
+img_000118,img_000118.webp,ឡានក្រុង,xe buýt,approved,all,flat_vector_v1,Xe buýt thành phố,voc_000169
+img_000119,img_000119.webp,ម៉ូតូឌុប,xe ôm,approved,all,flat_vector_v1,Người chạy xe ôm công nghệ đội mũ bảo hiểm có áo đồng phục (không ghi tên hãng thật),voc_000170
+img_000120,img_000120.webp,មួកសុវត្ថិភាព,mũ bảo hiểm,approved,all,flat_vector_v1,Mũ bảo hiểm,voc_000173
+img_000121,img_000121.webp,បត់ឆ្វេង,rẽ trái,approved,all,flat_vector_v1,Biển chỉ đường mũi tên rẽ trái,voc_000175
+img_000122,img_000122.webp,បត់ស្ដាំ,rẽ phải,approved,all,flat_vector_v1,Biển chỉ đường mũi tên rẽ phải,voc_000176
+img_000123,img_000123.webp,ទៅត្រង់,đi thẳng,approved,all,flat_vector_v1,Mũi tên đi thẳng trên đường,voc_000177
+img_000124,img_000124.webp,ចំណតឡានក្រុង,bến xe buýt,approved,all,flat_vector_v1,Bến xe buýt có mái che,voc_000186
+img_000125,img_000125.webp,ទ្វារសាលា,cổng trường,approved,student,flat_vector_v1,Cổng trường trung học,voc_000187
+img_000126,img_000126.webp,ក្រុមហ៊ុន,công ty,approved,worker,flat_vector_v1,Tòa nhà văn phòng công ty,voc_000188
+img_000127,img_000127.webp,បន្ទប់គេង,phòng ngủ,approved,all,flat_vector_v1,Phòng ngủ gọn gàng có giường,voc_000190
+img_000128,img_000128.webp,ផ្ទះបាយ,bếp,approved,all,flat_vector_v1,Gian bếp nhỏ,voc_000191
+img_000129,img_000129.webp,បង្អួច,cửa sổ,approved,all,flat_vector_v1,Cửa sổ mở,voc_000194
+img_000130,img_000130.webp,គ្រែ,giường,approved,all,flat_vector_v1,Cái giường,voc_000196
+img_000131,img_000131.webp,កៅអី,ghế,approved,all,flat_vector_v1,Cái ghế,voc_000197
+img_000132,img_000132.webp,ទូ,tủ,approved,all,flat_vector_v1,Cái tủ quần áo,voc_000198
+img_000133,img_000133.webp,កង្ហារ,quạt,approved,all,flat_vector_v1,Quạt điện đứng,voc_000199
+img_000134,img_000134.webp,ម៉ាស៊ីនត្រជាក់,điều hòa,approved,all,flat_vector_v1,Máy điều hòa treo tường,voc_000200
+img_000135,img_000135.webp,ភ្លើង / អំពូល,đèn,approved,all,flat_vector_v1,Đèn bàn,voc_000201
+img_000136,img_000136.webp,សោ,chìa khóa,approved,all,flat_vector_v1,Chùm chìa khóa,voc_000202
+img_000137,img_000137.webp,អន្តេវាសិកដ្ឋាន,ký túc xá,approved,student,flat_vector_v1,Ký túc xá sinh viên nhiều tầng,voc_000205
+img_000138,img_000138.webp,ក្បាល,đầu,approved,all,flat_vector_v1,Hình người chỉ vào đầu (sơ đồ cơ thể đơn giản),voc_000211
+img_000139,img_000139.webp,ភ្នែក,mắt,approved,all,flat_vector_v1,Con mắt,voc_000212
+img_000140,img_000140.webp,ត្រចៀក,tai,approved,all,flat_vector_v1,Cái tai,voc_000213
+img_000141,img_000141.webp,ដៃ,tay,approved,all,flat_vector_v1,Bàn tay,voc_000215
+img_000142,img_000142.webp,ជើង,chân,approved,all,flat_vector_v1,Bàn chân,voc_000216
+img_000143,img_000143.webp,ធ្មេញ,răng,approved,all,flat_vector_v1,Hàm răng trắng khi cười,voc_000218
+img_000144,img_000144.webp,គ្រុនក្ដៅ,sốt,approved,all,flat_vector_v1,"Nhiệt kế, người đang sốt chườm khăn",voc_000220
+img_000145,img_000145.webp,ក្អក,ho,approved,all,flat_vector_v1,"Người đang ho, che miệng bằng khuỷu tay",voc_000221
+img_000146,img_000146.webp,វេជ្ជបណ្ឌិត / គ្រូពេទ្យ,bác sĩ,approved,all,flat_vector_v1,Bác sĩ mặc áo blouse trắng,voc_000226
+img_000147,img_000147.webp,មន្ទីរពេទ្យ,bệnh viện,approved,all,flat_vector_v1,Tòa nhà bệnh viện có dấu chữ thập,voc_000227
+img_000148,img_000148.webp,ឱសថស្ថាន,hiệu thuốc,approved,all,flat_vector_v1,Hiệu thuốc có biển chữ thập xanh,voc_000228
+img_000149,img_000149.webp,ថ្នាំ,thuốc,approved,all,flat_vector_v1,Vỉ thuốc và lọ thuốc (không ghi tên thuốc),voc_000229
+img_000150,img_000150.webp,បាល់ទាត់,bóng đá,approved,all,flat_vector_v1,Quả bóng đá,voc_000234
+img_000151,img_000151.webp,តន្ត្រី,âm nhạc,approved,all,flat_vector_v1,Tai nghe và nốt nhạc,voc_000235
+img_000152,img_000152.webp,ចម្អិនម្ហូប,nấu ăn,approved,all,flat_vector_v1,Người đang nấu ăn bên bếp,voc_000237
+img_000153,img_000153.webp,ហែលទឹក,bơi,approved,all,flat_vector_v1,Người đang bơi,voc_000239
+img_000154,img_000154.webp,ភ្លៀង,mưa,approved,all,flat_vector_v1,"Trời mưa, ô che",voc_000243
+img_000155,img_000155.webp,មានពន្លឺថ្ងៃ (ថ្ងៃក្ដៅ),nắng,approved,all,flat_vector_v1,Mặt trời nắng to,voc_000244
+img_000156,img_000156.webp,ខ្យល់,gió,approved,all,flat_vector_v1,Cây nghiêng trong gió,voc_000245
+img_000157,img_000157.webp,រដូវក្ដៅ,mùa hè,approved,all,flat_vector_v1,"Mùa hè: nắng, hoa phượng đỏ",voc_000248
+img_000158,img_000158.webp,រដូវរងា,mùa đông,approved,all,flat_vector_v1,"Mùa đông: người mặc áo ấm, khăn quàng",voc_000249
+img_000159,img_000159.webp,ហៅទូរស័ព្ទ,gọi điện,approved,all,flat_vector_v1,Người đang gọi điện thoại,voc_000264
+img_000160,img_000160.webp,ផ្ញើសារ,nhắn tin,approved,all,flat_vector_v1,Màn hình điện thoại có tin nhắn,voc_000265

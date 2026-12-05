@@ -56,7 +56,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Nóng quá, bạn bật quạt giúp mình nhé.", example_km: "ក្ដៅណាស់ អ្នកជួយបើកកង្ហារឱ្យខ្ញុំផង។", audio: aud_vi_102401_v1 }
           - { context_track: student, example_vi: "Ra khỏi lớp nhớ tắt đèn và quạt.", example_km: "ចេញពីថ្នាក់ កុំភ្លេចបិទភ្លើង និងកង្ហារ។", audio: aud_vi_102402_v1 }
-          - { context_track: worker, example_vi: "Hết giờ làm, anh tắt điều hòa rồi khóa cửa nhé.", example_km: "ចេញពីការងារ បងបិទម៉ាស៊ីនត្រជាក់ រួចចាក់សោទ្វារណា។", audio: aud_vi_102403_v1 }
+          - { context_track: worker, example_vi: "Hết giờ làm, anh tắt điều hòa rồi khóa cửa nhé.", example_km: "ពេលចេញពីធ្វើការ បងបិទម៉ាស៊ីនត្រជាក់ រួចចាក់សោទ្វារណា។", audio: aud_vi_102403_v1 }
     dialogues:
       - id: dlg_a1_014_01
         scenario: family
@@ -96,7 +96,7 @@ lessons:
         explanation_vi: "Câu hỏi có / không: … có + tính từ + không? Phòng có rộng không? – Có, rộng lắm. / Không rộng lắm."
         explanation_km: "សំណួរ បាទ/ទេ៖ … có + គុណនាម + không? Phòng có rộng không? (បន្ទប់ធំទូលាយទេ?) – Có, rộng lắm. / Không rộng lắm."
         variants:
-          - { context_track: all, example_vi: "Phòng có sạch không? – Có, sạch lắm.", example_km: "បន្ទប់ស្អាតទេ? – បាទ ស្អាតណាស់។", audio: aud_vi_102501_v1 }
+          - { context_track: all, example_vi: "Phòng có sạch không? – Có, sạch lắm.", example_km: "បន្ទប់ស្អាតទេ? – ស្អាត ស្អាតណាស់។", audio: aud_vi_102501_v1 }
           - { context_track: student, example_vi: "Ký túc xá có gần trường không?", example_km: "អន្តេវាសិកដ្ឋានជិតសាលាទេ?", audio: aud_vi_102502_v1 }
           - { context_track: worker, example_vi: "Tiền nhà một tháng bao nhiêu ạ? Có tính tiền điện riêng không?", example_km: "ថ្លៃជួលមួយខែប៉ុន្មាន? គិតថ្លៃភ្លើងដាច់ដោយឡែកទេ?", audio: aud_vi_102503_v1 }
     dialogues:

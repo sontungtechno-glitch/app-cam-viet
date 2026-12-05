@@ -18,7 +18,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Mấy giờ rồi? – Bảy giờ rưỡi.", example_km: "ម៉ោងប៉ុន្មានហើយ? – ម៉ោងប្រាំពីរកន្លះ។", audio: aud_vi_101001_v1 }
           - { context_track: student, example_vi: "Bảy giờ sáng mình vào lớp.", example_km: "ម៉ោងប្រាំពីរព្រឹក ខ្ញុំចូលរៀន។", audio: aud_vi_101002_v1 }
-          - { context_track: worker, example_vi: "Năm giờ chiều tôi hết ca.", example_km: "ម៉ោងប្រាំរសៀល ខ្ញុំចេញវេន។", audio: aud_vi_101003_v1 }
+          - { context_track: worker, example_vi: "Năm giờ chiều tôi hết ca.", example_km: "ម៉ោងប្រាំរសៀល ខ្ញុំចប់វេន។", audio: aud_vi_101003_v1 }
     dialogues:
       - id: dlg_a1_001_01
         scenario: school
@@ -150,10 +150,10 @@ lessons:
         difficulty: 2
       - id: q_a1_003_02
         type: mcq
-        prompt_km: "តើពាក្យណាមានន័យថា \"វេនការងារ\"?"
+        prompt_km: "តើពាក្យណាមានន័យថា \"វេនធ្វើការ\"?"
         options: [ { id: a, text: "ca làm" }, { id: b, text: "nghỉ trưa" }, { id: c, text: "về nhà" } ]
         answer: [a]
-        explanation_km: "\"ca làm\" = វេនការងារ។"
+        explanation_km: "\"ca làm\" = វេនធ្វើការ។"
         explanation_vi: "\"ca làm\" là khoảng giờ làm việc."
         context_track: worker
         difficulty: 1

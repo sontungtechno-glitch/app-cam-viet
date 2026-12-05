@@ -54,7 +54,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Tôi bị sốt và ho.", example_km: "ខ្ញុំគ្រុនក្ដៅ និងក្អក។", audio: aud_vi_102701_v1 }
           - { context_track: student, example_vi: "Hôm qua bạn bị ốm à? Bạn đỡ chưa?", example_km: "ម្សិលមិញអ្នកឈឺមែនទេ? ធូរហើយឬនៅ?", audio: aud_vi_102702_v1 }
-          - { context_track: worker, example_vi: "Chị trông mệt quá. Chị có khỏe không?", example_km: "បងមើលទៅហត់ណាស់។ បងសុខសប្បាយទេ?", audio: aud_vi_102703_v1 }
+          - { context_track: worker, example_vi: "Chị trông mệt quá. Chị có khỏe không?", example_km: "បងមើលទៅហត់ណាស់។ បងស្រួលខ្លួនទេ?", audio: aud_vi_102703_v1 }
     dialogues:
       - id: dlg_a1_017_01
         scenario: family

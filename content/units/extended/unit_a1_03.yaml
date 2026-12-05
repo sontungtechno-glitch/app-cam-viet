@@ -53,9 +53,9 @@ lessons:
       - id: kp_a1_008_01
         type: culture
         explanation_vi: "Ở chợ có thể mặc cả nhẹ nhàng: \"Bớt cho em một chút được không?\". Ở siêu thị và cửa hàng có giá niêm yết thì không mặc cả."
-        explanation_km: "នៅផ្សារ អាចតថ្លៃបន្តិចដោយគួរសម៖ \"Bớt cho em một chút được không?\"។ នៅផ្សារទំនើប និងហាងដែលបិទតម្លៃ មិនតថ្លៃទេ។"
+        explanation_km: "នៅផ្សារ អាចតថ្លៃបន្តិចដោយគួរសម៖ \"Bớt cho em một chút được không?\"។ នៅផ្សារទំនើប និងហាងដែលមានបិទស្លាកតម្លៃ គេមិនតថ្លៃទេ។"
         variants:
-          - { context_track: all, example_vi: "Đắt quá! Bớt cho em một chút được không?", example_km: "ថ្លៃណាស់! បញ្ចុះឱ្យខ្ញុំបន្តិចបានទេ?", audio: aud_vi_101701_v1 }
+          - { context_track: all, example_vi: "Đắt quá! Bớt cho em một chút được không?", example_km: "ថ្លៃណាស់! ចុះថ្លៃឱ្យខ្ញុំបន្តិចបានទេ?", audio: aud_vi_101701_v1 }
           - { context_track: student, example_vi: "Quyển vở này năm nghìn, rẻ quá!", example_km: "សៀវភៅសរសេរនេះប្រាំពាន់ ថោកណាស់!", audio: aud_vi_101702_v1 }
           - { context_track: worker, example_vi: "Tôi hay mua đồ ăn ở chợ gần nhà.", example_km: "ខ្ញុំតែងទិញម្ហូបនៅផ្សារជិតផ្ទះ។", audio: aud_vi_101703_v1 }
     dialogues:
@@ -92,7 +92,7 @@ lessons:
         prompt_km: "តើកន្លែងណាដែលគេមិនតថ្លៃ?"
         options: [ { id: a, text: "chợ" }, { id: b, text: "siêu thị" } ]
         answer: [b]
-        explanation_km: "នៅផ្សារទំនើប តម្លៃបិទរួចហើយ។"
+        explanation_km: "នៅផ្សារទំនើប មានបិទស្លាកតម្លៃស្រាប់។"
         explanation_vi: "Siêu thị có giá niêm yết."
         context_track: all
         difficulty: 2
@@ -110,7 +110,7 @@ lessons:
         variants:
           - { context_track: all, example_vi: "Em mặc thử được không ạ?", example_km: "ខ្ញុំសាកពាក់បានទេ?", audio: aud_vi_101801_v1 }
           - { context_track: student, example_vi: "Cho em đổi cái bút này được không ạ? Nó hỏng rồi.", example_km: "ខ្ញុំសុំប្ដូរប៊ិចនេះបានទេ? វាខូចហើយ។", audio: aud_vi_101802_v1 }
-          - { context_track: worker, example_vi: "Anh cho tôi xin hóa đơn được không?", example_km: "បងអាចឱ្យវិក្កយបត្រខ្ញុំបានទេ?", audio: aud_vi_101803_v1 }
+          - { context_track: worker, example_vi: "Anh cho tôi xin hóa đơn được không?", example_km: "បងអាចចេញវិក្កយបត្រឱ្យខ្ញុំបានទេ?", audio: aud_vi_101803_v1 }
     dialogues:
       - id: dlg_a1_009_01
         scenario: market

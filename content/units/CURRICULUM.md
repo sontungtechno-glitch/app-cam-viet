@@ -34,8 +34,8 @@ An toàn nội dung (Unit 6): chỉ triệu chứng nhẹ, luôn khuyên đi kh�
 
 Phần đi kèm A1:
 - Câu giao tiếp: `content/phrasebook/phrasebook_a1.json` (8 tình huống, 49 câu, cùng định dạng phrasebook_a0, dùng lại audio của câu trong bài).
-- Góc văn hóa: `content/culture/culture_a1.json` (8 cảnh, mỗi unit một cảnh, kèm mô tả hình).
-- Hình từ vựng: 60 từ có `image: img_000101…img_000160`; mô tả để vẽ ở `units/images_a1_briefs.csv` (luồng minh họa đăng ký vào `image_registry.csv` khi có file).
+- Góc văn hóa: `content/culture/culture_a1.json` (8 cảnh, mỗi unit một cảnh, kèm mô tả hình). Hình: `content/images/culture/<image_key>.webp` (phong cách B, 3:2, cao 480 px).
+- Hình từ vựng: 60 từ có `image: img_000101…img_000160`; mô tả để vẽ ở `units/images_a1_briefs.csv`. Đã vẽ (Google Flow, 2026-12-05), chủ dự án duyệt, đăng ký trong `image_registry.csv`, file ở `content/images/` (WebP, 480 px, ~1,5 MB cả bộ).
 
 ## A2 (định hướng)
 Công việc và học tập chi tiết, dịch vụ công (ngân hàng, bưu điện, giấy tờ), du lịch, kể chuyện quá khứ / kế hoạch tương lai.
