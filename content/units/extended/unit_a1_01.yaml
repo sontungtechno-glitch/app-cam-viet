@@ -44,7 +44,7 @@ lessons:
         difficulty: 1
       - id: q_a1_001_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000106_v1
         options: [ { id: a, text: "ព្រឹក" }, { id: b, text: "រសៀល" }, { id: c, text: "យប់" } ]
         answer: [b]
@@ -91,6 +91,7 @@ lessons:
           - { left: "thứ Hai", right: "ថ្ងៃចន្ទ" }
           - { left: "thứ Tư", right: "ថ្ងៃពុធ" }
           - { left: "Chủ nhật", right: "ថ្ងៃអាទិត្យ" }
+        explanation_km: "thứ Hai = ថ្ងៃចន្ទ, thứ Tư = ថ្ងៃពុធ, Chủ nhật = ថ្ងៃអាទិត្យ។"
         context_track: all
         difficulty: 2
       - id: q_a1_002_02
@@ -104,6 +105,7 @@ lessons:
         difficulty: 1
       - id: q_a1_002_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Hôm nay là thứ ____? (ថ្ងៃអ្វី)"
         answer: "mấy"
         explanation_km: "សួរថ្ងៃ ប្រើ \"thứ mấy\"។"

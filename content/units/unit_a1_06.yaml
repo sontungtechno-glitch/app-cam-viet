@@ -48,12 +48,12 @@ vocab:
   - { id: voc_000216, word_vi: "chân", meaning_km: "ជើង", pos: noun, audio: aud_vi_000216_v1, image: img_000142, review_status: reviewed_vi }
   - { id: voc_000217, word_vi: "bụng", meaning_km: "ពោះ", pos: noun, audio: aud_vi_000217_v1, review_status: reviewed_vi }
   - { id: voc_000218, word_vi: "răng", meaning_km: "ធ្មេញ", pos: noun, audio: aud_vi_000218_v1, image: img_000143, review_status: reviewed_vi }
-  - { id: voc_000219, word_vi: "đau", meaning_km: "ឈឺ", pos: adjective, note: "đau đầu, đau bụng, đau răng", audio: aud_vi_000219_v1, review_status: reviewed_vi }
+  - { id: voc_000219, word_vi: "đau", meaning_km: "ឈឺ", pos: adjective, note: "đau đầu (ឈឺក្បាល), đau bụng (ឈឺពោះ), đau răng (ឈឺធ្មេញ)។", audio: aud_vi_000219_v1, review_status: reviewed_vi }
   - { id: voc_000220, word_vi: "sốt", meaning_km: "គ្រុនក្ដៅ", pos: verb, audio: aud_vi_000220_v1, image: img_000144, review_status: reviewed_vi }
   - { id: voc_000221, word_vi: "ho", meaning_km: "ក្អក", pos: verb, audio: aud_vi_000221_v1, image: img_000145, review_status: reviewed_vi }
   - { id: voc_000222, word_vi: "mệt", meaning_km: "នឿយហត់", pos: adjective, audio: aud_vi_000222_v1, review_status: reviewed_vi }
-  - { id: voc_000223, word_vi: "khỏe", meaning_km: "សុខសប្បាយ / មាំមួន", pos: adjective, note: "Bạn có khỏe không?", audio: aud_vi_000223_v1, review_status: reviewed_vi }
-  - { id: voc_000224, word_vi: "bị ốm", meaning_km: "ឈឺ (មានជំងឺ)", pos: verb, note: "Hà Nội: bị ốm; miền Nam: bị bệnh", audio: aud_vi_000224_v1, review_status: reviewed_vi }
+  - { id: voc_000223, word_vi: "khỏe", meaning_km: "សុខសប្បាយ / មាំមួន", pos: adjective, note: "Bạn có khỏe không? = តើអ្នកសុខសប្បាយទេ?", audio: aud_vi_000223_v1, review_status: reviewed_vi }
+  - { id: voc_000224, word_vi: "bị ốm", meaning_km: "ឈឺ (មានជំងឺ)", pos: verb, note: "នៅហាណូយ៖ bị ốm; នៅភាគខាងត្បូង៖ bị bệnh។", audio: aud_vi_000224_v1, review_status: reviewed_vi }
   - { id: voc_000225, word_vi: "bị cảm", meaning_km: "ផ្ដាសាយ", pos: verb, audio: aud_vi_000225_v1, review_status: reviewed_vi }
   - { id: voc_000226, word_vi: "bác sĩ", meaning_km: "វេជ្ជបណ្ឌិត / គ្រូពេទ្យ", pos: noun, audio: aud_vi_000226_v1, image: img_000146, review_status: reviewed_vi }
   - { id: voc_000227, word_vi: "bệnh viện", meaning_km: "មន្ទីរពេទ្យ", pos: noun, audio: aud_vi_000227_v1, image: img_000147, review_status: reviewed_vi }

@@ -61,4 +61,4 @@ vocab:
   - { id: voc_000081, word_vi: "viết", meaning_km: "សរសេរ", pos: verb, audio: aud_vi_000081_v1, image: img_000081 }
   - { id: voc_000082, word_vi: "nhắc lại", meaning_km: "និយាយម្ដងទៀត", pos: verb, audio: aud_vi_000082_v1, image: img_000082 }
   - { id: voc_000083, word_vi: "tôi không hiểu", meaning_km: "ខ្ញុំមិនយល់ទេ", pos: phrase, audio: aud_vi_000083_v1, image: img_000083 }
-  - { id: voc_000084, word_vi: "nói chậm thôi", meaning_km: "សូមនិយាយយឺតៗ", pos: phrase, note: "Lịch sự hơn: Làm ơn nói chậm một chút.", audio: aud_vi_000084_v1, image: img_000084 }
+  - { id: voc_000084, word_vi: "nói chậm thôi", meaning_km: "សូមនិយាយយឺតៗ", pos: phrase, note: "គួរសមជាង៖ Làm ơn nói chậm một chút. (សូមនិយាយយឺតបន្តិច)។", audio: aud_vi_000084_v1, image: img_000084 }

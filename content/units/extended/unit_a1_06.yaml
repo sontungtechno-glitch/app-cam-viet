@@ -28,11 +28,12 @@ lessons:
           - { left: "tay", right: "ដៃ" }
           - { left: "chân", right: "ជើង" }
           - { left: "bụng", right: "ពោះ" }
+        explanation_km: "đầu = ក្បាល, tay = ដៃ, chân = ជើង, bụng = ពោះ។"
         context_track: all
         difficulty: 1
       - id: q_a1_016_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000218_v1
         options: [ { id: a, text: "ធ្មេញ" }, { id: b, text: "ត្រចៀក" }, { id: c, text: "មាត់" } ]
         answer: [a]
@@ -66,6 +67,7 @@ lessons:
     questions:
       - id: q_a1_017_01
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi ____ sốt. (រឿងមិនល្អកើតមាន)"
         answer: "bị"
         explanation_km: "\"bị\" ដាក់ពីមុខរឿងមិនល្អ។"

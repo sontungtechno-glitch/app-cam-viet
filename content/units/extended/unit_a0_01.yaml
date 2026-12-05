@@ -42,7 +42,7 @@ lessons:
     questions:
       - id: q_a0_001_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលត្រូវ"
         audio: aud_vi_000002_v1
         options: [ { id: a, text: "cảm ơn" }, { id: b, text: "tạm biệt" }, { id: c, text: "xin chào" } ]
         answer: [a]
@@ -66,6 +66,7 @@ lessons:
           - { left: "tạm biệt", right: "លាហើយ" }
           - { left: "vâng", right: "បាទ / ចាស" }
           - { left: "không", right: "ទេ" }
+        explanation_km: "tạm biệt = លាហើយ, vâng = បាទ / ចាស, không = ទេ។"
         context_track: all
         difficulty: 1
 
@@ -127,6 +128,7 @@ lessons:
         difficulty: 1
       - id: q_a0_002_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi là người ____. (កម្ពុជា)"
         answer: "Campuchia"
         explanation_km: "\"Campuchia\" = កម្ពុជា។"
@@ -171,7 +173,7 @@ lessons:
         difficulty: 1
       - id: q_a0_003_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000017_v1
         options: [ { id: a, text: "សុំទោស" }, { id: b, text: "អរគុណ" }, { id: c, text: "លាហើយ" } ]
         answer: [a]

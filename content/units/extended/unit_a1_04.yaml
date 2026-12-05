@@ -33,7 +33,7 @@ lessons:
     questions:
       - id: q_a1_010_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000168_v1
         options: [ { id: a, text: "xe đạp" }, { id: b, text: "xe máy" }, { id: c, text: "xe buýt" } ]
         answer: [a]
@@ -43,6 +43,7 @@ lessons:
         difficulty: 2
       - id: q_a1_010_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi đi làm ____ xe máy. (ដោយ)"
         answer: "bằng"
         explanation_km: "đi + bằng + មធ្យោបាយ។"
@@ -81,6 +82,7 @@ lessons:
           - { left: "rẽ trái", right: "បត់ឆ្វេង" }
           - { left: "rẽ phải", right: "បត់ស្ដាំ" }
           - { left: "đi thẳng", right: "ទៅត្រង់" }
+        explanation_km: "rẽ trái = បត់ឆ្វេង, rẽ phải = បត់ស្ដាំ, đi thẳng = ទៅត្រង់។"
         context_track: all
         difficulty: 1
       - id: q_a1_011_02

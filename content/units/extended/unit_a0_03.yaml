@@ -21,7 +21,7 @@ lessons:
     questions:
       - id: q_a0_006_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
         audio: aud_vi_000039_v1
         options: [ { id: a, text: "6" }, { id: b, text: "7" }, { id: c, text: "8" } ]
         answer: [b]
@@ -84,6 +84,7 @@ lessons:
         difficulty: 1
       - id: q_a0_007_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Bạn học lớp ____? (ប៉ុន្មាន)"
         answer: "mấy"
         explanation_km: "\"lớp mấy\" ព្រោះលេខថ្នាក់ជាលេខតូច។"
@@ -92,6 +93,7 @@ lessons:
         difficulty: 2
       - id: q_a0_007_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "____ giờ anh đi làm? (ម៉ោងប៉ុន្មាន)"
         answer: "Mấy"
         explanation_km: "សួរម៉ោង ប្រើ \"mấy giờ\"។"

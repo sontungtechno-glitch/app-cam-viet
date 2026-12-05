@@ -43,16 +43,16 @@ vocab:
   - { id: voc_000034, word_vi: "một", meaning_km: "មួយ", pos: number, audio: aud_vi_000034_v1, image: img_000045 }
   - { id: voc_000035, word_vi: "hai", meaning_km: "ពីរ", pos: number, audio: aud_vi_000035_v1, image: img_000046 }
   - { id: voc_000036, word_vi: "bốn", meaning_km: "បួន", pos: number, audio: aud_vi_000036_v1, image: img_000047 }
-  - { id: voc_000037, word_vi: "năm", meaning_km: "ប្រាំ", pos: number, note: "Cũng có nghĩa là \"năm\" (ឆ្នាំ)", audio: aud_vi_000037_v1, image: img_000048 }
+  - { id: voc_000037, word_vi: "năm", meaning_km: "ប្រាំ", pos: number, note: "មានន័យថា ឆ្នាំ ផងដែរ (năm nay = ឆ្នាំនេះ)។", audio: aud_vi_000037_v1, image: img_000048 }
   - { id: voc_000038, word_vi: "sáu", meaning_km: "ប្រាំមួយ", pos: number, audio: aud_vi_000038_v1, image: img_000049 }
   - { id: voc_000039, word_vi: "bảy", meaning_km: "ប្រាំពីរ", pos: number, audio: aud_vi_000039_v1, image: img_000050 }
   - { id: voc_000040, word_vi: "tám", meaning_km: "ប្រាំបី", pos: number, audio: aud_vi_000040_v1, image: img_000051 }
   - { id: voc_000041, word_vi: "chín", meaning_km: "ប្រាំបួន", pos: number, audio: aud_vi_000041_v1, image: img_000052 }
   - { id: voc_000042, word_vi: "mười", meaning_km: "ដប់", pos: number, audio: aud_vi_000042_v1, image: img_000053 }
-  - { id: voc_000043, word_vi: "bao nhiêu", meaning_km: "ប៉ុន្មាន", pos: question, note: "Hỏi số lượng lớn hoặc giá tiền", audio: aud_vi_000043_v1, image: img_000054 }
-  - { id: voc_000044, word_vi: "mấy", meaning_km: "ប៉ុន្មាន (ចំនួនតិច)", pos: question, note: "Hỏi số nhỏ (thường dưới 10): mấy giờ, lớp mấy", audio: aud_vi_000044_v1, image: img_000055 }
+  - { id: voc_000043, word_vi: "bao nhiêu", meaning_km: "ប៉ុន្មាន", pos: question, note: "សួរចំនួនច្រើន ឬតម្លៃ៖ Bao nhiêu tiền? (ថ្លៃប៉ុន្មាន?)", audio: aud_vi_000043_v1, image: img_000054 }
+  - { id: voc_000044, word_vi: "mấy", meaning_km: "ប៉ុន្មាន (ចំនួនតិច)", pos: question, note: "សួរចំនួនតិច (ច្រើនក្រោម ១០)៖ mấy giờ (ម៉ោងប៉ុន្មាន), lớp mấy (ថ្នាក់ទីប៉ុន្មាន)។", audio: aud_vi_000044_v1, image: img_000055 }
   - { id: voc_000045, word_vi: "tiền", meaning_km: "លុយ", pos: noun, audio: aud_vi_000045_v1, image: img_000056 }
-  - { id: voc_000046, word_vi: "nghìn", meaning_km: "ពាន់", pos: number, note: "Hà Nội nói \"nghìn\", miền Nam hay nói \"ngàn\"", audio: aud_vi_000046_v1, image: img_000057 }
+  - { id: voc_000046, word_vi: "nghìn", meaning_km: "ពាន់", pos: number, note: "នៅហាណូយនិយាយ nghìn, នៅភាគខាងត្បូងច្រើននិយាយ ngàn។", audio: aud_vi_000046_v1, image: img_000057 }
   - { id: voc_000047, word_vi: "đồng", meaning_km: "ដុង (រូបិយប័ណ្ណវៀតណាម)", pos: noun, audio: aud_vi_000047_v1, image: img_000058 }
   - { id: voc_000048, word_vi: "số điện thoại", meaning_km: "លេខទូរស័ព្ទ", pos: noun, audio: aud_vi_000048_v1, image: img_000059 }
   - { id: voc_000049, word_vi: "lớp", meaning_km: "ថ្នាក់", pos: noun, context_track: student, audio: aud_vi_000049_v1, image: img_000060 }

@@ -52,7 +52,7 @@ lessons:
 vocab:
   - { id: voc_000101, word_vi: "bây giờ", meaning_km: "ឥឡូវនេះ", pos: adverb, audio: aud_vi_000101_v1, review_status: reviewed_vi }
   - { id: voc_000102, word_vi: "phút", meaning_km: "នាទី", pos: noun, audio: aud_vi_000102_v1, review_status: reviewed_vi }
-  - { id: voc_000103, word_vi: "rưỡi", meaning_km: "កន្លះ", pos: number, note: "Bảy giờ rưỡi = 7:30", audio: aud_vi_000103_v1, review_status: reviewed_vi }
+  - { id: voc_000103, word_vi: "rưỡi", meaning_km: "កន្លះ", pos: number, note: "Bảy giờ rưỡi = ម៉ោង ៧ កន្លះ (៧:៣០)។", audio: aud_vi_000103_v1, review_status: reviewed_vi }
   - { id: voc_000104, word_vi: "sáng", meaning_km: "ព្រឹក", pos: noun, audio: aud_vi_000104_v1, review_status: reviewed_vi }
   - { id: voc_000105, word_vi: "trưa", meaning_km: "ថ្ងៃត្រង់", pos: noun, audio: aud_vi_000105_v1, review_status: reviewed_vi }
   - { id: voc_000106, word_vi: "chiều", meaning_km: "រសៀល", pos: noun, audio: aud_vi_000106_v1, review_status: reviewed_vi }
@@ -60,7 +60,7 @@ vocab:
   - { id: voc_000108, word_vi: "hôm nay", meaning_km: "ថ្ងៃនេះ", pos: noun, audio: aud_vi_000108_v1, review_status: reviewed_vi }
   - { id: voc_000109, word_vi: "ngày mai", meaning_km: "ថ្ងៃស្អែក", pos: noun, audio: aud_vi_000109_v1, review_status: reviewed_vi }
   - { id: voc_000110, word_vi: "hôm qua", meaning_km: "ម្សិលមិញ", pos: noun, audio: aud_vi_000110_v1, review_status: reviewed_vi }
-  - { id: voc_000111, word_vi: "thứ Hai", meaning_km: "ថ្ងៃចន្ទ", pos: noun, note: "thứ Hai … thứ Bảy, Chủ nhật", audio: aud_vi_000111_v1, review_status: reviewed_vi }
+  - { id: voc_000111, word_vi: "thứ Hai", meaning_km: "ថ្ងៃចន្ទ", pos: noun, note: "thứ Hai (ចន្ទ) … thứ Bảy (សៅរ៍), Chủ nhật (អាទិត្យ)។", audio: aud_vi_000111_v1, review_status: reviewed_vi }
   - { id: voc_000112, word_vi: "Chủ nhật", meaning_km: "ថ្ងៃអាទិត្យ", pos: noun, audio: aud_vi_000112_v1, review_status: reviewed_vi }
   - { id: voc_000113, word_vi: "tuần", meaning_km: "សប្ដាហ៍", pos: noun, audio: aud_vi_000113_v1, review_status: reviewed_vi }
   - { id: voc_000114, word_vi: "cuối tuần", meaning_km: "ចុងសប្ដាហ៍", pos: noun, audio: aud_vi_000114_v1, review_status: reviewed_vi }
@@ -68,9 +68,9 @@ vocab:
   - { id: voc_000116, word_vi: "ăn sáng", meaning_km: "ញ៉ាំអាហារពេលព្រឹក", pos: verb, audio: aud_vi_000116_v1, review_status: reviewed_vi }
   - { id: voc_000117, word_vi: "về nhà", meaning_km: "ត្រឡប់ទៅផ្ទះ", pos: verb, audio: aud_vi_000117_v1, review_status: reviewed_vi }
   - { id: voc_000118, word_vi: "thời khóa biểu", meaning_km: "កាលវិភាគសិក្សា", pos: noun, context_track: student, audio: aud_vi_000118_v1, review_status: reviewed_vi }
-  - { id: voc_000119, word_vi: "ca làm", meaning_km: "វេនធ្វើការ", pos: noun, context_track: worker, note: "ca sáng, ca chiều, ca đêm", audio: aud_vi_000119_v1, review_status: reviewed_vi }
+  - { id: voc_000119, word_vi: "ca làm", meaning_km: "វេនធ្វើការ", pos: noun, context_track: worker, note: "ca sáng (វេនព្រឹក), ca chiều (វេនរសៀល), ca đêm (វេនយប់)។", audio: aud_vi_000119_v1, review_status: reviewed_vi }
   - { id: voc_000120, word_vi: "nghỉ trưa", meaning_km: "សម្រាកថ្ងៃត្រង់", pos: verb, audio: aud_vi_000120_v1, review_status: reviewed_vi }
-  - { id: voc_000121, word_vi: "lúc", meaning_km: "នៅម៉ោង / នៅពេល", pos: preposition, note: "Tôi thức dậy lúc sáu giờ.", audio: aud_vi_000121_v1, review_status: reviewed_vi }
+  - { id: voc_000121, word_vi: "lúc", meaning_km: "នៅម៉ោង / នៅពេល", pos: preposition, note: "Tôi thức dậy lúc sáu giờ. = ខ្ញុំភ្ញាក់ពីគេងនៅម៉ោង ៦។", audio: aud_vi_000121_v1, review_status: reviewed_vi }
   - { id: voc_000268, word_vi: "ngày", meaning_km: "ថ្ងៃ / ថ្ងៃទី", pos: noun, note: "ngày mười lăm = ថ្ងៃទី ១៥។ ថ្ងៃទី ១–១០ និយាយថា mùng (mùng một, mùng mười)។", audio: aud_vi_000268_v1, review_status: reviewed_vi }
   - { id: voc_000269, word_vi: "tháng", meaning_km: "ខែ", pos: noun, note: "ខែហៅតាមលេខ៖ tháng Một (ខែ ១) … tháng Mười Hai (ខែ ១២)។ ខែ ៤ និយាយថា tháng Tư។", audio: aud_vi_000269_v1, review_status: reviewed_vi }
   - { id: voc_000270, word_vi: "năm nay", meaning_km: "ឆ្នាំនេះ", pos: noun, note: "năm = ឆ្នាំ (ដូចពាក្យលេខ ៥)។ năm nay = ឆ្នាំនេះ, năm sau = ឆ្នាំក្រោយ។", audio: aud_vi_000270_v1, review_status: reviewed_vi }

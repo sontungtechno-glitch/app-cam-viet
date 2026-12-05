@@ -85,6 +85,7 @@ lessons:
           - { left: "anh trai", right: "បងប្រុស" }
           - { left: "em gái", right: "ប្អូនស្រី" }
           - { left: "bố", right: "ឪពុក" }
+        explanation_km: "anh trai = បងប្រុស, em gái = ប្អូនស្រី, bố = ឪពុក។"
         context_track: all
         difficulty: 1
       - id: q_a0_009_02

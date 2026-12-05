@@ -32,10 +32,12 @@ lessons:
           - { left: "bếp", right: "ផ្ទះបាយ" }
           - { left: "cửa sổ", right: "បង្អួច" }
           - { left: "tầng", right: "ជាន់" }
+        explanation_km: "bếp = ផ្ទះបាយ, cửa sổ = បង្អួច, tầng = ជាន់។"
         context_track: all
         difficulty: 1
       - id: q_a1_013_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Nhà bạn ____ mấy phòng? (មាន)"
         answer: "có"
         explanation_km: "\"có\" = មាន។"
@@ -67,7 +69,7 @@ lessons:
     questions:
       - id: q_a1_014_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000196_v1
         options: [ { id: a, text: "គ្រែ" }, { id: b, text: "កៅអី" }, { id: c, text: "ទូ" } ]
         answer: [a]

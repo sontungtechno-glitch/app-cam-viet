@@ -60,7 +60,7 @@ vocab:
   - { id: voc_000150, word_vi: "quần", meaning_km: "ខោ", pos: noun, audio: aud_vi_000150_v1, image: img_000111, review_status: reviewed_vi }
   - { id: voc_000151, word_vi: "đắt", meaning_km: "ថ្លៃ", pos: adjective, audio: aud_vi_000151_v1, review_status: reviewed_vi }
   - { id: voc_000152, word_vi: "rẻ", meaning_km: "ថោក", pos: adjective, audio: aud_vi_000152_v1, review_status: reviewed_vi }
-  - { id: voc_000153, word_vi: "bớt", meaning_km: "ចុះថ្លៃ / បញ្ចុះតម្លៃ", pos: verb, note: "Bớt cho em một chút được không?", audio: aud_vi_000153_v1, review_status: reviewed_vi }
+  - { id: voc_000153, word_vi: "bớt", meaning_km: "ចុះថ្លៃ / បញ្ចុះតម្លៃ", pos: verb, note: "Bớt cho em một chút được không? = ចុះថ្លៃឱ្យខ្ញុំបន្តិចបានទេ?", audio: aud_vi_000153_v1, review_status: reviewed_vi }
   - { id: voc_000154, word_vi: "trăm", meaning_km: "រយ", pos: number, audio: aud_vi_000154_v1, review_status: reviewed_vi }
   - { id: voc_000155, word_vi: "chợ", meaning_km: "ផ្សារ", pos: noun, audio: aud_vi_000155_v1, image: img_000112, review_status: reviewed_vi }
   - { id: voc_000156, word_vi: "siêu thị", meaning_km: "ផ្សារទំនើប", pos: noun, audio: aud_vi_000156_v1, image: img_000113, review_status: reviewed_vi }
@@ -68,7 +68,7 @@ vocab:
   - { id: voc_000158, word_vi: "bán", meaning_km: "លក់", pos: verb, audio: aud_vi_000158_v1, review_status: reviewed_vi }
   - { id: voc_000159, word_vi: "to", meaning_km: "ធំ", pos: adjective, audio: aud_vi_000159_v1, review_status: reviewed_vi }
   - { id: voc_000160, word_vi: "nhỏ", meaning_km: "តូច", pos: adjective, audio: aud_vi_000160_v1, review_status: reviewed_vi }
-  - { id: voc_000161, word_vi: "cỡ", meaning_km: "ទំហំ / ខ្នាត", pos: noun, note: "cỡ S, cỡ M, cỡ L", audio: aud_vi_000161_v1, review_status: reviewed_vi }
+  - { id: voc_000161, word_vi: "cỡ", meaning_km: "ទំហំ / ខ្នាត", pos: noun, note: "cỡ S, cỡ M, cỡ L = ទំហំ S, M, L។", audio: aud_vi_000161_v1, review_status: reviewed_vi }
   - { id: voc_000162, word_vi: "mặc thử", meaning_km: "សាកពាក់", pos: verb, audio: aud_vi_000162_v1, review_status: reviewed_vi }
   - { id: voc_000163, word_vi: "vừa", meaning_km: "ល្មម / ត្រូវខ្នាត", pos: adjective, audio: aud_vi_000163_v1, review_status: reviewed_vi }
   - { id: voc_000164, word_vi: "đổi", meaning_km: "ប្ដូរ", pos: verb, audio: aud_vi_000164_v1, review_status: reviewed_vi }

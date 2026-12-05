@@ -28,7 +28,7 @@ lessons:
     questions:
       - id: q_a1_019_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000237_v1
         options: [ { id: a, text: "ចម្អិនម្ហូប" }, { id: b, text: "ហែលទឹក" }, { id: c, text: "អានសៀវភៅ" } ]
         answer: [a]
@@ -76,10 +76,12 @@ lessons:
           - { left: "lạnh", right: "ត្រជាក់ / រងា" }
           - { left: "mưa", right: "ភ្លៀង" }
           - { left: "gió", right: "ខ្យល់" }
+        explanation_km: "nóng = ក្ដៅ, lạnh = ត្រជាក់ / រងា, mưa = ភ្លៀង, gió = ខ្យល់។"
         context_track: all
         difficulty: 1
       - id: q_a1_020_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Hôm nay ____ nóng quá! (អាកាសធាតុ)"
         answer: "trời"
         explanation_km: "Trời + គុណនាម។"

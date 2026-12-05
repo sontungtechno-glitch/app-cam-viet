@@ -90,7 +90,7 @@ lessons:
     questions:
       - id: q_a0_011_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសរូបដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសរូបដែលត្រូវ"
         audio: aud_vi_000077_v1
         options: [ { id: a, text: "điện thoại", image: img_000017 }, { id: b, text: "máy tính", image: img_000016 }, { id: c, text: "bàn", image: img_000015 } ]
         answer: [a]
@@ -100,6 +100,7 @@ lessons:
         difficulty: 1
       - id: q_a0_011_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Cái này là gì? – ____ là cái bàn. (នេះ)"
         answer: "Đây"
         explanation_km: "ឆ្លើយដោយ \"Đây là…\"។"
@@ -147,6 +148,7 @@ lessons:
           - { left: "đọc", right: "អាន" }
           - { left: "viết", right: "សរសេរ" }
           - { left: "nói", right: "និយាយ" }
+        explanation_km: "nghe = ស្ដាប់, đọc = អាន, viết = សរសេរ, nói = និយាយ។"
         context_track: all
         difficulty: 1
       - id: q_a0_012_02

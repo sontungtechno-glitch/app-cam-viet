@@ -27,7 +27,7 @@ lessons:
     questions:
       - id: q_a1_004_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000125_v1
         options: [ { id: a, text: "trà đá" }, { id: b, text: "cà phê" }, { id: c, text: "bánh mì" } ]
         answer: [a]
@@ -42,6 +42,7 @@ lessons:
           - { left: "rau", right: "បន្លែ" }
           - { left: "thịt", right: "សាច់" }
           - { left: "gà", right: "មាន់" }
+        explanation_km: "rau = បន្លែ, thịt = សាច់, gà = មាន់។"
         context_track: all
         difficulty: 1
 
@@ -89,6 +90,7 @@ lessons:
         difficulty: 1
       - id: q_a1_005_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi ____ uống trà đá. (ចង់)"
         answer: "muốn"
         explanation_km: "\"muốn\" = ចង់។"
@@ -138,7 +140,7 @@ lessons:
         difficulty: 1
       - id: q_a1_006_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000138_v1
         options: [ { id: a, text: "អស់ប៉ុន្មាន?" }, { id: b, text: "ញ៉ាំអ្វី?" }, { id: c, text: "ឆ្អែតហើយឬនៅ?" } ]
         answer: [a]

@@ -41,23 +41,23 @@ lessons:
 
 vocab:
   - { id: voc_000122, word_vi: "bánh mì", meaning_km: "នំបុ័ង", pos: noun, audio: aud_vi_000122_v1, image: img_000101, review_status: reviewed_vi }
-  - { id: voc_000123, word_vi: "bún chả", meaning_km: "បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ)", pos: noun, note: "Món nổi tiếng của Hà Nội", audio: aud_vi_000123_v1, image: img_000102, review_status: reviewed_vi }
+  - { id: voc_000123, word_vi: "bún chả", meaning_km: "បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ)", pos: noun, note: "ម្ហូបល្បីរបស់ទីក្រុងហាណូយ។", audio: aud_vi_000123_v1, image: img_000102, review_status: reviewed_vi }
   - { id: voc_000124, word_vi: "nước", meaning_km: "ទឹក", pos: noun, audio: aud_vi_000124_v1, review_status: reviewed_vi }
   - { id: voc_000125, word_vi: "trà đá", meaning_km: "តែទឹកកក", pos: noun, audio: aud_vi_000125_v1, image: img_000103, review_status: reviewed_vi }
   - { id: voc_000126, word_vi: "cà phê", meaning_km: "កាហ្វេ", pos: noun, audio: aud_vi_000126_v1, image: img_000104, review_status: reviewed_vi }
   - { id: voc_000127, word_vi: "rau", meaning_km: "បន្លែ", pos: noun, audio: aud_vi_000127_v1, image: img_000105, review_status: reviewed_vi }
   - { id: voc_000128, word_vi: "thịt", meaning_km: "សាច់", pos: noun, audio: aud_vi_000128_v1, review_status: reviewed_vi }
   - { id: voc_000129, word_vi: "gà", meaning_km: "មាន់", pos: noun, audio: aud_vi_000129_v1, image: img_000106, review_status: reviewed_vi }
-  - { id: voc_000130, word_vi: "cho tôi", meaning_km: "សុំ… (ឱ្យខ្ញុំ)", pos: phrase, note: "Cho tôi một cốc trà đá.", audio: aud_vi_000130_v1, review_status: reviewed_vi }
+  - { id: voc_000130, word_vi: "cho tôi", meaning_km: "សុំ… (ឱ្យខ្ញុំ)", pos: phrase, note: "Cho tôi một cốc trà đá. = សុំតែទឹកកកមួយកែវ។", audio: aud_vi_000130_v1, review_status: reviewed_vi }
   - { id: voc_000131, word_vi: "muốn", meaning_km: "ចង់", pos: verb, audio: aud_vi_000131_v1, review_status: reviewed_vi }
   - { id: voc_000132, word_vi: "ăn", meaning_km: "ញ៉ាំ / ហូប", pos: verb, audio: aud_vi_000132_v1, review_status: reviewed_vi }
   - { id: voc_000133, word_vi: "uống", meaning_km: "ផឹក", pos: verb, audio: aud_vi_000133_v1, review_status: reviewed_vi }
   - { id: voc_000134, word_vi: "ngon", meaning_km: "ឆ្ងាញ់", pos: adjective, audio: aud_vi_000134_v1, review_status: reviewed_vi }
   - { id: voc_000135, word_vi: "cay", meaning_km: "ហឹរ", pos: adjective, audio: aud_vi_000135_v1, review_status: reviewed_vi }
-  - { id: voc_000136, word_vi: "bát", meaning_km: "ចាន", pos: noun, note: "Hà Nội: bát; miền Nam: chén / tô", audio: aud_vi_000136_v1, image: img_000107, review_status: reviewed_vi }
+  - { id: voc_000136, word_vi: "bát", meaning_km: "ចាន", pos: noun, note: "នៅហាណូយ៖ bát; នៅភាគខាងត្បូង៖ chén / tô។", audio: aud_vi_000136_v1, image: img_000107, review_status: reviewed_vi }
   - { id: voc_000137, word_vi: "tính tiền", meaning_km: "គិតលុយ", pos: verb, audio: aud_vi_000137_v1, review_status: reviewed_vi }
   - { id: voc_000138, word_vi: "hết bao nhiêu?", meaning_km: "អស់ប៉ុន្មាន?", pos: phrase, audio: aud_vi_000138_v1, review_status: reviewed_vi }
   - { id: voc_000139, word_vi: "căng tin", meaning_km: "អាហារដ្ឋានសាលា", pos: noun, context_track: student, audio: aud_vi_000139_v1, image: img_000108, review_status: reviewed_vi }
   - { id: voc_000140, word_vi: "quán cơm", meaning_km: "ហាងបាយ", pos: noun, context_track: worker, audio: aud_vi_000140_v1, image: img_000109, review_status: reviewed_vi }
   - { id: voc_000141, word_vi: "no", meaning_km: "ឆ្អែត", pos: adjective, audio: aud_vi_000141_v1, review_status: reviewed_vi }
-  - { id: voc_000142, word_vi: "mời", meaning_km: "អញ្ជើញ", pos: verb, note: "Mời anh ăn cơm. = lời mời lịch sự trước bữa ăn", audio: aud_vi_000142_v1, review_status: reviewed_vi }
+  - { id: voc_000142, word_vi: "mời", meaning_km: "អញ្ជើញ", pos: verb, note: "Mời anh ăn cơm. = អញ្ជើញបងញ៉ាំបាយ (ពាក្យគួរសមមុនពេលញ៉ាំ)។", audio: aud_vi_000142_v1, review_status: reviewed_vi }
