@@ -1,0 +1,181 @@
+# EXTENDED · schema v2 (đề xuất). content-builder v1 CHƯA đọc thư mục này (xem docs/CONTENT_SCHEMA.md §7).
+# DRAFT – tiếng Việt chờ reviewed_vi; MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt (reviewed_km).
+unit: unit_a0_01
+review: { vi: draft, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_001
+    objectives_vi:
+      - "Chào người khác đúng theo tuổi: chào anh, chào chị, chào em."
+      - "Nói cảm ơn, tạm biệt; trả lời vâng / không."
+    objectives_km:
+      - "ជម្រាបសួរអ្នកដទៃឱ្យត្រូវតាមអាយុ៖ chào anh, chào chị, chào em។"
+      - "និយាយអរគុណ លាហើយ និងឆ្លើយ បាទ/ចាស ឬ ទេ។"
+    knowledge_points:
+      - id: kp_a0_001_01
+        type: culture
+        explanation_vi: "Người Việt thường chào kèm cách xưng hô: Chào + anh / chị / em / bạn. Chỉ nói \"Xin chào\" khi chưa biết gọi người kia là gì hoặc trong tình huống trang trọng."
+        explanation_km: "ជនជាតិវៀតណាមតែងតែជម្រាបសួរ ដោយភ្ជាប់ពាក្យហៅ៖ Chào + anh / chị / em / bạn។ ប្រើ \"Xin chào\" នៅពេលមិនទាន់ដឹងថាត្រូវហៅម្នាក់នោះយ៉ាងម៉េច ឬក្នុងស្ថានភាពផ្លូវការ។"
+        variants:
+          - { context_track: all, example_vi: "Xin chào!", example_km: "សួស្តី!", audio: aud_vi_100001_v1 }
+          - { context_track: student, example_vi: "Chào bạn! Chào cô ạ!", example_km: "សួស្តីមិត្ត! ជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100002_v1 }
+          - { context_track: worker, example_vi: "Chào anh! Chào chị ạ!", example_km: "ជម្រាបសួរបង! ជម្រាបសួរបងស្រី!", audio: aud_vi_100003_v1 }
+      - id: kp_a0_001_02
+        type: grammar
+        explanation_vi: "Thêm \"ạ\" ở cuối câu để lễ phép hơn khi nói với người lớn tuổi: Cảm ơn chị ạ. Vâng ạ."
+        explanation_km: "បន្ថែម \"ạ\" នៅចុងប្រយោគ ដើម្បីបង្ហាញការគោរព ពេលនិយាយជាមួយមនុស្សចាស់ជាង៖ Cảm ơn chị ạ។ Vâng ạ។"
+        variants:
+          - { context_track: all, example_vi: "Cảm ơn chị ạ.", example_km: "អរគុណបង (ស្រី)។", audio: aud_vi_100004_v1 }
+    dialogues:
+      - id: dlg_a0_001_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Chào bạn!", text_km: "សួស្តីមិត្ត!", audio: aud_vi_100005_v1 }
+          - { speaker: "Sokha", text_vi: "Chào bạn! Tạm biệt nhé!", text_km: "សួស្តី! លាហើយណា!", audio: aud_vi_100006_v1 }
+      - id: dlg_a0_001_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Chào em!", text_km: "សួស្តីប្អូន!", audio: aud_vi_100007_v1 }
+          - { speaker: "Dara", text_vi: "Vâng, chào chị ạ!", text_km: "បាទ ជម្រាបសួរបង!", audio: aud_vi_100008_v1 }
+    questions:
+      - id: q_a0_001_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលត្រូវ"
+        audio: aud_vi_000002_v1
+        options: [ { id: a, text: "cảm ơn" }, { id: b, text: "tạm biệt" }, { id: c, text: "xin chào" } ]
+        answer: [a]
+        explanation_km: "\"Cảm ơn\" មានន័យថា អរគុណ។"
+        explanation_vi: "\"Cảm ơn\" nghĩa là អរគុណ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_001_02
+        type: mcq
+        prompt_km: "អ្នកជួបបុរសម្នាក់ដែលចាស់ជាងអ្នកបន្តិច។ តើអ្នកនិយាយអ្វី?"
+        options: [ { id: a, text: "Chào em!" }, { id: b, text: "Chào anh!" }, { id: c, text: "Chào chị!" } ]
+        answer: [b]
+        explanation_km: "\"Anh\" ប្រើហៅបុរសដែលចាស់ជាងយើងបន្តិច។"
+        explanation_vi: "\"Anh\" dùng cho người nam lớn hơn mình một chút."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_001_03
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ"
+        pairs:
+          - { left: "tạm biệt", right: "លាហើយ" }
+          - { left: "vâng", right: "បាទ / ចាស" }
+          - { left: "không", right: "ទេ" }
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_002
+    objectives_vi:
+      - "Nói tên và quốc tịch của mình."
+      - "Hỏi tên người khác và đáp lại lịch sự."
+    objectives_km:
+      - "និយាយឈ្មោះ និងសញ្ជាតិរបស់ខ្លួន។"
+      - "សួរឈ្មោះអ្នកដទៃ ហើយឆ្លើយតបដោយគួរសម។"
+    knowledge_points:
+      - id: kp_a0_002_01
+        type: grammar
+        explanation_vi: "Mẫu câu: Tôi tên là + tên. Tôi là + người + nước. Câu hỏi: Bạn tên là gì?"
+        explanation_km: "គំរូប្រយោគ៖ Tôi tên là + ឈ្មោះ។ Tôi là + người + ប្រទេស។ សំណួរ៖ Bạn tên là gì?"
+        variants:
+          - { context_track: all, example_vi: "Tôi tên là Sokha. Tôi là người Campuchia.", example_km: "ខ្ញុំឈ្មោះសុខា។ ខ្ញុំជាជនជាតិកម្ពុជា។", audio: aud_vi_100009_v1 }
+          - { context_track: student, example_vi: "Mình tên là Dara. Mình là học sinh.", example_km: "ខ្ញុំឈ្មោះដារ៉ា។ ខ្ញុំជាសិស្ស។", audio: aud_vi_100010_v1 }
+          - { context_track: worker, example_vi: "Tôi tên là Vanna. Tôi là nhân viên.", example_km: "ខ្ញុំឈ្មោះវណ្ណា។ ខ្ញុំជាបុគ្គលិក។", audio: aud_vi_100011_v1 }
+      - id: kp_a0_002_02
+        type: culture
+        explanation_vi: "Bạn bè cùng tuổi, nhất là học sinh, thường xưng \"mình\" thay cho \"tôi\" để thân thiện hơn."
+        explanation_km: "មិត្តភក្តិអាយុស្របាលគ្នា ជាពិសេសសិស្ស តែងប្រើ \"mình\" ជំនួស \"tôi\" ដើម្បីឱ្យស្និទ្ធស្នាលជាង។"
+        variants:
+          - { context_track: student, example_vi: "Mình tên là Lan.", example_km: "ខ្ញុំឈ្មោះឡាន។", audio: aud_vi_100012_v1 }
+    dialogues:
+      - id: dlg_a0_002_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Chào bạn! Bạn tên là gì?", text_km: "សួស្តី! តើអ្នកឈ្មោះអ្វី?", audio: aud_vi_100013_v1 }
+          - { speaker: "Sokha", text_vi: "Mình tên là Sokha. Mình là người Campuchia.", text_km: "ខ្ញុំឈ្មោះសុខា។ ខ្ញុំជាជនជាតិកម្ពុជា។", audio: aud_vi_100014_v1 }
+          - { speaker: "Lan", text_vi: "Rất vui được gặp bạn!", text_km: "រីករាយដែលបានជួបអ្នក!", audio: aud_vi_100015_v1 }
+      - id: dlg_a0_002_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Anh Minh", text_vi: "Chào chị! Chị tên là gì?", text_km: "ជម្រាបសួរ! តើបងឈ្មោះអ្វី?", audio: aud_vi_100016_v1 }
+          - { speaker: "Vanna", text_vi: "Chào anh. Tôi tên là Vanna. Tôi là người Campuchia.", text_km: "ជម្រាបសួរ។ ខ្ញុំឈ្មោះវណ្ណា។ ខ្ញុំជាជនជាតិកម្ពុជា។", audio: aud_vi_100017_v1 }
+          - { speaker: "Anh Minh", text_vi: "Rất vui được gặp chị!", text_km: "រីករាយដែលបានជួបបង!", audio: aud_vi_100018_v1 }
+    questions:
+      - id: q_a0_002_01
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំឈ្មោះសុខា"
+        tokens: ["tên", "Tôi", "Sokha", "là"]
+        answer: "Tôi tên là Sokha"
+        explanation_km: "លំដាប់៖ Tôi + tên là + ឈ្មោះ។"
+        explanation_vi: "Thứ tự: Tôi + tên là + tên."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_002_02
+        type: mcq
+        prompt_km: "\"Bạn tên là gì?\" មានន័យថា៖"
+        options: [ { id: a, text: "តើអ្នកសុខសប្បាយទេ?" }, { id: b, text: "តើអ្នកឈ្មោះអ្វី?" }, { id: c, text: "តើអ្នកមកពីណា?" } ]
+        answer: [b]
+        explanation_km: "\"tên\" = ឈ្មោះ, \"gì\" = អ្វី។"
+        explanation_vi: "\"tên\" = ឈ្មោះ, \"gì\" = អ្វី."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_002_03
+        type: fill_blank
+        prompt_vi: "Tôi là người ____. (កម្ពុជា)"
+        answer: "Campuchia"
+        explanation_km: "\"Campuchia\" = កម្ពុជា។"
+        explanation_vi: "\"Campuchia\" = កម្ពុជា."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_003
+    objectives_vi:
+      - "Xin lỗi và đáp lại lời xin lỗi."
+      - "Cảm ơn, đáp lại lời cảm ơn; nhờ ai đó lịch sự bằng \"làm ơn\"."
+    objectives_km:
+      - "សុំទោស និងឆ្លើយតបពាក្យសុំទោស។"
+      - "អរគុណ ឆ្លើយតបពាក្យអរគុណ និងសុំជំនួយដោយគួរសមដោយប្រើ \"làm ơn\"។"
+    knowledge_points:
+      - id: kp_a0_003_01
+        type: vocab
+        explanation_vi: "Cặp hỏi – đáp: Xin lỗi → Không sao. Cảm ơn → Không có gì. Hai câu đáp khác nhau, đừng nhầm."
+        explanation_km: "គូសំណួរ–ចម្លើយ៖ Xin lỗi → Không sao។ Cảm ơn → Không có gì។ ចម្លើយទាំងពីរខុសគ្នា កុំច្រឡំ។"
+        variants:
+          - { context_track: all, example_vi: "Xin lỗi! – Không sao.", example_km: "សុំទោស! – មិនអីទេ។", audio: aud_vi_100019_v1 }
+          - { context_track: student, example_vi: "Cảm ơn bạn nhiều! – Không có gì.", example_km: "អរគុណច្រើន! – មិនអីទេ។", audio: aud_vi_100020_v1 }
+          - { context_track: worker, example_vi: "Cảm ơn anh nhiều! – Không có gì.", example_km: "អរគុណបងច្រើន! – មិនអីទេ។", audio: aud_vi_100021_v1 }
+    dialogues:
+      - id: dlg_a0_003_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "A", text_vi: "Xin lỗi, làm ơn nói chậm một chút.", text_km: "សុំទោស សូមនិយាយយឺតបន្តិច។", audio: aud_vi_100022_v1 }
+          - { speaker: "B", text_vi: "Vâng, không sao.", text_km: "មិនអីទេ។", audio: aud_vi_100023_v1 }
+          - { speaker: "A", text_vi: "Cảm ơn nhiều!", text_km: "អរគុណច្រើន!", audio: aud_vi_100024_v1 }
+          - { speaker: "B", text_vi: "Không có gì.", text_km: "មិនអីទេ។", audio: aud_vi_100025_v1 }
+    questions:
+      - id: q_a0_003_01
+        type: mcq
+        prompt_km: "មិត្តនិយាយថា \"Cảm ơn bạn!\"។ តើអ្នកឆ្លើយអ្វី?"
+        options: [ { id: a, text: "Không sao." }, { id: b, text: "Không có gì." }, { id: c, text: "Xin lỗi." } ]
+        answer: [b]
+        explanation_km: "ឆ្លើយតបពាក្យអរគុណ ប្រើ \"Không có gì\"។"
+        explanation_vi: "Đáp lại lời cảm ơn dùng \"Không có gì\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_003_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000017_v1
+        options: [ { id: a, text: "សុំទោស" }, { id: b, text: "អរគុណ" }, { id: c, text: "លាហើយ" } ]
+        answer: [a]
+        explanation_km: "\"Xin lỗi\" = សុំទោស។"
+        explanation_vi: "\"Xin lỗi\" = សុំទោស."
+        context_track: all
+        difficulty: 1

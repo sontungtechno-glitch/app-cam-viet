@@ -1,0 +1,64 @@
+# A1 · Unit 6 – Sức khỏe. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a1_06.yaml
+unit:
+  id: unit_a1_06
+  level: lvl_a1
+  title_km: "សុខភាព"
+  title_vi: "Sức khỏe"
+  order: 6
+  topics: [health, service]
+
+lessons:
+  - id: les_a1_016
+    order: 1
+    title_km: "រាងកាយ"
+    title_vi: "Cơ thể"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000211, voc_000212, voc_000213, voc_000214, voc_000215, voc_000216, voc_000217, voc_000218]
+
+  - id: les_a1_017
+    order: 2
+    title_km: "ពេលឈឺ"
+    title_vi: "Bị ốm"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000219, voc_000220, voc_000221, voc_000222, voc_000223, voc_000224, voc_000225]
+
+  - id: les_a1_018
+    order: 3
+    title_km: "ទៅពិនិត្យ និងសុំច្បាប់"
+    title_vi: "Đi khám, xin nghỉ"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000226, voc_000227, voc_000228, voc_000229, voc_000230, voc_000231, voc_000232]
+
+vocab:
+  - { id: voc_000211, word_vi: "đầu", meaning_km: "ក្បាល", pos: noun, audio: aud_vi_000211_v1, image: img_000138, review_status: reviewed_vi }
+  - { id: voc_000212, word_vi: "mắt", meaning_km: "ភ្នែក", pos: noun, audio: aud_vi_000212_v1, image: img_000139, review_status: reviewed_vi }
+  - { id: voc_000213, word_vi: "tai", meaning_km: "ត្រចៀក", pos: noun, audio: aud_vi_000213_v1, image: img_000140, review_status: reviewed_vi }
+  - { id: voc_000214, word_vi: "miệng", meaning_km: "មាត់", pos: noun, audio: aud_vi_000214_v1, review_status: reviewed_vi }
+  - { id: voc_000215, word_vi: "tay", meaning_km: "ដៃ", pos: noun, audio: aud_vi_000215_v1, image: img_000141, review_status: reviewed_vi }
+  - { id: voc_000216, word_vi: "chân", meaning_km: "ជើង", pos: noun, audio: aud_vi_000216_v1, image: img_000142, review_status: reviewed_vi }
+  - { id: voc_000217, word_vi: "bụng", meaning_km: "ពោះ", pos: noun, audio: aud_vi_000217_v1, review_status: reviewed_vi }
+  - { id: voc_000218, word_vi: "răng", meaning_km: "ធ្មេញ", pos: noun, audio: aud_vi_000218_v1, image: img_000143, review_status: reviewed_vi }
+  - { id: voc_000219, word_vi: "đau", meaning_km: "ឈឺ", pos: adjective, note: "đau đầu, đau bụng, đau răng", audio: aud_vi_000219_v1, review_status: reviewed_vi }
+  - { id: voc_000220, word_vi: "sốt", meaning_km: "គ្រុនក្ដៅ", pos: verb, audio: aud_vi_000220_v1, image: img_000144, review_status: reviewed_vi }
+  - { id: voc_000221, word_vi: "ho", meaning_km: "ក្អក", pos: verb, audio: aud_vi_000221_v1, image: img_000145, review_status: reviewed_vi }
+  - { id: voc_000222, word_vi: "mệt", meaning_km: "នឿយហត់", pos: adjective, audio: aud_vi_000222_v1, review_status: reviewed_vi }
+  - { id: voc_000223, word_vi: "khỏe", meaning_km: "សុខសប្បាយ / មាំមួន", pos: adjective, note: "Bạn có khỏe không?", audio: aud_vi_000223_v1, review_status: reviewed_vi }
+  - { id: voc_000224, word_vi: "bị ốm", meaning_km: "ឈឺ (មានជំងឺ)", pos: verb, note: "Hà Nội: bị ốm; miền Nam: bị bệnh", audio: aud_vi_000224_v1, review_status: reviewed_vi }
+  - { id: voc_000225, word_vi: "bị cảm", meaning_km: "ផ្ដាសាយ", pos: verb, audio: aud_vi_000225_v1, review_status: reviewed_vi }
+  - { id: voc_000226, word_vi: "bác sĩ", meaning_km: "វេជ្ជបណ្ឌិត / គ្រូពេទ្យ", pos: noun, audio: aud_vi_000226_v1, image: img_000146, review_status: reviewed_vi }
+  - { id: voc_000227, word_vi: "bệnh viện", meaning_km: "មន្ទីរពេទ្យ", pos: noun, audio: aud_vi_000227_v1, image: img_000147, review_status: reviewed_vi }
+  - { id: voc_000228, word_vi: "hiệu thuốc", meaning_km: "ឱសថស្ថាន", pos: noun, audio: aud_vi_000228_v1, image: img_000148, review_status: reviewed_vi }
+  - { id: voc_000229, word_vi: "thuốc", meaning_km: "ថ្នាំ", pos: noun, audio: aud_vi_000229_v1, image: img_000149, review_status: reviewed_vi }
+  - { id: voc_000230, word_vi: "xin phép", meaning_km: "សុំការអនុញ្ញាត / សុំច្បាប់", pos: verb, audio: aud_vi_000230_v1, review_status: reviewed_vi }
+  - { id: voc_000231, word_vi: "nghỉ học", meaning_km: "ឈប់រៀន (មួយថ្ងៃ)", pos: verb, context_track: student, audio: aud_vi_000231_v1, review_status: reviewed_vi }
+  - { id: voc_000232, word_vi: "nghỉ làm", meaning_km: "ឈប់ធ្វើការ (មួយថ្ងៃ)", pos: verb, context_track: worker, audio: aud_vi_000232_v1, review_status: reviewed_vi }

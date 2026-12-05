@@ -1,0 +1,64 @@
+# A1 · Unit 4 – Đi lại. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a1_04.yaml
+unit:
+  id: unit_a1_04
+  level: lvl_a1
+  title_km: "ការធ្វើដំណើរ"
+  title_vi: "Đi lại"
+  order: 4
+  topics: [travel, directions]
+
+lessons:
+  - id: les_a1_010
+    order: 1
+    title_km: "មធ្យោបាយធ្វើដំណើរ"
+    title_vi: "Phương tiện"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000167, voc_000168, voc_000169, voc_000170, voc_000171, voc_000172, voc_000173]
+
+  - id: les_a1_011
+    order: 2
+    title_km: "សួរផ្លូវ"
+    title_vi: "Hỏi đường"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000174, voc_000175, voc_000176, voc_000177, voc_000178, voc_000179, voc_000180]
+
+  - id: les_a1_012
+    order: 3
+    title_km: "ទីតាំង"
+    title_vi: "Vị trí"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000181, voc_000182, voc_000183, voc_000184, voc_000185, voc_000186, voc_000187, voc_000188]
+
+vocab:
+  - { id: voc_000167, word_vi: "xe máy", meaning_km: "ម៉ូតូ", pos: noun, audio: aud_vi_000167_v1, image: img_000116, review_status: reviewed_vi }
+  - { id: voc_000168, word_vi: "xe đạp", meaning_km: "កង់", pos: noun, audio: aud_vi_000168_v1, image: img_000117, review_status: reviewed_vi }
+  - { id: voc_000169, word_vi: "xe buýt", meaning_km: "ឡានក្រុង", pos: noun, audio: aud_vi_000169_v1, image: img_000118, review_status: reviewed_vi }
+  - { id: voc_000170, word_vi: "xe ôm", meaning_km: "ម៉ូតូឌុប", pos: noun, note: "Có thể gọi qua ứng dụng: xe ôm công nghệ", audio: aud_vi_000170_v1, image: img_000119, review_status: reviewed_vi }
+  - { id: voc_000171, word_vi: "đi bộ", meaning_km: "ដើរ", pos: verb, audio: aud_vi_000171_v1, review_status: reviewed_vi }
+  - { id: voc_000172, word_vi: "bằng", meaning_km: "ដោយ / ជិះ (មធ្យោបាយ)", pos: preposition, note: "đi bằng xe buýt", audio: aud_vi_000172_v1, review_status: reviewed_vi }
+  - { id: voc_000173, word_vi: "mũ bảo hiểm", meaning_km: "មួកសុវត្ថិភាព", pos: noun, audio: aud_vi_000173_v1, image: img_000120, review_status: reviewed_vi }
+  - { id: voc_000174, word_vi: "ở đâu?", meaning_km: "នៅឯណា?", pos: question, audio: aud_vi_000174_v1, review_status: reviewed_vi }
+  - { id: voc_000175, word_vi: "rẽ trái", meaning_km: "បត់ឆ្វេង", pos: verb, audio: aud_vi_000175_v1, image: img_000121, review_status: reviewed_vi }
+  - { id: voc_000176, word_vi: "rẽ phải", meaning_km: "បត់ស្ដាំ", pos: verb, audio: aud_vi_000176_v1, image: img_000122, review_status: reviewed_vi }
+  - { id: voc_000177, word_vi: "đi thẳng", meaning_km: "ទៅត្រង់", pos: verb, audio: aud_vi_000177_v1, image: img_000123, review_status: reviewed_vi }
+  - { id: voc_000178, word_vi: "gần", meaning_km: "ជិត", pos: adjective, audio: aud_vi_000178_v1, review_status: reviewed_vi }
+  - { id: voc_000179, word_vi: "xa", meaning_km: "ឆ្ងាយ", pos: adjective, audio: aud_vi_000179_v1, review_status: reviewed_vi }
+  - { id: voc_000180, word_vi: "đường", meaning_km: "ផ្លូវ", pos: noun, audio: aud_vi_000180_v1, review_status: reviewed_vi }
+  - { id: voc_000181, word_vi: "trước", meaning_km: "មុខ / ខាងមុខ", pos: preposition, audio: aud_vi_000181_v1, review_status: reviewed_vi }
+  - { id: voc_000182, word_vi: "sau", meaning_km: "ក្រោយ / ខាងក្រោយ", pos: preposition, audio: aud_vi_000182_v1, review_status: reviewed_vi }
+  - { id: voc_000183, word_vi: "bên cạnh", meaning_km: "ក្បែរ / ជាប់", pos: preposition, audio: aud_vi_000183_v1, review_status: reviewed_vi }
+  - { id: voc_000184, word_vi: "trong", meaning_km: "ក្នុង", pos: preposition, audio: aud_vi_000184_v1, review_status: reviewed_vi }
+  - { id: voc_000185, word_vi: "ngoài", meaning_km: "ក្រៅ", pos: preposition, audio: aud_vi_000185_v1, review_status: reviewed_vi }
+  - { id: voc_000186, word_vi: "bến xe buýt", meaning_km: "ចំណតឡានក្រុង", pos: noun, audio: aud_vi_000186_v1, image: img_000124, review_status: reviewed_vi }
+  - { id: voc_000187, word_vi: "cổng trường", meaning_km: "ទ្វារសាលា", pos: noun, context_track: student, audio: aud_vi_000187_v1, image: img_000125, review_status: reviewed_vi }
+  - { id: voc_000188, word_vi: "công ty", meaning_km: "ក្រុមហ៊ុន", pos: noun, context_track: worker, audio: aud_vi_000188_v1, image: img_000126, review_status: reviewed_vi }

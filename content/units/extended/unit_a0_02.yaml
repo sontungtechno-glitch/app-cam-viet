@@ -1,0 +1,101 @@
+# EXTENDED · schema v2 (đề xuất). content-builder v1 CHƯA đọc thư mục này (xem docs/CONTENT_SCHEMA.md §7).
+# DRAFT – tiếng Việt chờ reviewed_vi; MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt (reviewed_km).
+# Ghi chú cho Audio: bài này cần giọng Vbee đọc RÕ, CHẬM, tách từng âm tiết; QA phát âm kiểm tra đủ 6 thanh.
+unit: unit_a0_02
+review: { vi: draft, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_004
+    objectives_vi:
+      - "Nhận ra 6 thanh điệu tiếng Việt khi nghe."
+      - "Đọc đúng 6 từ mẫu: ba, cá, bà, cả, mũ, mẹ."
+    objectives_km:
+      - "ស្គាល់សូរទាំង ៦ នៃភាសាវៀតណាម ពេលស្ដាប់។"
+      - "អានពាក្យគំរូទាំង ៦ ឱ្យបានត្រឹមត្រូវ៖ ba, cá, bà, cả, mũ, mẹ។"
+    knowledge_points:
+      - id: kp_a0_004_01
+        type: pronunciation
+        explanation_vi: "Tiếng Việt có 6 thanh. Đổi thanh là đổi nghĩa: ba (ba, số 3) khác bà (bà, người phụ nữ lớn tuổi). Dấu thanh viết trên hoặc dưới nguyên âm."
+        explanation_km: "ភាសាវៀតណាមមានសូរ ៦។ ប្ដូរសូរ គឺប្ដូរន័យ៖ ba (បី) ខុសពី bà (យាយ)។ សញ្ញាសូរសរសេរនៅលើ ឬក្រោមស្រៈ។ ភាសាខ្មែរមិនមានសូរបែបនេះទេ ដូច្នេះត្រូវស្ដាប់ឱ្យបានច្រើន។"
+        variants:
+          - { context_track: all, example_vi: "ba – bà", example_km: "បី – យាយ", audio: aud_vi_100101_v1 }
+          - { context_track: all, example_vi: "ba, cá, bà, cả, mũ, mẹ", example_km: "សូរទាំង ៦ តាមលំដាប់", audio: aud_vi_100102_v1 }
+      - id: kp_a0_004_02
+        type: pronunciation
+        explanation_vi: "Tên 6 thanh: ngang (ba), sắc (cá), huyền (bà), hỏi (cả), ngã (mũ), nặng (mẹ)."
+        explanation_km: "ឈ្មោះសូរទាំង ៦៖ ngang (ba) ស្មើ, sắc (cá) ឡើង, huyền (bà) ចុះទាប, hỏi (cả) ចុះហើយឡើង, ngã (mũ) ឡើងដាច់កណ្ដាល, nặng (mẹ) ខ្លីធ្ងន់។"
+        variants:
+          - { context_track: all, example_vi: "mẹ – mũ – cả", example_km: "ម្ដាយ – មួក – ទាំងអស់", audio: aud_vi_100103_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_004_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000024_v1
+        options: [ { id: a, text: "ba" }, { id: b, text: "bà" }, { id: c, text: "bá" } ]
+        answer: [b]
+        explanation_km: "\"bà\" មានសូរ huyền (ចុះទាប)។"
+        explanation_vi: "\"bà\" mang thanh huyền."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_004_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000027_v1
+        options: [ { id: a, text: "mẹ" }, { id: b, text: "mẻ" }, { id: c, text: "me" } ]
+        answer: [a]
+        explanation_km: "\"mẹ\" មានសូរ nặng៖ ខ្លី និងចុះធ្ងន់។"
+        explanation_vi: "\"mẹ\" mang thanh nặng."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_004_03
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "cá", right: "ត្រី" }
+          - { left: "mũ", right: "មួក" }
+          - { left: "mẹ", right: "ម្ដាយ" }
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_005
+    objectives_vi:
+      - "Phát âm các âm khó với người nói tiếng Khmer: đ, nh, ng, ph, ơ, ư."
+    objectives_km:
+      - "បញ្ចេញសំឡេងពិបាកសម្រាប់អ្នកនិយាយខ្មែរ៖ đ, nh, ng, ph, ơ, ư។"
+    knowledge_points:
+      - id: kp_a0_005_01
+        type: pronunciation
+        explanation_vi: "nh và ng có âm gần giống ញ và ង trong tiếng Khmer. ph đọc như f. đ khác d: ở Hà Nội d đọc như z."
+        explanation_km: "nh និង ng មានសំឡេងស្រដៀងនឹង ញ និង ង ក្នុងភាសាខ្មែរ។ ph អានដូច f។ đ ខុសពី d៖ នៅហាណូយ d អានដូច z។"
+        variants:
+          - { context_track: all, example_vi: "nhà – ngủ – phở – đi", example_km: "ផ្ទះ – គេង – ហ្វើ – ទៅ", audio: aud_vi_100104_v1 }
+      - id: kp_a0_005_02
+        type: pronunciation
+        explanation_vi: "ơ và ư là hai nguyên âm không tròn môi. Giữ môi thả lỏng: cơm, sữa."
+        explanation_km: "ơ និង ư ជាស្រៈពីរដែលមិនមូលបបូរមាត់។ ទុកបបូរមាត់ឱ្យធូរ៖ cơm, sữa។"
+        variants:
+          - { context_track: all, example_vi: "cơm – sữa", example_km: "បាយ – ទឹកដោះគោ", audio: aud_vi_100105_v1 }
+          - { context_track: student, example_vi: "Tôi đi học.", example_km: "ខ្ញុំទៅរៀន។", audio: aud_vi_100106_v1 }
+          - { context_track: worker, example_vi: "Tôi đi làm.", example_km: "ខ្ញុំទៅធ្វើការ។", audio: aud_vi_100107_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_005_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000029_v1
+        options: [ { id: a, text: "nhà" }, { id: b, text: "ngà" }, { id: c, text: "na" } ]
+        answer: [a]
+        explanation_km: "\"nhà\" (ផ្ទះ) ចាប់ផ្ដើមដោយ nh ស្រដៀង ញ។"
+        explanation_vi: "\"nhà\" bắt đầu bằng nh."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_005_02
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"បាយ\"?"
+        options: [ { id: a, text: "cơm" }, { id: b, text: "phở" }, { id: c, text: "sữa" } ]
+        answer: [a]
+        explanation_km: "\"cơm\" = បាយ។"
+        explanation_vi: "\"cơm\" = បាយ."
+        context_track: all
+        difficulty: 1

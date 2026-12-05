@@ -1,0 +1,141 @@
+# EXTENDED · A1 Unit 4. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_04
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_010
+    objectives_vi:
+      - "Nói mình đi lại bằng phương tiện gì: đi bằng + phương tiện."
+    objectives_km:
+      - "និយាយថាខ្លួនធ្វើដំណើរដោយមធ្យោបាយអ្វី៖ đi bằng + មធ្យោបាយ។"
+    knowledge_points:
+      - id: kp_a1_010_01
+        type: grammar
+        explanation_vi: "Đi + bằng + phương tiện: đi bằng xe buýt. Hỏi: Bạn đi bằng gì? Riêng đi bộ thì không dùng \"bằng\"."
+        explanation_km: "Đi + bằng + មធ្យោបាយ៖ đi bằng xe buýt (ជិះឡានក្រុងទៅ)។ សួរ៖ Bạn đi bằng gì? ចំពោះ đi bộ (ដើរ) មិនប្រើ \"bằng\" ទេ។"
+        variants:
+          - { context_track: all, example_vi: "Bạn đi bằng gì? – Tôi đi bằng xe buýt.", example_km: "អ្នកជិះអ្វីទៅ? – ខ្ញុំជិះឡានក្រុងទៅ។", audio: aud_vi_102001_v1 }
+          - { context_track: student, example_vi: "Mình đi học bằng xe đạp.", example_km: "ខ្ញុំជិះកង់ទៅរៀន។", audio: aud_vi_102002_v1 }
+          - { context_track: worker, example_vi: "Tôi đi làm bằng xe máy, mất hai mươi phút.", example_km: "ខ្ញុំជិះម៉ូតូទៅធ្វើការ ចំណាយពេលម្ភៃនាទី។", audio: aud_vi_102003_v1 }
+      - id: kp_a1_010_02
+        type: culture
+        explanation_vi: "Ở Việt Nam, đi xe máy và xe đạp điện bắt buộc đội mũ bảo hiểm."
+        explanation_km: "នៅវៀតណាម ជិះម៉ូតូ និងកង់អគ្គិសនី ត្រូវតែពាក់មួកសុវត្ថិភាព។"
+        variants:
+          - { context_track: all, example_vi: "Nhớ đội mũ bảo hiểm nhé!", example_km: "កុំភ្លេចពាក់មួកសុវត្ថិភាពណា!", audio: aud_vi_102004_v1 }
+    dialogues:
+      - id: dlg_a1_010_01
+        scenario: travel
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn đến đây bằng gì?", text_km: "អ្នកជិះអ្វីមកទីនេះ?", audio: aud_vi_102005_v1 }
+          - { speaker: "Sokha", text_vi: "Mình đi xe buýt, rồi đi bộ một chút.", text_km: "ខ្ញុំជិះឡានក្រុង រួចដើរបន្តិច។", audio: aud_vi_102006_v1 }
+    questions:
+      - id: q_a1_010_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000168_v1
+        options: [ { id: a, text: "xe đạp" }, { id: b, text: "xe máy" }, { id: c, text: "xe buýt" } ]
+        answer: [a]
+        explanation_km: "\"xe đạp\" = កង់។"
+        explanation_vi: "\"xe đạp\" là xe hai bánh đạp bằng chân."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_010_02
+        type: fill_blank
+        prompt_vi: "Tôi đi làm ____ xe máy. (ដោយ)"
+        answer: "bằng"
+        explanation_km: "đi + bằng + មធ្យោបាយ។"
+        explanation_vi: "đi + bằng + phương tiện."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_011
+    objectives_vi:
+      - "Hỏi đường và hiểu chỉ đường đơn giản: đi thẳng, rẽ trái, rẽ phải."
+    objectives_km:
+      - "សួរផ្លូវ និងយល់ការប្រាប់ផ្លូវសាមញ្ញ៖ ទៅត្រង់ បត់ឆ្វេង បត់ស្ដាំ។"
+    knowledge_points:
+      - id: kp_a1_011_01
+        type: grammar
+        explanation_vi: "Hỏi đường lịch sự: Xin lỗi, … ở đâu ạ? Chỉ đường: Đi thẳng, rồi rẽ trái / rẽ phải."
+        explanation_km: "សួរផ្លូវដោយគួរសម៖ Xin lỗi, … ở đâu ạ? (សុំទោស … នៅឯណា?) ប្រាប់ផ្លូវ៖ Đi thẳng, rồi rẽ trái / rẽ phải។"
+        variants:
+          - { context_track: all, example_vi: "Xin lỗi, bến xe buýt ở đâu ạ?", example_km: "សុំទោស ចំណតឡានក្រុងនៅឯណា?", audio: aud_vi_102101_v1 }
+          - { context_track: student, example_vi: "Thư viện ở đâu hả bạn?", example_km: "បណ្ណាល័យនៅឯណា មិត្ត?", audio: aud_vi_102102_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, cổng số hai của nhà máy ở đâu ạ?", example_km: "បង ទ្វារលេខពីររបស់រោងចក្រនៅឯណា?", audio: aud_vi_102103_v1 }
+    dialogues:
+      - id: dlg_a1_011_01
+        scenario: travel
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Xin lỗi chị, hiệu thuốc ở đâu ạ?", text_km: "សុំទោសបង ឱសថស្ថាននៅឯណា?", audio: aud_vi_102104_v1 }
+          - { speaker: "Người đi đường", text_vi: "Em đi thẳng, đến ngã tư thì rẽ phải.", text_km: "ប្អូនទៅត្រង់ ដល់ផ្លូវបំបែក ហើយបត់ស្ដាំ។", audio: aud_vi_102105_v1 }
+          - { speaker: "Vanna", text_vi: "Có xa không ạ?", text_km: "ឆ្ងាយទេ?", audio: aud_vi_102106_v1 }
+          - { speaker: "Người đi đường", text_vi: "Không xa, gần lắm. Đi bộ năm phút thôi.", text_km: "មិនឆ្ងាយទេ ជិតណាស់។ ដើរតែប្រាំនាទីទេ។", audio: aud_vi_102107_v1 }
+    questions:
+      - id: q_a1_011_01
+        type: match
+        prompt_km: "ផ្គូផ្គងការប្រាប់ផ្លូវ"
+        pairs:
+          - { left: "rẽ trái", right: "បត់ឆ្វេង" }
+          - { left: "rẽ phải", right: "បត់ស្ដាំ" }
+          - { left: "đi thẳng", right: "ទៅត្រង់" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_011_02
+        type: mcq
+        prompt_km: "\"gần\" មានន័យផ្ទុយពី៖"
+        options: [ { id: a, text: "xa" }, { id: b, text: "đường" }, { id: c, text: "thẳng" } ]
+        answer: [a]
+        explanation_km: "gần (ជិត) ↔ xa (ឆ្ងាយ)។"
+        explanation_vi: "gần trái nghĩa với xa."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_012
+    objectives_vi:
+      - "Nói vị trí: trước, sau, bên cạnh, trong, ngoài."
+    objectives_km:
+      - "និយាយទីតាំង៖ ខាងមុខ ខាងក្រោយ ក្បែរ ក្នុង ក្រៅ។"
+    knowledge_points:
+      - id: kp_a1_012_01
+        type: grammar
+        explanation_vi: "A ở + vị trí + B: Hiệu thuốc ở bên cạnh siêu thị. Bến xe buýt ở trước cổng trường."
+        explanation_km: "A ở + ទីតាំង + B៖ Hiệu thuốc ở bên cạnh siêu thị (ឱសថស្ថាននៅក្បែរផ្សារទំនើប)។"
+        variants:
+          - { context_track: all, example_vi: "Hiệu thuốc ở bên cạnh siêu thị.", example_km: "ឱសថស្ថាននៅក្បែរផ្សារទំនើប។", audio: aud_vi_102201_v1 }
+          - { context_track: student, example_vi: "Bến xe buýt ở trước cổng trường.", example_km: "ចំណតឡានក្រុងនៅមុខទ្វារសាលា។", audio: aud_vi_102202_v1 }
+          - { context_track: worker, example_vi: "Nhà xe ở sau công ty.", example_km: "កន្លែងផ្ញើម៉ូតូនៅក្រោយក្រុមហ៊ុន។", audio: aud_vi_102203_v1 }
+    dialogues:
+      - id: dlg_a1_012_01
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Dara", text_vi: "Anh ơi, phòng họp ở đâu ạ?", text_km: "បង បន្ទប់ប្រជុំនៅឯណា?", audio: aud_vi_102204_v1 }
+          - { speaker: "Anh Nam", text_vi: "Ở tầng hai, bên cạnh phòng kế toán.", text_km: "នៅជាន់ទីពីរ ក្បែរបន្ទប់គណនេយ្យ។", audio: aud_vi_102205_v1 }
+      - id: dlg_a1_012_02
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Sokha", text_vi: "Bạn đợi mình ở đâu?", text_km: "អ្នករង់ចាំខ្ញុំនៅឯណា?", audio: aud_vi_102206_v1 }
+          - { speaker: "Lan", text_vi: "Mình đợi ở ngoài cổng trường nhé.", text_km: "ខ្ញុំរង់ចាំនៅក្រៅទ្វារសាលាណា។", audio: aud_vi_102207_v1 }
+    questions:
+      - id: q_a1_012_01
+        type: mcq
+        prompt_km: "\"bên cạnh\" មានន័យថា៖"
+        options: [ { id: a, text: "ក្បែរ" }, { id: b, text: "ក្នុង" }, { id: c, text: "ខាងក្រោយ" } ]
+        answer: [a]
+        explanation_km: "\"bên cạnh\" = ក្បែរ។"
+        explanation_vi: "\"bên cạnh\" là ở sát một bên."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_012_02
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ចំណតឡានក្រុងនៅខាងមុខផ្សារ"
+        tokens: ["ở", "Bến xe buýt", "chợ", "trước"]
+        answer: "Bến xe buýt ở trước chợ"
+        explanation_km: "A ở + ទីតាំង + B។"
+        explanation_vi: "A ở + vị trí + B."
+        context_track: all
+        difficulty: 2

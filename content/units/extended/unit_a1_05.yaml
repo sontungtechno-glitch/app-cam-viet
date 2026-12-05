@@ -1,0 +1,134 @@
+# EXTENDED · A1 Unit 5. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_05
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_013
+    objectives_vi:
+      - "Gọi tên các phòng và nói nhà mình có mấy phòng, mấy tầng."
+    objectives_km:
+      - "ហៅឈ្មោះបន្ទប់ ហើយនិយាយថាផ្ទះខ្លួនមានប៉ុន្មានបន្ទប់ ប៉ុន្មានជាន់។"
+    knowledge_points:
+      - id: kp_a1_013_01
+        type: grammar
+        explanation_vi: "Nơi chốn + có + số + danh từ: Nhà tôi có hai tầng. Hỏi: Nhà bạn có mấy phòng?"
+        explanation_km: "ទីកន្លែង + có + ចំនួន + នាម៖ Nhà tôi có hai tầng (ផ្ទះខ្ញុំមានពីរជាន់)។ សួរ៖ Nhà bạn có mấy phòng?"
+        variants:
+          - { context_track: all, example_vi: "Nhà tôi có hai tầng và ba phòng ngủ.", example_km: "ផ្ទះខ្ញុំមានពីរជាន់ និងបន្ទប់គេងបី។", audio: aud_vi_102301_v1 }
+          - { context_track: student, example_vi: "Phòng của mình ở tầng ba, có một cửa sổ to.", example_km: "បន្ទប់របស់ខ្ញុំនៅជាន់ទីបី មានបង្អួចធំមួយ។", audio: aud_vi_102302_v1 }
+          - { context_track: worker, example_vi: "Phòng trọ của tôi nhỏ nhưng có bếp riêng.", example_km: "បន្ទប់ជួលរបស់ខ្ញុំតូច ប៉ុន្តែមានផ្ទះបាយផ្ទាល់ខ្លួន។", audio: aud_vi_102303_v1 }
+    dialogues:
+      - id: dlg_a1_013_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Nhà bạn có mấy phòng?", text_km: "ផ្ទះអ្នកមានប៉ុន្មានបន្ទប់?", audio: aud_vi_102304_v1 }
+          - { speaker: "Sokha", text_vi: "Có bốn phòng: phòng khách, bếp và hai phòng ngủ.", text_km: "មានបួនបន្ទប់៖ បន្ទប់ទទួលភ្ញៀវ ផ្ទះបាយ និងបន្ទប់គេងពីរ។", audio: aud_vi_102305_v1 }
+    questions:
+      - id: q_a1_013_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ"
+        pairs:
+          - { left: "bếp", right: "ផ្ទះបាយ" }
+          - { left: "cửa sổ", right: "បង្អួច" }
+          - { left: "tầng", right: "ជាន់" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_013_02
+        type: fill_blank
+        prompt_vi: "Nhà bạn ____ mấy phòng? (មាន)"
+        answer: "có"
+        explanation_km: "\"có\" = មាន។"
+        explanation_vi: "\"có\" dùng để nói sở hữu."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_014
+    objectives_vi:
+      - "Gọi tên đồ đạc và nhờ bật, tắt đèn, quạt, điều hòa."
+    objectives_km:
+      - "ហៅឈ្មោះគ្រឿងសង្ហារិម ហើយសុំបើក បិទភ្លើង កង្ហារ ម៉ាស៊ីនត្រជាក់។"
+    knowledge_points:
+      - id: kp_a1_014_01
+        type: vocab
+        explanation_vi: "Bật = mở (đèn, quạt, điều hòa, máy tính). Tắt = đóng, ngừng. Với cửa dùng mở / đóng."
+        explanation_km: "Bật = បើក (ភ្លើង កង្ហារ ម៉ាស៊ីនត្រជាក់ កុំព្យូទ័រ)។ Tắt = បិទ។ ចំពោះទ្វារ ប្រើ mở (បើក) / đóng (បិទ)។"
+        variants:
+          - { context_track: all, example_vi: "Nóng quá, bạn bật quạt giúp mình nhé.", example_km: "ក្ដៅណាស់ អ្នកជួយបើកកង្ហារឱ្យខ្ញុំផង។", audio: aud_vi_102401_v1 }
+          - { context_track: student, example_vi: "Ra khỏi lớp nhớ tắt đèn và quạt.", example_km: "ចេញពីថ្នាក់ កុំភ្លេចបិទភ្លើង និងកង្ហារ។", audio: aud_vi_102402_v1 }
+          - { context_track: worker, example_vi: "Hết giờ làm, anh tắt điều hòa rồi khóa cửa nhé.", example_km: "ពេលចេញពីធ្វើការ បងបិទម៉ាស៊ីនត្រជាក់ រួចចាក់សោទ្វារណា។", audio: aud_vi_102403_v1 }
+    dialogues:
+      - id: dlg_a1_014_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Dara", text_vi: "Mẹ ơi, chìa khóa ở đâu ạ?", text_km: "ម្ដាយ សោនៅឯណា?", audio: aud_vi_102404_v1 }
+          - { speaker: "Mẹ", text_vi: "Ở trên bàn, bên cạnh cái đèn.", text_km: "នៅលើតុ ក្បែរអំពូលភ្លើង។", audio: aud_vi_102405_v1 }
+    questions:
+      - id: q_a1_014_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000196_v1
+        options: [ { id: a, text: "គ្រែ" }, { id: b, text: "កៅអី" }, { id: c, text: "ទូ" } ]
+        answer: [a]
+        explanation_km: "\"giường\" = គ្រែ។"
+        explanation_vi: "\"giường\" là chỗ để ngủ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_014_02
+        type: mcq
+        prompt_km: "ចង់បើកកង្ហារ តើនិយាយយ៉ាងម៉េច?"
+        options: [ { id: a, text: "bật quạt" }, { id: b, text: "tắt quạt" }, { id: c, text: "đóng quạt" } ]
+        answer: [a]
+        explanation_km: "\"bật\" = បើក (ឧបករណ៍អគ្គិសនី)។"
+        explanation_vi: "Mở thiết bị điện dùng \"bật\"."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_015
+    objectives_vi:
+      - "Hỏi thuê phòng: giá, tiền điện, chỗ ở có sạch, rộng không."
+    objectives_km:
+      - "សួរជួលបន្ទប់៖ តម្លៃ ថ្លៃភ្លើង កន្លែងស្នាក់នៅស្អាត ធំទូលាយឬទេ។"
+    knowledge_points:
+      - id: kp_a1_015_01
+        type: grammar
+        explanation_vi: "Câu hỏi có / không: … có + tính từ + không? Phòng có rộng không? – Có, rộng lắm. / Không rộng lắm."
+        explanation_km: "សំណួរ បាទ/ទេ៖ … có + គុណនាម + không? Phòng có rộng không? (បន្ទប់ធំទូលាយទេ?) – Có, rộng lắm. / Không rộng lắm."
+        variants:
+          - { context_track: all, example_vi: "Phòng có sạch không? – Có, sạch lắm.", example_km: "បន្ទប់ស្អាតទេ? – ស្អាត ស្អាតណាស់។", audio: aud_vi_102501_v1 }
+          - { context_track: student, example_vi: "Ký túc xá có gần trường không?", example_km: "អន្តេវាសិកដ្ឋានជិតសាលាទេ?", audio: aud_vi_102502_v1 }
+          - { context_track: worker, example_vi: "Tiền nhà một tháng bao nhiêu ạ? Có tính tiền điện riêng không?", example_km: "ថ្លៃជួលមួយខែប៉ុន្មាន? គិតថ្លៃភ្លើងដាច់ដោយឡែកទេ?", audio: aud_vi_102503_v1 }
+    dialogues:
+      - id: dlg_a1_015_01
+        scenario: service
+        context_track: worker
+        lines:
+          - { speaker: "Vanna", text_vi: "Chào cô, cháu muốn thuê phòng trọ.", text_km: "ជម្រាបសួរអ្នកមីង ខ្ញុំចង់ជួលបន្ទប់។", audio: aud_vi_102504_v1 }
+          - { speaker: "Chủ nhà", text_vi: "Phòng này hai triệu một tháng, tiền điện tính riêng.", text_km: "បន្ទប់នេះពីរលានមួយខែ ថ្លៃភ្លើងគិតដាច់ដោយឡែក។", audio: aud_vi_102505_v1 }
+          - { speaker: "Vanna", text_vi: "Cháu xem phòng được không ạ?", text_km: "ខ្ញុំសុំមើលបន្ទប់បានទេ?", audio: aud_vi_102506_v1 }
+      - id: dlg_a1_015_02
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn ở ký túc xá à?", text_km: "អ្នកស្នាក់នៅអន្តេវាសិកដ្ឋានមែនទេ?", audio: aud_vi_102507_v1 }
+          - { speaker: "Sokha", text_vi: "Ừ, phòng mình có bốn người, sạch và mát lắm.", text_km: "អើ បន្ទប់ខ្ញុំមានបួននាក់ ស្អាត និងត្រជាក់ស្រួលណាស់។", audio: aud_vi_102508_v1 }
+    questions:
+      - id: q_a1_015_01
+        type: mcq
+        prompt_km: "\"thuê\" មានន័យថា៖"
+        options: [ { id: a, text: "ជួល" }, { id: b, text: "ទិញ" }, { id: c, text: "លក់" } ]
+        answer: [a]
+        explanation_km: "\"thuê\" = ជួល។"
+        explanation_vi: "\"thuê\" là trả tiền để dùng trong một thời gian."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_015_02
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ បន្ទប់ធំទូលាយទេ"
+        tokens: ["rộng", "Phòng", "không", "có"]
+        answer: "Phòng có rộng không"
+        explanation_km: "… có + គុណនាម + không?"
+        explanation_vi: "… có + tính từ + không?"
+        context_track: all
+        difficulty: 2

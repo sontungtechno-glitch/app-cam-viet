@@ -1,0 +1,160 @@
+# EXTENDED · schema v2 (đề xuất). content-builder v1 CHƯA đọc thư mục này (xem docs/CONTENT_SCHEMA.md §7).
+# DRAFT – tiếng Việt chờ reviewed_vi; MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt (reviewed_km).
+unit: unit_a0_05
+review: { vi: draft, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_010
+    objectives_vi:
+      - "Nói mình đi học hay đi làm, mình là học sinh, sinh viên, công nhân hay nhân viên."
+      - "Hỏi người khác làm nghề gì."
+    objectives_km:
+      - "និយាយថាខ្លួនទៅរៀន ឬទៅធ្វើការ ជាសិស្ស និស្សិត កម្មករ ឬបុគ្គលិក។"
+      - "សួរអ្នកដទៃថាធ្វើការងារអ្វី។"
+    knowledge_points:
+      - id: kp_a0_010_01
+        type: grammar
+        explanation_vi: "Mẫu câu: Tôi là + nghề. Câu hỏi: Bạn làm nghề gì? Với học sinh, hỏi: Bạn học ở đâu?"
+        explanation_km: "គំរូប្រយោគ៖ Tôi là + មុខរបរ។ សំណួរ៖ Bạn làm nghề gì? ចំពោះសិស្ស សួរ៖ Bạn học ở đâu? (អ្នករៀននៅណា?)"
+        variants:
+          - { context_track: student, example_vi: "Tôi là học sinh. Tôi đi học ở Phnôm Pênh.", example_km: "ខ្ញុំជាសិស្ស។ ខ្ញុំរៀននៅភ្នំពេញ។", audio: aud_vi_100401_v1 }
+          - { context_track: student, example_vi: "Chị tôi là sinh viên.", example_km: "បងស្រីខ្ញុំជានិស្សិត។", audio: aud_vi_100402_v1 }
+          - { context_track: worker, example_vi: "Tôi là công nhân. Tôi đi làm lúc bảy giờ.", example_km: "ខ្ញុំជាកម្មករ។ ខ្ញុំទៅធ្វើការម៉ោងប្រាំពីរ។", audio: aud_vi_100403_v1 }
+          - { context_track: worker, example_vi: "Anh ấy là nhân viên văn phòng.", example_km: "គាត់ជាបុគ្គលិកការិយាល័យ។", audio: aud_vi_100404_v1 }
+          - { context_track: all, example_vi: "Mẹ tôi là giáo viên.", example_km: "ម្ដាយខ្ញុំជាគ្រូបង្រៀន។", audio: aud_vi_100405_v1 }
+    dialogues:
+      - id: dlg_a0_010_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn là học sinh à?", text_km: "អ្នកជាសិស្សមែនទេ?", audio: aud_vi_100406_v1 }
+          - { speaker: "Sokha", text_vi: "Ừ, mình học lớp mười.", text_km: "អើ ខ្ញុំរៀនថ្នាក់ទីដប់។", audio: aud_vi_100407_v1 }
+      - id: dlg_a0_010_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Anh Minh", text_vi: "Chị làm nghề gì?", text_km: "តើបងធ្វើការងារអ្វី?", audio: aud_vi_100408_v1 }
+          - { speaker: "Vanna", text_vi: "Tôi là nhân viên bán hàng.", text_km: "ខ្ញុំជាបុគ្គលិកលក់ទំនិញ។", audio: aud_vi_100409_v1 }
+    questions:
+      - id: q_a0_010_01
+        type: mcq
+        prompt_km: "\"Bạn làm nghề gì?\" មានន័យថា៖"
+        options: [ { id: a, text: "តើអ្នកធ្វើការងារអ្វី?" }, { id: b, text: "តើអ្នករៀននៅណា?" }, { id: c, text: "តើអ្នកឈ្មោះអ្វី?" } ]
+        answer: [a]
+        explanation_km: "\"nghề\" = មុខរបរ, \"gì\" = អ្វី។"
+        explanation_vi: "\"nghề\" = មុខរបរ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_010_02
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"និស្សិត\"?"
+        options: [ { id: a, text: "học sinh" }, { id: b, text: "sinh viên" }, { id: c, text: "giáo viên" } ]
+        answer: [b]
+        explanation_km: "\"sinh viên\" = និស្សិត (រៀននៅសាកលវិទ្យាល័យ)។"
+        explanation_vi: "\"sinh viên\" học đại học."
+        context_track: student
+        difficulty: 1
+      - id: q_a0_010_03
+        type: mcq
+        prompt_km: "តើពាក្យណាមានន័យថា \"បុគ្គលិក\"?"
+        options: [ { id: a, text: "công nhân" }, { id: b, text: "nhân viên" }, { id: c, text: "học sinh" } ]
+        answer: [b]
+        explanation_km: "\"nhân viên\" = បុគ្គលិក។"
+        explanation_vi: "\"nhân viên\" = បុគ្គលិក."
+        context_track: worker
+        difficulty: 1
+
+  - lesson: les_a0_011
+    objectives_vi:
+      - "Gọi tên đồ vật thường gặp ở trường và nơi làm việc."
+      - "Hỏi \"Cái này là gì?\" và trả lời \"Đây là…\"."
+    objectives_km:
+      - "ហៅឈ្មោះរបស់របរដែលឃើញញឹកញាប់នៅសាលា និងកន្លែងធ្វើការ។"
+      - "សួរ \"Cái này là gì?\" ហើយឆ្លើយ \"Đây là…\"។"
+    knowledge_points:
+      - id: kp_a0_011_01
+        type: grammar
+        explanation_vi: "Hỏi: Cái này là gì? Trả lời: Đây là + đồ vật. \"Cái\" đứng trước nhiều danh từ chỉ đồ vật: cái bàn, cái bút."
+        explanation_km: "សួរ៖ Cái này là gì? ឆ្លើយ៖ Đây là + របស់។ \"Cái\" ដាក់ពីមុខនាមជាច្រើនដែលជារបស់៖ cái bàn, cái bút។"
+        variants:
+          - { context_track: all, example_vi: "Cái này là gì? – Đây là cái bút.", example_km: "នេះជាអ្វី? – នេះជាប៊ិច។", audio: aud_vi_100410_v1 }
+          - { context_track: student, example_vi: "Đây là vở của mình.", example_km: "នេះជាសៀវភៅសរសេររបស់ខ្ញុំ។", audio: aud_vi_100411_v1 }
+          - { context_track: worker, example_vi: "Đây là máy tính của công ty.", example_km: "នេះជាកុំព្យូទ័ររបស់ក្រុមហ៊ុន។", audio: aud_vi_100412_v1 }
+    dialogues:
+      - id: dlg_a0_011_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "A", text_vi: "Cái này là gì?", text_km: "នេះជាអ្វី?", audio: aud_vi_100413_v1 }
+          - { speaker: "B", text_vi: "Đây là quyển sách tiếng Việt.", text_km: "នេះជាសៀវភៅភាសាវៀតណាម។", audio: aud_vi_100414_v1 }
+    questions:
+      - id: q_a0_011_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសរូបដែលត្រូវ"
+        audio: aud_vi_000077_v1
+        options: [ { id: a, text: "điện thoại", image: img_000017 }, { id: b, text: "máy tính", image: img_000016 }, { id: c, text: "bàn", image: img_000015 } ]
+        answer: [a]
+        explanation_km: "\"điện thoại\" = ទូរស័ព្ទ។"
+        explanation_vi: "\"điện thoại\" = ទូរស័ព្ទ."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_011_02
+        type: fill_blank
+        prompt_vi: "Cái này là gì? – ____ là cái bàn. (នេះ)"
+        answer: "Đây"
+        explanation_km: "ឆ្លើយដោយ \"Đây là…\"។"
+        explanation_vi: "Trả lời bằng \"Đây là…\"."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_012
+    objectives_vi:
+      - "Hiểu các lời hướng dẫn ngắn: nghe, nói, đọc, viết, nhắc lại."
+      - "Nói khi chưa hiểu và nhờ người khác nói chậm."
+    objectives_km:
+      - "យល់ការណែនាំខ្លីៗ៖ ស្ដាប់ និយាយ អាន សរសេរ និយាយម្ដងទៀត។"
+      - "និយាយពេលមិនទាន់យល់ ហើយសុំឱ្យគេនិយាយយឺតៗ។"
+    knowledge_points:
+      - id: kp_a0_012_01
+        type: vocab
+        explanation_vi: "Khi chưa hiểu, đừng ngại hỏi lại. Câu cứu nguy: Tôi không hiểu. Làm ơn nhắc lại. Làm ơn nói chậm một chút."
+        explanation_km: "ពេលមិនទាន់យល់ កុំខ្មាសសួរម្ដងទៀត។ ប្រយោគជួយសង្គ្រោះ៖ Tôi không hiểu។ Làm ơn nhắc lại។ Làm ơn nói chậm một chút។"
+        variants:
+          - { context_track: all, example_vi: "Xin lỗi, tôi không hiểu. Làm ơn nhắc lại giúp tôi.", example_km: "សុំទោស ខ្ញុំមិនយល់ទេ។ សូមនិយាយម្ដងទៀត។", audio: aud_vi_100415_v1 }
+          - { context_track: student, example_vi: "Các em nghe và nhắc lại.", example_km: "សិស្សៗ ស្ដាប់ ហើយនិយាយតាម។", audio: aud_vi_100416_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, em không hiểu. Anh nói chậm một chút được không ạ?", example_km: "បង ខ្ញុំមិនយល់ទេ។ បងអាចនិយាយយឺតបន្តិចបានទេ?", audio: aud_vi_100417_v1 }
+    dialogues:
+      - id: dlg_a0_012_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Cô giáo", text_vi: "Các em đọc bài một.", text_km: "សិស្សៗ អានមេរៀនទីមួយ។", audio: aud_vi_100418_v1 }
+          - { speaker: "Sokha", text_vi: "Thưa cô, em không hiểu ạ.", text_km: "អ្នកគ្រូ ខ្ញុំមិនយល់ទេ។", audio: aud_vi_100419_v1 }
+          - { speaker: "Cô giáo", text_vi: "Không sao. Cô nhắc lại nhé.", text_km: "មិនអីទេ។ អ្នកគ្រូនិយាយម្ដងទៀតណា។", audio: aud_vi_100420_v1 }
+      - id: dlg_a0_012_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Em viết tên vào đây nhé.", text_km: "ប្អូនសរសេរឈ្មោះនៅទីនេះណា។", audio: aud_vi_100421_v1 }
+          - { speaker: "Dara", text_vi: "Xin lỗi chị, chị nói chậm thôi ạ.", text_km: "សុំទោសបង សូមបងនិយាយយឺតៗ។", audio: aud_vi_100422_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Em – viết – tên – vào đây.", text_km: "ប្អូន – សរសេរ – ឈ្មោះ – នៅទីនេះ។", audio: aud_vi_100423_v1 }
+    questions:
+      - id: q_a0_012_01
+        type: match
+        prompt_km: "ផ្គូផ្គងកិរិយាសព្ទ"
+        pairs:
+          - { left: "nghe", right: "ស្ដាប់" }
+          - { left: "đọc", right: "អាន" }
+          - { left: "viết", right: "សរសេរ" }
+          - { left: "nói", right: "និយាយ" }
+        context_track: all
+        difficulty: 1
+      - id: q_a0_012_02
+        type: mcq
+        prompt_km: "អ្នកមិនយល់អ្វីដែលគេនិយាយ។ តើអ្នកនិយាយអ្វី?"
+        options: [ { id: a, text: "Tôi không hiểu." }, { id: b, text: "Không có gì." }, { id: c, text: "Tạm biệt." } ]
+        answer: [a]
+        explanation_km: "\"Tôi không hiểu\" = ខ្ញុំមិនយល់ទេ។"
+        explanation_vi: "\"Tôi không hiểu\" dùng khi chưa hiểu."
+        context_track: all
+        difficulty: 1

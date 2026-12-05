@@ -1,0 +1,161 @@
+# EXTENDED · A1 Unit 8 (ôn tập). Tiếng Việt: AI đã duyệt (PO giao, 2026-12-05). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a1_08
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a1_022
+    objectives_vi:
+      - "Kể một ngày của mình theo thứ tự, dùng thường, rồi, sau đó, trước khi."
+      - "Ôn giờ giấc, ăn uống, đi lại (Unit 1, 2, 4)."
+    objectives_km:
+      - "រៀបរាប់មួយថ្ងៃរបស់ខ្លួនតាមលំដាប់ ដោយប្រើ thường, rồi, sau đó, trước khi។"
+      - "រំលឹកម៉ោង ការហូបចុក និងការធ្វើដំណើរ (មេរៀនទី ១ ២ ៤)។"
+    knowledge_points:
+      - id: kp_a1_022_01
+        type: grammar
+        explanation_vi: "Nối các việc theo thứ tự: … rồi … / Sau đó, … / Trước khi + việc, … . \"Thường\" đứng trước động từ để nói thói quen."
+        explanation_km: "ភ្ជាប់សកម្មភាពតាមលំដាប់៖ … rồi … (រួច) / Sau đó, … (បន្ទាប់មក) / Trước khi + សកម្មភាព, … (មុនពេល)។ \"Thường\" នៅពីមុខកិរិយាសព្ទ ដើម្បីនិយាយពីទម្លាប់។"
+        variants:
+          - { context_track: all, example_vi: "Tôi thường dậy lúc sáu giờ, ăn sáng rồi đi bộ một chút.", example_km: "ជាធម្មតា ខ្ញុំក្រោកម៉ោងប្រាំមួយ ញ៉ាំអាហារពេលព្រឹក រួចដើរបន្តិច។", audio: aud_vi_103201_v1 }
+          - { context_track: student, example_vi: "Mình học ở trường đến bốn giờ. Sau đó, mình đi xe đạp về nhà.", example_km: "ខ្ញុំរៀននៅសាលាដល់ម៉ោងបួន។ បន្ទាប់មក ខ្ញុំជិះកង់ត្រឡប់ទៅផ្ទះ។", audio: aud_vi_103202_v1 }
+          - { context_track: worker, example_vi: "Trước khi đi làm, tôi thường uống một cốc cà phê.", example_km: "មុនពេលទៅធ្វើការ ជាធម្មតាខ្ញុំផឹកកាហ្វេមួយកែវ។", audio: aud_vi_103203_v1 }
+    dialogues:
+      - id: dlg_a1_022_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Buổi tối bạn thường làm gì?", text_km: "ពេលល្ងាច ជាធម្មតាអ្នកធ្វើអ្វី?", audio: aud_vi_103204_v1 }
+          - { speaker: "Sokha", text_vi: "Mình ăn tối với gia đình, sau đó làm bài tập.", text_km: "ខ្ញុំញ៉ាំអាហារពេលល្ងាចជាមួយគ្រួសារ បន្ទាប់មកធ្វើលំហាត់។", audio: aud_vi_103205_v1 }
+      - id: dlg_a1_022_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Anh Minh", text_vi: "Em đi làm có xa không?", text_km: "ប្អូនទៅធ្វើការឆ្ងាយទេ?", audio: aud_vi_103206_v1 }
+          - { speaker: "Dara", text_vi: "Không xa ạ. Em đi xe buýt hai mươi phút rồi đi bộ năm phút.", text_km: "មិនឆ្ងាយទេ។ ខ្ញុំជិះឡានក្រុងម្ភៃនាទី រួចដើរប្រាំនាទី។", audio: aud_vi_103207_v1 }
+    questions:
+      - id: q_a1_022_01
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំញ៉ាំហើយ"
+        tokens: ["rồi", "Tôi", "ăn"]
+        answer: "Tôi ăn rồi"
+        explanation_km: "\"rồi\" នៅចុងប្រយោគ = បានធ្វើរួចហើយ។"
+        explanation_vi: "\"rồi\" ở cuối câu: việc đã xong."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_022_02
+        type: mcq
+        prompt_km: "\"sau đó\" មានន័យថា៖"
+        options: [ { id: a, text: "បន្ទាប់មក" }, { id: b, text: "មុនពេល" }, { id: c, text: "ជាធម្មតា" } ]
+        answer: [a]
+        explanation_km: "\"sau đó\" = បន្ទាប់មក។"
+        explanation_vi: "\"sau đó\" nói việc tiếp theo."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a1_023
+    objectives_vi:
+      - "Hẹn gặp bạn bè, đồng nghiệp: hỏi giờ, chỗ gặp, nhận lời hoặc từ chối lịch sự."
+    objectives_km:
+      - "ណាត់ជួបមិត្តភក្តិ មិត្តរួមការងារ៖ សួរម៉ោង កន្លែងជួប ទទួលយក ឬបដិសេធដោយគួរសម។"
+    knowledge_points:
+      - id: kp_a1_023_01
+        type: culture
+        explanation_vi: "Từ chối lịch sự: xin lỗi + lý do + đề nghị khác. Ví dụ: Xin lỗi, hôm nay mình bận. Ngày mai được không?"
+        explanation_km: "បដិសេធដោយគួរសម៖ សុំទោស + មូលហេតុ + ស្នើពេលផ្សេង។ ឧ. Xin lỗi, hôm nay mình bận. Ngày mai được không? (សុំទោស ថ្ងៃនេះខ្ញុំរវល់។ ថ្ងៃស្អែកបានទេ?)"
+        variants:
+          - { context_track: all, example_vi: "Xin lỗi, hôm nay mình bận. Ngày mai được không?", example_km: "សុំទោស ថ្ងៃនេះខ្ញុំរវល់។ ថ្ងៃស្អែកបានទេ?", audio: aud_vi_103301_v1 }
+          - { context_track: student, example_vi: "Mình hẹn nhau ở thư viện lúc ba giờ nhé.", example_km: "យើងណាត់គ្នានៅបណ្ណាល័យម៉ោងបីណា។", audio: aud_vi_103302_v1 }
+          - { context_track: worker, example_vi: "Chúng ta gặp nhau ở cổng công ty lúc năm giờ rưỡi nhé.", example_km: "យើងជួបគ្នានៅច្រកទ្វារក្រុមហ៊ុនម៉ោងប្រាំកន្លះណា។", audio: aud_vi_103303_v1 }
+    dialogues:
+      - id: dlg_a1_023_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Sokha", text_vi: "Chiều nay mình cùng ôn bài nhé?", text_km: "រសៀលនេះ យើងរំលឹកមេរៀនជាមួយគ្នាណា?", audio: aud_vi_103304_v1 }
+          - { speaker: "Lan", text_vi: "Xin lỗi, chiều nay mình bận. Sáng mai được không?", text_km: "សុំទោស រសៀលនេះខ្ញុំរវល់។ ព្រឹកស្អែកបានទេ?", audio: aud_vi_103305_v1 }
+          - { speaker: "Sokha", text_vi: "Được. Hẹn gặp lại bạn lúc tám giờ ở thư viện.", text_km: "បាន។ ជួបគ្នាម៉ោងប្រាំបីនៅបណ្ណាល័យ។", audio: aud_vi_103306_v1 }
+      - id: dlg_a1_023_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Thứ Sáu này cả phòng đi ăn trưa. Em đi được không?", text_km: "ថ្ងៃសុក្រនេះ ក្រុមការងារទាំងមូលទៅញ៉ាំអាហារថ្ងៃត្រង់។ ប្អូនទៅបានទេ?", audio: aud_vi_103307_v1 }
+          - { speaker: "Vanna", text_vi: "Dạ được ạ. Mình gặp nhau ở đâu chị?", text_km: "ចាស បាន។ យើងជួបគ្នានៅឯណាបង?", audio: aud_vi_103308_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Mười hai giờ ở quán cơm bên cạnh công ty nhé.", text_km: "ម៉ោងដប់ពីរ នៅហាងបាយក្បែរក្រុមហ៊ុនណា។", audio: aud_vi_103309_v1 }
+    questions:
+      - id: q_a1_023_01
+        type: mcq
+        prompt_km: "មិត្តអញ្ជើញអ្នក ប៉ុន្តែអ្នករវល់។ តើឆ្លើយយ៉ាងម៉េចឱ្យគួរសម?"
+        options: [ { id: a, text: "Xin lỗi, mình bận. Ngày mai được không?" }, { id: b, text: "Không." }, { id: c, text: "Tạm biệt." } ]
+        answer: [a]
+        explanation_km: "សុំទោស + មូលហេតុ + ស្នើពេលផ្សេង។"
+        explanation_vi: "Xin lỗi + lý do + đề nghị khác."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_023_02
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000262_v1
+        options: [ { id: a, text: "ជួបគ្នាពេលក្រោយ" }, { id: b, text: "រីករាយដែលបានជួប" }, { id: c, text: "ខ្ញុំរវល់" } ]
+        answer: [a]
+        explanation_km: "\"Hẹn gặp lại\" = ជួបគ្នាពេលក្រោយ។"
+        explanation_vi: "\"Hẹn gặp lại\" dùng khi chào tạm biệt."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_024
+    objectives_vi:
+      - "Nghe và gọi điện thoại đơn giản, nhắn tin hẹn giờ."
+    objectives_km:
+      - "ឆ្លើយ និងហៅទូរស័ព្ទសាមញ្ញ ផ្ញើសារណាត់ម៉ោង។"
+    knowledge_points:
+      - id: kp_a1_024_01
+        type: vocab
+        explanation_vi: "Nghe máy: A lô, … nghe ạ. Hỏi người gọi: Ai đấy ạ? Nhờ đợi: Bạn chờ một chút nhé. Nghe không rõ: Bạn nói to hơn được không?"
+        explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ (អាឡូ ខ្ញុំ … និយាយ)។ សួរអ្នកហៅ៖ Ai đấy ạ? (នរណានោះ?) សុំឱ្យរង់ចាំ៖ Bạn chờ một chút nhé។ ស្ដាប់មិនច្បាស់៖ Bạn nói to hơn được không? (និយាយខ្លាំងជាងនេះបានទេ?)"
+        variants:
+          - { context_track: all, example_vi: "A lô, Sokha nghe ạ. Ai đấy ạ?", example_km: "អាឡូ ខ្ញុំសុខា។ សុំទោស អ្នកណាគេហ្នឹង?", audio: aud_vi_103401_v1 }
+          - { context_track: student, example_vi: "Mình nhắn giờ học thêm cho bạn rồi nhé.", example_km: "ខ្ញុំបានផ្ញើសារប្រាប់អ្នកពីម៉ោងរៀនបន្ថែមហើយណា។", audio: aud_vi_103402_v1 }
+          - { context_track: worker, example_vi: "Anh chờ một chút, tôi gọi điện lại ngay.", example_km: "បងរង់ចាំបន្តិច ខ្ញុំហៅទៅបងវិញភ្លាម។", audio: aud_vi_103403_v1 }
+    dialogues:
+      - id: dlg_a1_024_01
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Dara", text_vi: "A lô, em chào chị Hoa. Em là Dara ạ.", text_km: "អាឡូ ជម្រាបសួរបងហ័រ។ ខ្ញុំដារ៉ា។", audio: aud_vi_103404_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Chào em. Có việc gì không em?", text_km: "សួស្តីប្អូន។ មានការអ្វីទេប្អូន?", audio: aud_vi_103405_v1 }
+          - { speaker: "Dara", text_vi: "Hôm nay em bị ốm, em xin phép nghỉ làm ạ.", text_km: "ថ្ងៃនេះខ្ញុំឈឺ ខ្ញុំសុំច្បាប់ឈប់ធ្វើការ។", audio: aud_vi_103406_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Ừ, em nghỉ ngơi đi nhé. Mau khỏe nhé!", text_km: "អើ ប្អូនសម្រាកទៅ។ ឆាប់ជាសះស្បើយណា!", audio: aud_vi_103407_v1 }
+      - id: dlg_a1_024_02
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Sokha", text_vi: "A lô, mẹ ơi, con nghe không rõ.", text_km: "អាឡូ ម្ដាយ កូនស្ដាប់មិនច្បាស់ទេ។", audio: aud_vi_103408_v1 }
+          - { speaker: "Mẹ", text_vi: "Mẹ nói to hơn nhé. Mấy giờ con về nhà?", text_km: "ម្ដាយនិយាយខ្លាំងជាងនេះណា។ កូនត្រឡប់មកផ្ទះម៉ោងប៉ុន្មាន?", audio: aud_vi_103409_v1 }
+          - { speaker: "Sokha", text_vi: "Sáu giờ con về ạ. Con nhắn tin cho mẹ sau nhé.", text_km: "ម៉ោងប្រាំមួយកូនត្រឡប់មក។ កូនផ្ញើសារទៅម្ដាយក្រោយណា។", audio: aud_vi_103410_v1 }
+    questions:
+      - id: q_a1_024_01
+        type: mcq
+        prompt_km: "ទូរស័ព្ទរោទ៍។ តើពាក្យដំបូងដែលជនជាតិវៀតណាមនិយាយ គឺ៖"
+        options: [ { id: a, text: "A lô" }, { id: b, text: "Tạm biệt" }, { id: c, text: "Cảm ơn" } ]
+        answer: [a]
+        explanation_km: "ឆ្លើយទូរស័ព្ទ ចាប់ផ្ដើមដោយ \"A lô\"។"
+        explanation_vi: "Nghe điện thoại thường bắt đầu bằng \"A lô\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_024_02
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ"
+        pairs:
+          - { left: "gọi điện", right: "ហៅទូរស័ព្ទ" }
+          - { left: "nhắn tin", right: "ផ្ញើសារ" }
+          - { left: "đợi", right: "រង់ចាំ" }
+        context_track: all
+        difficulty: 1
+      - id: q_a1_024_03
+        type: fill_blank
+        prompt_vi: "____, Sokha nghe ạ. (អាឡូ)"
+        answer: "A lô"
+        explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ។"
+        explanation_vi: "Nghe máy: A lô, … nghe ạ."
+        context_track: all
+        difficulty: 2

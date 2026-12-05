@@ -1,0 +1,100 @@
+# EXTENDED · schema v2 (đề xuất). content-builder v1 CHƯA đọc thư mục này (xem docs/CONTENT_SCHEMA.md §7).
+# DRAFT – tiếng Việt chờ reviewed_vi; MỌI câu Khmer là bản nháp, chờ người bản ngữ duyệt (reviewed_km).
+unit: unit_a0_03
+review: { vi: draft, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a0_006
+    objectives_vi:
+      - "Đếm từ 1 đến 10 và biết số 0 là \"không\"."
+    objectives_km:
+      - "រាប់ពី ១ ដល់ ១០ និងដឹងថា លេខ ០ គឺ \"không\"។"
+    knowledge_points:
+      - id: kp_a0_006_01
+        type: vocab
+        explanation_vi: "Số 0 đọc là \"không\" (giống từ phủ định). Khi đọc số điện thoại, đọc từng chữ số: 0 9 1 → không chín một."
+        explanation_km: "លេខ ០ អានថា \"không\" (ដូចពាក្យបដិសេធ)។ ពេលអានលេខទូរស័ព្ទ អានម្ដងមួយខ្ទង់៖ 0 9 1 → không chín một។"
+        variants:
+          - { context_track: all, example_vi: "một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười", example_km: "មួយ ពីរ បី បួន ប្រាំ ប្រាំមួយ ប្រាំពីរ ប្រាំបី ប្រាំបួន ដប់", audio: aud_vi_100201_v1 }
+          - { context_track: all, example_vi: "không chín một", example_km: "សូន្យ ប្រាំបួន មួយ", audio: aud_vi_100202_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_006_01
+        type: listen_choose
+        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
+        audio: aud_vi_000039_v1
+        options: [ { id: a, text: "6" }, { id: b, text: "7" }, { id: c, text: "8" } ]
+        answer: [b]
+        explanation_km: "\"bảy\" = ៧។"
+        explanation_vi: "\"bảy\" = 7."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_006_02
+        type: mcq
+        prompt_km: "\"năm\" គឺលេខប៉ុន្មាន?"
+        options: [ { id: a, text: "4" }, { id: b, text: "5" }, { id: c, text: "9" } ]
+        answer: [b]
+        explanation_km: "\"năm\" = ៥ (ក៏មានន័យថា ឆ្នាំ ផងដែរ)។"
+        explanation_vi: "\"năm\" = 5."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_006_03
+        type: order_words
+        prompt_km: "រៀបលេខពីតូចទៅធំ"
+        tokens: ["ba", "một", "hai", "bốn"]
+        answer: "một hai ba bốn"
+        explanation_km: "មួយ ពីរ បី បួន។"
+        explanation_vi: "một, hai, ba, bốn."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_007
+    objectives_vi:
+      - "Hỏi và trả lời về số lượng, giá tiền bằng \"bao nhiêu\" và \"mấy\"."
+      - "Học sinh: hỏi lớp mấy. Người đi làm: hỏi mấy giờ."
+    objectives_km:
+      - "សួរ និងឆ្លើយអំពីចំនួន និងតម្លៃ ដោយប្រើ \"bao nhiêu\" និង \"mấy\"។"
+      - "សិស្ស៖ សួរថារៀនថ្នាក់ទីប៉ុន្មាន។ អ្នកធ្វើការ៖ សួរម៉ោង។"
+    knowledge_points:
+      - id: kp_a0_007_01
+        type: grammar
+        explanation_vi: "\"Bao nhiêu\" hỏi số lớn hoặc giá tiền. \"Mấy\" hỏi số nhỏ, thường dưới 10, và đứng trước danh từ: mấy người, lớp mấy, mấy giờ."
+        explanation_km: "\"Bao nhiêu\" សួរចំនួនច្រើន ឬតម្លៃ។ \"Mấy\" សួរចំនួនតិច ជាទូទៅក្រោម ១០៖ mấy người, lớp mấy, mấy giờ។"
+        variants:
+          - { context_track: all, example_vi: "Cái này bao nhiêu tiền? – Mười nghìn đồng.", example_km: "របស់នេះថ្លៃប៉ុន្មាន? – មួយម៉ឺនដុង។", audio: aud_vi_100203_v1 }
+          - { context_track: student, example_vi: "Bạn học lớp mấy? – Mình học lớp tám.", example_km: "តើអ្នករៀនថ្នាក់ទីប៉ុន្មាន? – ខ្ញុំរៀនថ្នាក់ទីប្រាំបី។", audio: aud_vi_100204_v1 }
+          - { context_track: worker, example_vi: "Mấy giờ anh đi làm? – Bảy giờ.", example_km: "តើបងទៅធ្វើការម៉ោងប៉ុន្មាន? – ម៉ោងប្រាំពីរ។", audio: aud_vi_100205_v1 }
+    dialogues:
+      - id: dlg_a0_007_01
+        scenario: market
+        context_track: all
+        lines:
+          - { speaker: "Khách", text_vi: "Chị ơi, cái này bao nhiêu tiền?", text_km: "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?", audio: aud_vi_100206_v1 }
+          - { speaker: "Người bán", text_vi: "Mười nghìn đồng.", text_km: "មួយម៉ឺនដុង។", audio: aud_vi_100207_v1 }
+          - { speaker: "Khách", text_vi: "Vâng, cảm ơn chị.", text_km: "អរគុណបង។", audio: aud_vi_100208_v1 }
+    questions:
+      - id: q_a0_007_01
+        type: mcq
+        prompt_km: "អ្នកចង់ដឹងតម្លៃនៅផ្សារ។ តើអ្នកសួរយ៉ាងម៉េច?"
+        options: [ { id: a, text: "Cái này bao nhiêu tiền?" }, { id: b, text: "Bạn tên là gì?" }, { id: c, text: "Cái này là gì?" } ]
+        answer: [a]
+        explanation_km: "\"bao nhiêu tiền\" = ថ្លៃប៉ុន្មាន។"
+        explanation_vi: "\"bao nhiêu tiền\" dùng để hỏi giá."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_007_02
+        type: fill_blank
+        prompt_vi: "Bạn học lớp ____? (ប៉ុន្មាន)"
+        answer: "mấy"
+        explanation_km: "\"lớp mấy\" ព្រោះលេខថ្នាក់ជាលេខតូច។"
+        explanation_vi: "Dùng \"mấy\" vì số lớp là số nhỏ."
+        context_track: student
+        difficulty: 2
+      - id: q_a0_007_03
+        type: fill_blank
+        prompt_vi: "____ giờ anh đi làm? (ម៉ោងប៉ុន្មាន)"
+        answer: "Mấy"
+        explanation_km: "សួរម៉ោង ប្រើ \"mấy giờ\"។"
+        explanation_vi: "Hỏi giờ dùng \"mấy giờ\"."
+        context_track: worker
+        difficulty: 2
