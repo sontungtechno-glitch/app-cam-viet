@@ -131,7 +131,7 @@ class VbeeProvider:
                     raise ProviderError(f"Vbee 400 BAD_REQUEST: {detail}", fatal=fatal) from None
                 if e.code not in (429, 500, 502, 503, 504) or attempt == self.retries:
                     raise ProviderError(f"Vbee HTTP {e.code}: {detail}") from None
-            except (urllib.error.URLError, TimeoutError) as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
                 if attempt == self.retries:
                     raise ProviderError(f"Vbee network error: {e}") from None
             self._sleep(delay)
@@ -183,8 +183,13 @@ class VbeeProvider:
             st = self._with_retries(poll)
             status = st.get("status")
             if status == "COMPLETED" and st.get("audioLink"):
-                with self._open(urllib.request.Request(st["audioLink"]), timeout=self.timeout) as r:
-                    return SynthesisResult(r.read(), self.fmt, request_id)
+                link = st["audioLink"]
+
+                def download():
+                    with self._open(urllib.request.Request(link), timeout=self.timeout) as r:
+                        return r.read()
+
+                return SynthesisResult(self._with_retries(download), self.fmt, request_id)
             if status == "FAILED" or "error" in st:
                 raise ProviderError(f"Vbee request {request_id} failed: {st}")
             if time.monotonic() > deadline:
