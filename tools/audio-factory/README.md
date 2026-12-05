@@ -56,7 +56,7 @@ Tốc độ "vừa phải" được đặt **khi tạo** bằng tham số `speed
 ## Trạng thái duyệt (`review_status`)
 `planned` → `generated` (QC tự động đạt) → `pron_checked` (người nghe bản ngữ, thanh điệu) → `qa_passed` (nghe trên máy thật, offline) → `approved`. Bất kỳ bước nào → `rejected` (bắt buộc ghi lý do). QC tự động không đạt cũng ghi `rejected` với ghi chú `auto-qc`. Chỉ `approved` vào bản phát hành (content-builder).
 
-QC tự động: mono, ≥ 250 ms, độ to −16 ± 1 LUFS (±1.5 cho clip < 1 s), true peak ≤ −1 dBTP, không có khoảng lặng ≥ 1.5 s giữa clip, tốc độ 0.8–7 âm tiết/giây (bắt audio bị cắt hoặc đọc sai câu), cảnh báo nếu bản gốc chạm 0 dBFS.
+QC tự động: mono, ≥ 250 ms, độ to −16 ± 1 LUFS (±2.5 cho từ đơn < 1 s, vì R128 không đo chính xác clip quá ngắn), true peak ≤ −1 dBTP, không có khoảng lặng ≥ 1.5 s giữa clip, tốc độ 0.8–7 âm tiết/giây (bắt audio bị cắt hoặc đọc sai câu), cảnh báo nếu bản gốc chạm 0 dBFS.
 
 ## Nghe chậm
 Theo P-007, app phát chậm bằng tốc độ trình phát (0.75×, đã có ở PR #4), không cần file riêng. Nếu nghe thử thấy kém, bật `[slow] enabled = true`: công cụ tạo thêm `<audio_id>_<voice>.slow.opus` bằng Vbee ở tốc độ giọng × 0.75 và ghi cột `file_slow` (content-builder cần đọc cột này trước khi app dùng).
