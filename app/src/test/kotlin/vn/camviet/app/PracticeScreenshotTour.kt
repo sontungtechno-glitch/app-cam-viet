@@ -89,6 +89,8 @@ class PracticeScreenshotTour {
             if (first) { Thread.sleep(800); shot("p03_q_${q.type.name.lowercase()}") }
             val wrong = !wrongShown && q.correctId != null && q.type != ListenQuestion.Type.PICK_PICTURE
             if (wrong) wrongShown = true
+            // Answers open only after the learner pressed Play (no auto-play).
+            listen.play(q.item.audio); idle()
             listen.answer(if (q.type == ListenQuestion.Type.ORDER_WORDS) q.item.vi
                 else if (wrong) q.options.first { it.id != q.correctId }.id else q.correctId!!)
             idle()
@@ -102,6 +104,7 @@ class PracticeScreenshotTour {
         listen.start(ListenMode.WORDS); idle()
         while (true) {
             val d = listen.ui.value.screen as? ListenScreen.Drill ?: break
+            listen.play(d.question.item.audio)
             listen.answer(d.question.correctId ?: d.question.item.vi); listen.next(); idle()
         }
         waitFor { (listen.ui.value.screen as? ListenScreen.Result)?.saved == true }

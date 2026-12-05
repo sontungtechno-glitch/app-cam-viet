@@ -39,7 +39,19 @@ data class StudyUi(
     val playingAudioId: String? = null,
     /** Slow (0.75×) mode chosen by the learner, kept for the whole session. */
     val slow: Boolean = false,
-)
+    /** Quiz step whose clip the learner has played ([listenKey]); listening questions open only after that. */
+    val listenedTo: String? = null,
+) {
+    /** True when the current question is a listening one the learner has not played yet. */
+    val mustListenFirst: Boolean get() {
+        val q = phase as? StudySession.Phase.Quiz ?: return false
+        val a = q.question.audio ?: return false
+        return q.question.kind.isListening && !q.answered && a.audioId !in unavailableAudio && listenedTo != listenKey(q)
+    }
+}
+
+/** One key per showing of a question (a retried question must be played again). */
+internal fun listenKey(q: StudySession.Phase.Quiz) = "${q.question.id}#${q.isRetry}"
 
 /**
  * Runs one lesson or review session on local data only. The quiz never waits for the
@@ -107,12 +119,18 @@ class StudyViewModel(
     fun nextStep() = act { it.nextStep() }
     fun previousStep() = act { it.previousStep() }
     fun startQuiz() = act { it.startQuiz() }
-    fun answer(response: String) = act { it.answer(response) }
+    /** Listening questions: no answer before the learner pressed Play (audio never starts by itself). */
+    fun answer(response: String) {
+        if (_ui.value.mustListenFirst) return
+        act { it.answer(response) }
+    }
     fun next() = act { it.next() }
 
     /** Plays [ref] at the session speed; [slow] forces 0.75× once; [repeat] plays it 3 times. */
     fun play(ref: AudioRef, slow: Boolean = false, repeat: Boolean = false) {
         player.play(ref, when { repeat -> PlayMode.REPEAT; slow || _ui.value.slow -> PlayMode.SLOW; else -> PlayMode.NORMAL })
+        val q = _ui.value.phase as? StudySession.Phase.Quiz
+        if (q != null && q.question.audio?.audioId == ref.audioId) _ui.update { it.copy(listenedTo = listenKey(q)) }
     }
 
     /** Play/pause button of the audio controls. */

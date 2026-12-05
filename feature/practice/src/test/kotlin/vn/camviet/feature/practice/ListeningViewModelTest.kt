@@ -65,6 +65,7 @@ class ListeningViewModelTest {
         while (true) {
             val d = vm.ui.value.screen as? ListenScreen.Drill ?: break
             val q = d.question
+            vm.play(q.item.audio)
             vm.answer(if (q.type == ListenQuestion.Type.ORDER_WORDS) q.item.vi else q.correctId!!)
             assertEquals(true, (vm.ui.value.screen as ListenScreen.Drill).correct)
             vm.next(); n++
@@ -77,6 +78,40 @@ class ListeningViewModelTest {
         assertTrue(Badge.SHARP_EARS in r.newBadges)
         // Each answer replays the clip.
         assertTrue(player.played.size >= 10)
+    }
+
+    @Test fun nothingPlaysByItselfAndAnswersWaitForPlay() {
+        val player = FakePlayer()
+        val vm = ListeningViewModel(FakeRepo(ListeningPool(words, emptyList(), fromStudiedLessons = false)), player, random = Random(4))
+        vm.start(ListenMode.WORDS)
+        val d = vm.ui.value.screen as ListenScreen.Drill
+        assertTrue("no clip starts when the question opens", player.played.isEmpty())
+        val answer = if (d.question.type == ListenQuestion.Type.ORDER_WORDS) d.question.item.vi else d.question.correctId!!
+        vm.answer(answer)
+        assertEquals(null, (vm.ui.value.screen as ListenScreen.Drill).response)
+        vm.play(d.question.item.audio)
+        assertTrue((vm.ui.value.screen as ListenScreen.Drill).listened)
+        vm.answer(answer)
+        assertEquals(true, (vm.ui.value.screen as ListenScreen.Drill).correct)
+        vm.next()
+        val second = vm.ui.value.screen as ListenScreen.Drill
+        assertTrue("the next question must be played again", !second.listened)
+        assertEquals(listOf(d.question.item.audio.audioId, d.question.item.audio.audioId), player.played)
+    }
+
+    @Test fun unplayableClipDoesNotBlockTheAnswer() {
+        val player = object : AudioPlayer {
+            override val state = MutableStateFlow<PlaybackState>(PlaybackState.Idle)
+            override fun play(ref: AudioRef, mode: PlayMode): Boolean { state.value = PlaybackState.Unavailable(ref.audioId); return false }
+            override fun stop() = Unit
+            override fun release() = Unit
+        }
+        val vm = ListeningViewModel(FakeRepo(ListeningPool(words, emptyList(), fromStudiedLessons = false)), player, random = Random(4))
+        vm.start(ListenMode.WORDS)
+        val d = vm.ui.value.screen as ListenScreen.Drill
+        vm.play(d.question.item.audio)
+        vm.answer(if (d.question.type == ListenQuestion.Type.ORDER_WORDS) d.question.item.vi else d.question.correctId!!)
+        assertEquals(true, (vm.ui.value.screen as ListenScreen.Drill).correct)
     }
 
     @Test fun sentencesNeedEnoughClips() {
