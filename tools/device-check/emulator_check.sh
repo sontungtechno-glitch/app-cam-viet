@@ -38,6 +38,8 @@ sleep 30  # let the freshly booted system settle
 adb install -r "$APK" || exit 1
 log "APK assets"; unzip -l "$APK" | awk '{print $4}' | grep '^assets/' | cut -d/ -f1-2 | sort | uniq -c | tee "$OUT/apk_assets.txt"
 adb logcat -c
+# Stream logcat to the host so a crash or a dying emulator still leaves a trace.
+adb logcat -v time > "$OUT/live_logcat.txt" 2>&1 &
 timeout 60 adb shell am start -W -n $PKG/.MainActivity
 sleep 12
 dismiss_anr

@@ -49,11 +49,15 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none
+          ram-size: 4096M
+          heap-size: 576M
+          disk-size: 6000M
+          emulator-options: -no-window -gpu swiftshader_indirect -memory 4096 -no-boot-anim -camera-back none -no-snapshot
           script: timeout 900 bash tools/device-check/emulator_check.sh cam-viet-test-debug.apk device-check
       - name: Print screenshots into the log
         if: always()
         run: |
+          [ -f device-check/live_logcat.txt ] && { echo "== live logcat (app, crashes, low memory)"; grep -i -E "camviet|FATAL|AndroidRuntime|lowmemorykiller|lmkd|ANR|Fatal signal|SIGSEGV|tombstone|ExoPlayer|OutOfMemory" device-check/live_logcat.txt | grep -v AppsFilter | tail -150; } || true
           [ -d device-check ] || exit 0
           tar -czf /tmp/device-check.tgz device-check
           echo "DEVICE_CHECK_TGZ_BEGIN"; base64 -w 0 /tmp/device-check.tgz; echo; echo "DEVICE_CHECK_TGZ_END"
