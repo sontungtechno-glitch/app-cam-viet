@@ -25,28 +25,41 @@ PY
   log "tap '$1' at $b"; adb shell input tap $b; sleep "${2:-3}"
 }
 
+# Emulator system apps sometimes raise "isn't responding" dialogs on slow CI machines: dismiss them.
+dismiss_anr() {
+  for _ in 1 2 3; do
+    dump
+    grep -q "isn't responding" "$OUT/ui.xml" || return 0
+    log "dismissing system ANR dialog"; tap_text "Wait" 2 || adb shell input keyevent KEYCODE_BACK
+  done
+}
+
+sleep 30  # let the freshly booted system settle
 adb install -r "$APK" || exit 1
 log "APK assets"; unzip -l "$APK" | awk '{print $4}' | grep '^assets/' | cut -d/ -f1-2 | sort | uniq -c | tee "$OUT/apk_assets.txt"
 adb logcat -c
 adb shell am start -W -n $PKG/.MainActivity
 sleep 12
+dismiss_anr
 shot 01_home
 adb shell input swipe 540 1600 540 700 400; sleep 2
 shot 02_home_scrolled
 adb shell input swipe 540 1600 540 400 400; sleep 2
 shot 03_home_culture
 adb shell am force-stop $PKG; adb shell am start -W -n $PKG/.MainActivity; sleep 8
+dismiss_anr
 tap_text "Học tiếp" 5 || tap_text "Xin chào" 5
 shot 04_lesson_intro
 # Next until the first vocabulary card (it has the "Nghe phát âm" speaker button).
 for i in 1 2 3 4 5 6; do
-  dump
+  dismiss_anr
   grep -q 'Nghe phát âm' "$OUT/ui.xml" && break
   tap_text "· Tiếp" 3 || break
 done
 shot 05_vocab_card
 log "text on the card screen"; grep -o 'text="[^"]*"\|content-desc="[^"]*"' "$OUT/ui.xml" | grep -v '=""' | head -40 | tee "$OUT/card_nodes.txt"
 log "play audio"
+dismiss_anr
 tap_text "Nghe phát âm" 0
 sleep 0.5
 adb shell dumpsys audio > "$OUT/audio_during.txt"
