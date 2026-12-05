@@ -36,6 +36,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
@@ -66,23 +67,6 @@ import vn.camviet.domain.learning.LessonStatus
 import vn.camviet.domain.learning.LessonSummary
 import vn.camviet.domain.learning.UnitSection
 
-/** One culture scene per A0 unit (illustration style B, approved in Figma). Khmer text still to be written. */
-internal data class CultureNote(@DrawableRes val image: Int, val titleVi: String, val textVi: String)
-
-internal val cultureByUnit: Map<String, CultureNote> = mapOf(
-    "unit_a0_01" to CultureNote(R.drawable.cv_culture_greeting, "Khoanh tay chào người lớn",
-        "Ở Việt Nam, trẻ em và học sinh thường khoanh tay, hơi cúi đầu khi chào ông bà, thầy cô."),
-    "unit_a0_02" to CultureNote(R.drawable.cv_culture_family_meal, "Bữa cơm gia đình",
-        "Cả nhà quây quần bên mâm cơm. Con cháu mời và xới cơm cho ông bà trước, bằng hai tay."),
-    "unit_a0_03" to CultureNote(R.drawable.cv_culture_floating_market, "Chợ nổi miền Tây",
-        "Ở chợ nổi, mỗi ghe treo hàng mẫu lên cây sào cao (cây bẹo) để người mua nhìn từ xa biết ghe bán gì."),
-    "unit_a0_04" to CultureNote(R.drawable.cv_culture_tet, "Chúc Tết và lì xì",
-        "Sáng mùng Một Tết, con cháu chúc Tết ông bà; ông bà mừng tuổi bằng phong bao đỏ (lì xì)."),
-    "unit_a0_05" to CultureNote(R.drawable.cv_culture_teachers_day, "Ngày Nhà giáo Việt Nam (20/11)",
-        "Ngày 20 tháng 11, học sinh tặng hoa và chúc mừng thầy cô."),
-)
-
-internal val cultureNotes: List<CultureNote> = cultureByUnit.values.toList()
 
 @Composable
 private fun TabHeader(vi: String, km: String, onBack: (() -> Unit)? = null) {
@@ -102,7 +86,8 @@ private fun TabHeader(vi: String, km: String, onBack: (() -> Unit)? = null) {
 
 /** No lesson is locked: learners may open any lesson; "Học tiếp" points to the next one. */
 @Composable
-internal fun LearnTab(ui: HomeUi, onOpenLesson: (String) -> Unit) {
+internal fun LearnTab(ui: HomeUi, onOpenLesson: (String) -> Unit, culture: List<CultureNote> = emptyList()) {
+    val cultureByUnit = culture.associateBy { it.unit }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
         item(key = "header") { TabHeader("Lộ trình học", "ផែនការរៀន") }
         ui.stats?.let { s ->
@@ -192,12 +177,21 @@ private fun CultureCard(note: CultureNote, modifier: Modifier) {
     val c = CvTheme.colors
     Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), color = CvPalette.Teal30, contentColor = Color.White) {
         Column {
-            Image(painterResource(note.image), contentDescription = note.titleVi,
-                modifier = Modifier.fillMaxWidth().aspectRatio(1.5f), contentScale = ContentScale.Crop)
+            if (note.image != null) {
+                Image(painterResource(note.image), contentDescription = note.titleVi,
+                    modifier = Modifier.fillMaxWidth().aspectRatio(1.5f), contentScale = ContentScale.Crop)
+            } else {
+                // Scene not drawn yet: a plain cover in the same colours.
+                Box(Modifier.fillMaxWidth().aspectRatio(2.6f).background(Brush.linearGradient(listOf(CvPalette.Teal40, CvPalette.Teal30))), Alignment.Center) {
+                    Icon(CvIcons.Lotus, null, tint = Color.White.copy(alpha = 0.35f), modifier = Modifier.size(64.dp))
+                }
+            }
             Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.xs)) {
                 CvTagChip(HomeLabels.cultureCorner, CvIcons.Lotus, Color.White.copy(alpha = 0.18f), Color.White)
                 CvText(note.titleVi, role = CvTextRole.Title, color = Color.White)
+                if (note.titleKm.isNotBlank()) CvText(note.titleKm, role = CvTextRole.Caption, color = CvPalette.Gold90)
                 CvText(note.textVi, role = CvTextRole.Body, color = Color.White)
+                if (note.textKm.isNotBlank()) CvText(note.textKm, role = CvTextRole.Caption, color = Color.White.copy(alpha = 0.85f))
             }
         }
     }
@@ -350,10 +344,17 @@ internal fun PhrasesPage(library: LibraryViewModel, onPlayAudio: (AudioRef) -> U
 }
 
 @Composable
-internal fun CulturePage(onBack: () -> Unit) {
+internal fun CulturePage(onBack: () -> Unit, culture: List<CultureNote>) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
         item(key = "header") { TabHeader("Góc văn hóa", "វប្បធម៌", onBack) }
-        items(cultureNotes, key = { it.titleVi }) { CultureCard(it, Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.sm)) }
+        culture.groupBy { it.level }.forEach { (level, notes) ->
+            item(key = "lv_$level") {
+                val (vi, km) = levelTitle(level)
+                BilingualText(vi = vi, km = km, viRole = CvTextRole.Title, kmRole = CvTextRole.Caption,
+                    modifier = Modifier.padding(horizontal = CvSpacing.screen).padding(top = CvSpacing.md))
+            }
+            items(notes, key = { it.unit }) { CultureCard(it, Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.sm)) }
+        }
     }
 }
 

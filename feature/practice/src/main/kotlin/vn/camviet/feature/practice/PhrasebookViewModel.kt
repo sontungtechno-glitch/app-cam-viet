@@ -14,9 +14,12 @@ import vn.camviet.domain.learning.AudioRef
 import vn.camviet.domain.practice.Phrasebook
 import vn.camviet.domain.practice.PracticeRepository
 
+/** Situations of one level (A0, A1…), shown under the level's title. */
+data class PhraseLevel(val levelId: String, val titleVi: String, val titleKm: String, val situations: List<Phrasebook.Situation>)
+
 data class PhrasebookUi(
     val loading: Boolean = true,
-    val situations: List<Phrasebook.Situation> = emptyList(),
+    val levels: List<PhraseLevel> = emptyList(),
     /** audio_id → clip; phrases whose clip is missing show text only. */
     val audio: Map<String, AudioRef> = emptyMap(),
     val openId: String? = null,
@@ -24,6 +27,7 @@ data class PhrasebookUi(
     val khmerDraft: Boolean = true,
     val error: String? = null,
 ) {
+    val situations: List<Phrasebook.Situation> get() = levels.flatMap { it.situations }
     val open: Phrasebook.Situation? get() = situations.firstOrNull { it.id == openId }
 }
 
@@ -31,7 +35,8 @@ data class PhrasebookUi(
 class PhrasebookViewModel(
     private val repo: PracticeRepository,
     private val player: AudioPlayer,
-    private val load: suspend () -> Phrasebook,
+    /** Every level's phrasebook, A0 first. */
+    private val load: suspend () -> List<Phrasebook>,
 ) : ViewModel() {
     private val _ui = MutableStateFlow(PhrasebookUi())
     val ui: StateFlow<PhrasebookUi> = _ui.asStateFlow()
@@ -39,14 +44,17 @@ class PhrasebookViewModel(
     init {
         viewModelScope.launch {
             runCatching {
-                val book = load()
+                val books = load()
                 val track = repo.contextTrack()
                 // Student / worker learners see the phrases of their track plus the common ones.
-                val situations = book.situations.map { s ->
-                    s.copy(phrases = s.phrases.filter { track == "all" || it.contextTrack == "all" || it.contextTrack == track })
-                }.filter { it.phrases.isNotEmpty() }
-                val audio = repo.audio(situations.flatMap { s -> s.phrases.mapNotNull { it.audio } }.toSet())
-                PhrasebookUi(false, situations, audio, khmerDraft = book.review.km != "approved")
+                val levels = books.map { book ->
+                    val (vi, km) = levelTitle(book.level)
+                    PhraseLevel(book.level, vi, km, book.situations.map { s ->
+                        s.copy(phrases = s.phrases.filter { track == "all" || it.contextTrack == "all" || it.contextTrack == track })
+                    }.filter { it.phrases.isNotEmpty() })
+                }.filter { it.situations.isNotEmpty() }
+                val audio = repo.audio(levels.flatMap { l -> l.situations.flatMap { s -> s.phrases.mapNotNull { it.audio } } }.toSet())
+                PhrasebookUi(false, levels, audio, khmerDraft = books.any { it.review.km != "approved" })
             }.onSuccess { u -> _ui.value = u }
                 .onFailure { e -> _ui.update { it.copy(loading = false, error = e.message ?: e::class.simpleName) } }
         }
@@ -71,4 +79,12 @@ class PhrasebookViewModel(
     }
 
     override fun onCleared() = player.stop()
+
+    companion object {
+        fun levelTitle(levelId: String): Pair<String, String> = when (levelId) {
+            "lvl_a0" -> "Nhập môn · A0" to "កម្រិតដំបូង"
+            "lvl_a1" -> "Sơ cấp · A1" to "កម្រិត A1"
+            else -> levelId.removePrefix("lvl_").uppercase() to ""
+        }
+    }
 }

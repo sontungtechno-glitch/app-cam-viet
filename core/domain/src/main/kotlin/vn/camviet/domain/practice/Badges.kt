@@ -15,6 +15,8 @@ data class AchievementFacts(
     val reviewSessions: Int = 0,
     /** Phrasebook situations opened at least once. */
     val situationsOpened: Int = 0,
+    /** Levels (lvl_a0, lvl_a1…) whose every lesson is completed. */
+    val levelsDone: Set<String> = emptySet(),
 )
 
 /**
@@ -36,7 +38,9 @@ enum class Badge(
     FIRST_LESSON("first_lesson", "Bước đầu tiên", "ជំហានដំបូង", "Học xong 1 bài", "រៀនចប់ ១ មេរៀន", 1, "sprout", { it.completedLessons }),
     FIVE_LESSONS("five_lessons", "Chăm chỉ", "ឧស្សាហ៍", "Học xong 5 bài", "រៀនចប់ ៥ មេរៀន", 5, "book", { it.completedLessons }),
     ALL_LESSONS("all_lessons", "Về đích A0", "ដល់ទីបញ្ចប់ A0", "Học xong mọi bài A0", "រៀនចប់គ្រប់មេរៀន A0", 0, "trophy",
-        { if (it.totalLessons > 0 && it.completedLessons >= it.totalLessons) 1 else 0 }),
+        { if ("lvl_a0" in it.levelsDone) 1 else 0 }),
+    LEVEL_A1("level_a1", "Về đích A1", "ដល់ទីបញ្ចប់ A1", "Học xong mọi bài A1", "រៀនចប់គ្រប់មេរៀន A1", 0, "trophy",
+        { if ("lvl_a1" in it.levelsDone) 1 else 0 }),
     WORDS_30("words_30", "30 từ đầu tiên", "ពាក្យ ៣០ ដំបូង", "Biết 30 từ", "ស្គាល់ ៣០ ពាក្យ", 30, "notebook", { it.learnedWords }),
     WORDS_80("words_80", "Kho từ vựng", "ឃ្លាំងពាក្យ", "Biết 80 từ", "ស្គាល់ ៨០ ពាក្យ", 80, "notebook", { it.learnedWords }),
     STREAK_3("streak_3", "Lửa 3 ngày", "ភ្លើង ៣ ថ្ងៃ", "Học 3 ngày liền", "រៀន ៣ ថ្ងៃជាប់គ្នា", 3, "flame", { it.streakDays }),

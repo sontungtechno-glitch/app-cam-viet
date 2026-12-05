@@ -57,11 +57,20 @@ private fun SituationList(ui: PhrasebookUi, vm: PhrasebookViewModel, onBack: () 
             CvText("Câu nói dùng ngay theo tình huống. Chạm để nghe. · ឃ្លាប្រើភ្លាមៗតាមស្ថានភាព។ ចុចដើម្បីស្ដាប់។",
                 Modifier.padding(horizontal = CvSpacing.screen, vertical = CvSpacing.xs), role = CvTextRole.Caption, color = c.onSurfaceVariant)
         }
-        ui.situations.chunked(2).forEachIndexed { i, row ->
-            item(key = "row$i") {
-                Row(Modifier.padding(horizontal = CvSpacing.screen, vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    row.forEach { s -> SituationTile(s, ui, Modifier.weight(1f)) { vm.openSituation(s.id) } }
-                    if (row.size == 1) Spacer(Modifier.weight(1f))
+        for (level in ui.levels) {
+            if (ui.levels.size > 1) item(key = "lv_" + level.levelId) {
+                Row(Modifier.fillMaxWidth().padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.lg, bottom = CvSpacing.xs),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    CvText(level.titleVi, role = CvTextRole.Title)
+                    CvText(level.titleKm, Modifier.padding(start = CvSpacing.sm), role = CvTextRole.Caption, color = c.onSurfaceVariant, maxLines = 1)
+                }
+            }
+            level.situations.chunked(2).forEachIndexed { i, row ->
+                item(key = "${level.levelId}#$i") {
+                    Row(Modifier.padding(horizontal = CvSpacing.screen, vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        row.forEach { s -> SituationTile(s, ui, Modifier.weight(1f)) { vm.openSituation(s.id) } }
+                        if (row.size == 1) Spacer(Modifier.weight(1f))
+                    }
                 }
             }
         }

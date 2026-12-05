@@ -106,7 +106,7 @@ class MainActivity : ComponentActivity() {
             }
             route.startsWith(Routes.PHRASES) -> {
                 val vm: PhrasebookViewModel = viewModel(key = route, factory = viewModelFactory {
-                    initializer { PhrasebookViewModel(app.practice, player, load = { app.phrasebook() }) }
+                    initializer { PhrasebookViewModel(app.practice, player, load = { app.phrasebooks() }) }
                 })
                 PhrasebookScreen(vm, onBack = { player.stop(); back() })
             }
