@@ -115,7 +115,7 @@ fun HomeScreen(
 ) {
     val ui by viewModel.ui.collectAsStateWithLifecycle()
     val library: LibraryViewModel = composeViewModel(key = "home.library") { LibraryViewModel(viewModel.repo) }
-    var tabName by rememberSaveable { mutableStateOf(initialTab.name) }
+    var tabName by rememberSaveable(initialTab) { mutableStateOf(initialTab.name) }
     var pageName by rememberSaveable { mutableStateOf(HubPage.None.name) }
     val tab = HomeTab.valueOf(tabName)
     val page = HubPage.valueOf(pageName)
@@ -281,7 +281,7 @@ private fun LanCard(stats: HomeStats?, allDone: Boolean) {
         else -> "Hôm nay mình học một bài nhé!" to "ថ្ងៃនេះ យើងរៀនមួយមេរៀនណា!"
     }
     Box(Modifier.padding(horizontal = CvSpacing.screen).fillMaxWidth().height(212.dp).clip(shape)
-        .background(Brush.horizontalGradient(listOf(Color(0xFFD2EEEA), Color(0xFFE9F4EF), Color(0xFFFAF4E4))))) {
+        .background(Brush.horizontalGradient(0f to Color(0xFFD2EEEA), 0.22f to Color(0xFFE6F3EE), 0.46f to Color(0xFFFAF4E4), 1f to Color(0xFFFAF4E4)))) {
         Image(painterResource(R.drawable.cv_home_lan), contentDescription = null,
             modifier = Modifier.align(Alignment.BottomEnd).offset(x = 22.dp, y = 30.dp).size(222.dp), contentScale = ContentScale.Fit)
         Column(Modifier.padding(start = 18.dp, top = 18.dp).widthIn(max = 200.dp)
@@ -294,7 +294,7 @@ private fun LanCard(stats: HomeStats?, allDone: Boolean) {
         Row(Modifier.align(Alignment.BottomStart).padding(start = 18.dp, bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
             val days = stats?.streakDays ?: 0
             Chip(CvIcons.Flame, Color(0xFFE07B12), "$days ngày")
-            if (stats?.studiedToday == true) Chip(CvIcons.Check, CvPalette.Green40, "Hôm nay ✓") else Chip(CvIcons.Target, CvPalette.Teal40, "1 bài/ngày")
+            if (stats?.studiedToday == true) Chip(CvIcons.Check, CvPalette.Green40, "Đã học hôm nay") else Chip(CvIcons.Target, CvPalette.Teal40, "1 bài/ngày")
         }
     }
 }
