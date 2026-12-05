@@ -38,6 +38,7 @@ import vn.camviet.domain.learning.SpacedRepetition
 import vn.camviet.domain.learning.StudySession
 import vn.camviet.domain.learning.Voice
 import vn.camviet.feature.home.HomeScreen
+import vn.camviet.feature.home.HomeTab
 import vn.camviet.feature.home.HomeViewModel
 import vn.camviet.feature.lesson.StudyMode
 import vn.camviet.feature.lesson.StudyScreen
@@ -117,6 +118,14 @@ class ScreenshotTour {
         show { HomeScreen(homeAfter, onOpenLesson = {}, onReview = {}, onSettings = {}) }
         waitFor { !homeAfter.ui.value.loading && homeAfter.ui.value.stats?.studiedToday == true }
         shot("05_home_after_lesson")
+        // Bottom-bar tabs (home hub redesign "A · Bạn đồng hành").
+        for ((i, tab) in listOf(HomeTab.Learn, HomeTab.Review, HomeTab.Dictionary, HomeTab.Me).withIndex()) {
+            val vmTab = HomeViewModel(app.learning, clock = { now })
+            show { HomeScreen(vmTab, onOpenLesson = {}, onReview = {}, onSettings = {}, initialTab = tab) }
+            waitFor { !vmTab.ui.value.loading }
+            Thread.sleep(1500); idle()
+            shot("05_tab_${i + 2}_${tab.name.lowercase()}")
+        }
 
         // 4. Review two days later (spaced repetition).
         val review = StudyViewModel(app.learning, SilentPlayer, StudyMode.Review, clock = { now + 2 * SpacedRepetition.DAY_MS }, random = Random(SEED))
@@ -131,6 +140,23 @@ class ScreenshotTour {
             SettingsScreen(SettingsViewModel(app.settings.contextPreference, app.settings::setContextPreference, app.settings.voice, app.settings::setVoice), onBack = {})
         }
         shot("07_settings")
+    }
+
+    /** The whole home hub in one picture (tall screen), first launch and after the tour's lesson. */
+    @Test @Config(qualifiers = "w393dp-h1800dp-xxhdpi")
+    fun homeHubTall() {
+        assumeTrue("run with -Pscreenshots", System.getProperty("camviet.screenshots") == "true")
+        runBlocking { app.contentRepository(); app.progressRepository() }
+        compose.setContent {
+            CamVietTheme(dark = false) {
+                Surface(Modifier.fillMaxSize().safeDrawingPadding(), color = CvTheme.colors.background) { screen() }
+            }
+        }
+        val home = HomeViewModel(app.learning)
+        show { HomeScreen(home, onOpenLesson = {}, onReview = {}, onSettings = {}) }
+        waitFor { !home.ui.value.loading }
+        Thread.sleep(1500); idle()
+        shot("00_home_hub_full")
     }
 
     private suspend fun pickLesson(): String {

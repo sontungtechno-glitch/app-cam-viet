@@ -31,13 +31,14 @@ class ActivePointerStore(private val file: Path) {
     private val json = Json { ignoreUnknownKeys = true; prettyPrint = true }
 
     fun read(): ActivePointer? =
-        if (Files.exists(file)) runCatching { json.decodeFromString(ActivePointer.serializer(), Files.readString(file)) }.getOrNull()
+        if (Files.exists(file)) runCatching { json.decodeFromString(ActivePointer.serializer(), String(Files.readAllBytes(file), Charsets.UTF_8)) }.getOrNull()
         else null
 
     fun write(pointer: ActivePointer) {
         Files.createDirectories(file.parent)
         val tmp = file.resolveSibling(file.fileName.toString() + ".tmp")
-        Files.writeString(tmp, json.encodeToString(ActivePointer.serializer(), pointer))
+        // Files.writeString/readString are Java 11 and missing on Android: use byte arrays.
+        Files.write(tmp, json.encodeToString(ActivePointer.serializer(), pointer).toByteArray(Charsets.UTF_8))
         Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
     }
 }

@@ -1,5 +1,7 @@
 package vn.camviet.designsystem
 
+import androidx.compose.foundation.shape.RoundedCornerShape
+
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -156,28 +158,28 @@ fun VocabCard(
     illustration: (@Composable () -> Unit)? = null,
 ) {
     val c = CvTheme.colors
+    val shape = RoundedCornerShape(28.dp)
     Surface(
-        modifier = modifier.fillMaxWidth(),
-        shape = CvShapes.card,
+        modifier = modifier.fillMaxWidth().cvSoftShadow(shape),
+        shape = shape,
         color = c.surface,
         contentColor = c.onSurface,
-        border = BorderStroke(CvSizes.borderThin, c.outlineVariant),
     ) {
-        Column(Modifier.padding(CvSpacing.xl), verticalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
+        Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
             if (illustration != null) {
                 Box(
-                    Modifier.fillMaxWidth().heightIn(min = 120.dp).clip(CvShapes.md).background(c.primaryContainer),
+                    Modifier.fillMaxWidth().heightIn(min = 160.dp).clip(RoundedCornerShape(20.dp)).background(CvStyleA.illustrationBg),
                     Alignment.Center,
                 ) { illustration() }
             }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
+            Row(Modifier.padding(horizontal = CvSpacing.xs), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
                 Column(Modifier.weight(1f)) {
                     CvText(vi, role = CvTextRole.Display, color = c.onSurface)
                     if (pronunciationHint != null) CvText(pronunciationHint, role = CvTextRole.Label, color = c.secondary)
                 }
                 if (onPlayAudio != null) CvIconButton(CvIcons.Speaker, CvLabels.PLAY_AUDIO, onPlayAudio, filled = true, size = 56.dp)
             }
-            CvText(km, role = CvTextRole.Title, color = c.onSurfaceVariant)
+            CvText(km, Modifier.padding(horizontal = CvSpacing.xs), role = CvTextRole.Title, color = c.secondary)
             if (exampleVi != null) {
                 Column(
                     Modifier.fillMaxWidth().clip(CvShapes.md).background(c.surfaceVariant).padding(CvSpacing.md),
@@ -251,12 +253,13 @@ fun AnswerOption(
     val c = CvTheme.colors
     val motion = CvTheme.motion
     val (bg, fg, stroke) = when (state) {
-        AnswerState.Idle -> Triple(c.surface, c.onSurface, c.outlineVariant)
+        AnswerState.Idle -> Triple(c.surface, c.onSurface, c.surface)
         AnswerState.Selected -> Triple(c.primaryContainer, c.onPrimaryContainer, c.primary)
         AnswerState.Correct -> Triple(c.successContainer, c.onSuccessContainer, c.success)
         AnswerState.Incorrect -> Triple(c.errorContainer, c.onErrorContainer, c.error)
-        AnswerState.Disabled -> Triple(c.surface, c.onSurfaceVariant, c.outlineVariant)
+        AnswerState.Disabled -> Triple(c.surface.copy(alpha = 0.6f), c.onSurfaceVariant, c.outlineVariant)
     }
+    val shape = RoundedCornerShape(18.dp)
     val bgA by animateColorAsState(bg, tween(motion.short), label = "answerBg")
     val strokeA by animateColorAsState(stroke, tween(motion.short), label = "answerStroke")
     val width = if (state == AnswerState.Idle || state == AnswerState.Disabled) CvSizes.borderThin else CvSizes.borderFocus
@@ -268,10 +271,11 @@ fun AnswerOption(
     Row(
         modifier
             .fillMaxWidth()
-            .heightIn(min = 56.dp)
-            .clip(CvShapes.md)
+            .heightIn(min = 60.dp)
+            .then(if (state == AnswerState.Idle) Modifier.cvSoftShadow(shape, 6.dp) else Modifier)
+            .clip(shape)
             .background(bgA)
-            .border(width, strokeA, CvShapes.md)
+            .border(width, strokeA, shape)
             .selectable(
                 selected = state == AnswerState.Selected,
                 enabled = state == AnswerState.Idle || state == AnswerState.Selected,
@@ -286,8 +290,12 @@ fun AnswerOption(
         leading?.invoke(this)
         Box(Modifier.weight(1f)) { CvText(text, role = CvTextRole.BodyStrong, color = fg) }
         when (state) {
-            AnswerState.Correct -> Icon(CvIcons.Check, null, Modifier.size(CvSizes.icon), tint = c.success)
-            AnswerState.Incorrect -> Icon(CvIcons.Cross, null, Modifier.size(CvSizes.icon), tint = c.error)
+            AnswerState.Correct -> Box(Modifier.size(28.dp).clip(CvShapes.pill).background(c.success), Alignment.Center) {
+                Icon(CvIcons.Check, null, Modifier.size(18.dp), tint = c.onSuccess)
+            }
+            AnswerState.Incorrect -> Box(Modifier.size(28.dp).clip(CvShapes.pill).background(c.error), Alignment.Center) {
+                Icon(CvIcons.Cross, null, Modifier.size(18.dp), tint = c.onError)
+            }
             else -> Unit
         }
     }
@@ -309,14 +317,17 @@ fun FeedbackBanner(
     val c = CvTheme.colors
     val bg = if (correct) c.successContainer else c.accentContainer
     val fg = if (correct) c.onSuccessContainer else c.onAccentContainer
-    Surface(modifier.fillMaxWidth(), shape = CvShapes.lg, color = bg, contentColor = fg) {
+    Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), color = bg, contentColor = fg) {
         Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
-                Icon(
-                    if (correct) CvIcons.Check else CvIcons.Hint,
-                    contentDescription = if (correct) CvLabels.CORRECT else CvLabels.INCORRECT,
-                    modifier = Modifier.size(CvSizes.iconLarge),
-                )
+                Box(Modifier.size(44.dp).clip(CvShapes.pill).background(if (correct) c.success else c.accent), Alignment.Center) {
+                    Icon(
+                        if (correct) CvIcons.Check else CvIcons.Hint,
+                        contentDescription = if (correct) CvLabels.CORRECT else CvLabels.INCORRECT,
+                        modifier = Modifier.size(26.dp),
+                        tint = if (correct) c.onSuccess else c.onAccent,
+                    )
+                }
                 Column(Modifier.weight(1f)) {
                     CvText(title, role = CvTextRole.Title, color = fg)
                     if (detail != null) CvText(detail, role = CvTextRole.Body, color = fg)
@@ -365,10 +376,11 @@ fun WordChip(
             .widthIn(min = CvSizes.minTouch)
             .then(if (state == WordChipState.Placed) Modifier.clearAndSetSemantics { } else Modifier)
             .semantics { if (stateLabel != null) stateDescription = stateLabel },
-        shape = CvShapes.chip,
+        shape = RoundedCornerShape(14.dp),
         color = bg,
         contentColor = fg,
-        border = BorderStroke(if (state == WordChipState.Idle) CvSizes.borderThin else CvSizes.borderFocus, stroke),
+        shadowElevation = if (state == WordChipState.Idle) 2.dp else 0.dp,
+        border = if (state == WordChipState.Idle) null else BorderStroke(CvSizes.borderFocus, stroke),
     ) {
         Box(Modifier.padding(horizontal = CvSpacing.lg, vertical = CvSpacing.sm), Alignment.Center) {
             CvText(text, role = CvTextRole.BodyStrong, color = fg)
@@ -391,16 +403,22 @@ fun DialogueBubble(
     val c = CvTheme.colors
     val bg = if (fromLearner) c.primaryContainer else c.surface
     val fg = if (fromLearner) c.onPrimaryContainer else c.onSurface
+    val shape = if (fromLearner) RoundedCornerShape(20.dp, 6.dp, 20.dp, 20.dp) else RoundedCornerShape(6.dp, 20.dp, 20.dp, 20.dp)
+    val avatar = @Composable {
+        Box(Modifier.size(36.dp).clip(CvShapes.pill).background(if (fromLearner) c.primary else c.accent), Alignment.Center) {
+            CvText(speaker.take(1).uppercase(), role = CvTextRole.Label, color = if (fromLearner) c.onPrimary else c.onAccent)
+        }
+    }
     Row(
         modifier.fillMaxWidth(),
-        horizontalArrangement = if (fromLearner) Arrangement.End else Arrangement.Start,
+        horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm, if (fromLearner) Alignment.End else Alignment.Start),
     ) {
+        if (!fromLearner) avatar()
         Surface(
-            modifier = Modifier.fillMaxWidth(0.86f),
-            shape = CvShapes.lg,
+            modifier = Modifier.fillMaxWidth(0.84f).then(if (fromLearner) Modifier else Modifier.cvSoftShadow(shape, 6.dp)),
+            shape = shape,
             color = bg,
             contentColor = fg,
-            border = if (fromLearner) null else BorderStroke(CvSizes.borderThin, c.outlineVariant),
         ) {
             Row(Modifier.padding(CvSpacing.md), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(CvSpacing.xxs)) {
@@ -411,6 +429,7 @@ fun DialogueBubble(
                 if (onPlayAudio != null) CvIconButton(CvIcons.Speaker, CvLabels.PLAY_AUDIO, onPlayAudio)
             }
         }
+        if (fromLearner) avatar()
     }
 }
 

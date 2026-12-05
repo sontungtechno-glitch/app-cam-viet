@@ -20,6 +20,9 @@ class ContentRepository(private val db: ContentDatabase) {
     /** audio_id → its recordings (one per voice). */
     suspend fun audioFiles(ids: Collection<String>): Map<String, List<AudioFileEntity>> =
         ids.toList().chunked(500).flatMap { dao.audioFiles(it) }.groupBy { it.audioId }
+    /** image_id → illustration (only images that were packed). */
+    suspend fun images(ids: Collection<String>): Map<String, ImageAssetEntity> =
+        ids.toList().chunked(500).flatMap { dao.images(it) }.associateBy { it.imageId }
     suspend fun objectives(lessonId: String) = dao.objectives(lessonId)
     suspend fun knowledgePoints(lessonId: String) = dao.knowledgePoints(lessonId)
     suspend fun kpExamples(lessonId: String) = dao.kpExamples(lessonId)

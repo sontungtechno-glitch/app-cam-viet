@@ -53,6 +53,7 @@ if (hasAndroidSdk) {
     include(":feature:lesson")
     include(":feature:quiz")
     include(":feature:settings")
+    include(":feature:practice")
     include(":asset_packs:pack_voice_male")
 } else {
     logger.lifecycle("Android SDK not found: building JVM modules only (:core:domain, :tools:content-builder).")
