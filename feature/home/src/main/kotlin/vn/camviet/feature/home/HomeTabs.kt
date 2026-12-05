@@ -50,6 +50,9 @@ import vn.camviet.designsystem.CvButton
 import vn.camviet.designsystem.CvButtonVariant
 import vn.camviet.designsystem.CvIcons
 import vn.camviet.designsystem.CvLabels
+import vn.camviet.designsystem.CvStyleA
+import vn.camviet.designsystem.CvTagChip
+import vn.camviet.designsystem.cvSoftShadow
 import vn.camviet.designsystem.CvPalette
 import vn.camviet.designsystem.CvProgressBar
 import vn.camviet.designsystem.CvShapes
@@ -116,8 +119,8 @@ internal fun LearnTab(ui: HomeUi, onOpenLesson: (String) -> Unit) {
                 BilingualText(vi = level.titleVi, km = level.titleKm, viRole = CvTextRole.Title, kmRole = CvTextRole.Caption,
                     modifier = Modifier.padding(horizontal = CvSpacing.screen).padding(top = CvSpacing.md))
             }
-            for (unit in level.units) {
-                item(key = unit.unitId) { UnitHeader(unit) }
+            level.units.forEachIndexed { ui0, unit ->
+                item(key = unit.unitId) { UnitHeader(ui0 + 1, unit) }
                 unit.lessons.chunked(2).forEachIndexed { i, pair ->
                     item(key = "${unit.unitId}#$i") {
                         Row(Modifier.fillMaxWidth().padding(horizontal = CvSpacing.screen, vertical = CvSpacing.xs),
@@ -136,23 +139,33 @@ internal fun LearnTab(ui: HomeUi, onOpenLesson: (String) -> Unit) {
 }
 
 @Composable
-private fun UnitHeader(unit: UnitSection) {
-    BilingualText(vi = unit.titleVi, km = unit.titleKm, viRole = CvTextRole.BodyStrong, kmRole = CvTextRole.Caption,
-        modifier = Modifier.padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.lg, bottom = CvSpacing.xs))
+private fun UnitHeader(number: Int, unit: UnitSection) {
+    val c = CvTheme.colors
+    val done = unit.lessons.count { it.status == LessonStatus.COMPLETED }
+    Row(Modifier.fillMaxWidth().padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.xl, bottom = CvSpacing.sm),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
+        Box(Modifier.size(40.dp).clip(RoundedCornerShape(13.dp)).background(if (done == unit.lessons.size && done > 0) c.success else c.primary), Alignment.Center) {
+            if (done == unit.lessons.size && done > 0) Icon(CvIcons.Check, null, tint = c.onSuccess, modifier = Modifier.size(22.dp))
+            else CvText("$number", role = CvTextRole.Title, color = c.onPrimary)
+        }
+        BilingualText(vi = unit.titleVi, km = unit.titleKm, modifier = Modifier.weight(1f), viRole = CvTextRole.Title, kmRole = CvTextRole.Caption)
+        CvText("$done/${unit.lessons.size}", role = CvTextRole.Label, color = c.onSurfaceVariant)
+    }
 }
 
 @Composable
 internal fun LessonTile(l: LessonSummary, onClick: () -> Unit, modifier: Modifier) {
     val c = CvTheme.colors
     val inProgress = l.status == LessonStatus.IN_PROGRESS
+    val shape = RoundedCornerShape(22.dp)
     Surface(
-        modifier = modifier.clip(CvShapes.card).clickable(role = Role.Button, onClick = onClick),
-        shape = CvShapes.card, color = c.surface,
-        border = if (inProgress) BorderStroke(CvSizes.borderFocus, c.accent) else BorderStroke(CvSizes.borderThin, c.outlineVariant),
+        modifier = modifier.cvSoftShadow(shape).clip(shape).clickable(role = Role.Button, onClick = onClick),
+        shape = shape, color = c.surface,
+        border = if (inProgress) BorderStroke(CvSizes.borderFocus, c.accent) else null,
     ) {
-        Column(Modifier.padding(CvSpacing.sm), verticalArrangement = Arrangement.spacedBy(CvSpacing.xs)) {
+        Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(CvSpacing.xs)) {
             val img = l.image
-            Box(Modifier.fillMaxWidth().aspectRatio(1.4f).clip(CvShapes.md).background(c.surfaceVariant), Alignment.Center) {
+            Box(Modifier.fillMaxWidth().aspectRatio(1.4f).clip(RoundedCornerShape(16.dp)).background(CvStyleA.illustrationBg), Alignment.Center) {
                 if (img != null) AssetImage(img.path, null, Modifier.fillMaxSize(), ContentScale.Crop)
             }
             CvText(l.titleVi, Modifier.padding(top = CvSpacing.xs), role = CvTextRole.BodyStrong, maxLines = 2)
@@ -177,14 +190,14 @@ private fun StatusChip(text: String, bg: Color, fg: Color) {
 @Composable
 private fun CultureCard(note: CultureNote, modifier: Modifier) {
     val c = CvTheme.colors
-    Surface(modifier.fillMaxWidth(), shape = CvShapes.card, color = c.primary, contentColor = c.onPrimary) {
+    Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), color = CvPalette.Teal30, contentColor = Color.White) {
         Column {
             Image(painterResource(note.image), contentDescription = note.titleVi,
                 modifier = Modifier.fillMaxWidth().aspectRatio(1.5f), contentScale = ContentScale.Crop)
             Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.xs)) {
-                CvText(HomeLabels.cultureCorner, role = CvTextRole.Label, color = if (c.isDark) c.onPrimary else CvPalette.Gold90)
-                CvText(note.titleVi, role = CvTextRole.Title, color = c.onPrimary)
-                CvText(note.textVi, role = CvTextRole.Body, color = c.onPrimary)
+                CvTagChip(HomeLabels.cultureCorner, CvIcons.Lotus, Color.White.copy(alpha = 0.18f), Color.White)
+                CvText(note.titleVi, role = CvTextRole.Title, color = Color.White)
+                CvText(note.textVi, role = CvTextRole.Body, color = Color.White)
             }
         }
     }

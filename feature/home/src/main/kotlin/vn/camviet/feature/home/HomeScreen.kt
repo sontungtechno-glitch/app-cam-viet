@@ -53,6 +53,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel as composeViewModel
 import vn.camviet.designsystem.AssetImage
 import vn.camviet.designsystem.CvIcons
+import vn.camviet.designsystem.GuideLan
 import vn.camviet.designsystem.CvLabels
 import vn.camviet.designsystem.CvPalette
 import vn.camviet.designsystem.CvProgressBar
@@ -282,8 +283,7 @@ private fun LanCard(stats: HomeStats?, allDone: Boolean) {
     }
     Box(Modifier.padding(horizontal = CvSpacing.screen).fillMaxWidth().height(212.dp).clip(shape)
         .background(Brush.horizontalGradient(0f to Color(0xFFD2EEEA), 0.22f to Color(0xFFE6F3EE), 0.46f to Color(0xFFFAF4E4), 1f to Color(0xFFFAF4E4)))) {
-        Image(painterResource(R.drawable.cv_home_lan), contentDescription = null,
-            modifier = Modifier.align(Alignment.BottomEnd).offset(x = 22.dp, y = 30.dp).size(222.dp), contentScale = ContentScale.Fit)
+        GuideLan(Modifier.align(Alignment.BottomEnd).offset(x = 22.dp, y = 30.dp).size(222.dp))
         Column(Modifier.padding(start = 18.dp, top = 18.dp).widthIn(max = 200.dp)
             .shadow(8.dp, RoundedCornerShape(20.dp, 20.dp, 20.dp, 6.dp), ambientColor = CvPalette.Teal40.copy(alpha = .1f), spotColor = CvPalette.Teal40.copy(alpha = .16f))
             .background(Color.White, RoundedCornerShape(20.dp, 20.dp, 20.dp, 6.dp)).padding(horizontal = 14.dp, vertical = 10.dp)) {

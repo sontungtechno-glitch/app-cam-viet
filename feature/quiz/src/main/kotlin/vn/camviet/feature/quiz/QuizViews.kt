@@ -1,6 +1,26 @@
 package vn.camviet.feature.quiz
 
 import androidx.compose.foundation.background
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import vn.camviet.designsystem.CvCard
+import vn.camviet.designsystem.CvConfetti
+import vn.camviet.designsystem.CvIconBox
+import vn.camviet.designsystem.CvIcons
+import vn.camviet.designsystem.CvStyleA
+import vn.camviet.designsystem.CvTagChip
+import vn.camviet.designsystem.GuideLan
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -16,7 +36,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -71,6 +90,11 @@ object QuizLabels {
     const val answerIs = "ចម្លើយ · Đáp án:"
     const val next = "បន្ទាប់ · Tiếp"
     const val retry = "សំណួរនេះត្រឡប់មកវិញ · Câu này được hỏi lại"
+    const val retryShort = "Hỏi lại · សួរម្តងទៀត"
+    const val cheer = "Giỏi lắm! Lan rất vui vì bạn. · ពូកែណាស់!"
+    const val encourage = "Không sao, làm lại một lần là nhớ hơn! · មិនអីទេ សាកម្តងទៀត!"
+    const val firstTry = "đúng ngay lần đầu"
+    const val wordsPractised = "từ đã luyện"
     const val passed = "បញ្ចប់មេរៀន! · Hoàn thành bài!"
     const val notPassed = "ព្យាយាមម្តងទៀត · Cố thêm chút nữa"
     const val reviewDone = "រំលឹកបានចប់ · Ôn tập xong"
@@ -127,8 +151,11 @@ fun QuizQuestionView(
     onAnswer: (String) -> Unit,
     onNext: () -> Unit,
     modifier: Modifier = Modifier,
+    /** False when the host screen already shows a progress bar (StudyScreen top bar). */
+    showProgress: Boolean = true,
 ) {
     val q = ui.question
+    val c = CvTheme.colors
     val answered = ui.response != null
     // Listening questions start the clip by themselves.
     LaunchedEffect(q.id, ui.isRetry) {
@@ -136,34 +163,42 @@ fun QuizQuestionView(
         if (q.kind.isListening && a != null && ui.audioAvailable) audioActions.play(a)
     }
     Column(
-        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(CvSpacing.lg),
+        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = CvSpacing.screen, vertical = CvSpacing.md),
         verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
     ) {
-        CvProgressBar(progress = if (ui.total == 0) 1f else ui.answeredCount.toFloat() / ui.total, modifier = Modifier.fillMaxWidth())
-        instruction(q.kind).takeIf { it.isNotEmpty() }?.let { CvText(it, role = CvTextRole.Label) }
-        if (ui.isRetry) CvText(QuizLabels.retry, role = CvTextRole.Caption)
+        if (showProgress) CvProgressBar(progress = if (ui.total == 0) 1f else ui.answeredCount.toFloat() / ui.total, modifier = Modifier.fillMaxWidth())
+        Row(horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+            instruction(q.kind).takeIf { it.isNotEmpty() }?.let { CvTagChip(it, kindIcon(q.kind), c.primaryContainer, c.onPrimaryContainer) }
+            if (ui.isRetry) CvTagChip(QuizLabels.retryShort, CvIcons.Replay, c.accentContainer, c.onAccentContainer)
+        }
         // Generated listening: the word is hidden until answered (unless there is no clip).
         val hidePrompt = q.kind == QuestionKind.LISTEN_PICK_WORD && !answered && ui.audioAvailable
-        q.image?.let { img ->
-            AssetImage(img.path, img.altVi.ifEmpty { null },
-                Modifier.fillMaxWidth().height(180.dp).clip(CvShapes.md).background(CvTheme.colors.surface))
+        CvCard(radius = 28.dp) {
+            Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm), horizontalAlignment = Alignment.CenterHorizontally) {
+                q.image?.let { img ->
+                    AssetImage(img.path, img.altVi.ifEmpty { null },
+                        Modifier.fillMaxWidth().height(170.dp).clip(RoundedCornerShape(20.dp)).background(CvStyleA.illustrationBg))
+                }
+                if (!hidePrompt) CvText(q.promptText, Modifier.fillMaxWidth(), role = CvTextRole.Headline, textAlign = TextAlign.Center)
+                q.hintKm?.let { CvText(it, Modifier.fillMaxWidth(), color = c.onSurfaceVariant, textAlign = TextAlign.Center) }
+                if (q.audio != null) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)
+            }
         }
-        if (!hidePrompt) CvText(q.promptText, Modifier.fillMaxWidth(), role = CvTextRole.Headline, textAlign = TextAlign.Center)
-        q.hintKm?.let { CvText(it, Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
-        if (q.audio != null) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)
         when (q.kind) {
             QuestionKind.MATCH -> MatchInput(q, answered, onAnswer)
             QuestionKind.ORDER_WORDS -> OrderInput(q, answered, onAnswer)
             QuestionKind.FILL_BLANK -> FillInput(q, answered, onAnswer)
-            else -> q.options.forEach { o ->
+            else -> q.options.forEachIndexed { i, o ->
+                val state = when {
+                    !answered -> AnswerState.Idle
+                    o.id == q.correctOptionId -> AnswerState.Correct
+                    o.id == ui.response -> AnswerState.Incorrect
+                    else -> AnswerState.Disabled
+                }
                 AnswerOption(
+                    leading = { OptionLetter(i, state) },
                     text = o.text,
-                    state = when {
-                        !answered -> AnswerState.Idle
-                        o.id == q.correctOptionId -> AnswerState.Correct
-                        o.id == ui.response -> AnswerState.Incorrect
-                        else -> AnswerState.Disabled
-                    },
+                    state = state,
                     onClick = { onAnswer(o.id) },
                     modifier = Modifier.fillMaxWidth(),
                 )
@@ -171,6 +206,27 @@ fun QuizQuestionView(
         }
         if (answered) Feedback(q, ui.correct == true, onNext)
     }
+}
+
+/** A, B, C, D badge in front of a multiple-choice answer. */
+@Composable
+private fun OptionLetter(i: Int, state: AnswerState) {
+    val c = CvTheme.colors
+    val (bg, fg) = when (state) {
+        AnswerState.Correct -> c.success to c.onSuccess
+        AnswerState.Incorrect -> c.error to c.onError
+        else -> c.surfaceVariant to c.onSurfaceVariant
+    }
+    Box(Modifier.size(32.dp).clip(RoundedCornerShape(10.dp)).background(bg).clearAndSetSemantics { }, Alignment.Center) {
+        CvText(('A' + i).toString(), role = CvTextRole.Label, color = fg)
+    }
+}
+
+private fun kindIcon(kind: QuestionKind) = when (kind) {
+    QuestionKind.LISTEN_PICK_WORD, QuestionKind.LISTEN_CHOICE -> CvIcons.Speaker
+    QuestionKind.MATCH -> CvIcons.Chat
+    QuestionKind.ORDER_WORDS, QuestionKind.FILL_BLANK -> CvIcons.Book
+    else -> CvIcons.Spark
 }
 
 private fun instruction(kind: QuestionKind) = when (kind) {
@@ -248,8 +304,8 @@ private fun MatchInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) ->
 @Composable
 private fun OrderInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) -> Unit) {
     val placed = remember(q.id) { mutableStateListOf<Int>() }
-    OutlinedCard(Modifier.fillMaxWidth().heightIn(min = 64.dp)) {
-        FlowRow(Modifier.padding(CvSpacing.sm), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm),
+    CvCard(radius = 20.dp) {
+        FlowRow(Modifier.heightIn(min = 64.dp).padding(CvSpacing.sm), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm),
             verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
             placed.toList().forEach { i ->
                 WordChip(q.tokens[i], state = WordChipState.Selected, onClick = { if (!answered) placed.remove(i) })
@@ -283,7 +339,7 @@ private fun FillInput(q: QuizQuestion, answered: Boolean, onAnswer: (String) -> 
 
 /**
  * End of a session. This is the LESSON_RESULT screen: :app may place an ad around it
- * (P-008); this module itself never shows ads.
+ * (P-008); this module itself never shows ads. Style A: Lan, score ring, light confetti on a pass.
  */
 @Composable
 fun SessionResultView(
@@ -293,22 +349,64 @@ fun SessionResultView(
     onDone: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    Column(
-        modifier.fillMaxSize().padding(CvSpacing.xl),
-        verticalArrangement = Arrangement.spacedBy(CvSpacing.lg),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Spacer(Modifier.height(CvSpacing.xxl))
-        CvText(
-            when { result.lessonId == null -> QuizLabels.reviewDone; result.passed -> QuizLabels.passed; else -> QuizLabels.notPassed },
-            role = CvTextRole.Headline, textAlign = TextAlign.Center,
-        )
-        CvText("${result.scorePercent}%", role = CvTextRole.Display)
-        CvText("${result.correctFirstTry} / ${result.totalQuestions}")
-        Spacer(Modifier.height(CvSpacing.lg))
-        CvButton(QuizLabels.done, onClick = onDone, enabled = saved, modifier = Modifier.fillMaxWidth())
-        if (onAgain != null) {
-            CvButton(QuizLabels.again, onClick = onAgain, enabled = saved, variant = CvButtonVariant.Secondary, modifier = Modifier.fillMaxWidth())
+    val c = CvTheme.colors
+    val review = result.lessonId == null
+    val happy = review || result.passed
+    Box(modifier.fillMaxSize()) {
+        Column(
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = CvSpacing.xl, vertical = CvSpacing.lg),
+            verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Box(Modifier.padding(top = CvSpacing.lg).size(200.dp), Alignment.Center) {
+                Box(Modifier.size(200.dp).clip(CircleShape).background(Brush.radialGradient(listOf(c.accentContainer, c.background))))
+                GuideLan(Modifier.size(176.dp).clip(CircleShape).background(CvStyleA.illustrationBg))
+            }
+            CvText(
+                when { review -> QuizLabels.reviewDone; result.passed -> QuizLabels.passed; else -> QuizLabels.notPassed },
+                role = CvTextRole.Headline, textAlign = TextAlign.Center,
+            )
+            CvText(if (happy) QuizLabels.cheer else QuizLabels.encourage, role = CvTextRole.Body, color = c.onSurfaceVariant, textAlign = TextAlign.Center)
+            ScoreRing(result.scorePercent, if (happy) c.success else c.accent)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
+                ResultStat(CvIcons.Check, c.successContainer, c.onSuccessContainer, "${result.correctFirstTry}/${result.totalQuestions}", QuizLabels.firstTry, Modifier.weight(1f))
+                ResultStat(CvIcons.Notebook, c.primaryContainer, c.onPrimaryContainer, "${result.itemOutcomes.size}", QuizLabels.wordsPractised, Modifier.weight(1f))
+            }
+            Spacer(Modifier.height(CvSpacing.sm))
+            CvButton(QuizLabels.done, onClick = onDone, enabled = saved, modifier = Modifier.fillMaxWidth())
+            if (onAgain != null) {
+                CvButton(QuizLabels.again, onClick = onAgain, enabled = saved, variant = CvButtonVariant.Secondary, modifier = Modifier.fillMaxWidth())
+            }
+        }
+        if (happy) CvConfetti(Modifier.fillMaxSize())
+    }
+}
+
+@Composable
+private fun ScoreRing(percent: Int, color: androidx.compose.ui.graphics.Color) {
+    val track = CvTheme.colors.surfaceVariant
+    val motion = CvTheme.motion
+    val sweep by animateFloatAsState(percent / 100f, tween(if (motion.reduced) 0 else 900), label = "score")
+    Box(Modifier.size(120.dp).semantics { contentDescription = "$percent%" }, Alignment.Center) {
+        Canvas(Modifier.fillMaxSize()) {
+            val stroke = Stroke(12.dp.toPx(), cap = StrokeCap.Round)
+            drawArc(track, -90f, 360f, false, style = stroke)
+            drawArc(color, -90f, 360f * sweep, false, style = stroke)
+        }
+        CvText("$percent%", role = CvTextRole.Headline)
+    }
+}
+
+@Composable
+private fun ResultStat(icon: androidx.compose.ui.graphics.vector.ImageVector, bg: androidx.compose.ui.graphics.Color, fg: androidx.compose.ui.graphics.Color,
+                       value: String, label: String, modifier: Modifier) {
+    CvCard(modifier, radius = 20.dp) {
+        Row(Modifier.padding(CvSpacing.md), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+            CvIconBox(icon, bg, fg, size = 40.dp, iconSize = 22.dp, radius = 13.dp)
+            Column {
+                CvText(value, role = CvTextRole.Title)
+                CvText(label, role = CvTextRole.Caption, color = CvTheme.colors.onSurfaceVariant)
+            }
         }
     }
 }

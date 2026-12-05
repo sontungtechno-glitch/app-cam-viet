@@ -2,6 +2,26 @@ package vn.camviet.feature.lesson
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Surface
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import vn.camviet.designsystem.CvCard
+import vn.camviet.designsystem.CvCloseButton
+import vn.camviet.designsystem.CvLabels
+import vn.camviet.designsystem.CvPalette
+import vn.camviet.designsystem.CvStyleA
+import vn.camviet.designsystem.CvTagChip
+import vn.camviet.designsystem.CvTheme
+import vn.camviet.designsystem.GuideLan
+import vn.camviet.designsystem.cvSoftShadow
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -12,7 +32,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.OutlinedCard
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -55,6 +74,8 @@ object LessonLabels {
     const val lessonMissing = "រកមិនឃើញមេរៀន · Không tìm thấy bài học"
     const val error = "មានបញ្ហា · Có lỗi"
     const val retry = "ព្យាយាមម្តងទៀត · Thử lại"
+    const val exit = "Thoát bài · ចាកចេញ"
+    const val examples = "Ví dụ · ឧទាហរណ៍"
     fun kpType(type: String) = when (type) {
         "grammar" -> "វេយ្យាករណ៍ · Ngữ pháp"
         "pronunciation" -> "ការបញ្ចេញសំឡេង · Phát âm"
@@ -76,16 +97,22 @@ fun StudyScreen(viewModel: StudyViewModel, onExit: () -> Unit, modifier: Modifie
             ui.error != null -> Message("${LessonLabels.error}: ${ui.error}", LessonLabels.retry) { viewModel.start() }
             ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
             ui.empty -> Message(if (ui.review) LessonLabels.nothingToReview else LessonLabels.lessonMissing, QuizLabels.done, onExit)
-            phase is StudySession.Phase.Learn -> LearnView(phase, ui, audio, actions, viewModel::play, viewModel::nextStep,
-                viewModel::previousStep, viewModel::startQuiz)
-            phase is StudySession.Phase.Quiz -> QuizQuestionView(
-                ui = QuizUi(phase.question, phase.answeredCount, phase.total, phase.isRetry, phase.response, phase.correct,
-                    audioAvailable = phase.question.audio?.audioId !in ui.unavailableAudio),
-                audio = audio,
-                audioActions = actions,
-                onAnswer = viewModel::answer,
-                onNext = viewModel::next,
-            )
+            phase is StudySession.Phase.Learn -> Column(Modifier.fillMaxSize()) {
+                StudyTopBar(phase.index + 1, phase.total, onExit)
+                LearnView(phase, ui, audio, actions, viewModel::play, viewModel::nextStep, viewModel::previousStep, viewModel::startQuiz)
+            }
+            phase is StudySession.Phase.Quiz -> Column(Modifier.fillMaxSize()) {
+                StudyTopBar(phase.answeredCount, phase.total, onExit, accent = true)
+                QuizQuestionView(
+                    ui = QuizUi(phase.question, phase.answeredCount, phase.total, phase.isRetry, phase.response, phase.correct,
+                        audioAvailable = phase.question.audio?.audioId !in ui.unavailableAudio),
+                    audio = audio,
+                    audioActions = actions,
+                    onAnswer = viewModel::answer,
+                    onNext = viewModel::next,
+                    showProgress = false,
+                )
+            }
             phase is StudySession.Phase.Done -> SessionResultView(
                 result = phase.result, saved = ui.saved,
                 onAgain = if (phase.result.lessonId != null) ({ viewModel.start() }) else null,
@@ -95,16 +122,30 @@ fun StudyScreen(viewModel: StudyViewModel, onExit: () -> Unit, modifier: Modifie
     }
 }
 
+/** Close button, step progress and "n / total" (style A). */
+@Composable
+private fun StudyTopBar(done: Int, total: Int, onExit: () -> Unit, accent: Boolean = false) {
+    val c = CvTheme.colors
+    Row(Modifier.fillMaxWidth().padding(start = CvSpacing.xs, end = CvSpacing.screen, top = CvSpacing.xs),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+        CvCloseButton(LessonLabels.exit, onExit)
+        CvProgressBar(progress = if (total == 0) 1f else done.toFloat() / total, modifier = Modifier.weight(1f),
+            color = if (accent) c.accent else c.primary)
+        CvText("$done/$total", role = CvTextRole.Label, color = c.onSurfaceVariant)
+    }
+}
+
 @Composable
 private fun Message(text: String, action: String, onAction: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(CvSpacing.xl), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-        CvText(text, textAlign = TextAlign.Center)
+        GuideLan(Modifier.size(160.dp).clip(CircleShape).background(CvStyleA.illustrationBg))
+        CvText(text, Modifier.padding(top = CvSpacing.lg), textAlign = TextAlign.Center)
         CvButton(action, onClick = onAction, modifier = Modifier.padding(top = CvSpacing.lg))
     }
 }
 
 @Composable
-private fun LearnView(
+private fun ColumnScope.LearnView(
     phase: StudySession.Phase.Learn,
     ui: StudyUi,
     audio: AudioUi,
@@ -114,64 +155,102 @@ private fun LearnView(
     onBack: () -> Unit,
     onQuiz: () -> Unit,
 ) {
+    val c = CvTheme.colors
     fun available(a: AudioRef?) = a != null && a.audioId !in ui.unavailableAudio
     fun playOrNull(a: AudioRef?): (() -> Unit)? = if (available(a)) ({ actions.play(a!!) }) else null
-    Column(Modifier.fillMaxSize().padding(CvSpacing.lg)) {
-        CvProgressBar(progress = (phase.index + 1f) / phase.total, modifier = Modifier.fillMaxWidth())
-        BilingualText(vi = ui.titleVi, km = ui.titleKm, modifier = Modifier.padding(top = CvSpacing.sm), viRole = CvTextRole.Label)
-        Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(vertical = CvSpacing.lg),
-            verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
-        ) {
-            when (val step = phase.step) {
-                is LearnStep.Intro -> {
-                    CvText(LessonLabels.objectives, role = CvTextRole.Title)
-                    step.objectives.forEach { o -> BilingualText(vi = "• " + o.vi, km = o.km, viRole = CvTextRole.Body) }
-                }
-                is LearnStep.Card -> {
-                    val c = step.card
-                    VocabCard(vi = c.wordVi, km = c.meaningKm, pronunciationHint = c.note, onPlayAudio = playOrNull(c.audio),
-                        modifier = Modifier.fillMaxWidth(),
-                        illustration = c.image?.let { img ->
-                            { AssetImage(img.path, img.altVi.ifEmpty { c.wordVi }, Modifier.fillMaxWidth().height(220.dp)) }
-                        })
-                    ClipControls(c.audio, available(c.audio), audio, actions)
-                    c.audio?.takeIf { available(it) }?.let { a ->
-                        CvButton(LessonLabels.repeat, onClick = { onPlay(a, false, true) }, variant = CvButtonVariant.Tertiary,
-                            leadingIcon = CvIcons.Replay, modifier = Modifier.align(Alignment.CenterHorizontally))
-                    }
-                }
-                is LearnStep.Knowledge -> {
-                    val kp = step.point
-                    CvText("${LessonLabels.knowledge} · ${LessonLabels.kpType(kp.type)}", role = CvTextRole.Label)
-                    CvText(kp.explanationKm)
-                    CvText(kp.explanationVi)
-                    kp.examples.forEach { e ->
-                        OutlinedCard(Modifier.fillMaxWidth()) {
-                            Row(Modifier.padding(CvSpacing.md), verticalAlignment = Alignment.CenterVertically) {
-                                BilingualText(vi = e.vi, km = e.km, modifier = Modifier.weight(1f))
-                                if (available(e.audio)) CvIconButton(CvIcons.Speaker, vn.camviet.designsystem.CvLabels.PLAY_AUDIO,
-                                    onClick = { actions.play(e.audio!!) })
+    Column(
+        Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = CvSpacing.screen, vertical = CvSpacing.md),
+        verticalArrangement = Arrangement.spacedBy(CvSpacing.md),
+    ) {
+        BilingualText(vi = ui.titleVi, km = ui.titleKm, viRole = CvTextRole.Label, kmRole = CvTextRole.Caption)
+        when (val step = phase.step) {
+            is LearnStep.Intro -> {
+                IntroCard(ui.titleVi, ui.titleKm)
+                CvText(LessonLabels.objectives, Modifier.padding(top = CvSpacing.sm), role = CvTextRole.Title)
+                step.objectives.forEachIndexed { i, o ->
+                    CvCard(radius = 20.dp) {
+                        Row(Modifier.padding(14.dp), horizontalArrangement = Arrangement.spacedBy(CvSpacing.md)) {
+                            Box(Modifier.size(32.dp).clip(CircleShape).background(c.primaryContainer), Alignment.Center) {
+                                CvText("${i + 1}", role = CvTextRole.Label, color = c.onPrimaryContainer)
                             }
+                            BilingualText(vi = o.vi, km = o.km, modifier = Modifier.weight(1f), viRole = CvTextRole.BodyStrong, kmRole = CvTextRole.Caption)
                         }
                     }
                 }
-                is LearnStep.Conversation -> {
-                    CvText(LessonLabels.dialogue, role = CvTextRole.Label)
-                    step.dialogue.lines.forEachIndexed { i, ln ->
-                        DialogueBubble(speaker = ln.speaker, textVi = ln.vi, textKm = ln.km, fromLearner = i % 2 == 1,
-                            onPlayAudio = playOrNull(ln.audio), modifier = Modifier.fillMaxWidth())
+            }
+            is LearnStep.Card -> {
+                val card = step.card
+                VocabCard(vi = card.wordVi, km = card.meaningKm, pronunciationHint = card.note, onPlayAudio = playOrNull(card.audio),
+                    modifier = Modifier.fillMaxWidth(),
+                    illustration = card.image?.let { img ->
+                        { AssetImage(img.path, img.altVi.ifEmpty { card.wordVi }, Modifier.fillMaxWidth().height(220.dp)) }
+                    })
+                ClipControls(card.audio, available(card.audio), audio, actions)
+                card.audio?.takeIf { available(it) }?.let { a ->
+                    CvButton(LessonLabels.repeat, onClick = { onPlay(a, false, true) }, variant = CvButtonVariant.Tertiary,
+                        leadingIcon = CvIcons.Replay, modifier = Modifier.align(Alignment.CenterHorizontally))
+                }
+            }
+            is LearnStep.Knowledge -> {
+                val kp = step.point
+                CvTagChip(LessonLabels.kpType(kp.type), kpIcon(kp.type), c.accentContainer, c.onAccentContainer)
+                Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp)).background(c.primaryContainer).padding(CvSpacing.lg),
+                    verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+                    CvText(kp.explanationKm, color = c.onPrimaryContainer)
+                    CvText(kp.explanationVi, role = CvTextRole.BodyStrong, color = c.onPrimaryContainer)
+                }
+                if (kp.examples.isNotEmpty()) CvText(LessonLabels.examples, Modifier.padding(top = CvSpacing.xs), role = CvTextRole.Label, color = c.onSurfaceVariant)
+                kp.examples.forEach { e ->
+                    CvCard(radius = 20.dp) {
+                        Row(Modifier.padding(start = CvSpacing.lg, end = CvSpacing.sm, top = CvSpacing.md, bottom = CvSpacing.md), verticalAlignment = Alignment.CenterVertically) {
+                            BilingualText(vi = e.vi, km = e.km, modifier = Modifier.weight(1f), viRole = CvTextRole.BodyStrong, kmRole = CvTextRole.Caption)
+                            if (available(e.audio)) CvIconButton(CvIcons.Speaker, CvLabels.PLAY_AUDIO, onClick = { actions.play(e.audio!!) })
+                        }
                     }
                 }
             }
+            is LearnStep.Conversation -> {
+                CvTagChip(LessonLabels.dialogue, CvIcons.Chat, c.successContainer, c.onSuccessContainer)
+                step.dialogue.lines.forEachIndexed { i, ln ->
+                    DialogueBubble(speaker = ln.speaker, textVi = ln.vi, textKm = ln.km, fromLearner = i % 2 == 1,
+                        onPlayAudio = playOrNull(ln.audio), modifier = Modifier.fillMaxWidth())
+                }
+            }
         }
-        // "Quay lại" is the longer label: give it more room so it stays on one line on phone widths.
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
-            CvButton(LessonLabels.back, onClick = onBack, enabled = phase.index > 0, variant = CvButtonVariant.Secondary, modifier = Modifier.weight(1.4f))
-            CvButton(if (phase.index + 1 == phase.total) LessonLabels.toQuiz else LessonLabels.next, onClick = onNext, modifier = Modifier.weight(1f))
+    }
+    // Bottom action bar. "Quay lại" is the longer label: give it more room so it stays on one line on phone widths.
+    Surface(Modifier.fillMaxWidth().cvSoftShadow(RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp), 12.dp),
+        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp), color = c.surface) {
+        Column(Modifier.padding(start = CvSpacing.lg, end = CvSpacing.lg, top = CvSpacing.md, bottom = CvSpacing.sm)) {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
+                CvButton(LessonLabels.back, onClick = onBack, enabled = phase.index > 0, variant = CvButtonVariant.Secondary, modifier = Modifier.weight(1.4f))
+                CvButton(if (phase.index + 1 == phase.total) LessonLabels.toQuiz else LessonLabels.next, onClick = onNext, modifier = Modifier.weight(1f))
+            }
+            if (phase.index + 1 < phase.total) {
+                CvButton(LessonLabels.toQuiz, onClick = onQuiz, variant = CvButtonVariant.Tertiary, modifier = Modifier.align(Alignment.CenterHorizontally))
+            }
         }
-        if (phase.index + 1 < phase.total) {
-            CvButton(LessonLabels.toQuiz, onClick = onQuiz, variant = CvButtonVariant.Tertiary, modifier = Modifier.align(Alignment.CenterHorizontally))
+    }
+}
+
+private fun kpIcon(type: String) = when (type) {
+    "pronunciation" -> CvIcons.Speaker
+    "culture" -> CvIcons.Lotus
+    "grammar" -> CvIcons.Book
+    else -> CvIcons.Notebook
+}
+
+/** Lan opens the lesson (style A guide card). */
+@Composable
+private fun IntroCard(titleVi: String, titleKm: String) {
+    Box(Modifier.fillMaxWidth().height(196.dp).clip(RoundedCornerShape(28.dp))
+        .background(Brush.horizontalGradient(0f to Color(0xFFD2EEEA), 0.22f to Color(0xFFE6F3EE), 0.46f to CvStyleA.illustrationBg, 1f to CvStyleA.illustrationBg))) {
+        GuideLan(Modifier.align(Alignment.BottomEnd).offset(x = 22.dp, y = 30.dp).size(210.dp))
+        Column(Modifier.padding(start = 18.dp, top = 18.dp).widthIn(max = 196.dp)
+            .background(Color.White, RoundedCornerShape(20.dp, 20.dp, 20.dp, 6.dp)).padding(horizontal = 14.dp, vertical = 10.dp)) {
+            CvText("LAN", role = CvTextRole.Caption, color = CvPalette.Teal40)
+            CvText("Hôm nay mình học: $titleVi", role = CvTextRole.BodyStrong, color = CvPalette.Ink)
+            CvText("ថ្ងៃនេះយើងរៀន៖ $titleKm", role = CvTextRole.Caption, color = CvPalette.Slate60)
         }
     }
 }
