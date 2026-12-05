@@ -53,6 +53,8 @@ adb shell dumpsys audio > "$OUT/audio_during.txt"
 grep -i -A12 "players:" "$OUT/audio_during.txt" | head -30
 grep -i "state:started\|state:3" "$OUT/audio_during.txt" | head -5 && log "AUDIO PLAYING: yes" || log "AUDIO PLAYING: not seen in dumpsys audio"
 shot 06_audio_playing
+log "player log"; adb logcat -d | grep -i -E "ExoPlayer|PlaybackException|AudioTrack|AudioSink|MediaCodec|CCodec|opus|Media3|bad_assets" | grep -v -i "AppsFilter" | tail -40 | tee "$OUT/player_log.txt"
+log "integrity bad files"; adb shell run-as vn.camviet.app cat files/integrity/bad_assets.txt 2>&1 | head -10 | tee "$OUT/bad_assets.txt"
 sleep 2
 tap_text "· Tiếp" 3; shot 07_next_card
 log "app log (errors, ExoPlayer)"
