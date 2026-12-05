@@ -52,7 +52,7 @@ jobs:
           ram-size: 4096M
           heap-size: 576M
           disk-size: 6000M
-          emulator-options: -no-window -gpu swiftshader_indirect -memory 4096 -no-boot-anim -camera-back none -no-snapshot
+          emulator-options: -no-window -gpu swangle_indirect -memory 4096 -no-boot-anim -camera-back none -no-snapshot
           script: timeout 900 bash tools/device-check/emulator_check.sh cam-viet-test-debug.apk device-check
       - name: Print screenshots into the log
         if: always()
