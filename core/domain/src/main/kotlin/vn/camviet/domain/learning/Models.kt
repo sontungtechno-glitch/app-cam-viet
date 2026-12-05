@@ -38,6 +38,9 @@ data class AudioRef(val audioId: String, val files: List<AudioFile>) {
     }
 }
 
+/** An illustration (flat_vector_v1) inside an asset pack, e.g. `img/00/img_000001.webp` in pack_core. */
+data class ImageRef(val pack: String, val path: String, val altVi: String = "", val altKm: String = "")
+
 /** One vocabulary item as shown on a learning card. */
 data class VocabCard(
     val id: String,
@@ -47,6 +50,7 @@ data class VocabCard(
     val pos: String,
     val audio: AudioRef?,
     val contextTrack: String = "all",
+    val image: ImageRef? = null,
 )
 
 enum class LessonStatus { NOT_STARTED, IN_PROGRESS, COMPLETED;
@@ -64,6 +68,8 @@ data class LessonSummary(
     val itemCount: Int,
     val status: LessonStatus,
     val bestScore: Int,
+    /** Illustration of the lesson's first illustrated word, used as the lesson thumbnail. */
+    val image: ImageRef? = null,
 )
 
 data class UnitSection(val unitId: String, val titleKm: String, val titleVi: String, val lessons: List<LessonSummary>)

@@ -53,6 +53,12 @@ object CvPalette {
     val Slate90 = Color(0xFFDCE3E5)
     val Slate95 = Color(0xFFEDF1F2)
     val Mist = Color(0xFFF5F7F6)
+
+    // Rice-paper sand (approved illustration style A "Mekong phẳng", Figma home mock-up).
+    val Sand = Color(0xFFF7F1E3)
+    val SandSurface = Color(0xFFFFFDF8)
+    val SandVariant = Color(0xFFF0E9D8)
+    val SandLine = Color(0xFFE6DCC8)
     val White = Color(0xFFFFFFFF)
     val Night = Color(0xFF0F171C)
     val NightSurface = Color(0xFF172228)
@@ -131,14 +137,14 @@ val CvLightColors = CvColorScheme(
     onError = CvPalette.White,
     errorContainer = CvPalette.Red90,
     onErrorContainer = CvPalette.Red20,
-    background = CvPalette.Mist,
+    background = CvPalette.Sand,
     onBackground = CvPalette.Ink,
-    surface = CvPalette.White,
+    surface = CvPalette.SandSurface,
     onSurface = CvPalette.Ink,
-    surfaceVariant = CvPalette.Slate95,
+    surfaceVariant = CvPalette.SandVariant,
     onSurfaceVariant = CvPalette.Slate60,
     outline = CvPalette.Slate50,
-    outlineVariant = CvPalette.Slate90,
+    outlineVariant = CvPalette.SandLine,
     adContainer = CvPalette.AdLight,
     onAdContainer = CvPalette.AdLightOn,
     adBorder = CvPalette.AdLightBorder,

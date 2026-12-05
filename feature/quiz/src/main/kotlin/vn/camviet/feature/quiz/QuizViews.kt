@@ -1,5 +1,6 @@
 package vn.camviet.feature.quiz
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -28,11 +29,15 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import vn.camviet.designsystem.AnswerOption
+import vn.camviet.designsystem.AssetImage
+import vn.camviet.designsystem.CvShapes
+import vn.camviet.designsystem.CvTheme
 import vn.camviet.designsystem.AnswerState
 import vn.camviet.designsystem.AudioPlayerControls
 import vn.camviet.designsystem.CvButton
@@ -139,6 +144,10 @@ fun QuizQuestionView(
         if (ui.isRetry) CvText(QuizLabels.retry, role = CvTextRole.Caption)
         // Generated listening: the word is hidden until answered (unless there is no clip).
         val hidePrompt = q.kind == QuestionKind.LISTEN_PICK_WORD && !answered && ui.audioAvailable
+        q.image?.let { img ->
+            AssetImage(img.path, img.altVi.ifEmpty { null },
+                Modifier.fillMaxWidth().height(180.dp).clip(CvShapes.md).background(CvTheme.colors.surface))
+        }
         if (!hidePrompt) CvText(q.promptText, Modifier.fillMaxWidth(), role = CvTextRole.Headline, textAlign = TextAlign.Center)
         q.hintKm?.let { CvText(it, Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
         if (q.audio != null) ClipControls(q.audio, ui.audioAvailable, audio, audioActions)

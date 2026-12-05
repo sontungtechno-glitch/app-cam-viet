@@ -2,6 +2,7 @@ package vn.camviet.app.data
 
 import vn.camviet.content.AudioFileEntity
 import vn.camviet.content.ContentRepository
+import vn.camviet.content.ImageAssetEntity
 import vn.camviet.content.VocabEntity
 import vn.camviet.domain.content.QuestionPayload
 import vn.camviet.domain.learning.AudioFile
@@ -12,6 +13,7 @@ import vn.camviet.domain.learning.Dialogue
 import vn.camviet.domain.learning.DialogueLine
 import vn.camviet.domain.learning.Example
 import vn.camviet.domain.learning.HomeStats
+import vn.camviet.domain.learning.ImageRef
 import vn.camviet.domain.learning.KnowledgePoint
 import vn.camviet.domain.learning.LearningRepository
 import vn.camviet.domain.learning.LessonContent
@@ -44,12 +46,18 @@ class OfflineLearningRepository(
         val counts = c.lessonItemCounts()
         val lessonsByUnit = c.allLessons().groupBy { it.unitId }
         val unitsByLevel = c.allUnits().groupBy { it.levelId }
+        // Thumbnail: the first illustrated word of each lesson.
+        val firstImage = lessonsByUnit.values.flatten().associate { l ->
+            l.lessonId to c.lessonVocab(l.lessonId).firstNotNullOfOrNull { it.imageId }
+        }
+        val images = c.images(firstImage.values.filterNotNull().toSet())
         return c.levels().map { lvl ->
             LevelSection(lvl.levelId, lvl.titleKm, lvl.titleVi, unitsByLevel[lvl.levelId].orEmpty().map { u ->
                 UnitSection(u.unitId, u.titleKm, u.titleVi, lessonsByUnit[u.unitId].orEmpty().sortedBy { it.ord }.map { l ->
                     val p = done[l.lessonId]
                     LessonSummary(l.lessonId, l.titleKm, l.titleVi, counts[l.lessonId] ?: 0,
-                        p?.status ?: LessonStatus.NOT_STARTED, p?.bestScore ?: 0)
+                        p?.status ?: LessonStatus.NOT_STARTED, p?.bestScore ?: 0,
+                        firstImage[l.lessonId]?.let(images::get)?.toRef())
                 })
             }.filter { it.lessons.isNotEmpty() })
         }.filter { it.units.isNotEmpty() }
@@ -65,11 +73,12 @@ class OfflineLearningRepository(
         val audioIds = vocab.mapNotNull { it.audioId } + examples.values.flatten().mapNotNull { it.audioId } +
             lines.values.flatten().mapNotNull { it.audioId } + questions.mapNotNull { it.audioId }
         val audio = c.audioFiles(audioIds.toSet())
+        val images = c.images(vocab.mapNotNull { it.imageId }.toSet())
         fun a(id: String?) = id?.let(audio::get)?.toRef()
         val objectives = c.objectives(lessonId).map { Objective(it.textVi, it.textKm) }
         return LessonContent(
             lessonId = l.lessonId, titleKm = l.titleKm, titleVi = l.titleVi, contentVersion = l.contentVersion,
-            cards = vocab.map { it.toCard(audio) },
+            cards = vocab.map { it.toCard(audio, images) },
             objectives = objectives,
             knowledgePoints = c.knowledgePoints(lessonId).map { kp ->
                 KnowledgePoint(kp.kpId, kp.type, kp.explanationVi, kp.explanationKm,
@@ -92,7 +101,7 @@ class OfflineLearningRepository(
         val c = content()
         val unit = c.lesson(lessonId)?.unitId ?: return emptyList()
         val level = c.allUnits().firstOrNull { it.unitId == unit }?.levelId ?: return emptyList()
-        // Audio is not needed for wrong options.
+        // Audio and pictures are not needed for wrong options.
         return c.vocabInLevel(level).map { it.toCard(emptyMap()) }
     }
 
@@ -128,9 +137,10 @@ class OfflineLearningRepository(
         val c = content()
         val vocab = c.vocabByIds(ids).associateBy { it.vocabId }
         val audio = c.audioFiles(vocab.values.mapNotNull { it.audioId }.toSet())
+        val images = c.images(vocab.values.mapNotNull { it.imageId }.toSet())
         // Keep the most-overdue-first order; ids no longer in content are skipped.
         val pref = contextPreference()
-        return ids.mapNotNull { vocab[it]?.toCard(audio) }.filter { pref.shows(it.contextTrack) }
+        return ids.mapNotNull { vocab[it]?.toCard(audio, images) }.filter { pref.shows(it.contextTrack) }
     }
 
     override suspend fun recordResult(result: SessionResult) = progress().record(result)
@@ -143,5 +153,8 @@ private fun List<AudioFileEntity>.toRef(): AudioRef? {
     return if (files.isEmpty()) null else AudioRef(first().audioId, files)
 }
 
-private fun VocabEntity.toCard(audio: Map<String, List<AudioFileEntity>>) =
-    VocabCard(vocabId, wordVi, meaningKm, note, pos, audioId?.let(audio::get)?.toRef(), contextTrack)
+private fun ImageAssetEntity.toRef() = ImageRef(pack, path, altVi, altKm)
+
+private fun VocabEntity.toCard(audio: Map<String, List<AudioFileEntity>>, images: Map<String, ImageAssetEntity> = emptyMap()) =
+    VocabCard(vocabId, wordVi, meaningKm, note, pos, audioId?.let(audio::get)?.toRef(), contextTrack,
+        imageId?.let(images::get)?.toRef())

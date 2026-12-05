@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -17,7 +18,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import vn.camviet.designsystem.AssetImage
 import vn.camviet.designsystem.BilingualText
 import vn.camviet.designsystem.CvButton
 import vn.camviet.designsystem.CvButtonVariant
@@ -128,7 +131,10 @@ private fun LearnView(
                 is LearnStep.Card -> {
                     val c = step.card
                     VocabCard(vi = c.wordVi, km = c.meaningKm, pronunciationHint = c.note, onPlayAudio = playOrNull(c.audio),
-                        modifier = Modifier.fillMaxWidth())
+                        modifier = Modifier.fillMaxWidth(),
+                        illustration = c.image?.let { img ->
+                            { AssetImage(img.path, img.altVi.ifEmpty { c.wordVi }, Modifier.fillMaxWidth().height(220.dp)) }
+                        })
                     ClipControls(c.audio, available(c.audio), audio, actions)
                     c.audio?.takeIf { available(it) }?.let { a ->
                         CvButton(LessonLabels.repeat, onClick = { onPlay(a, false, true) }, variant = CvButtonVariant.Tertiary,
