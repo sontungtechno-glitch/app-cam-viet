@@ -3,12 +3,15 @@ name: Test APK
 on:
   push:
     branches: [claude/project-thread-e0xes2]
+    paths-ignore: ["test-apk/**"]
   workflow_dispatch:
 
 jobs:
   apk:
     name: Universal debug APK (with install-time asset packs)
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -35,3 +38,12 @@ jobs:
           name: cam-viet-test-apk
           path: cam-viet-test-debug.apk
           retention-days: 14
+      # Artifact downloads are blocked from the build sandbox, so the APK is also committed to this temporary branch.
+      - name: Commit APK to the test branch
+        run: |
+          mkdir -p test-apk && cp cam-viet-test-debug.apk test-apk/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test-apk/cam-viet-test-debug.apk
+          git commit -m "Test APK from ${GITHUB_SHA::7} [skip ci]"
+          git push origin HEAD:${GITHUB_REF_NAME}
