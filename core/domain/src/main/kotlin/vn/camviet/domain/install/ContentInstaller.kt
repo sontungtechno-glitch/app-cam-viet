@@ -5,6 +5,7 @@ import java.io.InputStream
 import java.nio.file.Files
 import java.nio.file.Path
 import java.nio.file.StandardCopyOption
+import java.util.stream.Collectors
 
 /** The content DB bundled with the app (or, later, a downloaded pack). */
 interface ContentDbSource {
@@ -121,13 +122,13 @@ class ContentInstaller(
         if (!current.bootOk) return
         val keep = setOfNotNull(current.packVersion, current.previous?.packVersion)
         Files.list(root).use { stream ->
-            stream.filter { Files.isDirectory(it) && it.fileName.toString() !in keep }.toList()
+            stream.filter { Files.isDirectory(it) && it.fileName.toString() !in keep }.collect(Collectors.toList())
         }.forEach(::deleteRecursively)
     }
 
     private fun deleteRecursively(path: Path) {
         if (!Files.exists(path)) return
-        Files.walk(path).use { s -> s.sorted(Comparator.reverseOrder()).toList() }.forEach(Files::delete)
+        Files.walk(path).use { s -> s.sorted(Comparator.reverseOrder()).collect(Collectors.toList()) }.forEach(Files::delete)
     }
 
     companion object {

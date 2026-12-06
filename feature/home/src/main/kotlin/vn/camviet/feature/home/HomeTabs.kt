@@ -172,13 +172,21 @@ private fun StatusChip(text: String, bg: Color, fg: Color) {
         role = CvTextRole.Caption, color = fg)
 }
 
+/**
+ * Culture scene for Khmer-speaking learners: the explanation is read in Khmer. The Vietnamese name of
+ * the scene stays under the Khmer title (it is the phrase to learn); the Vietnamese paragraph is
+ * behind a toggle for reading practice. A scene without Khmer yet falls back to Vietnamese.
+ */
 @Composable
 private fun CultureCard(note: CultureNote, modifier: Modifier) {
-    val c = CvTheme.colors
+    val title = note.titleKm.ifBlank { note.titleVi }
+    val text = note.textKm.ifBlank { note.textVi }
+    val hasKm = note.textKm.isNotBlank()
+    var showVi by rememberSaveable(note.unit) { mutableStateOf(false) }
     Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), color = CvPalette.Teal30, contentColor = Color.White) {
         Column {
             if (note.image != null) {
-                Image(painterResource(note.image), contentDescription = note.titleVi,
+                Image(painterResource(note.image), contentDescription = title,
                     modifier = Modifier.fillMaxWidth().aspectRatio(1.5f), contentScale = ContentScale.Crop)
             } else {
                 // Scene not drawn yet: a plain cover in the same colours.
@@ -188,10 +196,15 @@ private fun CultureCard(note: CultureNote, modifier: Modifier) {
             }
             Column(Modifier.padding(CvSpacing.lg), verticalArrangement = Arrangement.spacedBy(CvSpacing.xs)) {
                 CvTagChip(HomeLabels.cultureCorner, CvIcons.Lotus, Color.White.copy(alpha = 0.18f), Color.White)
-                CvText(note.titleVi, role = CvTextRole.Title, color = Color.White)
-                if (note.titleKm.isNotBlank()) CvText(note.titleKm, role = CvTextRole.Caption, color = CvPalette.Gold90)
-                CvText(note.textVi, role = CvTextRole.Body, color = Color.White)
-                if (note.textKm.isNotBlank()) CvText(note.textKm, role = CvTextRole.Caption, color = Color.White.copy(alpha = 0.85f))
+                CvText(title, role = CvTextRole.Title, color = Color.White)
+                if (note.titleKm.isNotBlank()) CvText(note.titleVi, role = CvTextRole.Label, color = CvPalette.Gold90)
+                CvText(text, role = CvTextRole.Body, color = Color.White)
+                if (hasKm) {
+                    CvText(if (showVi) HomeLabels.cultureHideVi else HomeLabels.cultureShowVi,
+                        Modifier.heightIn(min = CvSizes.minTouch).clickable(role = Role.Button) { showVi = !showVi }.padding(vertical = CvSpacing.sm),
+                        role = CvTextRole.Label, color = CvPalette.Gold80)
+                    if (showVi) CvText(note.textVi, role = CvTextRole.Caption, color = Color.White.copy(alpha = 0.85f))
+                }
             }
         }
     }
@@ -346,7 +359,7 @@ internal fun PhrasesPage(library: LibraryViewModel, onPlayAudio: (AudioRef) -> U
 @Composable
 internal fun CulturePage(onBack: () -> Unit, culture: List<CultureNote>) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = CvSpacing.xl)) {
-        item(key = "header") { TabHeader("Góc văn hóa", "វប្បធម៌", onBack) }
+        item(key = "header") { TabHeader(HomeLabels.cultureKm, HomeLabels.cultureVi, onBack) }
         culture.groupBy { it.level }.forEach { (level, notes) ->
             item(key = "lv_$level") {
                 val (vi, km) = levelTitle(level)
@@ -387,7 +400,7 @@ internal fun MeTab(ui: HomeUi, onSettings: () -> Unit, onCulture: () -> Unit, ba
         item(key = "settings") {
             Column(Modifier.padding(horizontal = CvSpacing.screen), verticalArrangement = Arrangement.spacedBy(CvSpacing.sm)) {
                 CvButton("Cài đặt · ការកំណត់", onClick = onSettings, variant = CvButtonVariant.Secondary, modifier = Modifier.fillMaxWidth(), leadingIcon = CvIcons.Settings)
-                CvButton("Góc văn hóa · វប្បធម៌", onClick = onCulture, variant = CvButtonVariant.Tertiary, modifier = Modifier.fillMaxWidth(), leadingIcon = CvIcons.Lotus)
+                CvButton(HomeLabels.cultureCorner, onClick = onCulture, variant = CvButtonVariant.Tertiary, modifier = Modifier.fillMaxWidth(), leadingIcon = CvIcons.Lotus)
             }
         }
     }

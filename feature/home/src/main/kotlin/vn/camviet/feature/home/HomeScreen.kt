@@ -82,7 +82,13 @@ object HomeLabels {
     const val done = "Xong"
     const val inProgress = "Đang học"
     fun words(n: Int) = "$n từ · ពាក្យ"
-    const val cultureCorner = "Góc văn hóa · វប្បធម៌"
+    // Góc văn hóa: learner-facing text is Khmer first (the Vietnamese name is the phrase to learn).
+    const val cultureKm = "វប្បធម៌វៀតណាម"
+    const val cultureVi = "Góc văn hóa"
+    const val cultureCorner = "$cultureKm · $cultureVi"
+    const val cultureReadMore = "អានបន្ថែម"
+    const val cultureShowVi = "អានជាភាសាវៀតណាម · Đọc tiếng Việt"
+    const val cultureHideVi = "លាក់ភាសាវៀតណាម · Ẩn tiếng Việt"
     const val broken = "មាតិកាខូច សូមធ្វើបច្ចុប្បន្នភាព ឬដំឡើងឡើងវិញពី Google Play · Nội dung bị lỗi, hãy cập nhật hoặc cài lại từ Google Play."
 }
 
@@ -479,12 +485,13 @@ private fun CultureTeaser(note: CultureNote, onClick: () -> Unit) {
             Row(Modifier.clip(RoundedCornerShape(10.dp)).background(Color.White.copy(alpha = 0.18f)).padding(horizontal = 9.dp, vertical = 3.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 Icon(CvIcons.Lotus, null, tint = Color.White, modifier = Modifier.size(14.dp))
-                CvText("Góc văn hóa", role = CvTextRole.Caption, color = Color.White)
+                CvText(HomeLabels.cultureKm, role = CvTextRole.Caption, color = Color.White)
             }
-            CvText(note.titleVi, Modifier.padding(top = CvSpacing.sm), role = CvTextRole.Title, color = Color.White, maxLines = 3)
+            CvText(note.titleKm.ifBlank { note.titleVi }, Modifier.padding(top = CvSpacing.sm), role = CvTextRole.Title, color = Color.White, maxLines = 2)
+            if (note.titleKm.isNotBlank()) CvText(note.titleVi, role = CvTextRole.Caption, color = CvPalette.Gold90, maxLines = 1)
             Spacer(Modifier.weight(1f))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                CvText("Đọc thêm", role = CvTextRole.Label, color = CvPalette.Gold80)
+                CvText(HomeLabels.cultureReadMore, role = CvTextRole.Label, color = CvPalette.Gold80)
                 Icon(CvIcons.ArrowForward, null, tint = CvPalette.Gold80, modifier = Modifier.size(16.dp))
             }
         }
