@@ -66,6 +66,7 @@ import vn.camviet.designsystem.CvTheme
 import vn.camviet.domain.learning.AudioRef
 import vn.camviet.domain.learning.HomeStats
 import vn.camviet.domain.learning.LessonStatus
+import vn.camviet.domain.learning.UnitSection
 
 /** Khmer wording here is a draft for the native-speaker review (T2-02). */
 object HomeLabels {
@@ -73,6 +74,8 @@ object HomeLabels {
     const val continueVi = "Học tiếp"
     const val continueKm = "បន្តរៀន"
     const val allDone = "បានរៀនគ្រប់មេរៀន · Đã học hết bài"
+    const val lettersKm = "អក្សរ និងសំឡេង"
+    const val lettersVi = "Chữ và âm"
     fun streakVi(days: Int) = "$days ngày liên tiếp"
     fun streakKm(days: Int) = "$days ថ្ងៃជាប់គ្នា"
     fun progressVi(done: Int, total: Int) = "$done / $total bài"
@@ -255,6 +258,7 @@ private fun HubContent(
         item(key = "review") { ReviewCard(stats?.dueReviews ?: 0, onReview, Modifier.padding(start = CvSpacing.screen, end = CvSpacing.screen, top = CvSpacing.md)) }
         item(key = "explore.title") { SectionTitle("Khám phá", "ស្វែងយល់") }
         item(key = "explore") { ShortcutGrid(go, open, onListening) }
+        ui.letterUnit?.let { u -> item(key = "letters") { LettersEntry(u, onOpenLesson) } }
         ui.wordOfDay?.let { w ->
             item(key = "word.title") { SectionTitle("Từ của ngày", "ពាក្យប្រចាំថ្ងៃ") }
             item(key = "word") { WordOfDayCard(w, onPlayAudio) }
@@ -378,6 +382,28 @@ internal fun ReviewCard(due: Int, onReview: () -> Unit, modifier: Modifier = Mod
         if (due > 0) {
             CvText("Ôn ngay", Modifier.clip(RoundedCornerShape(14.dp)).background(CvPalette.Ink).padding(horizontal = 14.dp, vertical = 10.dp),
                 role = CvTextRole.Label, color = Color.White, maxLines = 1)
+        }
+    }
+}
+
+/**
+ * Small entry to Unit 0 (letters and single sounds). Single sounds are not tied to one word, so they keep
+ * their own way in; the sounds inside words are on each word card ("Đánh vần").
+ */
+@Composable
+private fun LettersEntry(unit: UnitSection, onOpenLesson: (String) -> Unit) {
+    val c = CvTheme.colors
+    val target = unit.lessons.firstOrNull { it.status != LessonStatus.COMPLETED } ?: unit.lessons.first()
+    val done = unit.lessons.count { it.status == LessonStatus.COMPLETED }
+    HubCard(Modifier.padding(start = CvSpacing.screen, end = CvSpacing.screen, top = 10.dp), onClick = { onOpenLesson(target.lessonId) }, radius = 20.dp) {
+        Row(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            IconBox(CvIcons.Speaker, c.primaryContainer, c.onPrimaryContainer, size = 40.dp, iconSize = 20.dp, radius = 13.dp)
+            Column(Modifier.weight(1f)) {
+                CvText(HomeLabels.lettersKm, role = CvTextRole.BodyStrong, maxLines = 1)
+                CvText("${HomeLabels.lettersVi} · $done/${unit.lessons.size}", role = CvTextRole.Caption, color = c.onSurfaceVariant, maxLines = 1)
+            }
+            CvText("›", role = CvTextRole.Title, color = c.onSurfaceVariant)
         }
     }
 }
