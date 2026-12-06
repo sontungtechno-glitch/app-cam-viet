@@ -79,7 +79,7 @@ class ScreenshotTour {
         shot("01_home_first_launch")
 
         // 2. Lesson with the most question kinds.
-        val vm = StudyViewModel(app.learning, SilentPlayer, StudyMode.Lesson(lessonId), random = Random(SEED))
+        val vm = StudyViewModel(app.learning, SilentPlayer, StudyMode.Lesson(lessonId), random = Random(SEED), spelling = app.spelling)
         show { StudyScreen(vm, onExit = {}) }
         waitLoaded(vm)
         val seen = mutableSetOf<String>()
@@ -90,6 +90,12 @@ class ScreenshotTour {
             // Two words, every other kind once (the video gets every step).
             val key = if (kind == "word" && "word" in seen) "word2" else kind
             if (seen.add(key)) shot("02_lesson_${"%02d".format(++step)}_$kind") else tourFrame()
+            // Đánh vần panel of the first word that has one (opens without playing; then the learner presses Play).
+            (p.step as? LearnStep.Card)?.card?.id?.takeIf { it in vm.ui.value.spelling && seen.add("spelling") }?.let { id ->
+                vm.toggleSpelling(id); idle()
+                shot("02_lesson_${"%02d".format(++step)}_word_spelling")
+                vm.toggleSpelling(id); idle()
+            }
             if (p.index == p.total - 1) vm.startQuiz() else vm.nextStep()
             idle()
         }

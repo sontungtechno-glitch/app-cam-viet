@@ -121,7 +121,7 @@ class MainActivity : ComponentActivity() {
             else -> {
                 val mode = Routes.studyMode(route) ?: return back()
                 val vm: StudyViewModel = viewModel(key = route, factory = viewModelFactory {
-                    initializer { StudyViewModel(app.learning, player, mode) }
+                    initializer { StudyViewModel(app.learning, player, mode, spelling = app.spelling) }
                 })
                 StudyScreen(vm, onExit = { player.stop(); back() })
             }

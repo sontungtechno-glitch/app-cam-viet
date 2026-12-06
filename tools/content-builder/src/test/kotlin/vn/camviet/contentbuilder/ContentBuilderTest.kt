@@ -64,6 +64,28 @@ class ContentBuilderTest {
         }
     }
 
+    @Test fun `spelling clips of shipped words are packed`() {
+        val src = writeSource(approved = true)
+        Files.writeString(src.resolve("audio_registry.csv"), Files.readString(src.resolve("audio_registry.csv")) +
+            "aud_vi_200176_v1,xờ,spelling,vbee_hn_01,1,400,s1.opus,approved\n")
+        Files.write(src.resolve("audio/s1.opus"), byteArrayOf(5, 6, 7))
+        Files.createDirectories(src.resolve("spelling"))
+        Files.writeString(src.resolve("spelling/spelling.json"), """
+            {"version": 1, "review": {"vi": "approved", "km": "draft"},
+             "labels": {"button_km": "ប្រកប", "button_vi": "Đánh vần", "tip_km": "t", "tip_vi": "t"},
+             "words": [
+               {"vocab": "voc_000001", "word_vi": "xin chào", "syllables": [{"text": "xin", "steps": [{"show": "x", "say": "xờ", "audio": "aud_vi_200176_v1"}]}],
+                "whole": {"show": "xin chào", "say": "xin chào", "audio": "aud_vi_000001_v1"}},
+               {"vocab": "voc_000099", "word_vi": "nope", "syllables": [{"text": "a", "steps": [{"show": "a", "say": "a", "audio": "aud_vi_200177_v1"}]}]}
+             ]}
+        """.trimIndent())
+        val o = options(src, dev = false)
+        val report = ContentBuilder(o).build()
+        assertTrue(report.render(), report.ok)
+        // voc_000099 does not ship, so its missing clip is not needed.
+        assertEquals(2, report.audioClips)
+    }
+
     @Test fun `release build rejects draft content`() {
         val report = ContentBuilder(options(writeSource(approved = false), dev = false)).build()
         assertFalse(report.ok)

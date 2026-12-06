@@ -11,6 +11,7 @@ import vn.camviet.domain.learning.LearningRepository
 import vn.camviet.domain.learning.LessonStatus
 import vn.camviet.domain.learning.LessonSummary
 import vn.camviet.domain.learning.LevelSection
+import vn.camviet.domain.learning.UnitSection
 import vn.camviet.domain.learning.VocabCard
 
 /** A word picked for today, with the lesson it comes from. */
@@ -33,6 +34,12 @@ data class HomeUi(
     /** Words of completed lessons. */
     val learnedWords: Int get() = lessons.filter { it.status == LessonStatus.COMPLETED }.sumOf { it.itemCount }
     val completedLessons: List<LessonSummary> get() = lessons.filter { it.status == LessonStatus.COMPLETED }
+    /** Unit 0 (letters and single sounds), shown as a small entry on the hub. */
+    val letterUnit: UnitSection? get() = levels.flatMap { it.units }.firstOrNull { it.unitId == LETTER_UNIT_ID && it.lessons.isNotEmpty() }
+
+    companion object {
+        const val LETTER_UNIT_ID = "unit_a0_00"
+    }
 }
 
 /** Home hub: course map, streak, due reviews and the word of the day, from local databases only. */

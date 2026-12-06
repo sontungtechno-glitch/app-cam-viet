@@ -29,8 +29,8 @@ lessons:
           - { context_track: all, example_vi: "ă, â, đ, ê, ô, ơ, ư", example_km: "អក្សរពិសេសទាំង ៧", audio: aud_vi_100602_v1 }
       - id: kp_a0_013_03
         type: pronunciation
-        explanation_vi: "Khi đánh vần, phụ âm được gọi bằng âm của nó cộng 'ờ': b là 'bờ', đ là 'đờ', m là 'mờ'. Vào mục Phát âm để nghe từng chữ."
-        explanation_km: "ពេលប្រកប ព្យញ្ជនៈហៅតាមសំឡេងរបស់វា បូក 'ờ'៖ b ហៅថា 'bờ', đ ហៅថា 'đờ', m ហៅថា 'mờ'។ ចូលទៅផ្នែក \"ការបញ្ចេញសំឡេង\" ដើម្បីស្ដាប់អក្សរនីមួយៗ។"
+        explanation_vi: "Khi đánh vần, phụ âm được gọi bằng âm của nó cộng 'ờ': b là 'bờ', đ là 'đờ', m là 'mờ'. Ở mỗi thẻ từ, bấm nút Đánh vần rồi bấm Play để nghe từng âm ghép thành từ."
+        explanation_km: "ពេលប្រកប ព្យញ្ជនៈហៅតាមសំឡេងរបស់វា បូក 'ờ'៖ b ហៅថា 'bờ', đ ហៅថា 'đờ', m ហៅថា 'mờ'។ នៅលើកាតពាក្យនីមួយៗ ចុចប៊ូតុង \"ប្រកប\" រួចចុច ▶ ដើម្បីស្ដាប់សំឡេងនីមួយៗផ្សំគ្នាជាពាក្យ។"
         variants:
           - { context_track: all, example_vi: "bờ, cờ, dờ, đờ", example_km: "b, c, d, đ ពេលប្រកប", audio: aud_vi_100603_v1 }
     dialogues:

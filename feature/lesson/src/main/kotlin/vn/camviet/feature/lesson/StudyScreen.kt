@@ -99,7 +99,9 @@ fun StudyScreen(viewModel: StudyViewModel, onExit: () -> Unit, modifier: Modifie
             ui.empty -> Message(if (ui.review) LessonLabels.nothingToReview else LessonLabels.lessonMissing, QuizLabels.done, onExit)
             phase is StudySession.Phase.Learn -> Column(Modifier.fillMaxSize()) {
                 StudyTopBar(phase.index + 1, phase.total, onExit)
-                LearnView(phase, ui, audio, actions, viewModel::play, viewModel::nextStep, viewModel::previousStep, viewModel::startQuiz)
+                LearnView(phase, ui, audio, actions, viewModel::play, viewModel::nextStep, viewModel::previousStep, viewModel::startQuiz,
+                    SpellingActions(toggle = viewModel::toggleSpelling, play = { viewModel.playSpelling(it) },
+                        playStep = { id, i -> viewModel.playSpelling(id, i, only = true) }))
             }
             phase is StudySession.Phase.Quiz -> Column(Modifier.fillMaxSize()) {
                 StudyTopBar(phase.answeredCount, phase.total, onExit, accent = true)
@@ -121,6 +123,13 @@ fun StudyScreen(viewModel: StudyViewModel, onExit: () -> Unit, modifier: Modifie
         }
     }
 }
+
+/** Đánh vần controls of a vocabulary card. */
+internal class SpellingActions(
+    val toggle: (String) -> Unit,
+    val play: (String) -> Unit,
+    val playStep: (String, Int) -> Unit,
+)
 
 /** Close button, step progress and "n / total" (style A). */
 @Composable
@@ -154,6 +163,7 @@ private fun ColumnScope.LearnView(
     onNext: () -> Unit,
     onBack: () -> Unit,
     onQuiz: () -> Unit,
+    spelling: SpellingActions,
 ) {
     val c = CvTheme.colors
     fun available(a: AudioRef?) = a != null && a.audioId !in ui.unavailableAudio
@@ -189,6 +199,12 @@ private fun ColumnScope.LearnView(
                 card.audio?.takeIf { available(it) }?.let { a ->
                     CvButton(LessonLabels.repeat, onClick = { onPlay(a, false, true) }, variant = CvButtonVariant.Tertiary,
                         leadingIcon = CvIcons.Replay, modifier = Modifier.align(Alignment.CenterHorizontally))
+                }
+                ui.spelling[card.id]?.let { word ->
+                    val open = ui.spellingOpen == card.id
+                    SpellingSection(word, open, playingStep = if (open) ui.spellingStep else null,
+                        onToggle = { spelling.toggle(card.id) }, onPlay = { spelling.play(card.id) },
+                        onPlayStep = { i -> spelling.playStep(card.id, i) })
                 }
             }
             is LearnStep.Knowledge -> {

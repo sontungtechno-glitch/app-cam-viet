@@ -96,6 +96,21 @@ class ContentBuilder(private val o: BuildOptions) {
             .map { it.second }.toSet()
     }
 
+    /**
+     * Clips of the đánh vần steps (content/spelling/spelling.json, bundled as an app asset by :feature:lesson).
+     * Only words that ship get their clips packed.
+     */
+    private fun spellingAudio(audio: List<AudioRow>, vocabIds: Set<String>): Set<String> {
+        val f = o.src.resolve("spelling/spelling.json")
+        if (!Files.exists(f)) return emptySet()
+        val book = vn.camviet.domain.learning.SpellingBook.parse(f.readText())
+        val known = audio.map { it.audioId }.toSet()
+        val ids = book.words.filter { it.vocab in vocabIds }
+            .flatMap { w -> w.syllables.flatMap { s -> s.steps.map { it.audio } } + listOfNotNull(w.whole?.audio) }.toSet()
+        ids.filter { it !in known }.forEach { problem("spelling: audio $it not in audio_registry.csv", devTolerated = true) }
+        return ids
+    }
+
     fun build(): BuildReport {
         val levels = yaml.decodeFromString(LevelsFile.serializer(), o.src.resolve("levels.yaml").readText()).levels
         val units = Files.list(o.src.resolve("units")).use { s ->
@@ -145,7 +160,8 @@ class ContentBuilder(private val o: BuildOptions) {
         val packFiles = (o.voicePacks.values + BuildOptions.CORE_PACK).toSet()
             .associateWith { mutableListOf<ManifestFile>() }.toMutableMap()
         val audioFiles = mutableListOf<PackedAudio>()
-        val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() } + phrasebookAudio(audio)
+        val usedAudio = vocab.mapNotNull { it.audio }.toSet() + extended.flatMap { it.src.audioRefs() } + phrasebookAudio(audio) +
+            spellingAudio(audio, vocab.map { it.id }.toSet())
         for (pack in o.voicePacks.values.toSet()) if (o.packDir(pack) == null) problem("voice pack $pack has no output folder")
         if (errors.isEmpty()) {
             (o.voicePacks.values + BuildOptions.CORE_PACK).toSet().forEach { resetDir(o.packDir(it)!!) }
