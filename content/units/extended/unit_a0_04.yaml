@@ -24,12 +24,14 @@ lessons:
       - id: dlg_a0_008_01
         scenario: school
         context_track: student
+        image: img_000091
         lines:
           - { speaker: "Sokha", text_vi: "Em chào cô ạ!", text_km: "ជម្រាបសួរអ្នកគ្រូ!", audio: aud_vi_100304_v1 }
           - { speaker: "Cô giáo", text_vi: "Chào em!", text_km: "សួស្តីប្អូន!", audio: aud_vi_100305_v1 }
       - id: dlg_a0_008_02
         scenario: work
         context_track: worker
+        image: img_000092
         lines:
           - { speaker: "Dara", text_vi: "Em chào anh ạ!", text_km: "ជម្រាបសួរបង!", audio: aud_vi_100306_v1 }
           - { speaker: "Anh Nam", text_vi: "Chào em! Em là người mới à?", text_km: "សួស្តីប្អូន! ប្អូនជាបុគ្គលិកថ្មីមែនទេ?", audio: aud_vi_100307_v1 }
@@ -74,6 +76,7 @@ lessons:
       - id: dlg_a0_009_01
         scenario: family
         context_track: all
+        image: img_000093
         lines:
           - { speaker: "A", text_vi: "Gia đình bạn có mấy người?", text_km: "គ្រួសារអ្នកមានប៉ុន្មាននាក់?", audio: aud_vi_100312_v1 }
           - { speaker: "B", text_vi: "Gia đình tôi có bốn người: bố, mẹ, em gái và tôi.", text_km: "គ្រួសារខ្ញុំមានបួននាក់៖ ឪពុក ម្ដាយ ប្អូនស្រី និងខ្ញុំ។", audio: aud_vi_100313_v1 }

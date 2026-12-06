@@ -142,7 +142,7 @@ class ContentBuilderTest {
 
     // ---- units/extended (schema v2) ----
 
-    private fun writeExtended(src: Path, approved: Boolean, questions: String = DEFAULT_QUESTIONS) {
+    private fun writeExtended(src: Path, approved: Boolean, questions: String = DEFAULT_QUESTIONS, dialogueImage: String? = null) {
         Files.createDirectories(src.resolve("units/extended"))
         val st = if (approved) "approved" else "draft"
         Files.writeString(src.resolve("units/extended/unit_a0_01.yaml"), """
@@ -164,7 +164,7 @@ lessons:
       - id: dlg_a0_001_01
         scenario: school
         context_track: student
-        lines:
+${dialogueImage?.let { "        image: $it\n" }.orEmpty()}        lines:
           - { speaker: "Lan", text_vi: "Chào bạn!", text_km: "សួស្តីមិត្ត!" }
           - { speaker: "Sokha", text_vi: "Tạm biệt!", text_km: "លាហើយ!" }
     questions:
@@ -174,7 +174,10 @@ $questions
 
     @Test fun `extended lessons are written to schema v2 tables`() {
         val src = writeSource(approved = true)
-        writeExtended(src, approved = true)
+        writeExtended(src, approved = true, dialogueImage = "img_000085")
+        Files.writeString(src.resolve("image_registry.csv"),
+            "image_id,file,alt_km,alt_vi,review_status\nimg_000085,img_000085.webp,ឡាន និងសុខា,Lan và Sokha,generated\n")
+        Files.createDirectories(src.resolve("images")); Files.write(src.resolve("images/img_000085.webp"), byteArrayOf(1, 2))
         val o = options(src, dev = true) // dev: aud_vi_100003_v1 is not produced yet
         val report = ContentBuilder(o).build()
         assertTrue(report.render(), report.ok)
@@ -188,6 +191,9 @@ $questions
                     assertTrue(it.next()); assertEquals(null, it.getString(1))
                 }
                 st.executeQuery("SELECT COUNT(*) FROM dialogue_line WHERE dialogue_id='dlg_a0_001_01'").use { assertEquals(2, it.getInt(1)) }
+                // Dialogue scene illustration (schema v4) is referenced and packed.
+                st.executeQuery("SELECT image_id FROM dialogue WHERE dialogue_id='dlg_a0_001_01'").use { assertTrue(it.next()); assertEquals("img_000085", it.getString(1)) }
+                st.executeQuery("SELECT path FROM image_asset WHERE image_id='img_000085'").use { assertTrue(it.next()); assertEquals("img/85/img_000085.webp", it.getString(1)) }
                 st.executeQuery("SELECT type, payload FROM question ORDER BY ord").use {
                     val rows = buildList { while (it.next()) add(it.getString(1) to vn.camviet.domain.content.QuestionPayload.parse(it.getString(2))) }
                     assertEquals(listOf("mcq", "match", "order_words", "fill_blank"), rows.map { r -> r.first })

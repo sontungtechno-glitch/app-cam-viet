@@ -420,6 +420,12 @@ private fun DialogueView(s: ListenScreen.Dialogue, ui: ListeningUi, vm: Listenin
         CvText(if (s.showText) "Mẹo: ẩn chữ để luyện tai. · គន្លឹះ៖ លាក់អក្សរដើម្បីហាត់ត្រចៀក។" else "Đang ẩn chữ: chỉ nghe thôi nhé! · កំពុងលាក់អក្សរ",
             Modifier.padding(horizontal = CvSpacing.screen), role = CvTextRole.Caption, color = c.onSurfaceVariant)
         LazyColumn(Modifier.weight(1f).fillMaxWidth(), contentPadding = PaddingValues(CvSpacing.screen), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            d.image?.let { img ->
+                item(key = "scene") {
+                    AssetImage(img.path, img.altKm.ifEmpty { img.altVi },
+                        Modifier.fillMaxWidth().aspectRatio(640f / 478f).clip(RoundedCornerShape(24.dp)), ContentScale.Crop)
+                }
+            }
             items(d.lines.size) { i ->
                 val line = d.lines[i]
                 val right = speakers.indexOf(line.speaker) % 2 == 1

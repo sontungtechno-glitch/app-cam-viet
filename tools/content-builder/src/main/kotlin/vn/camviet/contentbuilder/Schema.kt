@@ -4,11 +4,11 @@ package vn.camviet.contentbuilder
  * Content DB schema. v1 = levels, units, lessons, vocab, assets, id history.
  * v2 adds lesson objectives, knowledge points + examples, dialogues and authored
  * questions (units/extended/, CONTENT_SCHEMA §8–9). v3 splits audio into audio_asset (one row
- * per clip) and audio_file (one row per clip and voice: female/male). MUST match the Room entities in :core:content
+ * per clip) and audio_file (one row per clip and voice: female/male). v4 adds dialogue.image_id (scene illustration). MUST match the Room entities in :core:content
  * (checked in CI by ContentDatabaseOpenTest, which opens a built DB with Room).
  */
 object ContentSchema {
-    const val VERSION = 3
+    const val VERSION = 4
 
     val ddl = listOf(
         "CREATE TABLE meta (key TEXT NOT NULL, value TEXT NOT NULL, PRIMARY KEY(key))",
@@ -27,7 +27,7 @@ object ContentSchema {
         "CREATE TABLE lesson_objective (lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, text_vi TEXT NOT NULL, text_km TEXT NOT NULL, PRIMARY KEY(lesson_id, ord))",
         "CREATE TABLE knowledge_point (kp_id TEXT NOT NULL, lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, type TEXT NOT NULL, explanation_vi TEXT NOT NULL, explanation_km TEXT NOT NULL, PRIMARY KEY(kp_id))",
         "CREATE TABLE kp_example (kp_id TEXT NOT NULL, ord INTEGER NOT NULL, context_track TEXT NOT NULL, example_vi TEXT NOT NULL, example_km TEXT NOT NULL, audio_id TEXT, image_id TEXT, PRIMARY KEY(kp_id, ord))",
-        "CREATE TABLE dialogue (dialogue_id TEXT NOT NULL, lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, scenario TEXT NOT NULL, context_track TEXT NOT NULL, PRIMARY KEY(dialogue_id))",
+        "CREATE TABLE dialogue (dialogue_id TEXT NOT NULL, lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, scenario TEXT NOT NULL, context_track TEXT NOT NULL, image_id TEXT, PRIMARY KEY(dialogue_id))",
         "CREATE TABLE dialogue_line (dialogue_id TEXT NOT NULL, ord INTEGER NOT NULL, speaker TEXT NOT NULL, text_vi TEXT NOT NULL, text_km TEXT NOT NULL, audio_id TEXT, PRIMARY KEY(dialogue_id, ord))",
         "CREATE TABLE question (question_id TEXT NOT NULL, lesson_id TEXT NOT NULL, ord INTEGER NOT NULL, type TEXT NOT NULL, prompt_km TEXT, prompt_vi TEXT, audio_id TEXT, image_id TEXT, payload TEXT NOT NULL, explanation_km TEXT, explanation_vi TEXT, context_track TEXT NOT NULL, difficulty INTEGER NOT NULL, PRIMARY KEY(question_id))",
     )

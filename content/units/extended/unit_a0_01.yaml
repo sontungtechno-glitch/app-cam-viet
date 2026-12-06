@@ -30,12 +30,14 @@ lessons:
       - id: dlg_a0_001_01
         scenario: school
         context_track: student
+        image: img_000085
         lines:
           - { speaker: "Lan", text_vi: "Chào bạn!", text_km: "សួស្តីមិត្ត!", audio: aud_vi_100005_v1 }
           - { speaker: "Sokha", text_vi: "Chào bạn! Tạm biệt nhé!", text_km: "សួស្តី! លាហើយណា!", audio: aud_vi_100006_v1 }
       - id: dlg_a0_001_02
         scenario: work
         context_track: worker
+        image: img_000086
         lines:
           - { speaker: "Chị Hoa", text_vi: "Chào em!", text_km: "សួស្តីប្អូន!", audio: aud_vi_100007_v1 }
           - { speaker: "Dara", text_vi: "Vâng, chào chị ạ!", text_km: "បាទ ជម្រាបសួរបង!", audio: aud_vi_100008_v1 }
@@ -96,6 +98,7 @@ lessons:
       - id: dlg_a0_002_01
         scenario: school
         context_track: student
+        image: img_000087
         lines:
           - { speaker: "Lan", text_vi: "Chào bạn! Bạn tên là gì?", text_km: "សួស្តី! តើអ្នកឈ្មោះអ្វី?", audio: aud_vi_100013_v1 }
           - { speaker: "Sokha", text_vi: "Mình tên là Sokha. Mình là người Campuchia.", text_km: "ខ្ញុំឈ្មោះសុខា។ ខ្ញុំជាជនជាតិកម្ពុជា។", audio: aud_vi_100014_v1 }
@@ -103,6 +106,7 @@ lessons:
       - id: dlg_a0_002_02
         scenario: work
         context_track: worker
+        image: img_000088
         lines:
           - { speaker: "Anh Minh", text_vi: "Chào chị! Chị tên là gì?", text_km: "ជម្រាបសួរ! តើបងឈ្មោះអ្វី?", audio: aud_vi_100016_v1 }
           - { speaker: "Vanna", text_vi: "Chào anh. Tôi tên là Vanna. Tôi là người Campuchia.", text_km: "ជម្រាបសួរ។ ខ្ញុំឈ្មោះវណ្ណា។ ខ្ញុំជាជនជាតិកម្ពុជា។", audio: aud_vi_100017_v1 }
@@ -156,6 +160,7 @@ lessons:
       - id: dlg_a0_003_01
         scenario: service
         context_track: all
+        image: img_000089
         lines:
           - { speaker: "A", text_vi: "Xin lỗi, làm ơn nói chậm một chút.", text_km: "សុំទោស សូមនិយាយយឺតបន្តិច។", audio: aud_vi_100022_v1 }
           - { speaker: "B", text_vi: "Vâng, không sao.", text_km: "មិនអីទេ។", audio: aud_vi_100023_v1 }

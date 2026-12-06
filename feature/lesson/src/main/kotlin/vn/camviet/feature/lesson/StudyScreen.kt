@@ -27,6 +27,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -227,6 +229,11 @@ private fun ColumnScope.LearnView(
             }
             is LearnStep.Conversation -> {
                 CvTagChip(LessonLabels.dialogue, CvIcons.Chat, c.successContainer, c.onSuccessContainer)
+                step.dialogue.image?.let { img ->
+                    // Scene illustration (640×478) above the bubbles; alt text in Khmer for TalkBack.
+                    AssetImage(img.path, img.altKm.ifEmpty { img.altVi },
+                        Modifier.fillMaxWidth().aspectRatio(640f / 478f).clip(RoundedCornerShape(24.dp)), ContentScale.Crop)
+                }
                 step.dialogue.lines.forEachIndexed { i, ln ->
                     DialogueBubble(speaker = ln.speaker, textVi = ln.vi, textKm = ln.km, fromLearner = i % 2 == 1,
                         onPlayAudio = playOrNull(ln.audio), modifier = Modifier.fillMaxWidth())

@@ -73,7 +73,8 @@ class OfflineLearningRepository(
         val audioIds = vocab.mapNotNull { it.audioId } + examples.values.flatten().mapNotNull { it.audioId } +
             lines.values.flatten().mapNotNull { it.audioId } + questions.mapNotNull { it.audioId }
         val audio = c.audioFiles(audioIds.toSet())
-        val images = c.images(vocab.mapNotNull { it.imageId }.toSet())
+        val dialogues = c.dialogues(lessonId)
+        val images = c.images((vocab.mapNotNull { it.imageId } + dialogues.mapNotNull { it.imageId }).toSet())
         fun a(id: String?) = id?.let(audio::get)?.toRef()
         val objectives = c.objectives(lessonId).map { Objective(it.textVi, it.textKm) }
         return LessonContent(
@@ -84,9 +85,10 @@ class OfflineLearningRepository(
                 KnowledgePoint(kp.kpId, kp.type, kp.explanationVi, kp.explanationKm,
                     examples[kp.kpId].orEmpty().map { Example(it.exampleVi, it.exampleKm, it.contextTrack, a(it.audioId)) })
             },
-            dialogues = c.dialogues(lessonId).map { d ->
+            dialogues = dialogues.map { d ->
                 Dialogue(d.dialogueId, d.scenario, d.contextTrack,
-                    lines[d.dialogueId].orEmpty().map { DialogueLine(it.speaker, it.textVi, it.textKm, a(it.audioId)) })
+                    lines[d.dialogueId].orEmpty().map { DialogueLine(it.speaker, it.textVi, it.textKm, a(it.audioId)) },
+                    d.imageId?.let(images::get)?.toRef())
             },
             questions = questions.mapNotNull { q ->
                 // A payload this app version cannot read is skipped, never a crash.

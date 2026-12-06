@@ -111,4 +111,4 @@ abstract class ContentDatabase : RoomDatabase() {
 }
 
 /** Must equal tools/content-builder ContentSchema.VERSION. */
-const val CONTENT_SCHEMA_VERSION = 3
+const val CONTENT_SCHEMA_VERSION = 4

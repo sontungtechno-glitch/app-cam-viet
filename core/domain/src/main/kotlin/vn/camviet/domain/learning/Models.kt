@@ -99,7 +99,14 @@ data class KnowledgePoint(
 
 data class DialogueLine(val speaker: String, val vi: String, val km: String, val audio: AudioRef?)
 
-data class Dialogue(val id: String, val scenario: String, val contextTrack: String, val lines: List<DialogueLine>)
+data class Dialogue(
+    val id: String,
+    val scenario: String,
+    val contextTrack: String,
+    val lines: List<DialogueLine>,
+    /** Scene illustration, null when the dialogue has none (or it was not packed). */
+    val image: ImageRef? = null,
+)
 
 /** Question written by the learning designer (units/extended), see [vn.camviet.domain.content.QuestionTypes]. */
 data class AuthoredQuestion(

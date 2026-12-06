@@ -376,8 +376,8 @@ class ContentBuilder(private val o: BuildOptions) {
         insertRows("INSERT INTO kp_example VALUES (?,?,?,?,?,?,?)", ls.flatMap { l -> l.knowledgePoints }.flatMap { kp ->
             kp.variants.mapIndexed { n, v -> listOf(kp.id, n, v.contextTrack, v.exampleVi, v.exampleKm, a(v.audio), i(v.image)) }
         })
-        insertRows("INSERT INTO dialogue VALUES (?,?,?,?,?)", ls.flatMap { l ->
-            l.dialogues.mapIndexed { n, d -> listOf(d.id, l.lesson, n, d.scenario, d.contextTrack) }
+        insertRows("INSERT INTO dialogue VALUES (?,?,?,?,?,?)", ls.flatMap { l ->
+            l.dialogues.mapIndexed { n, d -> listOf(d.id, l.lesson, n, d.scenario, d.contextTrack, i(d.image)) }
         })
         insertRows("INSERT INTO dialogue_line VALUES (?,?,?,?,?,?)", ls.flatMap { l -> l.dialogues }.flatMap { d ->
             d.lines.mapIndexed { n, ln -> listOf(d.id, n, ln.speaker, ln.textVi, ln.textKm, a(ln.audio)) }

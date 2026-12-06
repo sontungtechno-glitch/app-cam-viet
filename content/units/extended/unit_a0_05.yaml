@@ -26,12 +26,14 @@ lessons:
       - id: dlg_a0_010_01
         scenario: school
         context_track: student
+        image: img_000094
         lines:
           - { speaker: "Lan", text_vi: "Bạn là học sinh à?", text_km: "អ្នកជាសិស្សមែនទេ?", audio: aud_vi_100406_v1 }
           - { speaker: "Sokha", text_vi: "Ừ, mình học lớp mười.", text_km: "អើ ខ្ញុំរៀនថ្នាក់ទីដប់។", audio: aud_vi_100407_v1 }
       - id: dlg_a0_010_02
         scenario: work
         context_track: worker
+        image: img_000095
         lines:
           - { speaker: "Anh Minh", text_vi: "Chị làm nghề gì?", text_km: "តើបងធ្វើការងារអ្វី?", audio: aud_vi_100408_v1 }
           - { speaker: "Vanna", text_vi: "Tôi là nhân viên bán hàng.", text_km: "ខ្ញុំជាបុគ្គលិកលក់ទំនិញ។", audio: aud_vi_100409_v1 }
@@ -84,6 +86,7 @@ lessons:
       - id: dlg_a0_011_01
         scenario: school
         context_track: all
+        image: img_000096
         lines:
           - { speaker: "A", text_vi: "Cái này là gì?", text_km: "នេះជាអ្វី?", audio: aud_vi_100413_v1 }
           - { speaker: "B", text_vi: "Đây là quyển sách tiếng Việt.", text_km: "នេះជាសៀវភៅភាសាវៀតណាម។", audio: aud_vi_100414_v1 }
@@ -128,6 +131,7 @@ lessons:
       - id: dlg_a0_012_01
         scenario: school
         context_track: student
+        image: img_000097
         lines:
           - { speaker: "Cô giáo", text_vi: "Các em đọc bài một.", text_km: "សិស្សៗ អានមេរៀនទីមួយ។", audio: aud_vi_100418_v1 }
           - { speaker: "Sokha", text_vi: "Thưa cô, em không hiểu ạ.", text_km: "អ្នកគ្រូ ខ្ញុំមិនយល់ទេ។", audio: aud_vi_100419_v1 }
@@ -135,6 +139,7 @@ lessons:
       - id: dlg_a0_012_02
         scenario: work
         context_track: worker
+        image: img_000098
         lines:
           - { speaker: "Chị Hoa", text_vi: "Em viết tên vào đây nhé.", text_km: "ប្អូនសរសេរឈ្មោះនៅទីនេះណា។", audio: aud_vi_100421_v1 }
           - { speaker: "Dara", text_vi: "Xin lỗi chị, chị nói chậm thôi ạ.", text_km: "សុំទោសបង សូមបងនិយាយយឺតៗ។", audio: aud_vi_100422_v1 }
