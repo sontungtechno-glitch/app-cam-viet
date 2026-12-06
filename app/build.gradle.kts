@@ -25,6 +25,9 @@ android {
         }
     }
     compileOptions {
+        // minSdk 24 (Android 7): core:domain uses java.nio.file and java.time (API 26) and Stream.toList (API 34).
+        // Desugaring rewrites those calls in every module of the APK, so they also run on Android 7.0-13.
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -44,6 +47,7 @@ android {
 }
 
 dependencies {
+    coreLibraryDesugaring(libs.desugar.jdk.libs.nio)
     implementation(project(":core:designsystem"))
     implementation(project(":core:content"))
     implementation(project(":core:progress"))
