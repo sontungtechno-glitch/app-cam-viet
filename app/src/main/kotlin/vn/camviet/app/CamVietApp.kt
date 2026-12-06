@@ -15,6 +15,9 @@ import kotlinx.coroutines.withContext
 import vn.camviet.app.data.OfflineLearningRepository
 import vn.camviet.app.data.OfflinePracticeRepository
 import vn.camviet.domain.practice.Phrasebook
+import vn.camviet.domain.learning.SpellingBook
+import vn.camviet.domain.learning.SpellingSource
+import vn.camviet.domain.learning.resolve
 import vn.camviet.domain.practice.PracticeRepository
 import vn.camviet.domain.learning.LearningRepository
 import vn.camviet.progress.ProgressRepository
@@ -77,6 +80,22 @@ class CamVietApp : Application() {
             .map { name -> assets.open(name).use { Phrasebook.parse(it.reader().readText()) } }
     }
 
+    /** Đánh vần of the vocabulary, bundled from content/spelling (see :feature:lesson); read once. */
+    private val spellingBook by lazy { assets.open(SPELLING_FILE).use { SpellingBook.parse(it.reader().readText()) } }
+
+    /** Spelling of the vocabulary cards, with clips from the same packs as the lessons. */
+    val spelling: SpellingSource by lazy {
+        SpellingSource { ids ->
+            withContext(Dispatchers.IO) {
+                val book = runCatching { spellingBook }.getOrNull() ?: return@withContext emptyMap()
+                val words = ids.filter { it in book.byVocab }.toSet()
+                if (words.isEmpty()) return@withContext emptyMap()
+                val clips = words.flatMap { id -> book.byVocab.getValue(id).let { w -> w.syllables.flatMap { s -> s.steps.map { it.audio } } + listOfNotNull(w.whole?.audio) } }.toSet()
+                book.resolve(words, practice.audio(clips))
+            }
+        }
+    }
+
     private val progressRepo by lazy { ProgressRepository(progressDb) }
 
     /** Opening progress.db may copy a backup before a migration: never on the main thread. */
@@ -103,6 +122,7 @@ class CamVietApp : Application() {
         /** Fast-follow pack with the male voice (female ships in pack_core). */
         const val MALE_VOICE_PACK = "pack_voice_male"
         const val PHRASEBOOK_PREFIX = "phrasebook_"
+        const val SPELLING_FILE = "spelling.json"
 
         // Sample ID; replaced by the real one via manifest placeholder + BuildConfig at T5-01.
         const val ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"

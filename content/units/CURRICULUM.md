@@ -9,7 +9,7 @@
 
 ## Phương pháp học (2026-12-05, theo định hướng của chủ dự án)
 - Người học là người nước ngoài (người Khmer) **chưa biết gì về tiếng Việt**. Mọi hướng dẫn, giải thích, ghi chú, phản hồi cho người học viết bằng **tiếng Khmer**. Tiếng Việt chỉ là nội dung để học. Các trường `_vi` của giải thích là cho đội làm nội dung.
-- Thứ tự: âm, rồi tiếng (âm tiết), rồi từ, rồi câu, rồi hội thoại. Bắt đầu bằng mục **Phát âm** (`content/pronunciation/`, đánh vần kiểu lớp 1) và **Unit 0**.
+- Thứ tự: âm, rồi tiếng (âm tiết), rồi từ, rồi câu, rồi hội thoại. Bắt đầu bằng **Unit 0** (chữ và âm). Âm đơn được nối vào từ: mỗi thẻ từ vựng có nút **Đánh vần** (`content/spelling/`, đánh vần kiểu lớp 1, người học bấm Play). Không có màn hình Phát âm riêng (PO quyết định 2026-12-06).
 - Mỗi bài theo 4 bước: nghe, nhắc lại, nhận ra, tự dùng. Bài sau dùng lại từ của bài trước. **Cuối mỗi unit có một bài Ôn tập.**
 - Âm thanh **không tự phát**: câu nghe chỉ phát khi người học bấm Play. Lời hướng dẫn của câu nghe bắt đầu bằng "ចុចប៊ូតុងចាក់" (bấm nút phát).
 - Ghi chú từ (`note`) hiện thẳng trên thẻ từ, nên viết bằng tiếng Khmer, có so sánh với âm Khmer khi giúp được.
@@ -60,6 +60,7 @@ Công việc và học tập chi tiết, dịch vụ công (ngân hàng, bưu đ
 - `voc_000001`–`voc_099999`: từ vựng (A0: 000001–000100, A1: 000101–000300; từ 2026-12-05 A0 bổ sung dùng 000301+ vì dải A0 đã hết). Audio từ vựng `aud_vi_<cùng số>_v1`.
 - `aud_vi_100001`+ : audio câu (ví dụ, hội thoại). Mỗi unit một khối 100: unit_a0_01 → 1000xx, a0_02 → 1001xx, … a0_05 → 1004xx. A1: mỗi BÀI một khối 100, les_a1_001 → `1010xx`, les_a1_002 → `1011xx` … les_a1_024 → `1034xx`. Bổ sung 2026-12-05: unit_a0_00 → `1006xx`, les_a0_017 → `1007xx`, les_a0_018 → `1008xx`, les_a1_025 → `1035xx`, les_a1_026 → `1036xx`. Bài Ôn tập chỉ dùng lại audio sẵn có.
 - `aud_vi_200001`+ : clip đánh vần của mục Phát âm (`content/pronunciation/`). Mục này có ID riêng: `prg_nn` (nhóm), `prn_nnnnnn` (từ).
+- `aud_vi_200176`+ : clip đánh vần của từ vựng (`content/spelling/spelling.json`, tạo bằng `python -m audio_factory.spelling`). Chuỗi đọc giống nhau dùng chung một clip, kể cả clip 2000xx và clip từ vựng.
 - `img_000001`–`img_000100`: ảnh A0; `img_000101`+ : ảnh A1 (theo `image_registry.csv` / `images_a1_briefs.csv`).
 - `phr_000001`–`phr_000100`: câu giao tiếp A0; `phr_000101`+ : A1.
 - ID con: `kp_<cấp>_<bài>_<nn>`, `dlg_…`, `q_…` (vd `q_a0_001_02`).
