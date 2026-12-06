@@ -36,6 +36,8 @@ sealed interface ListenScreen {
         /** Null until answered. */
         val response: String? = null,
         val correct: Boolean? = null,
+        /** The learner pressed Play on this question; answers open only after that (no auto-play). */
+        val listened: Boolean = false,
     ) : ListenScreen
     data class Result(val mode: ListenMode, val correct: Int, val total: Int, val newBadges: List<Badge> = emptyList(), val saved: Boolean = false) : ListenScreen
     data class Dialogue(val dialogue: ListenDialogue, val showText: Boolean = true, val autoPlaying: Boolean = false) : ListenScreen
@@ -105,6 +107,7 @@ class ListeningViewModel(
         val s = session ?: return
         val d = _ui.value.screen as? ListenScreen.Drill ?: return
         if (d.response != null) return
+        if (!d.listened && d.question.item.audio.audioId !in _ui.value.unavailableAudio) return
         val ok = s.answer(response) ?: return
         _ui.update { it.copy(screen = d.copy(response = response, correct = ok)) }
         // Hearing the clip again right after the answer ties the sound to the text.
@@ -186,6 +189,10 @@ class ListeningViewModel(
         dialogueJob?.cancel(); dialogueJob = null
         setAutoPlaying(false)
         player.play(ref, if (slow) PlayMode.SLOW else PlayMode.NORMAL)
+        _ui.update { ui ->
+            val d = ui.screen as? ListenScreen.Drill
+            if (d != null && !d.listened && d.question.item.audio.audioId == ref.audioId) ui.copy(screen = d.copy(listened = true)) else ui
+        }
     }
 
     fun stopAudio() {

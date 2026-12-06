@@ -105,7 +105,7 @@ fun StudyScreen(viewModel: StudyViewModel, onExit: () -> Unit, modifier: Modifie
                 StudyTopBar(phase.answeredCount, phase.total, onExit, accent = true)
                 QuizQuestionView(
                     ui = QuizUi(phase.question, phase.answeredCount, phase.total, phase.isRetry, phase.response, phase.correct,
-                        audioAvailable = phase.question.audio?.audioId !in ui.unavailableAudio),
+                        audioAvailable = phase.question.audio?.audioId !in ui.unavailableAudio, mustListenFirst = ui.mustListenFirst),
                     audio = audio,
                     audioActions = actions,
                     onAnswer = viewModel::answer,

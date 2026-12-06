@@ -70,6 +70,7 @@ class StudyViewModelTest {
         while (true) {
             val p = vm.ui.value.phase
             if (p !is StudySession.Phase.Quiz) break
+            p.question.audio?.let { vm.play(it) }
             vm.answer(p.question.correctOptionId!!); vm.next()
         }
         val ui = vm.ui.value
@@ -109,5 +110,34 @@ class StudyViewModelTest {
         vm.toggleSlow()
         vm.play(audio)
         assertEquals(listOf(PlayMode.NORMAL, PlayMode.SLOW), player.played)
+    }
+
+    @Test fun `listening question - no auto-play, answer only after Play`() {
+        var checked = 0
+        // Every word has a clip, so the generator makes listening questions.
+        val voiced = cards.mapIndexed { i, c -> c.copy(audio = AudioRef.single("aud_vi_00000${i + 1}_v1", "pack_core", "audio/01/$i.opus", "x", 1, 900)) }
+        for (seed in 1..30) {
+            val player = FakePlayer()
+            val vm = StudyViewModel(FakeRepo(voiced), player, StudyMode.Lesson("les_a0_001"), random = Random(seed))
+            vm.startQuiz()
+            while (true) {
+                val p = vm.ui.value.phase as? StudySession.Phase.Quiz ?: break
+                val q = p.question
+                if (q.kind.isListening && q.audio != null) {
+                    assertTrue("nothing plays when the question opens", player.played.isEmpty())
+                    assertTrue(vm.ui.value.mustListenFirst)
+                    vm.answer(q.correctOptionId!!)
+                    assertEquals(null, (vm.ui.value.phase as StudySession.Phase.Quiz).response)
+                    vm.togglePlay(q.audio!!)
+                    assertTrue(!vm.ui.value.mustListenFirst)
+                    checked++
+                } else q.audio?.let { vm.play(it) }
+                player.played.clear()
+                vm.answer(q.correctOptionId!!)
+                assertTrue((vm.ui.value.phase as? StudySession.Phase.Quiz)?.answered != false)
+                vm.next()
+            }
+        }
+        assertTrue("a listening question was generated", checked > 0)
     }
 }
