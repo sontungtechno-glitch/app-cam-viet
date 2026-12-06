@@ -55,19 +55,19 @@ vocab:
   - { id: voc_000503, word_vi: "tuần trước", meaning_km: "សប្ដាហ៍មុន", pos: noun, audio: aud_vi_000503_v1, review_status: reviewed_vi }
   - { id: voc_000504, word_vi: "tháng trước", meaning_km: "ខែមុន", pos: noun, audio: aud_vi_000504_v1, review_status: reviewed_vi }
   - { id: voc_000505, word_vi: "năm ngoái", meaning_km: "ឆ្នាំមុន / ឆ្នាំទៅ", pos: noun, audio: aud_vi_000505_v1, review_status: reviewed_vi }
-  - { id: voc_000506, word_vi: "dọn dẹp", meaning_km: "សម្អាត / រៀបចំឱ្យស្អាត", pos: verb, audio: aud_vi_000506_v1, review_status: reviewed_vi }
-  - { id: voc_000507, word_vi: "giặt quần áo", meaning_km: "បោកខោអាវ", pos: verb, audio: aud_vi_000507_v1, review_status: reviewed_vi }
+  - { id: voc_000506, word_vi: "dọn dẹp", meaning_km: "សម្អាត / រៀបចំឱ្យស្អាត", pos: verb, audio: aud_vi_000506_v1, image: img_000506, review_status: reviewed_vi }
+  - { id: voc_000507, word_vi: "giặt quần áo", meaning_km: "បោកខោអាវ", pos: verb, audio: aud_vi_000507_v1, image: img_000507, review_status: reviewed_vi }
   - { id: voc_000508, word_vi: "chưa", meaning_km: "នៅ / មិនទាន់", pos: adverb, note: "… chưa? = …ហើយឬនៅ? ឆ្លើយ៖ Rồi (ហើយ) ឬ Chưa (នៅទេ)។", audio: aud_vi_000508_v1, review_status: reviewed_vi }
   - { id: voc_000509, word_vi: "xong", meaning_km: "រួច / ចប់", pos: verb, note: "làm xong = ធ្វើរួច, ăn xong = ញ៉ាំរួច។", audio: aud_vi_000509_v1, review_status: reviewed_vi }
   - { id: voc_000510, word_vi: "vừa mới", meaning_km: "ទើបតែ", pos: adverb, audio: aud_vi_000510_v1, review_status: reviewed_vi }
-  - { id: voc_000511, word_vi: "bài tập", meaning_km: "លំហាត់", pos: noun, context_track: student, audio: aud_vi_000511_v1, review_status: reviewed_vi }
-  - { id: voc_000512, word_vi: "gửi", meaning_km: "ផ្ញើ", pos: verb, audio: aud_vi_000512_v1, review_status: reviewed_vi }
+  - { id: voc_000511, word_vi: "bài tập", meaning_km: "លំហាត់", pos: noun, context_track: student, audio: aud_vi_000511_v1, image: img_000511, review_status: reviewed_vi }
+  - { id: voc_000512, word_vi: "gửi", meaning_km: "ផ្ញើ", pos: verb, audio: aud_vi_000512_v1, image: img_000512, review_status: reviewed_vi }
   - { id: voc_000513, word_vi: "bao giờ", meaning_km: "ពេលណា", pos: question, note: "នៅចុងប្រយោគ = ពីពេលណា (រឿងកន្លងទៅ)។ នៅដើមប្រយោគ = ពេលណានឹង… (រឿងខាងមុខ)។", audio: aud_vi_000513_v1, review_status: reviewed_vi }
   - { id: voc_000514, word_vi: "lâu", meaning_km: "យូរ", pos: adjective, audio: aud_vi_000514_v1, review_status: reviewed_vi }
-  - { id: voc_000515, word_vi: "chuyến đi", meaning_km: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)", pos: noun, audio: aud_vi_000515_v1, review_status: reviewed_vi }
+  - { id: voc_000515, word_vi: "chuyến đi", meaning_km: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)", pos: noun, audio: aud_vi_000515_v1, image: img_000515, review_status: reviewed_vi }
   - { id: voc_000516, word_vi: "đầu tiên", meaning_km: "ដំបូង", pos: adverb, audio: aud_vi_000516_v1, review_status: reviewed_vi }
   - { id: voc_000517, word_vi: "cuối cùng", meaning_km: "ចុងក្រោយ", pos: adverb, audio: aud_vi_000517_v1, review_status: reviewed_vi }
-  - { id: voc_000518, word_vi: "vui", meaning_km: "សប្បាយ", pos: adjective, audio: aud_vi_000518_v1, review_status: reviewed_vi }
-  - { id: voc_000519, word_vi: "buồn", meaning_km: "ក្រៀមក្រំ / សោកសៅ", pos: adjective, audio: aud_vi_000519_v1, review_status: reviewed_vi }
-  - { id: voc_000520, word_vi: "quê", meaning_km: "ស្រុកកំណើត", pos: noun, note: "về quê = ទៅលេងស្រុកកំណើត។", audio: aud_vi_000520_v1, review_status: reviewed_vi }
-  - { id: voc_000521, word_vi: "chụp ảnh", meaning_km: "ថតរូប", pos: verb, audio: aud_vi_000521_v1, review_status: reviewed_vi }
+  - { id: voc_000518, word_vi: "vui", meaning_km: "សប្បាយ", pos: adjective, audio: aud_vi_000518_v1, image: img_000518, review_status: reviewed_vi }
+  - { id: voc_000519, word_vi: "buồn", meaning_km: "ក្រៀមក្រំ / សោកសៅ", pos: adjective, audio: aud_vi_000519_v1, image: img_000519, review_status: reviewed_vi }
+  - { id: voc_000520, word_vi: "quê", meaning_km: "ស្រុកកំណើត", pos: noun, note: "về quê = ទៅលេងស្រុកកំណើត។", audio: aud_vi_000520_v1, image: img_000520, review_status: reviewed_vi }
+  - { id: voc_000521, word_vi: "chụp ảnh", meaning_km: "ថតរូប", pos: verb, audio: aud_vi_000521_v1, image: img_000521, review_status: reviewed_vi }

@@ -50,23 +50,23 @@ lessons:
     vocab: [voc_000626, voc_000633, voc_000639, voc_000632, voc_000638, voc_000645, voc_000631, voc_000637]
 
 vocab:
-  - { id: voc_000626, word_vi: "khách sạn", meaning_km: "សណ្ឋាគារ", pos: noun, audio: aud_vi_000626_v1, review_status: reviewed_vi }
-  - { id: voc_000627, word_vi: "đặt phòng", meaning_km: "កក់បន្ទប់", pos: verb, audio: aud_vi_000627_v1, review_status: reviewed_vi }
-  - { id: voc_000628, word_vi: "phòng đơn", meaning_km: "បន្ទប់គ្រែមួយ (សម្រាប់មួយនាក់)", pos: noun, audio: aud_vi_000628_v1, review_status: reviewed_vi }
-  - { id: voc_000629, word_vi: "phòng đôi", meaning_km: "បន្ទប់សម្រាប់ពីរនាក់", pos: noun, audio: aud_vi_000629_v1, review_status: reviewed_vi }
-  - { id: voc_000630, word_vi: "đêm", meaning_km: "យប់", pos: noun, audio: aud_vi_000630_v1, review_status: reviewed_vi }
-  - { id: voc_000631, word_vi: "nhận phòng", meaning_km: "ចូលស្នាក់បន្ទប់", pos: verb, audio: aud_vi_000631_v1, review_status: reviewed_vi }
-  - { id: voc_000632, word_vi: "trả phòng", meaning_km: "ចេញពីបន្ទប់ (ប្រគល់បន្ទប់)", pos: verb, audio: aud_vi_000632_v1, review_status: reviewed_vi }
-  - { id: voc_000633, word_vi: "vé", meaning_km: "សំបុត្រ", pos: noun, audio: aud_vi_000633_v1, review_status: reviewed_vi }
-  - { id: voc_000634, word_vi: "tàu hỏa", meaning_km: "រថភ្លើង", pos: noun, audio: aud_vi_000634_v1, review_status: reviewed_vi }
-  - { id: voc_000635, word_vi: "ga", meaning_km: "ស្ថានីយ៍រថភ្លើង", pos: noun, audio: aud_vi_000635_v1, review_status: reviewed_vi }
-  - { id: voc_000636, word_vi: "bến xe", meaning_km: "ចំណតឡានក្រុង (ផ្លូវឆ្ងាយ)", pos: noun, audio: aud_vi_000636_v1, review_status: reviewed_vi }
+  - { id: voc_000626, word_vi: "khách sạn", meaning_km: "សណ្ឋាគារ", pos: noun, audio: aud_vi_000626_v1, image: img_000626, review_status: reviewed_vi }
+  - { id: voc_000627, word_vi: "đặt phòng", meaning_km: "កក់បន្ទប់", pos: verb, audio: aud_vi_000627_v1, image: img_000627, review_status: reviewed_vi }
+  - { id: voc_000628, word_vi: "phòng đơn", meaning_km: "បន្ទប់គ្រែមួយ (សម្រាប់មួយនាក់)", pos: noun, audio: aud_vi_000628_v1, image: img_000628, review_status: reviewed_vi }
+  - { id: voc_000629, word_vi: "phòng đôi", meaning_km: "បន្ទប់សម្រាប់ពីរនាក់", pos: noun, audio: aud_vi_000629_v1, image: img_000629, review_status: reviewed_vi }
+  - { id: voc_000630, word_vi: "đêm", meaning_km: "យប់", pos: noun, audio: aud_vi_000630_v1, image: img_000630, review_status: reviewed_vi }
+  - { id: voc_000631, word_vi: "nhận phòng", meaning_km: "ចូលស្នាក់បន្ទប់", pos: verb, audio: aud_vi_000631_v1, image: img_000631, review_status: reviewed_vi }
+  - { id: voc_000632, word_vi: "trả phòng", meaning_km: "ចេញពីបន្ទប់ (ប្រគល់បន្ទប់)", pos: verb, audio: aud_vi_000632_v1, image: img_000632, review_status: reviewed_vi }
+  - { id: voc_000633, word_vi: "vé", meaning_km: "សំបុត្រ", pos: noun, audio: aud_vi_000633_v1, image: img_000633, review_status: reviewed_vi }
+  - { id: voc_000634, word_vi: "tàu hỏa", meaning_km: "រថភ្លើង", pos: noun, audio: aud_vi_000634_v1, image: img_000634, review_status: reviewed_vi }
+  - { id: voc_000635, word_vi: "ga", meaning_km: "ស្ថានីយ៍រថភ្លើង", pos: noun, audio: aud_vi_000635_v1, image: img_000635, review_status: reviewed_vi }
+  - { id: voc_000636, word_vi: "bến xe", meaning_km: "ចំណតឡានក្រុង (ផ្លូវឆ្ងាយ)", pos: noun, audio: aud_vi_000636_v1, image: img_000636, review_status: reviewed_vi }
   - { id: voc_000637, word_vi: "khứ hồi", meaning_km: "ទៅមក", pos: adjective, note: "vé khứ hồi = សំបុត្រទៅមក; vé một chiều = សំបុត្រមួយផ្លូវ។", audio: aud_vi_000637_v1, review_status: reviewed_vi }
   - { id: voc_000638, word_vi: "một chiều", meaning_km: "មួយផ្លូវ (ទៅតែម្ដង)", pos: adjective, audio: aud_vi_000638_v1, review_status: reviewed_vi }
-  - { id: voc_000639, word_vi: "tham quan", meaning_km: "ទស្សនា (កន្លែងកម្សាន្ត)", pos: verb, audio: aud_vi_000639_v1, review_status: reviewed_vi }
+  - { id: voc_000639, word_vi: "tham quan", meaning_km: "ទស្សនា (កន្លែងកម្សាន្ត)", pos: verb, audio: aud_vi_000639_v1, image: img_000639, review_status: reviewed_vi }
   - { id: voc_000640, word_vi: "nổi tiếng", meaning_km: "ល្បី", pos: adjective, audio: aud_vi_000640_v1, review_status: reviewed_vi }
-  - { id: voc_000641, word_vi: "phong cảnh", meaning_km: "ទេសភាព", pos: noun, audio: aud_vi_000641_v1, review_status: reviewed_vi }
-  - { id: voc_000642, word_vi: "biển", meaning_km: "សមុទ្រ", pos: noun, audio: aud_vi_000642_v1, review_status: reviewed_vi }
-  - { id: voc_000643, word_vi: "núi", meaning_km: "ភ្នំ", pos: noun, audio: aud_vi_000643_v1, review_status: reviewed_vi }
-  - { id: voc_000644, word_vi: "chùa", meaning_km: "វត្ត", pos: noun, audio: aud_vi_000644_v1, review_status: reviewed_vi }
-  - { id: voc_000645, word_vi: "hướng dẫn viên", meaning_km: "មគ្គុទ្ទេសក៍", pos: noun, audio: aud_vi_000645_v1, review_status: reviewed_vi }
+  - { id: voc_000641, word_vi: "phong cảnh", meaning_km: "ទេសភាព", pos: noun, audio: aud_vi_000641_v1, image: img_000641, review_status: reviewed_vi }
+  - { id: voc_000642, word_vi: "biển", meaning_km: "សមុទ្រ", pos: noun, audio: aud_vi_000642_v1, image: img_000642, review_status: reviewed_vi }
+  - { id: voc_000643, word_vi: "núi", meaning_km: "ភ្នំ", pos: noun, audio: aud_vi_000643_v1, image: img_000643, review_status: reviewed_vi }
+  - { id: voc_000644, word_vi: "chùa", meaning_km: "វត្ត", pos: noun, audio: aud_vi_000644_v1, image: img_000644, review_status: reviewed_vi }
+  - { id: voc_000645, word_vi: "hướng dẫn viên", meaning_km: "មគ្គុទ្ទេសក៍", pos: noun, audio: aud_vi_000645_v1, image: img_000645, review_status: reviewed_vi }

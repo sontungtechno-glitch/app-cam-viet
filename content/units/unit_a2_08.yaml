@@ -54,12 +54,12 @@ vocab:
   - { id: voc_000647, word_vi: "nhất", meaning_km: "ជាងគេ / បំផុត", pos: adverb, audio: aud_vi_000647_v1, review_status: reviewed_vi }
   - { id: voc_000648, word_vi: "giống", meaning_km: "ដូច", pos: adjective, note: "giống nhau = ដូចគ្នា។", audio: aud_vi_000648_v1, review_status: reviewed_vi }
   - { id: voc_000649, word_vi: "khác", meaning_km: "ផ្សេង / ខុស", pos: adjective, note: "khác nhau = ខុសគ្នា។", audio: aud_vi_000649_v1, review_status: reviewed_vi }
-  - { id: voc_000650, word_vi: "cao", meaning_km: "ខ្ពស់", pos: adjective, audio: aud_vi_000650_v1, review_status: reviewed_vi }
-  - { id: voc_000651, word_vi: "thấp", meaning_km: "ទាប", pos: adjective, audio: aud_vi_000651_v1, review_status: reviewed_vi }
-  - { id: voc_000652, word_vi: "đông", meaning_km: "មនុស្សច្រើន / កកកុញ", pos: adjective, audio: aud_vi_000652_v1, review_status: reviewed_vi }
-  - { id: voc_000653, word_vi: "nghĩ", meaning_km: "គិត", pos: verb, audio: aud_vi_000653_v1, review_status: reviewed_vi }
+  - { id: voc_000650, word_vi: "cao", meaning_km: "ខ្ពស់", pos: adjective, audio: aud_vi_000650_v1, image: img_000650, review_status: reviewed_vi }
+  - { id: voc_000651, word_vi: "thấp", meaning_km: "ទាប", pos: adjective, audio: aud_vi_000651_v1, image: img_000651, review_status: reviewed_vi }
+  - { id: voc_000652, word_vi: "đông", meaning_km: "មនុស្សច្រើន / កកកុញ", pos: adjective, audio: aud_vi_000652_v1, image: img_000652, review_status: reviewed_vi }
+  - { id: voc_000653, word_vi: "nghĩ", meaning_km: "គិត", pos: verb, audio: aud_vi_000653_v1, image: img_000653, review_status: reviewed_vi }
   - { id: voc_000654, word_vi: "ý kiến", meaning_km: "មតិ / យោបល់", pos: noun, audio: aud_vi_000654_v1, review_status: reviewed_vi }
-  - { id: voc_000655, word_vi: "đồng ý", meaning_km: "យល់ស្រប / យល់ព្រម", pos: verb, audio: aud_vi_000655_v1, review_status: reviewed_vi }
+  - { id: voc_000655, word_vi: "đồng ý", meaning_km: "យល់ស្រប / យល់ព្រម", pos: verb, audio: aud_vi_000655_v1, image: img_000655, review_status: reviewed_vi }
   - { id: voc_000656, word_vi: "theo tôi", meaning_km: "តាមគំនិតខ្ញុំ", pos: phrase, audio: aud_vi_000656_v1, review_status: reviewed_vi }
   - { id: voc_000657, word_vi: "nên", meaning_km: "គួរ", pos: verb, audio: aud_vi_000657_v1, review_status: reviewed_vi }
   - { id: voc_000658, word_vi: "tại sao", meaning_km: "ហេតុអ្វី", pos: question, audio: aud_vi_000658_v1, review_status: reviewed_vi }
@@ -69,5 +69,5 @@ vocab:
   - { id: voc_000662, word_vi: "quen", meaning_km: "ស៊ាំ / ស្គាល់", pos: verb, note: "quen với … = ស៊ាំនឹង…; quen ai = ស្គាល់អ្នកណា។", audio: aud_vi_000662_v1, review_status: reviewed_vi }
   - { id: voc_000663, word_vi: "trước đây", meaning_km: "ពីមុន", pos: adverb, audio: aud_vi_000663_v1, review_status: reviewed_vi }
   - { id: voc_000664, word_vi: "dần dần", meaning_km: "បន្តិចម្ដងៗ", pos: adverb, audio: aud_vi_000664_v1, review_status: reviewed_vi }
-  - { id: voc_000665, word_vi: "nhớ", meaning_km: "នឹក / ចាំ", pos: verb, note: "nhớ nhà = នឹកផ្ទះ; nhớ từ mới = ចាំពាក្យថ្មី។", audio: aud_vi_000665_v1, review_status: reviewed_vi }
+  - { id: voc_000665, word_vi: "nhớ", meaning_km: "នឹក / ចាំ", pos: verb, note: "nhớ nhà = នឹកផ្ទះ; nhớ từ mới = ចាំពាក្យថ្មី។", audio: aud_vi_000665_v1, image: img_000665, review_status: reviewed_vi }
   - { id: voc_000666, word_vi: "thay đổi", meaning_km: "ផ្លាស់ប្ដូរ", pos: verb, audio: aud_vi_000666_v1, review_status: reviewed_vi }

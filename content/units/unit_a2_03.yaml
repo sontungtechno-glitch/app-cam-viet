@@ -51,24 +51,24 @@ lessons:
 
 vocab:
   - { id: voc_000543, word_vi: "môn học", meaning_km: "មុខវិជ្ជា", pos: noun, audio: aud_vi_000543_v1, review_status: reviewed_vi }
-  - { id: voc_000544, word_vi: "toán", meaning_km: "គណិតវិទ្យា", pos: noun, note: "môn toán = មុខវិជ្ជាគណិតវិទ្យា។", audio: aud_vi_000544_v1, review_status: reviewed_vi }
+  - { id: voc_000544, word_vi: "toán", meaning_km: "គណិតវិទ្យា", pos: noun, note: "môn toán = មុខវិជ្ជាគណិតវិទ្យា។", audio: aud_vi_000544_v1, image: img_000544, review_status: reviewed_vi }
   - { id: voc_000545, word_vi: "tiếng Anh", meaning_km: "ភាសាអង់គ្លេស", pos: noun, audio: aud_vi_000545_v1, review_status: reviewed_vi }
-  - { id: voc_000546, word_vi: "lịch sử", meaning_km: "ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ", pos: noun, audio: aud_vi_000546_v1, review_status: reviewed_vi }
-  - { id: voc_000547, word_vi: "thể dục", meaning_km: "អប់រំកាយ / ហាត់ប្រាណ", pos: noun, audio: aud_vi_000547_v1, review_status: reviewed_vi }
-  - { id: voc_000548, word_vi: "khó", meaning_km: "ពិបាក", pos: adjective, audio: aud_vi_000548_v1, review_status: reviewed_vi }
-  - { id: voc_000549, word_vi: "dễ", meaning_km: "ងាយ / ស្រួល", pos: adjective, audio: aud_vi_000549_v1, review_status: reviewed_vi }
+  - { id: voc_000546, word_vi: "lịch sử", meaning_km: "ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ", pos: noun, audio: aud_vi_000546_v1, image: img_000546, review_status: reviewed_vi }
+  - { id: voc_000547, word_vi: "thể dục", meaning_km: "អប់រំកាយ / ហាត់ប្រាណ", pos: noun, audio: aud_vi_000547_v1, image: img_000547, review_status: reviewed_vi }
+  - { id: voc_000548, word_vi: "khó", meaning_km: "ពិបាក", pos: adjective, audio: aud_vi_000548_v1, image: img_000548, review_status: reviewed_vi }
+  - { id: voc_000549, word_vi: "dễ", meaning_km: "ងាយ / ស្រួល", pos: adjective, audio: aud_vi_000549_v1, image: img_000549, review_status: reviewed_vi }
   - { id: voc_000550, word_vi: "khóa học", meaning_km: "វគ្គសិក្សា", pos: noun, context_track: worker, audio: aud_vi_000550_v1, review_status: reviewed_vi }
-  - { id: voc_000551, word_vi: "bài kiểm tra", meaning_km: "តេស្ត / ការប្រឡងតូច", pos: noun, audio: aud_vi_000551_v1, review_status: reviewed_vi }
-  - { id: voc_000552, word_vi: "kỳ thi", meaning_km: "ការប្រឡង", pos: noun, audio: aud_vi_000552_v1, review_status: reviewed_vi }
+  - { id: voc_000551, word_vi: "bài kiểm tra", meaning_km: "តេស្ត / ការប្រឡងតូច", pos: noun, audio: aud_vi_000551_v1, image: img_000551, review_status: reviewed_vi }
+  - { id: voc_000552, word_vi: "kỳ thi", meaning_km: "ការប្រឡង", pos: noun, audio: aud_vi_000552_v1, image: img_000552, review_status: reviewed_vi }
   - { id: voc_000553, word_vi: "điểm", meaning_km: "ពិន្ទុ", pos: noun, note: "នៅវៀតណាម ពិន្ទុពី ០ ដល់ ១០។ ១០ ពិន្ទុ (mười điểm) ខ្ពស់ជាងគេ។", audio: aud_vi_000553_v1, review_status: reviewed_vi }
-  - { id: voc_000554, word_vi: "ôn thi", meaning_km: "រំលឹកមេរៀនត្រៀមប្រឡង", pos: verb, audio: aud_vi_000554_v1, review_status: reviewed_vi }
-  - { id: voc_000555, word_vi: "thi đỗ", meaning_km: "ប្រឡងជាប់", pos: verb, audio: aud_vi_000555_v1, review_status: reviewed_vi }
-  - { id: voc_000556, word_vi: "thi trượt", meaning_km: "ប្រឡងធ្លាក់", pos: verb, audio: aud_vi_000556_v1, review_status: reviewed_vi }
-  - { id: voc_000557, word_vi: "nộp", meaning_km: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)", pos: verb, audio: aud_vi_000557_v1, review_status: reviewed_vi }
-  - { id: voc_000558, word_vi: "hỏi", meaning_km: "សួរ", pos: verb, audio: aud_vi_000558_v1, review_status: reviewed_vi }
-  - { id: voc_000559, word_vi: "trả lời", meaning_km: "ឆ្លើយ", pos: verb, audio: aud_vi_000559_v1, review_status: reviewed_vi }
-  - { id: voc_000560, word_vi: "giải thích", meaning_km: "ពន្យល់", pos: verb, audio: aud_vi_000560_v1, review_status: reviewed_vi }
-  - { id: voc_000561, word_vi: "giúp", meaning_km: "ជួយ", pos: verb, audio: aud_vi_000561_v1, review_status: reviewed_vi }
+  - { id: voc_000554, word_vi: "ôn thi", meaning_km: "រំលឹកមេរៀនត្រៀមប្រឡង", pos: verb, audio: aud_vi_000554_v1, image: img_000554, review_status: reviewed_vi }
+  - { id: voc_000555, word_vi: "thi đỗ", meaning_km: "ប្រឡងជាប់", pos: verb, audio: aud_vi_000555_v1, image: img_000555, review_status: reviewed_vi }
+  - { id: voc_000556, word_vi: "thi trượt", meaning_km: "ប្រឡងធ្លាក់", pos: verb, audio: aud_vi_000556_v1, image: img_000556, review_status: reviewed_vi }
+  - { id: voc_000557, word_vi: "nộp", meaning_km: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)", pos: verb, audio: aud_vi_000557_v1, image: img_000557, review_status: reviewed_vi }
+  - { id: voc_000558, word_vi: "hỏi", meaning_km: "សួរ", pos: verb, audio: aud_vi_000558_v1, image: img_000558, review_status: reviewed_vi }
+  - { id: voc_000559, word_vi: "trả lời", meaning_km: "ឆ្លើយ", pos: verb, audio: aud_vi_000559_v1, image: img_000559, review_status: reviewed_vi }
+  - { id: voc_000560, word_vi: "giải thích", meaning_km: "ពន្យល់", pos: verb, audio: aud_vi_000560_v1, image: img_000560, review_status: reviewed_vi }
+  - { id: voc_000561, word_vi: "giúp", meaning_km: "ជួយ", pos: verb, audio: aud_vi_000561_v1, image: img_000561, review_status: reviewed_vi }
   - { id: voc_000562, word_vi: "nhờ", meaning_km: "ពឹង / សុំឱ្យជួយ", pos: verb, audio: aud_vi_000562_v1, review_status: reviewed_vi }
   - { id: voc_000563, word_vi: "từ", meaning_km: "ពាក្យ", pos: noun, note: "Từ này nghĩa là gì? = ពាក្យនេះមានន័យថាអ្វី?", audio: aud_vi_000563_v1, review_status: reviewed_vi }
   - { id: voc_000564, word_vi: "nghĩa là", meaning_km: "មានន័យថា", pos: phrase, audio: aud_vi_000564_v1, review_status: reviewed_vi }

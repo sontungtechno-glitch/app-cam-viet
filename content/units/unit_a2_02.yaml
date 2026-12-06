@@ -55,19 +55,19 @@ vocab:
   - { id: voc_000524, word_vi: "tuần sau", meaning_km: "សប្ដាហ៍ក្រោយ", pos: noun, audio: aud_vi_000524_v1, review_status: reviewed_vi }
   - { id: voc_000525, word_vi: "tháng sau", meaning_km: "ខែក្រោយ", pos: noun, audio: aud_vi_000525_v1, review_status: reviewed_vi }
   - { id: voc_000526, word_vi: "năm sau", meaning_km: "ឆ្នាំក្រោយ", pos: noun, audio: aud_vi_000526_v1, review_status: reviewed_vi }
-  - { id: voc_000527, word_vi: "kỳ nghỉ", meaning_km: "វិស្សមកាល / ថ្ងៃឈប់សម្រាក", pos: noun, audio: aud_vi_000527_v1, review_status: reviewed_vi }
+  - { id: voc_000527, word_vi: "kỳ nghỉ", meaning_km: "វិស្សមកាល / ថ្ងៃឈប់សម្រាក", pos: noun, audio: aud_vi_000527_v1, image: img_000527, review_status: reviewed_vi }
   - { id: voc_000528, word_vi: "bắt đầu", meaning_km: "ចាប់ផ្ដើម", pos: verb, audio: aud_vi_000528_v1, review_status: reviewed_vi }
   - { id: voc_000529, word_vi: "kết thúc", meaning_km: "បញ្ចប់", pos: verb, audio: aud_vi_000529_v1, review_status: reviewed_vi }
   - { id: voc_000530, word_vi: "định", meaning_km: "គ្រោង / មានបំណង", pos: verb, audio: aud_vi_000530_v1, review_status: reviewed_vi }
-  - { id: voc_000531, word_vi: "kế hoạch", meaning_km: "គម្រោង / ផែនការ", pos: noun, audio: aud_vi_000531_v1, review_status: reviewed_vi }
-  - { id: voc_000532, word_vi: "chuẩn bị", meaning_km: "រៀបចំ / ត្រៀម", pos: verb, audio: aud_vi_000532_v1, review_status: reviewed_vi }
-  - { id: voc_000533, word_vi: "du lịch", meaning_km: "ទេសចរណ៍ / ដើរលេង", pos: noun, note: "đi du lịch = ទៅដើរលេងកម្សាន្ត។", audio: aud_vi_000533_v1, review_status: reviewed_vi }
+  - { id: voc_000531, word_vi: "kế hoạch", meaning_km: "គម្រោង / ផែនការ", pos: noun, audio: aud_vi_000531_v1, image: img_000531, review_status: reviewed_vi }
+  - { id: voc_000532, word_vi: "chuẩn bị", meaning_km: "រៀបចំ / ត្រៀម", pos: verb, audio: aud_vi_000532_v1, image: img_000532, review_status: reviewed_vi }
+  - { id: voc_000533, word_vi: "du lịch", meaning_km: "ទេសចរណ៍ / ដើរលេង", pos: noun, note: "đi du lịch = ទៅដើរលេងកម្សាន្ត។", audio: aud_vi_000533_v1, image: img_000533, review_status: reviewed_vi }
   - { id: voc_000534, word_vi: "có lẽ", meaning_km: "ប្រហែលជា", pos: adverb, audio: aud_vi_000534_v1, review_status: reviewed_vi }
   - { id: voc_000535, word_vi: "chắc chắn", meaning_km: "ប្រាកដ / ច្បាស់", pos: adverb, audio: aud_vi_000535_v1, review_status: reviewed_vi }
-  - { id: voc_000536, word_vi: "ước mơ", meaning_km: "ក្ដីស្រមៃ", pos: noun, audio: aud_vi_000536_v1, review_status: reviewed_vi }
-  - { id: voc_000537, word_vi: "mục tiêu", meaning_km: "គោលដៅ", pos: noun, audio: aud_vi_000537_v1, review_status: reviewed_vi }
+  - { id: voc_000536, word_vi: "ước mơ", meaning_km: "ក្ដីស្រមៃ", pos: noun, audio: aud_vi_000536_v1, image: img_000536, review_status: reviewed_vi }
+  - { id: voc_000537, word_vi: "mục tiêu", meaning_km: "គោលដៅ", pos: noun, audio: aud_vi_000537_v1, image: img_000537, review_status: reviewed_vi }
   - { id: voc_000538, word_vi: "trở thành", meaning_km: "ក្លាយជា", pos: verb, audio: aud_vi_000538_v1, review_status: reviewed_vi }
   - { id: voc_000539, word_vi: "để", meaning_km: "ដើម្បី", pos: conjunction, audio: aud_vi_000539_v1, review_status: reviewed_vi }
-  - { id: voc_000540, word_vi: "cố gắng", meaning_km: "ខិតខំ / ព្យាយាម", pos: verb, note: "Cố gắng lên! = ខិតខំឡើង! (ពាក្យលើកទឹកចិត្ត)។", audio: aud_vi_000540_v1, review_status: reviewed_vi }
-  - { id: voc_000541, word_vi: "giỏi", meaning_km: "ពូកែ / ល្អ", pos: adjective, audio: aud_vi_000541_v1, review_status: reviewed_vi }
+  - { id: voc_000540, word_vi: "cố gắng", meaning_km: "ខិតខំ / ព្យាយាម", pos: verb, note: "Cố gắng lên! = ខិតខំឡើង! (ពាក្យលើកទឹកចិត្ត)។", audio: aud_vi_000540_v1, image: img_000540, review_status: reviewed_vi }
+  - { id: voc_000541, word_vi: "giỏi", meaning_km: "ពូកែ / ល្អ", pos: adjective, audio: aud_vi_000541_v1, image: img_000541, review_status: reviewed_vi }
   - { id: voc_000542, word_vi: "tương lai", meaning_km: "អនាគត", pos: noun, audio: aud_vi_000542_v1, review_status: reviewed_vi }
