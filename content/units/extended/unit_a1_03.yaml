@@ -33,10 +33,12 @@ lessons:
           - { left: "trắng", right: "ស" }
           - { left: "đen", right: "ខ្មៅ" }
           - { left: "vàng", right: "លឿង" }
+        explanation_km: "đỏ = ក្រហម, trắng = ស, đen = ខ្មៅ, vàng = លឿង។"
         context_track: all
         difficulty: 1
       - id: q_a1_007_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Áo này màu ____? (អ្វី)"
         answer: "gì"
         explanation_km: "សួរពណ៌៖ màu gì?"
@@ -79,7 +81,7 @@ lessons:
         difficulty: 1
       - id: q_a1_008_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
         audio: aud_vi_101705_v1
         options: [ { id: a, text: "20.000 đ" }, { id: b, text: "200.000 đ" }, { id: c, text: "2.000 đ" } ]
         answer: [b]
@@ -136,5 +138,171 @@ lessons:
         answer: [a]
         explanation_km: "\"vừa\" = ល្មម ត្រូវខ្នាត។"
         explanation_vi: "\"vừa\" là không to, không nhỏ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_026
+    objectives_vi:
+      - "Nhận ra các tờ tiền Việt Nam và đọc được giá tiền."
+      - "Trả tiền mặt, nhận tiền thừa, hỏi tiền lẻ."
+      - "Trả bằng chuyển khoản hoặc quét mã QR."
+    objectives_km:
+      - "ស្គាល់ក្រដាសប្រាក់វៀតណាម និងអានតម្លៃបាន។"
+      - "បង់សាច់ប្រាក់ ទទួលលុយអាប់ និងសួររកលុយរាយ។"
+      - "បង់ដោយផ្ទេរប្រាក់ ឬស្កេនកូដ QR។"
+    knowledge_points:
+      - id: kp_a1_026_01
+        type: culture
+        explanation_vi: "Tiền Việt Nam là đồng (VND). Tờ tiền thường dùng: 1.000, 2.000, 5.000 (giấy) và 10.000, 20.000, 50.000, 100.000, 200.000, 500.000 (polyme). Tiền xu gần như không dùng. Hai tờ 20.000 (xanh) và 500.000 (xanh) dễ nhầm, hãy nhìn kỹ số."
+        explanation_km: "លុយវៀតណាមហៅថា ដុង (VND)។ ក្រដាសប្រាក់ដែលប្រើញឹកញាប់៖ ១.០០០, ២.០០០, ៥.០០០ (ក្រដាស) និង ១០.០០០, ២០.០០០, ៥០.០០០, ១០០.០០០, ២០០.០០០, ៥០០.០០០ (ប្លាស្ទិក)។ កាក់ស្ទើរតែមិនប្រើទេ។ ក្រដាស ២០.០០០ និង ៥០០.០០០ មានពណ៌ខៀវដូចគ្នា ងាយច្រឡំ ត្រូវមើលលេខឱ្យច្បាស់។"
+        variants:
+          - { context_track: all, example_vi: "mười nghìn, hai mươi nghìn, năm mươi nghìn", example_km: "១០.០០០, ២០.០០០, ៥០.០០០ ដុង", audio: aud_vi_103601_v1 }
+          - { context_track: all, example_vi: "một trăm nghìn, hai trăm nghìn, năm trăm nghìn", example_km: "១០០.០០០, ២០០.០០០, ៥០០.០០០ ដុង", audio: aud_vi_103602_v1 }
+      - id: kp_a1_026_02
+        type: grammar
+        explanation_vi: "Đọc giá: Việt Nam dùng dấu chấm để tách hàng nghìn. 25.000đ = hai mươi lăm nghìn (đồng). 150.000đ = một trăm năm mươi nghìn, nói ngắn là 'trăm rưỡi'. 1.000.000đ = một triệu. Người bán hay bỏ chữ 'đồng' và 'nghìn': 'ba lăm' = 35.000."
+        explanation_km: "អានតម្លៃ៖ វៀតណាមប្រើចំណុច (.) បំបែកខ្ទង់ពាន់។ 25.000đ = hai mươi lăm nghìn (ដុង)។ 150.000đ = một trăm năm mươi nghìn និយាយខ្លីថា 'trăm rưỡi'។ 1.000.000đ = một triệu។ អ្នកលក់ច្រើនមិននិយាយ 'đồng' និង 'nghìn'៖ 'ba lăm' = ៣៥.០០០។"
+        variants:
+          - { context_track: all, example_vi: "Cái này hai mươi lăm nghìn.", example_km: "របស់នេះ ២៥.០០០ ដុង។", audio: aud_vi_103603_v1 }
+          - { context_track: all, example_vi: "Một triệu hai trăm nghìn đồng.", example_km: "១.២០០.០០០ ដុង។", audio: aud_vi_103604_v1 }
+      - id: kp_a1_026_03
+        type: vocab
+        explanation_vi: "Khi trả tiền: Tôi trả tiền mặt. / Tôi chuyển khoản được không? Người bán trả lại tiền thừa. Nếu tờ tiền to quá, người bán hỏi: Em có tiền lẻ không?"
+        explanation_km: "ពេលបង់លុយ៖ Tôi trả tiền mặt. (ខ្ញុំបង់សាច់ប្រាក់) / Tôi chuyển khoản được không? (ខ្ញុំផ្ទេរប្រាក់បានទេ?)។ អ្នកលក់អាប់លុយឱ្យវិញ (trả lại tiền thừa)។ បើក្រដាសធំពេក អ្នកលក់សួរ៖ Em có tiền lẻ không? (ប្អូនមានលុយរាយទេ?)"
+        variants:
+          - { context_track: all, example_vi: "Tôi chuyển khoản được không?", example_km: "ខ្ញុំផ្ទេរប្រាក់បានទេ?", audio: aud_vi_103605_v1 }
+          - { context_track: all, example_vi: "Em có tiền lẻ không?", example_km: "ប្អូនមានលុយរាយទេ?", audio: aud_vi_103606_v1 }
+    dialogues:
+      - id: dlg_a1_026_01
+        scenario: market
+        context_track: all
+        lines:
+          - { speaker: "Sokha", text_vi: "Chị ơi, hết bao nhiêu tiền ạ?", text_km: "បង អស់ប៉ុន្មាន?", audio: aud_vi_103607_v1 }
+          - { speaker: "Người bán", text_vi: "Ba mươi lăm nghìn em ạ.", text_km: "សាមសិបប្រាំពាន់ ប្អូន។", audio: aud_vi_103608_v1 }
+          - { speaker: "Sokha", text_vi: "Em gửi chị năm mươi nghìn.", text_km: "ខ្ញុំហុចឱ្យបង ហាសិបពាន់។", audio: aud_vi_103609_v1 }
+          - { speaker: "Người bán", text_vi: "Chị trả lại em mười lăm nghìn nhé.", text_km: "បងអាប់ឱ្យប្អូន ដប់ប្រាំពាន់។", audio: aud_vi_103610_v1 }
+      - id: dlg_a1_026_02
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Dara", text_vi: "Anh ơi, em chuyển khoản được không?", text_km: "បង ខ្ញុំផ្ទេរប្រាក់បានទេ?", audio: aud_vi_103611_v1 }
+          - { speaker: "Nhân viên", text_vi: "Được em. Em quét mã này nhé.", text_km: "បាន ប្អូន។ ស្កេនកូដនេះ។", audio: aud_vi_103612_v1 }
+          - { speaker: "Dara", text_vi: "Em chuyển rồi ạ.", text_km: "ខ្ញុំផ្ទេររួចហើយ។", audio: aud_vi_103613_v1 }
+    questions:
+      - id: q_a1_026_01
+        type: mcq
+        prompt_km: "តើ '45.000đ' អានដូចម្ដេច?"
+        options: [ { id: a, text: "bốn mươi lăm nghìn" }, { id: b, text: "bốn trăm năm mươi nghìn" }, { id: c, text: "bốn mươi năm nghìn" } ]
+        answer: [a]
+        explanation_km: "45.000 = bốn mươi lăm nghìn។ ចំណុច (.) បំបែកខ្ទង់ពាន់។ ៥ បន្ទាប់ពី mươi អានថា lăm។"
+        explanation_vi: "45.000 = bốn mươi lăm nghìn."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_026_02
+        type: mcq
+        prompt_km: "អ្នកទិញរបស់ ៣៥.០០០ ដុង ហើយឱ្យ ៥០.០០០ ដុង។ តើអ្នកលក់អាប់ប៉ុន្មាន?"
+        options: [ { id: a, text: "mười nghìn" }, { id: b, text: "mười lăm nghìn" }, { id: c, text: "hai mươi lăm nghìn" } ]
+        answer: [b]
+        explanation_km: "៥០.០០០ − ៣៥.០០០ = ១៥.០០០ = mười lăm nghìn (លុយអាប់ = tiền thừa)។"
+        explanation_vi: "Tiền thừa: mười lăm nghìn."
+        context_track: all
+        difficulty: 3
+      - id: q_a1_026_03
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "tiền mặt", right: "សាច់ប្រាក់" }
+          - { left: "tiền lẻ", right: "លុយរាយ" }
+          - { left: "tiền thừa", right: "លុយអាប់" }
+          - { left: "chuyển khoản", right: "ផ្ទេរប្រាក់" }
+        explanation_km: "tiền = លុយ។ tiền mặt = សាច់ប្រាក់, tiền lẻ = លុយរាយ, tiền thừa = លុយអាប់។"
+        explanation_vi: "tiền mặt, tiền lẻ, tiền thừa, chuyển khoản."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_026_04
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំផ្ទេរប្រាក់បានទេ?"
+        tokens: ["chuyển khoản", "Tôi", "được không?"]
+        answer: "Tôi chuyển khoản được không?"
+        explanation_km: "Tôi + chuyển khoản + được không? (បានទេ?)។"
+        explanation_vi: "Tôi chuyển khoản được không?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_029
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_029_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Mua sắm\": Tiền Việt Nam, Màu sắc và quần áo, Hỏi giá, mặc cả, Kích cỡ, đổi hàng. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការទិញទំនិញ\"៖ លុយវៀតណាម, ពណ៌ និងសម្លៀកបំពាក់, សួរតម្លៃ និងតថ្លៃ, ទំហំ និងការប្ដូរទំនិញ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Ba mươi lăm nghìn em ạ.", example_km: "សាមសិបប្រាំពាន់ ប្អូន។", audio: aud_vi_103608_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_029_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000159_v1
+        options: [ { id: a, text: "to" }, { id: b, text: "nhỏ" }, { id: c, text: "chuyển khoản" } ]
+        answer: [a]
+        explanation_km: "\"to\" = ធំ។"
+        explanation_vi: "Ôn lại từ \"to\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000147_v1
+        options: [ { id: a, text: "đen" }, { id: b, text: "siêu thị" }, { id: c, text: "rẻ" } ]
+        answer: [a]
+        explanation_km: "\"đen\" = ខ្មៅ។"
+        explanation_vi: "Ôn lại từ \"đen\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_03
+        type: mcq
+        prompt_km: "តើ \"tờ\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ថោក" }, { id: b, text: "សន្លឹក" }, { id: c, text: "ប្ដូរ" } ]
+        answer: [b]
+        explanation_km: "\"tờ\" = សន្លឹក។"
+        explanation_vi: "Ôn lại từ \"tờ\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_029_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "vừa", right: "ល្មម / ត្រូវខ្នាត" }
+          - { left: "đắt", right: "ថ្លៃ" }
+          - { left: "tiền lẻ", right: "លុយរាយ" }
+          - { left: "tiền thừa", right: "លុយអាប់" }
+        explanation_km: "vừa = ល្មម / ត្រូវខ្នាត, đắt = ថ្លៃ, tiền lẻ = លុយរាយ, tiền thừa = លុយអាប់។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_029_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សាមសិបប្រាំពាន់ ប្អូន។"
+        audio: aud_vi_103608_v1
+        tokens: ["nghìn", "lăm", "ạ.", "em", "Ba", "mươi"]
+        answer: "Ba mươi lăm nghìn em ạ."
+        explanation_km: "Ba mươi lăm nghìn em ạ. = សាមសិបប្រាំពាន់ ប្អូន។"
+        explanation_vi: "Ba mươi lăm nghìn em ạ."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_029_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បង អស់ប៉ុន្មាន?"
+        audio: aud_vi_103607_v1
+        tokens: ["ạ?", "ơi,", "hết bao nhiêu", "Chị", "tiền"]
+        answer: "Chị ơi, hết bao nhiêu tiền ạ?"
+        explanation_km: "Chị ơi, hết bao nhiêu tiền ạ? = បង អស់ប៉ុន្មាន?"
+        explanation_vi: "Chị ơi, hết bao nhiêu tiền ạ?"
         context_track: all
         difficulty: 2

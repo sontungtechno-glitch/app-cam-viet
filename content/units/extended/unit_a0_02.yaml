@@ -30,7 +30,7 @@ lessons:
     questions:
       - id: q_a0_004_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000024_v1
         options: [ { id: a, text: "ba" }, { id: b, text: "bà" }, { id: c, text: "bá" } ]
         answer: [b]
@@ -40,7 +40,7 @@ lessons:
         difficulty: 2
       - id: q_a0_004_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000027_v1
         options: [ { id: a, text: "mẹ" }, { id: b, text: "mẻ" }, { id: c, text: "me" } ]
         answer: [a]
@@ -55,6 +55,7 @@ lessons:
           - { left: "cá", right: "ត្រី" }
           - { left: "mũ", right: "មួក" }
           - { left: "mẹ", right: "ម្ដាយ" }
+        explanation_km: "cá = ត្រី, mũ = មួក, mẹ = ម្ដាយ។"
         context_track: all
         difficulty: 1
 
@@ -82,7 +83,7 @@ lessons:
     questions:
       - id: q_a0_005_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000029_v1
         options: [ { id: a, text: "nhà" }, { id: b, text: "ngà" }, { id: c, text: "na" } ]
         answer: [a]
@@ -96,6 +97,64 @@ lessons:
         options: [ { id: a, text: "cơm" }, { id: b, text: "phở" }, { id: c, text: "sữa" } ]
         answer: [a]
         explanation_km: "\"cơm\" = បាយ។"
-        explanation_vi: "\"cơm\" = បាយ."
+        explanation_vi: "Ôn lại từ \"cơm\"."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_021
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_021_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Phát âm và thanh điệu\": Sáu thanh điệu, Những âm khó. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការបញ្ចេញសំឡេង និងសូរ\"៖ សូរទាំងប្រាំមួយ, សំឡេងពិបាក។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "cơm", example_km: "បាយ", audio: aud_vi_000031_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_021_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000031_v1
+        options: [ { id: a, text: "mẹ" }, { id: b, text: "sữa" }, { id: c, text: "cơm" } ]
+        answer: [c]
+        explanation_km: "\"cơm\" = បាយ។"
+        explanation_vi: "Ôn lại từ \"cơm\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_021_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000026_v1
+        options: [ { id: a, text: "cơm" }, { id: b, text: "cá" }, { id: c, text: "mũ" } ]
+        answer: [c]
+        explanation_km: "\"mũ\" = មួក។"
+        explanation_vi: "Ôn lại từ \"mũ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_021_03
+        type: mcq
+        prompt_km: "តើ \"sữa\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ទឹកដោះគោ" }, { id: b, text: "យាយ / ជីដូន" }, { id: c, text: "ទាំងអស់" } ]
+        answer: [a]
+        explanation_km: "\"sữa\" = ទឹកដោះគោ។"
+        explanation_vi: "Ôn lại từ \"sữa\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_021_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "ngủ", right: "គេង" }
+          - { left: "cả", right: "ទាំងអស់" }
+          - { left: "mẹ", right: "ម្ដាយ" }
+          - { left: "phở", right: "ហ្វើ (គុយទាវវៀតណាម)" }
+        explanation_km: "ngủ = គេង, cả = ទាំងអស់, mẹ = ម្ដាយ, phở = ហ្វើ (គុយទាវវៀតណាម)។"
+        explanation_vi: "Ôn lại từ của unit."
         context_track: all
         difficulty: 1

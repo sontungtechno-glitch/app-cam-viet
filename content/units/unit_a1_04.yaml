@@ -39,13 +39,23 @@ lessons:
     content_version: 1
     vocab: [voc_000181, voc_000182, voc_000183, voc_000184, voc_000185, voc_000186, voc_000187, voc_000188]
 
+  - id: les_a1_030
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000171, voc_000172, voc_000183, voc_000176, voc_000186, voc_000180, voc_000185, voc_000178]
+
 vocab:
   - { id: voc_000167, word_vi: "xe máy", meaning_km: "ម៉ូតូ", pos: noun, audio: aud_vi_000167_v1, image: img_000116, review_status: reviewed_vi }
   - { id: voc_000168, word_vi: "xe đạp", meaning_km: "កង់", pos: noun, audio: aud_vi_000168_v1, image: img_000117, review_status: reviewed_vi }
   - { id: voc_000169, word_vi: "xe buýt", meaning_km: "ឡានក្រុង", pos: noun, audio: aud_vi_000169_v1, image: img_000118, review_status: reviewed_vi }
-  - { id: voc_000170, word_vi: "xe ôm", meaning_km: "ម៉ូតូឌុប", pos: noun, note: "Có thể gọi qua ứng dụng: xe ôm công nghệ", audio: aud_vi_000170_v1, image: img_000119, review_status: reviewed_vi }
+  - { id: voc_000170, word_vi: "xe ôm", meaning_km: "ម៉ូតូឌុប", pos: noun, note: "អាចហៅតាមកម្មវិធីទូរស័ព្ទ៖ xe ôm công nghệ (ម៉ូតូឌុបតាមកម្មវិធី)។", audio: aud_vi_000170_v1, image: img_000119, review_status: reviewed_vi }
   - { id: voc_000171, word_vi: "đi bộ", meaning_km: "ដើរ", pos: verb, audio: aud_vi_000171_v1, review_status: reviewed_vi }
-  - { id: voc_000172, word_vi: "bằng", meaning_km: "ដោយ / ជិះ (មធ្យោបាយ)", pos: preposition, note: "đi bằng xe buýt", audio: aud_vi_000172_v1, review_status: reviewed_vi }
+  - { id: voc_000172, word_vi: "bằng", meaning_km: "ដោយ / ជិះ (មធ្យោបាយ)", pos: preposition, note: "đi bằng xe buýt = ធ្វើដំណើរដោយឡានក្រុង។", audio: aud_vi_000172_v1, review_status: reviewed_vi }
   - { id: voc_000173, word_vi: "mũ bảo hiểm", meaning_km: "មួកសុវត្ថិភាព", pos: noun, audio: aud_vi_000173_v1, image: img_000120, review_status: reviewed_vi }
   - { id: voc_000174, word_vi: "ở đâu?", meaning_km: "នៅឯណា?", pos: question, audio: aud_vi_000174_v1, review_status: reviewed_vi }
   - { id: voc_000175, word_vi: "rẽ trái", meaning_km: "បត់ឆ្វេង", pos: verb, audio: aud_vi_000175_v1, image: img_000121, review_status: reviewed_vi }

@@ -42,7 +42,7 @@ lessons:
     questions:
       - id: q_a0_001_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលត្រូវ"
         audio: aud_vi_000002_v1
         options: [ { id: a, text: "cảm ơn" }, { id: b, text: "tạm biệt" }, { id: c, text: "xin chào" } ]
         answer: [a]
@@ -66,6 +66,7 @@ lessons:
           - { left: "tạm biệt", right: "លាហើយ" }
           - { left: "vâng", right: "បាទ / ចាស" }
           - { left: "không", right: "ទេ" }
+        explanation_km: "tạm biệt = លាហើយ, vâng = បាទ / ចាស, không = ទេ។"
         context_track: all
         difficulty: 1
 
@@ -127,10 +128,11 @@ lessons:
         difficulty: 1
       - id: q_a0_002_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi là người ____. (កម្ពុជា)"
         answer: "Campuchia"
         explanation_km: "\"Campuchia\" = កម្ពុជា។"
-        explanation_vi: "\"Campuchia\" = កម្ពុជា."
+        explanation_vi: "Ôn lại từ \"Campuchia\"."
         context_track: all
         difficulty: 2
 
@@ -171,11 +173,69 @@ lessons:
         difficulty: 1
       - id: q_a0_003_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000017_v1
         options: [ { id: a, text: "សុំទោស" }, { id: b, text: "អរគុណ" }, { id: c, text: "លាហើយ" } ]
         answer: [a]
         explanation_km: "\"Xin lỗi\" = សុំទោស។"
-        explanation_vi: "\"Xin lỗi\" = សុំទោស."
+        explanation_vi: "Ôn lại từ \"Xin lỗi\"."
+        context_track: all
+        difficulty: 1
+
+  - lesson: les_a0_020
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_020_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Chào hỏi\": Xin chào, Giới thiệu bản thân, Lời lịch sự. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការជម្រាបសួរ\"៖ សួស្តី, ណែនាំខ្លួន, ពាក្យគួរសម។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Vâng, không sao.", example_km: "មិនអីទេ។", audio: aud_vi_100023_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_020_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000015_v1
+        options: [ { id: a, text: "rất vui được gặp bạn" }, { id: b, text: "chào anh" }, { id: c, text: "chào chị" } ]
+        answer: [a]
+        explanation_km: "\"rất vui được gặp bạn\" = រីករាយដែលបានជួបអ្នក។"
+        explanation_vi: "Ôn lại từ \"rất vui được gặp bạn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_020_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000020_v1
+        options: [ { id: a, text: "rất vui được gặp bạn" }, { id: b, text: "không sao" }, { id: c, text: "không có gì" } ]
+        answer: [c]
+        explanation_km: "\"không có gì\" = មិនអីទេ (ឆ្លើយតបពាក្យអរគុណ)។"
+        explanation_vi: "Ôn lại từ \"không có gì\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_020_03
+        type: mcq
+        prompt_km: "តើ \"tên\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ជនជាតិកម្ពុជា" }, { id: b, text: "ឈ្មោះ" }, { id: c, text: "សួស្តីប្អូន" } ]
+        answer: [b]
+        explanation_km: "\"tên\" = ឈ្មោះ។"
+        explanation_vi: "Ôn lại từ \"tên\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_020_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "chào chị", right: "ជម្រាបសួរបង (ស្រី)" }
+          - { left: "người Campuchia", right: "ជនជាតិកម្ពុជា" }
+          - { left: "tên bạn là gì?", right: "តើអ្នកឈ្មោះអ្វី?" }
+          - { left: "không sao", right: "មិនអីទេ" }
+        explanation_km: "chào chị = ជម្រាបសួរបង (ស្រី), người Campuchia = ជនជាតិកម្ពុជា, tên bạn là gì? = តើអ្នកឈ្មោះអ្វី?, không sao = មិនអីទេ។"
+        explanation_vi: "Ôn lại từ của unit."
         context_track: all
         difficulty: 1

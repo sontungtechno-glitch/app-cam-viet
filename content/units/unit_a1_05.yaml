@@ -39,6 +39,16 @@ lessons:
     content_version: 1
     vocab: [voc_000203, voc_000204, voc_000205, voc_000206, voc_000207, voc_000208, voc_000209, voc_000210]
 
+  - id: les_a1_031
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000190, voc_000207, voc_000198, voc_000199, voc_000195, voc_000206, voc_000191, voc_000200]
+
 vocab:
   - { id: voc_000189, word_vi: "phòng", meaning_km: "បន្ទប់", pos: noun, audio: aud_vi_000189_v1, review_status: reviewed_vi }
   - { id: voc_000190, word_vi: "phòng ngủ", meaning_km: "បន្ទប់គេង", pos: noun, audio: aud_vi_000190_v1, image: img_000127, review_status: reviewed_vi }

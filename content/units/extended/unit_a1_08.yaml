@@ -93,7 +93,7 @@ lessons:
         difficulty: 2
       - id: q_a1_023_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000262_v1
         options: [ { id: a, text: "ជួបគ្នាពេលក្រោយ" }, { id: b, text: "រីករាយដែលបានជួប" }, { id: c, text: "ខ្ញុំរវល់" } ]
         answer: [a]
@@ -149,10 +149,12 @@ lessons:
           - { left: "gọi điện", right: "ហៅទូរស័ព្ទ" }
           - { left: "nhắn tin", right: "ផ្ញើសារ" }
           - { left: "đợi", right: "រង់ចាំ" }
+        explanation_km: "gọi điện = ហៅទូរស័ព្ទ, nhắn tin = ផ្ញើសារ, đợi = រង់ចាំ។"
         context_track: all
         difficulty: 1
       - id: q_a1_024_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "____, Sokha nghe ạ. (អាឡូ)"
         answer: "A lô"
         explanation_km: "ឆ្លើយទូរស័ព្ទ៖ A lô, … nghe ạ។"

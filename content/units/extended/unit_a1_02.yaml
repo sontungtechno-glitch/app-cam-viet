@@ -27,7 +27,7 @@ lessons:
     questions:
       - id: q_a1_004_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
         audio: aud_vi_000125_v1
         options: [ { id: a, text: "trà đá" }, { id: b, text: "cà phê" }, { id: c, text: "bánh mì" } ]
         answer: [a]
@@ -42,6 +42,7 @@ lessons:
           - { left: "rau", right: "បន្លែ" }
           - { left: "thịt", right: "សាច់" }
           - { left: "gà", right: "មាន់" }
+        explanation_km: "rau = បន្លែ, thịt = សាច់, gà = មាន់។"
         context_track: all
         difficulty: 1
 
@@ -89,6 +90,7 @@ lessons:
         difficulty: 1
       - id: q_a1_005_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Tôi ____ uống trà đá. (ចង់)"
         answer: "muốn"
         explanation_km: "\"muốn\" = ចង់។"
@@ -138,11 +140,89 @@ lessons:
         difficulty: 1
       - id: q_a1_006_02
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
         audio: aud_vi_000138_v1
         options: [ { id: a, text: "អស់ប៉ុន្មាន?" }, { id: b, text: "ញ៉ាំអ្វី?" }, { id: c, text: "ឆ្អែតហើយឬនៅ?" } ]
         answer: [a]
         explanation_km: "\"Hết bao nhiêu?\" = អស់ប៉ុន្មាន?"
         explanation_vi: "\"Hết bao nhiêu?\" hỏi tổng số tiền."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a1_028
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a1_028_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Ăn uống\": Món ăn, đồ uống, Gọi món, Thanh toán. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការហូបចុក\"៖ ម្ហូប និងភេសជ្ជៈ, កុម្ម៉ង់ម្ហូប, គិតលុយ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Con muốn ăn gì?", example_km: "កូនចង់ញ៉ាំអ្វី?", audio: aud_vi_101304_v1 }
+    dialogues: []
+    questions:
+      - id: q_a1_028_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000129_v1
+        options: [ { id: a, text: "gà" }, { id: b, text: "mời" }, { id: c, text: "cho tôi" } ]
+        answer: [a]
+        explanation_km: "\"gà\" = មាន់។"
+        explanation_vi: "Ôn lại từ \"gà\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_028_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000141_v1
+        options: [ { id: a, text: "uống" }, { id: b, text: "no" }, { id: c, text: "gà" } ]
+        answer: [b]
+        explanation_km: "\"no\" = ឆ្អែត។"
+        explanation_vi: "Ôn lại từ \"no\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a1_028_03
+        type: mcq
+        prompt_km: "តើ \"rau\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "បន្លែ" }, { id: b, text: "ចង់" }, { id: c, text: "កាហ្វេ" } ]
+        answer: [a]
+        explanation_km: "\"rau\" = បន្លែ។"
+        explanation_vi: "Ôn lại từ \"rau\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_028_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "cho tôi", right: "សុំ… (ឱ្យខ្ញុំ)" }
+          - { left: "mời", right: "អញ្ជើញ" }
+          - { left: "bún chả", right: "បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ)" }
+          - { left: "tính tiền", right: "គិតលុយ" }
+        explanation_km: "cho tôi = សុំ… (ឱ្យខ្ញុំ), mời = អញ្ជើញ, bún chả = បុនចា (នំបញ្ចុកសាច់អាំងហាណូយ), tính tiền = គិតលុយ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a1_028_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ កូនចង់ញ៉ាំអ្វី?"
+        audio: aud_vi_101304_v1
+        tokens: ["gì?", "muốn", "ăn", "Con"]
+        answer: "Con muốn ăn gì?"
+        explanation_km: "Con muốn ăn gì? = កូនចង់ញ៉ាំអ្វី?"
+        explanation_vi: "Con muốn ăn gì?"
+        context_track: all
+        difficulty: 2
+      - id: q_a1_028_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ញ៉ាំហឹរទេ?"
+        audio: aud_vi_101406_v1
+        tokens: ["không?", "ăn", "cay", "Có"]
+        answer: "Có ăn cay không?"
+        explanation_km: "Có ăn cay không? = ញ៉ាំហឹរទេ?"
+        explanation_vi: "Có ăn cay không?"
         context_track: all
         difficulty: 2

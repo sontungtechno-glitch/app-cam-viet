@@ -21,7 +21,7 @@ lessons:
     questions:
       - id: q_a0_006_01
         type: listen_choose
-        prompt_km: "ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសលេខដែលត្រូវ"
         audio: aud_vi_000039_v1
         options: [ { id: a, text: "6" }, { id: b, text: "7" }, { id: c, text: "8" } ]
         answer: [b]
@@ -84,6 +84,7 @@ lessons:
         difficulty: 1
       - id: q_a0_007_02
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "Bạn học lớp ____? (ប៉ុន្មាន)"
         answer: "mấy"
         explanation_km: "\"lớp mấy\" ព្រោះលេខថ្នាក់ជាលេខតូច។"
@@ -92,9 +93,176 @@ lessons:
         difficulty: 2
       - id: q_a0_007_03
         type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
         prompt_vi: "____ giờ anh đi làm? (ម៉ោងប៉ុន្មាន)"
         answer: "Mấy"
         explanation_km: "សួរម៉ោង ប្រើ \"mấy giờ\"។"
         explanation_vi: "Hỏi giờ dùng \"mấy giờ\"."
         context_track: worker
+        difficulty: 2
+
+  - lesson: les_a0_017
+    objectives_vi:
+      - "Đếm từ 11 đến 100."
+      - "Nhớ 3 cách đọc đặc biệt: mười → mươi, năm → lăm, một → mốt."
+      - "Hỏi và nói tuổi."
+    objectives_km:
+      - "រាប់ពី ១១ ដល់ ១០០។"
+      - "ចងចាំរបៀបអានពិសេស ៣៖ mười → mươi, năm → lăm, một → mốt។"
+      - "សួរ និងប្រាប់អាយុ។"
+    knowledge_points:
+      - id: kp_a0_017_01
+        type: grammar
+        explanation_vi: "Số 11–19: mười + số (mười một, mười hai…). Số 20–90: số + mươi (hai mươi, ba mươi…). Số 100: một trăm. Cách ghép giống tiếng Khmer: ដប់ + មួយ, ម្ភៃ + មួយ."
+        explanation_km: "លេខ ១១–១៩៖ mười + លេខ (mười một, mười hai…)។ លេខ ២០–៩០៖ លេខ + mươi (hai mươi, ba mươi…)។ លេខ ១០០៖ một trăm។ ការផ្គុំស្រដៀងភាសាខ្មែរ៖ ដប់ + មួយ, ម្ភៃ + មួយ។"
+        variants:
+          - { context_track: all, example_vi: "mười một, mười hai, mười ba", example_km: "១១, ១២, ១៣", audio: aud_vi_100701_v1 }
+          - { context_track: all, example_vi: "hai mươi, ba mươi, bốn mươi, năm mươi", example_km: "២០, ៣០, ៤០, ៥០", audio: aud_vi_100702_v1 }
+      - id: kp_a0_017_02
+        type: pronunciation
+        explanation_vi: "3 chỗ đổi cách đọc: (1) từ 20 trở lên, 'mười' đọc là 'mươi' (thanh ngang); (2) sau mười/mươi, số 5 đọc là 'lăm' (15 = mười lăm, 25 = hai mươi lăm); (3) sau mươi, số 1 đọc là 'mốt' (21 = hai mươi mốt). Số 4 sau mươi thường đọc là 'tư' (24 = hai mươi tư)."
+        explanation_km: "មាន ៣ កន្លែងដែលអានខុសពីធម្មតា៖ (១) ពី ២០ ឡើងទៅ 'mười' អានថា 'mươi' (សូរស្មើ); (២) បន្ទាប់ពី mười/mươi លេខ ៥ អានថា 'lăm' (១៥ = mười lăm, ២៥ = hai mươi lăm); (៣) បន្ទាប់ពី mươi លេខ ១ អានថា 'mốt' (២១ = hai mươi mốt)។ លេខ ៤ បន្ទាប់ពី mươi ច្រើនអានថា 'tư' (២៤ = hai mươi tư)។"
+        variants:
+          - { context_track: all, example_vi: "mười lăm, hai mươi lăm", example_km: "១៥, ២៥", audio: aud_vi_100703_v1 }
+          - { context_track: all, example_vi: "hai mươi mốt, hai mươi tư", example_km: "២១, ២៤", audio: aud_vi_100704_v1 }
+      - id: kp_a0_017_03
+        type: vocab
+        explanation_vi: "Số điện thoại đọc từng số một: 0912 345 678 = không chín một hai, ba bốn năm, sáu bảy tám. Số 0 đọc là 'không'."
+        explanation_km: "លេខទូរស័ព្ទ អានលេខម្ដងមួយៗ៖ 0912 345 678 = không chín một hai, ba bốn năm, sáu bảy tám។ លេខ ០ អានថា 'không'។ សម្គាល់៖ ក្នុងលេខទូរស័ព្ទ ៥ អានថា năm ធម្មតា។"
+        variants:
+          - { context_track: all, example_vi: "không chín một hai, ba bốn năm, sáu bảy tám", example_km: "0912 345 678", audio: aud_vi_100705_v1 }
+    dialogues:
+      - id: dlg_a0_017_01
+        scenario: school
+        context_track: student
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn bao nhiêu tuổi?", text_km: "តើអ្នកអាយុប៉ុន្មាន?", audio: aud_vi_100706_v1 }
+          - { speaker: "Sokha", text_vi: "Tôi mười lăm tuổi. Còn bạn?", text_km: "ខ្ញុំអាយុដប់ប្រាំឆ្នាំ។ ចុះអ្នកវិញ?", audio: aud_vi_100707_v1 }
+          - { speaker: "Lan", text_vi: "Tôi mười sáu tuổi.", text_km: "ខ្ញុំអាយុដប់ប្រាំមួយឆ្នាំ។", audio: aud_vi_100708_v1 }
+      - id: dlg_a0_017_02
+        scenario: work
+        context_track: worker
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Em bao nhiêu tuổi?", text_km: "ប្អូនអាយុប៉ុន្មាន?", audio: aud_vi_100709_v1 }
+          - { speaker: "Dara", text_vi: "Em hai mươi tư tuổi ạ.", text_km: "ខ្ញុំអាយុម្ភៃបួនឆ្នាំ។", audio: aud_vi_100710_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Số điện thoại của em là gì?", text_km: "លេខទូរស័ព្ទរបស់ប្អូនលេខប៉ុន្មាន?", audio: aud_vi_100711_v1 }
+          - { speaker: "Dara", text_vi: "Không chín một hai, ba bốn năm, sáu bảy tám ạ.", text_km: "០៩១២ ៣៤៥ ៦៧៨។", audio: aud_vi_100705_v1 }
+    questions:
+      - id: q_a0_017_01
+        type: mcq
+        prompt_km: "តើលេខ ២៥ អានដូចម្ដេច?"
+        options: [ { id: a, text: "hai mươi năm" }, { id: b, text: "hai mươi lăm" }, { id: c, text: "hai mười lăm" } ]
+        answer: [b]
+        explanation_km: "២០ = hai mươi, ហើយ ៥ បន្ទាប់ពី mươi អានថា lăm៖ hai mươi lăm។"
+        explanation_vi: "25 = hai mươi lăm."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_017_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសលេខដែលអ្នកឮ"
+        audio: aud_vi_000301_v1
+        options: [ { id: a, text: "21" }, { id: b, text: "12" }, { id: c, text: "11" } ]
+        answer: [a]
+        explanation_km: "hai mươi mốt = ២១។ mốt = មួយ (បន្ទាប់ពី mươi)។"
+        explanation_vi: "hai mươi mốt = 21."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_017_03
+        type: match
+        prompt_km: "ផ្គូផ្គងលេខ"
+        pairs:
+          - { left: "mười một", right: "11" }
+          - { left: "hai mươi", right: "20" }
+          - { left: "năm mươi", right: "50" }
+          - { left: "một trăm", right: "100" }
+        explanation_km: "mười = ១០, mươi = ដប់ (ពី ២០ ឡើងទៅ), trăm = រយ។"
+        explanation_vi: "mười, mươi, trăm."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_017_04
+        type: order_words
+        prompt_km: "រៀបពាក្យឱ្យត្រូវ៖ តើអ្នកអាយុប៉ុន្មាន?"
+        tokens: ["tuổi?", "Bạn", "bao nhiêu"]
+        answer: "Bạn bao nhiêu tuổi?"
+        explanation_km: "ភាសាវៀតណាមដាក់ bao nhiêu (ប៉ុន្មាន) នៅមុខ tuổi (អាយុ)។"
+        explanation_vi: "Bạn + bao nhiêu + tuổi?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a0_022
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a0_022_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Số đếm\": Số từ 1 đến 10, Số từ 11 đến 100, Hỏi số lượng và giá. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"លេខ\"៖ លេខ ១ ដល់ ១០, លេខ ១១ ដល់ ១០០, សួរចំនួន និងតម្លៃ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Chị ơi, cái này bao nhiêu tiền?", example_km: "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?", audio: aud_vi_100206_v1 }
+    dialogues: []
+    questions:
+      - id: q_a0_022_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000034_v1
+        options: [ { id: a, text: "một" }, { id: b, text: "hai" }, { id: c, text: "tuổi" } ]
+        answer: [a]
+        explanation_km: "\"một\" = មួយ។"
+        explanation_vi: "Ôn lại từ \"một\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000304_v1
+        options: [ { id: a, text: "một trăm" }, { id: b, text: "bảy" }, { id: c, text: "số điện thoại" } ]
+        answer: [a]
+        explanation_km: "\"một trăm\" = មួយរយ។"
+        explanation_vi: "Ôn lại từ \"một trăm\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_03
+        type: mcq
+        prompt_km: "តើ \"tuổi\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ម្ភៃបួន" }, { id: b, text: "ប៉ុន្មាន" }, { id: c, text: "អាយុ" } ]
+        answer: [c]
+        explanation_km: "\"tuổi\" = អាយុ។"
+        explanation_vi: "Ôn lại từ \"tuổi\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_022_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "hai mươi mốt", right: "ម្ភៃមួយ" }
+          - { left: "tiền", right: "លុយ" }
+          - { left: "số điện thoại", right: "លេខទូរស័ព្ទ" }
+          - { left: "mười một", right: "ដប់មួយ" }
+        explanation_km: "hai mươi mốt = ម្ភៃមួយ, tiền = លុយ, số điện thoại = លេខទូរស័ព្ទ, mười một = ដប់មួយ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a0_022_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បងស្រី របស់នេះថ្លៃប៉ុន្មាន?"
+        audio: aud_vi_100206_v1
+        tokens: ["Chị", "cái", "này", "tiền?", "bao nhiêu", "ơi,"]
+        answer: "Chị ơi, cái này bao nhiêu tiền?"
+        explanation_km: "Chị ơi, cái này bao nhiêu tiền? = បងស្រី របស់នេះថ្លៃប៉ុន្មាន?"
+        explanation_vi: "Chị ơi, cái này bao nhiêu tiền?"
+        context_track: all
+        difficulty: 2
+      - id: q_a0_022_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ អរគុណបង។"
+        audio: aud_vi_100208_v1
+        tokens: ["chị.", "cảm ơn", "Vâng,"]
+        answer: "Vâng, cảm ơn chị."
+        explanation_km: "Vâng, cảm ơn chị. = អរគុណបង។"
+        explanation_vi: "Vâng, cảm ơn chị."
+        context_track: all
         difficulty: 2
