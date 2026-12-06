@@ -1,0 +1,571 @@
+{
+ "version": 1,
+ "level": "lvl_a2",
+ "review": {
+  "vi": "approved",
+  "km": "draft_needs_native_review"
+ },
+ "note": "Câu giao tiếp A2: mỗi unit một tình huống. Câu có \"lesson\" dùng lại audio của bài học; câu mới dùng audio aud_vi_1064xx (tools/audio-factory/approvals/vi_phrasebook_a2.csv).",
+ "situations": [
+  {
+   "id": "a2_past",
+   "title_vi": "Kể chuyện đã qua",
+   "title_km": "និទានរឿងដែលកន្លងផុតទៅ",
+   "icon": "review",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000201",
+     "vi": "Hôm qua bạn làm gì?",
+     "km": "ម្សិលមិញអ្នកធ្វើអ្វី?",
+     "audio": "aud_vi_104005_v1",
+     "lesson": "les_a2_001"
+    },
+    {
+     "id": "phr_000202",
+     "vi": "Bạn ăn cơm chưa? – Rồi, mình vừa mới ăn xong.",
+     "km": "អ្នកញ៉ាំបាយហើយឬនៅ? – ហើយ ខ្ញុំទើបតែញ៉ាំរួច។",
+     "audio": "aud_vi_104101_v1",
+     "lesson": "les_a2_002"
+    },
+    {
+     "id": "phr_000203",
+     "vi": "Bạn đến Việt Nam bao giờ? – Mình đến tháng trước.",
+     "km": "អ្នកមកដល់វៀតណាមពីពេលណា? – ខ្ញុំមកដល់កាលពីខែមុន។",
+     "audio": "aud_vi_104104_v1",
+     "lesson": "les_a2_002"
+    },
+    {
+     "id": "phr_000204",
+     "vi": "Chuyến đi có vui không?",
+     "km": "ដំណើរសប្បាយទេ?",
+     "audio": "aud_vi_104206_v1",
+     "lesson": "les_a2_003"
+    },
+    {
+     "id": "phr_000205",
+     "vi": "Vui lắm ạ! Em chụp rất nhiều ảnh.",
+     "km": "សប្បាយណាស់! ខ្ញុំថតរូបច្រើនណាស់។",
+     "audio": "aud_vi_104207_v1",
+     "lesson": "les_a2_003"
+    },
+    {
+     "id": "phr_000206",
+     "vi": "Em làm bài tập chưa? – Dạ, em làm xong rồi ạ.",
+     "km": "ប្អូនធ្វើលំហាត់ហើយឬនៅ? – បាទ/ចាស ខ្ញុំធ្វើរួចហើយ។",
+     "audio": "aud_vi_104102_v1",
+     "context_track": "student",
+     "lesson": "les_a2_002"
+    },
+    {
+     "id": "phr_000207",
+     "vi": "Anh gửi báo cáo chưa? – Chưa, chiều nay tôi gửi.",
+     "km": "បងផ្ញើរបាយការណ៍ហើយឬនៅ? – នៅទេ រសៀលនេះខ្ញុំផ្ញើ។",
+     "audio": "aud_vi_104103_v1",
+     "context_track": "worker",
+     "lesson": "les_a2_002"
+    },
+    {
+     "id": "phr_000208",
+     "vi": "Lâu rồi không gặp! Dạo này bạn thế nào?",
+     "km": "យូរហើយមិនបានជួបគ្នា! ថ្មីៗនេះអ្នកសុខសប្បាយទេ?",
+     "audio": "aud_vi_106401_v1",
+     "note_vi": "Câu chào khi lâu ngày mới gặp lại.",
+     "note_km": "ពាក្យស្វាគមន៍ ពេលយូរៗទើបបានជួបគ្នាវិញ។"
+    },
+    {
+     "id": "phr_000209",
+     "vi": "Cuối tuần trước bạn đã đi đâu?",
+     "km": "ចុងសប្ដាហ៍មុន អ្នកបានទៅណា?",
+     "audio": "aud_vi_106402_v1"
+    }
+   ]
+  },
+  {
+   "id": "a2_plans",
+   "title_vi": "Kế hoạch, ước mơ",
+   "title_km": "គម្រោង និងក្ដីស្រមៃ",
+   "icon": "sprout",
+   "tone": "green",
+   "phrases": [
+    {
+     "id": "phr_000210",
+     "vi": "Sắp đến kỳ nghỉ rồi. Em sẽ làm gì?",
+     "km": "ជិតដល់វិស្សមកាលហើយ។ ប្អូននឹងធ្វើអ្វី?",
+     "audio": "aud_vi_104305_v1",
+     "lesson": "les_a2_004"
+    },
+    {
+     "id": "phr_000211",
+     "vi": "Bao giờ em đi?",
+     "km": "ពេលណាប្អូនទៅ?",
+     "audio": "aud_vi_104307_v1",
+     "lesson": "les_a2_004"
+    },
+    {
+     "id": "phr_000212",
+     "vi": "Cuối tuần này tôi định đi du lịch Hạ Long.",
+     "km": "ចុងសប្ដាហ៍នេះខ្ញុំគ្រោងទៅដើរលេង Hạ Long។",
+     "audio": "aud_vi_104401_v1",
+     "lesson": "les_a2_005"
+    },
+    {
+     "id": "phr_000213",
+     "vi": "Con có kế hoạch gì cho kỳ nghỉ không?",
+     "km": "កូនមានគម្រោងអ្វីសម្រាប់វិស្សមកាលទេ?",
+     "audio": "aud_vi_104404_v1",
+     "lesson": "les_a2_005"
+    },
+    {
+     "id": "phr_000214",
+     "vi": "Ước mơ của em là gì?",
+     "km": "ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?",
+     "audio": "aud_vi_104504_v1",
+     "lesson": "les_a2_006"
+    },
+    {
+     "id": "phr_000215",
+     "vi": "Tôi học tiếng Việt để nói chuyện với bạn bè Việt Nam.",
+     "km": "ខ្ញុំរៀនភាសាវៀតណាម ដើម្បីនិយាយជាមួយមិត្តភក្ដិវៀតណាម។",
+     "audio": "aud_vi_104501_v1",
+     "lesson": "les_a2_006"
+    },
+    {
+     "id": "phr_000216",
+     "vi": "Ước mơ rất đẹp. Em cố gắng lên nhé!",
+     "km": "ក្ដីស្រមៃល្អណាស់។ ខិតខំឡើងណា!",
+     "audio": "aud_vi_104506_v1",
+     "lesson": "les_a2_006"
+    },
+    {
+     "id": "phr_000217",
+     "vi": "Năm sau bạn sẽ làm gì?",
+     "km": "ឆ្នាំក្រោយ អ្នកនឹងធ្វើអ្វី?",
+     "audio": "aud_vi_106403_v1"
+    },
+    {
+     "id": "phr_000218",
+     "vi": "Chúc bạn thành công!",
+     "km": "សូមជូនពរឱ្យអ្នកទទួលបានជោគជ័យ!",
+     "audio": "aud_vi_106404_v1",
+     "note_vi": "Nói khi bạn bè bắt đầu việc mới hoặc sắp thi.",
+     "note_km": "និយាយពេលមិត្តចាប់ផ្ដើមការងារថ្មី ឬជិតប្រឡង។"
+    }
+   ]
+  },
+  {
+   "id": "a2_study",
+   "title_vi": "Ở lớp học",
+   "title_km": "នៅក្នុងថ្នាក់រៀន",
+   "icon": "school",
+   "tone": "teal",
+   "phrases": [
+    {
+     "id": "phr_000219",
+     "vi": "Bạn thích môn gì nhất?",
+     "km": "អ្នកចូលចិត្តមុខវិជ្ជាអ្វីជាងគេ?",
+     "audio": "aud_vi_104605_v1",
+     "lesson": "les_a2_007"
+    },
+    {
+     "id": "phr_000220",
+     "vi": "Từ này nghĩa là gì?",
+     "km": "ពាក្យនេះមានន័យថាអ្វី?",
+     "audio": "aud_vi_104801_v1",
+     "lesson": "les_a2_009"
+    },
+    {
+     "id": "phr_000221",
+     "vi": "Cô ơi, cô giải thích lại giúp em được không ạ?",
+     "km": "អ្នកគ្រូ សូមពន្យល់ម្ដងទៀតឱ្យខ្ញុំបានទេ?",
+     "audio": "aud_vi_104802_v1",
+     "context_track": "student",
+     "lesson": "les_a2_009"
+    },
+    {
+     "id": "phr_000222",
+     "vi": "Không khó đâu. Mình sẽ giúp bạn.",
+     "km": "មិនពិបាកទេ។ ខ្ញុំនឹងជួយអ្នក។",
+     "audio": "aud_vi_104608_v1",
+     "lesson": "les_a2_007"
+    },
+    {
+     "id": "phr_000223",
+     "vi": "À, mình hiểu rồi. Cảm ơn bạn nhé!",
+     "km": "អូ ខ្ញុំយល់ហើយ។ អរគុណណា!",
+     "audio": "aud_vi_104808_v1",
+     "lesson": "les_a2_009"
+    },
+    {
+     "id": "phr_000224",
+     "vi": "Tuần sau có kỳ thi, tôi phải ôn thi.",
+     "km": "សប្ដាហ៍ក្រោយមានការប្រឡង ខ្ញុំត្រូវរំលឹកមេរៀន។",
+     "audio": "aud_vi_104701_v1",
+     "lesson": "les_a2_008"
+    },
+    {
+     "id": "phr_000225",
+     "vi": "Bạn viết từ này giúp mình được không?",
+     "km": "អ្នកជួយសរសេរពាក្យនេះឱ្យខ្ញុំបានទេ?",
+     "audio": "aud_vi_106405_v1",
+     "note_vi": "Khi nghe mà chưa biết viết thế nào.",
+     "note_km": "ពេលស្ដាប់ឮ តែមិនទាន់ដឹងថាសរសេរយ៉ាងម៉េច។"
+    },
+    {
+     "id": "phr_000226",
+     "vi": "Cô ơi, em nộp bài muộn một ngày được không ạ?",
+     "km": "អ្នកគ្រូ ខ្ញុំសុំប្រគល់លំហាត់យឺតមួយថ្ងៃបានទេ?",
+     "audio": "aud_vi_106406_v1",
+     "context_track": "student"
+    }
+   ]
+  },
+  {
+   "id": "a2_work",
+   "title_vi": "Ở chỗ làm",
+   "title_km": "នៅកន្លែងធ្វើការ",
+   "icon": "briefcase",
+   "tone": "indigo",
+   "phrases": [
+    {
+     "id": "phr_000227",
+     "vi": "Em chào chị. Em rất vui được làm việc với chị.",
+     "km": "ជម្រាបសួរបង។ ខ្ញុំរីករាយណាស់ដែលបានធ្វើការជាមួយបង។",
+     "audio": "aud_vi_104907_v1",
+     "lesson": "les_a2_010"
+    },
+    {
+     "id": "phr_000228",
+     "vi": "Có gì không hiểu thì em cứ hỏi chị nhé.",
+     "km": "មានអ្វីមិនយល់ ប្អូនសួរបងបានណា។",
+     "audio": "aud_vi_104908_v1",
+     "lesson": "les_a2_010"
+    },
+    {
+     "id": "phr_000229",
+     "vi": "Xin lỗi, tôi đến muộn mười phút.",
+     "km": "សុំទោស ខ្ញុំមកយឺតដប់នាទី។",
+     "audio": "aud_vi_105001_v1",
+     "lesson": "les_a2_011"
+    },
+    {
+     "id": "phr_000230",
+     "vi": "Vâng ạ. Bao giờ anh cần ạ?",
+     "km": "បាទ។ បងត្រូវការនៅពេលណា?",
+     "audio": "aud_vi_105005_v1",
+     "context_track": "worker",
+     "lesson": "les_a2_011"
+    },
+    {
+     "id": "phr_000231",
+     "vi": "Kịp ạ. Em làm xong sẽ báo cáo anh.",
+     "km": "ទាន់។ ខ្ញុំធ្វើរួចនឹងរាយការណ៍ប្រាប់បង។",
+     "audio": "aud_vi_105007_v1",
+     "context_track": "worker",
+     "lesson": "les_a2_011"
+    },
+    {
+     "id": "phr_000232",
+     "vi": "Hôm nay tôi phải tăng ca đến tám giờ tối.",
+     "km": "ថ្ងៃនេះខ្ញុំត្រូវធ្វើការថែមម៉ោងដល់ម៉ោងប្រាំបីយប់។",
+     "audio": "aud_vi_104903_v1",
+     "context_track": "worker",
+     "lesson": "les_a2_010"
+    },
+    {
+     "id": "phr_000233",
+     "vi": "Em có thể làm buổi tối và cuối tuần ạ.",
+     "km": "ខ្ញុំអាចធ្វើការនៅពេលល្ងាច និងចុងសប្ដាហ៍។",
+     "audio": "aud_vi_105107_v1",
+     "lesson": "les_a2_012"
+    },
+    {
+     "id": "phr_000234",
+     "vi": "Ngày mai em xin nghỉ một ngày được không ạ?",
+     "km": "ថ្ងៃស្អែក ខ្ញុំសុំច្បាប់ឈប់មួយថ្ងៃបានទេ?",
+     "audio": "aud_vi_106407_v1",
+     "context_track": "worker",
+     "note_vi": "\"Xin nghỉ\" = xin phép không đi làm.",
+     "note_km": "\"Xin nghỉ\" = សុំច្បាប់មិនមកធ្វើការ។"
+    },
+    {
+     "id": "phr_000235",
+     "vi": "Em chưa làm xong, em cần thêm thời gian ạ.",
+     "km": "ខ្ញុំមិនទាន់ធ្វើរួចទេ ខ្ញុំត្រូវការពេលបន្ថែម។",
+     "audio": "aud_vi_106408_v1",
+     "context_track": "worker"
+    }
+   ]
+  },
+  {
+   "id": "a2_bank_post",
+   "title_vi": "Ngân hàng, bưu điện",
+   "title_km": "ធនាគារ និងប្រៃសណីយ៍",
+   "icon": "basket",
+   "tone": "gold",
+   "phrases": [
+    {
+     "id": "phr_000236",
+     "vi": "Tôi muốn mở tài khoản ngân hàng.",
+     "km": "ខ្ញុំចង់បើកគណនីធនាគារ។",
+     "audio": "aud_vi_105201_v1",
+     "lesson": "les_a2_013"
+    },
+    {
+     "id": "phr_000237",
+     "vi": "Đây ạ. Bao lâu thì có thẻ?",
+     "km": "នេះ។ យូរប៉ុណ្ណាទើបបានកាត?",
+     "audio": "aud_vi_105208_v1",
+     "lesson": "les_a2_013"
+    },
+    {
+     "id": "phr_000238",
+     "vi": "Tôi muốn gửi bưu kiện này về Campuchia.",
+     "km": "ខ្ញុំចង់ផ្ញើកញ្ចប់នេះទៅកម្ពុជា។",
+     "audio": "aud_vi_105301_v1",
+     "lesson": "les_a2_014"
+    },
+    {
+     "id": "phr_000239",
+     "vi": "Phí gửi bao nhiêu ạ?",
+     "km": "ថ្លៃផ្ញើប៉ុន្មាន?",
+     "audio": "aud_vi_105306_v1",
+     "lesson": "les_a2_014"
+    },
+    {
+     "id": "phr_000240",
+     "vi": "Đúng rồi. Anh đến đâu rồi ạ?",
+     "km": "ត្រូវហើយ។ បងមកដល់ណាហើយ?",
+     "audio": "aud_vi_105405_v1",
+     "lesson": "les_a2_015"
+    },
+    {
+     "id": "phr_000241",
+     "vi": "Anh chờ một chút, em xuống nhận ngay.",
+     "km": "បងចាំបន្តិច ខ្ញុំចុះទៅទទួលភ្លាម។",
+     "audio": "aud_vi_105407_v1",
+     "lesson": "les_a2_015"
+    },
+    {
+     "id": "phr_000242",
+     "vi": "Tôi muốn rút tiền.",
+     "km": "ខ្ញុំចង់ដកប្រាក់។",
+     "audio": "aud_vi_106409_v1",
+     "note_vi": "\"Rút tiền\" = lấy tiền ra; \"gửi tiền\" = cho tiền vào tài khoản.",
+     "note_km": "\"Rút tiền\" = ដកប្រាក់ចេញ, \"gửi tiền\" = ដាក់ប្រាក់ចូលគណនី។"
+    },
+    {
+     "id": "phr_000243",
+     "vi": "Mấy ngày thì đến nơi ạ?",
+     "km": "ប៉ុន្មានថ្ងៃទើបដល់?",
+     "audio": "aud_vi_106410_v1"
+    }
+   ]
+  },
+  {
+   "id": "a2_papers",
+   "title_vi": "Giấy tờ, thủ tục",
+   "title_km": "ឯកសារ និងនីតិវិធី",
+   "icon": "book",
+   "tone": "plum",
+   "phrases": [
+    {
+     "id": "phr_000244",
+     "vi": "Dạ, chỗ này viết gì ạ?",
+     "km": "ចាស កន្លែងនេះសរសេរអ្វី?",
+     "audio": "aud_vi_105506_v1",
+     "lesson": "les_a2_016"
+    },
+    {
+     "id": "phr_000245",
+     "vi": "Em viết xong rồi. Em ký ở đâu ạ?",
+     "km": "ខ្ញុំសរសេររួចហើយ។ ខ្ញុំចុះហត្ថលេខានៅឯណា?",
+     "audio": "aud_vi_105508_v1",
+     "lesson": "les_a2_016"
+    },
+    {
+     "id": "phr_000246",
+     "vi": "Quốc tịch của tôi là Campuchia.",
+     "km": "សញ្ជាតិរបស់ខ្ញុំគឺកម្ពុជា។",
+     "audio": "aud_vi_105501_v1",
+     "lesson": "les_a2_016"
+    },
+    {
+     "id": "phr_000247",
+     "vi": "Chào chị, em muốn gia hạn thị thực ạ.",
+     "km": "ជម្រាបសួរបង ខ្ញុំចង់បន្តទិដ្ឋាការ។",
+     "audio": "aud_vi_105604_v1",
+     "lesson": "les_a2_017"
+    },
+    {
+     "id": "phr_000248",
+     "vi": "Làm thủ tục này cần những giấy tờ gì?",
+     "km": "ធ្វើនីតិវិធីនេះត្រូវការឯកសារអ្វីខ្លះ?",
+     "audio": "aud_vi_105701_v1",
+     "lesson": "les_a2_018"
+    },
+    {
+     "id": "phr_000249",
+     "vi": "Xin lỗi chị, nộp hồ sơ ở quầy nào ạ?",
+     "km": "សុំទោសបង ដាក់ឯកសារនៅបញ្ជរណា?",
+     "audio": "aud_vi_105704_v1",
+     "lesson": "les_a2_018"
+    },
+    {
+     "id": "phr_000250",
+     "vi": "Có cần bản sao không ạ?",
+     "km": "ត្រូវការច្បាប់ចម្លងទេ?",
+     "audio": "aud_vi_106411_v1"
+    },
+    {
+     "id": "phr_000251",
+     "vi": "Bao giờ tôi quay lại lấy được ạ?",
+     "km": "ពេលណាខ្ញុំអាចត្រឡប់មកយកវិញបាន?",
+     "audio": "aud_vi_106412_v1",
+     "note_vi": "Hỏi ngày nhận lại giấy tờ.",
+     "note_km": "សួរថ្ងៃដែលអាចមកយកឯកសារវិញ។"
+    }
+   ]
+  },
+  {
+   "id": "a2_travel",
+   "title_vi": "Đi du lịch",
+   "title_km": "ទៅដើរលេង",
+   "icon": "signpost",
+   "tone": "green",
+   "phrases": [
+    {
+     "id": "phr_000252",
+     "vi": "Tôi muốn đặt một phòng đôi trong hai đêm.",
+     "km": "ខ្ញុំចង់កក់បន្ទប់សម្រាប់ពីរនាក់មួយ រយៈពេលពីរយប់។",
+     "audio": "aud_vi_105801_v1",
+     "lesson": "les_a2_019"
+    },
+    {
+     "id": "phr_000253",
+     "vi": "Mấy giờ tôi nhận phòng được?",
+     "km": "ខ្ញុំអាចចូលបន្ទប់បាននៅម៉ោងប៉ុន្មាន?",
+     "audio": "aud_vi_105808_v1",
+     "lesson": "les_a2_019"
+    },
+    {
+     "id": "phr_000254",
+     "vi": "Cho tôi hai vé khứ hồi đi Huế.",
+     "km": "សុំសំបុត្រទៅមកពីរសន្លឹក ទៅ Huế។",
+     "audio": "aud_vi_105901_v1",
+     "lesson": "les_a2_020"
+    },
+    {
+     "id": "phr_000255",
+     "vi": "Chị ơi, tàu đi Huế chạy lúc mấy giờ ạ?",
+     "km": "បង រថភ្លើងទៅ Huếចេញម៉ោងប៉ុន្មាន?",
+     "audio": "aud_vi_105904_v1",
+     "lesson": "les_a2_020"
+    },
+    {
+     "id": "phr_000256",
+     "vi": "Đẹp quá! Em chụp ảnh ở đây được không ạ?",
+     "km": "ស្អាតណាស់! ខ្ញុំថតរូបនៅទីនេះបានទេ?",
+     "audio": "aud_vi_106005_v1",
+     "lesson": "les_a2_021"
+    },
+    {
+     "id": "phr_000257",
+     "vi": "Anh chụp giúp em một ảnh được không ạ?",
+     "km": "បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?",
+     "audio": "aud_vi_106007_v1",
+     "lesson": "les_a2_021"
+    },
+    {
+     "id": "phr_000258",
+     "vi": "Mấy giờ phải trả phòng ạ?",
+     "km": "ត្រូវចេញពីបន្ទប់ (ប្រគល់បន្ទប់វិញ) នៅម៉ោងប៉ុន្មាន?",
+     "audio": "aud_vi_106413_v1",
+     "note_vi": "\"Nhận phòng\" = vào ở, \"trả phòng\" = rời khách sạn.",
+     "note_km": "\"Nhận phòng\" = ចូលស្នាក់នៅ, \"trả phòng\" = ចាកចេញពីសណ្ឋាគារ។"
+    },
+    {
+     "id": "phr_000259",
+     "vi": "Từ đây đến đó đi mất bao lâu?",
+     "km": "ពីទីនេះទៅទីនោះ ចំណាយពេលប៉ុន្មាន?",
+     "audio": "aud_vi_106414_v1"
+    }
+   ]
+  },
+  {
+   "id": "a2_opinion",
+   "title_vi": "So sánh, nêu ý kiến",
+   "title_km": "ប្រៀបធៀប និងបញ្ចេញមតិ",
+   "icon": "chat",
+   "tone": "plum",
+   "phrases": [
+    {
+     "id": "phr_000260",
+     "vi": "Hà Nội lạnh hơn Phnôm Pênh.",
+     "km": "ហាណូយត្រជាក់ជាងភ្នំពេញ។",
+     "audio": "aud_vi_106101_v1",
+     "lesson": "les_a2_022"
+    },
+    {
+     "id": "phr_000261",
+     "vi": "Còn đồ ăn thì sao? Có giống nhau không?",
+     "km": "ចុះម្ហូបវិញ? ដូចគ្នាទេ?",
+     "audio": "aud_vi_106107_v1",
+     "lesson": "les_a2_022"
+    },
+    {
+     "id": "phr_000262",
+     "vi": "Cuối tuần lớp mình nên đi đâu? Các bạn nghĩ sao?",
+     "km": "ចុងសប្ដាហ៍ថ្នាក់យើងគួរទៅណា? អ្នកទាំងអស់គ្នាគិតយ៉ាងម៉េច?",
+     "audio": "aud_vi_106204_v1",
+     "lesson": "les_a2_023"
+    },
+    {
+     "id": "phr_000263",
+     "vi": "Tôi đồng ý với ý kiến của anh.",
+     "km": "ខ្ញុំយល់ស្របនឹងមតិរបស់បង។",
+     "audio": "aud_vi_106203_v1",
+     "context_track": "worker",
+     "lesson": "les_a2_023"
+    },
+    {
+     "id": "phr_000264",
+     "vi": "Theo tôi, học tiếng Việt mỗi ngày một chút là tốt nhất.",
+     "km": "តាមគំនិតខ្ញុំ រៀនភាសាវៀតណាមបន្តិចរៀងរាល់ថ្ងៃគឺល្អបំផុត។",
+     "audio": "aud_vi_106201_v1",
+     "lesson": "les_a2_023"
+    },
+    {
+     "id": "phr_000265",
+     "vi": "Bạn sống ở Việt Nam bao lâu rồi?",
+     "km": "អ្នករស់នៅវៀតណាមយូរប៉ុណ្ណាហើយ?",
+     "audio": "aud_vi_106304_v1",
+     "lesson": "les_a2_024"
+    },
+    {
+     "id": "phr_000266",
+     "vi": "Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà.",
+     "km": "ឥឡូវខ្ញុំស៊ាំហើយ ប៉ុន្តែខ្ញុំនៅតែនឹកផ្ទះ។",
+     "audio": "aud_vi_106307_v1",
+     "lesson": "les_a2_024"
+    },
+    {
+     "id": "phr_000267",
+     "vi": "Bạn thấy thế nào?",
+     "km": "អ្នកគិតយ៉ាងម៉េចដែរ?",
+     "audio": "aud_vi_106415_v1",
+     "note_vi": "Hỏi ý kiến người khác.",
+     "note_km": "សួរមតិអ្នកដទៃ។"
+    },
+    {
+     "id": "phr_000268",
+     "vi": "Xin lỗi, tôi không đồng ý lắm.",
+     "km": "សុំទោស ខ្ញុំមិនសូវយល់ស្របទេ។",
+     "audio": "aud_vi_106416_v1",
+     "note_vi": "Nói nhẹ nhàng, lịch sự khi có ý kiến khác.",
+     "note_km": "និយាយទន់ភ្លន់ គួរសម ពេលមានមតិខុសគ្នា។"
+    }
+   ]
+  }
+ ]
+}
