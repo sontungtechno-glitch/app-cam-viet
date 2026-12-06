@@ -1,0 +1,72 @@
+# A2 · Unit 5 – Ngân hàng và bưu điện. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_05.yaml
+unit:
+  id: unit_a2_05
+  level: lvl_a2
+  title_km: "ធនាគារ និងប្រៃសណីយ៍"
+  title_vi: "Ngân hàng và bưu điện"
+  order: 5
+  topics: [service, money]
+
+lessons:
+  - id: les_a2_013
+    order: 1
+    title_km: "នៅធនាគារ"
+    title_vi: "Ở ngân hàng"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000586, voc_000587, voc_000588, voc_000589, voc_000590, voc_000591, voc_000592]
+
+  - id: les_a2_014
+    order: 2
+    title_km: "នៅប្រៃសណីយ៍"
+    title_vi: "Ở bưu điện"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000593, voc_000594, voc_000595, voc_000596, voc_000597, voc_000598, voc_000599]
+
+  - id: les_a2_015
+    order: 3
+    title_km: "បញ្ជាទិញ និងទទួលទំនិញ"
+    title_vi: "Đặt hàng, nhận hàng"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000600, voc_000601, voc_000602, voc_000603, voc_000604, voc_000605]
+
+  - id: les_a2_029
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000586, voc_000593, voc_000600, voc_000592, voc_000599, voc_000605, voc_000591, voc_000598]
+
+vocab:
+  - { id: voc_000586, word_vi: "ngân hàng", meaning_km: "ធនាគារ", pos: noun, audio: aud_vi_000586_v1, review_status: reviewed_vi }
+  - { id: voc_000587, word_vi: "tài khoản", meaning_km: "គណនី", pos: noun, audio: aud_vi_000587_v1, review_status: reviewed_vi }
+  - { id: voc_000588, word_vi: "thẻ", meaning_km: "កាត", pos: noun, audio: aud_vi_000588_v1, review_status: reviewed_vi }
+  - { id: voc_000589, word_vi: "rút tiền", meaning_km: "ដកប្រាក់", pos: verb, audio: aud_vi_000589_v1, review_status: reviewed_vi }
+  - { id: voc_000590, word_vi: "gửi tiền", meaning_km: "ដាក់ប្រាក់ / ផ្ញើប្រាក់", pos: verb, audio: aud_vi_000590_v1, review_status: reviewed_vi }
+  - { id: voc_000591, word_vi: "máy rút tiền", meaning_km: "ម៉ាស៊ីនដកប្រាក់", pos: noun, audio: aud_vi_000591_v1, review_status: reviewed_vi }
+  - { id: voc_000592, word_vi: "mật khẩu", meaning_km: "លេខសម្ងាត់ / ពាក្យសម្ងាត់", pos: noun, note: "កុំប្រាប់លេខសម្ងាត់កាតដល់អ្នកណាឱ្យសោះ សូម្បីតែបុគ្គលិកធនាគារ។", audio: aud_vi_000592_v1, review_status: reviewed_vi }
+  - { id: voc_000593, word_vi: "bưu điện", meaning_km: "ប្រៃសណីយ៍", pos: noun, audio: aud_vi_000593_v1, review_status: reviewed_vi }
+  - { id: voc_000594, word_vi: "bưu kiện", meaning_km: "កញ្ចប់ផ្ញើ", pos: noun, audio: aud_vi_000594_v1, review_status: reviewed_vi }
+  - { id: voc_000595, word_vi: "thư", meaning_km: "សំបុត្រ", pos: noun, audio: aud_vi_000595_v1, review_status: reviewed_vi }
+  - { id: voc_000596, word_vi: "địa chỉ", meaning_km: "អាសយដ្ឋាន", pos: noun, audio: aud_vi_000596_v1, review_status: reviewed_vi }
+  - { id: voc_000597, word_vi: "người nhận", meaning_km: "អ្នកទទួល", pos: noun, audio: aud_vi_000597_v1, review_status: reviewed_vi }
+  - { id: voc_000598, word_vi: "cân", meaning_km: "ថ្លឹង / គីឡូក្រាម", pos: verb, note: "cân (កិរិយាសព្ទ) = ថ្លឹង; một cân = មួយគីឡូក្រាម។", audio: aud_vi_000598_v1, review_status: reviewed_vi }
+  - { id: voc_000599, word_vi: "phí", meaning_km: "ថ្លៃ (សេវា)", pos: noun, audio: aud_vi_000599_v1, review_status: reviewed_vi }
+  - { id: voc_000600, word_vi: "đặt hàng", meaning_km: "បញ្ជាទិញទំនិញ", pos: verb, audio: aud_vi_000600_v1, review_status: reviewed_vi }
+  - { id: voc_000601, word_vi: "giao hàng", meaning_km: "ដឹកជញ្ជូនទំនិញ", pos: verb, audio: aud_vi_000601_v1, review_status: reviewed_vi }
+  - { id: voc_000602, word_vi: "người giao hàng", meaning_km: "អ្នកដឹកជញ្ជូនទំនិញ", pos: noun, audio: aud_vi_000602_v1, review_status: reviewed_vi }
+  - { id: voc_000603, word_vi: "đơn hàng", meaning_km: "ការបញ្ជាទិញ", pos: noun, audio: aud_vi_000603_v1, review_status: reviewed_vi }
+  - { id: voc_000604, word_vi: "nhận", meaning_km: "ទទួល", pos: verb, audio: aud_vi_000604_v1, review_status: reviewed_vi }
+  - { id: voc_000605, word_vi: "trên mạng", meaning_km: "តាមអនឡាញ / លើអ៊ីនធឺណិត", pos: phrase, audio: aud_vi_000605_v1, review_status: reviewed_vi }

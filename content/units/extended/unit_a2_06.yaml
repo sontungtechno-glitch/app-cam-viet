@@ -1,0 +1,293 @@
+# EXTENDED · A2 Unit 6. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_06
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_016
+    objectives_vi:
+      - "Hiểu và điền các ô thường gặp trên mẫu đơn."
+      - "Biết ngh đọc giống ng."
+    objectives_km:
+      - "យល់ និងបំពេញប្រអប់ដែលជួបញឹកញាប់លើទម្រង់បែបបទ។"
+      - "ដឹងថា ngh អានដូច ng។"
+    knowledge_points:
+      - id: kp_a2_016_01
+        type: vocab
+        explanation_vi: "Trên mẫu đơn tiếng Việt thường có: Họ và tên, Ngày sinh, Quốc tịch, Địa chỉ, Nghề nghiệp, Chữ ký. Người Việt viết họ trước, tên sau; ngày sinh viết ngày/tháng/năm."
+        explanation_km: "លើទម្រង់បែបបទភាសាវៀតណាម ច្រើនមាន៖ Họ và tên (គោត្តនាម និងនាម), Ngày sinh (ថ្ងៃកំណើត), Quốc tịch (សញ្ជាតិ), Địa chỉ (អាសយដ្ឋាន), Nghề nghiệp (មុខរបរ), Chữ ký (ហត្ថលេខា)។ សរសេរនាមត្រកូលមុន នាមខ្លួនក្រោយ; ថ្ងៃកំណើតសរសេរ ថ្ងៃ/ខែ/ឆ្នាំ។"
+        variants:
+          - { context_track: all, example_vi: "Quốc tịch của tôi là Campuchia.", example_km: "សញ្ជាតិរបស់ខ្ញុំគឺកម្ពុជា។", audio: aud_vi_105501_v1 }
+          - { context_track: student, example_vi: "Em điền họ và tên vào đây, rồi ký tên ở dưới.", example_km: "ប្អូនបំពេញគោត្តនាម និងនាមនៅទីនេះ រួចចុះហត្ថលេខានៅខាងក្រោម។", audio: aud_vi_105502_v1 }
+          - { context_track: worker, example_vi: "Ở ô nghề nghiệp, tôi viết là công nhân.", example_km: "នៅប្រអប់មុខរបរ ខ្ញុំសរសេរថា កម្មករ។", audio: aud_vi_105503_v1 }
+      - id: kp_a2_016_02
+        type: pronunciation
+        explanation_vi: "ngh chỉ viết trước i, e, ê, nhưng đọc giống ng: nghề nghiệp, nghe, ngày."
+        explanation_km: "ngh សរសេរតែនៅមុខ i, e, ê ប៉ុណ្ណោះ តែអានដូច ng (ង)៖ nghề nghiệp, nghe, ngày។"
+        variants:
+          - { context_track: all, example_vi: "Nghề nghiệp của bạn là gì?", example_km: "មុខរបររបស់អ្នកគឺអ្វី?", audio: aud_vi_105504_v1 }
+    dialogues:
+      - id: dlg_a2_016_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Nhân viên", text_vi: "Chị điền vào mẫu đơn này nhé.", text_km: "បងបំពេញទម្រង់នេះណា។", audio: aud_vi_105505_v1 }
+          - { speaker: "Vanna", text_vi: "Dạ, chỗ này viết gì ạ?", text_km: "ចាស កន្លែងនេះសរសេរអ្វី?", audio: aud_vi_105506_v1 }
+          - { speaker: "Nhân viên", text_vi: "Chỗ đó chị viết địa chỉ hiện tại.", text_km: "កន្លែងនោះ បងសរសេរអាសយដ្ឋានបច្ចុប្បន្ន។", audio: aud_vi_105507_v1 }
+          - { speaker: "Vanna", text_vi: "Em viết xong rồi. Em ký ở đâu ạ?", text_km: "ខ្ញុំសរសេររួចហើយ។ ខ្ញុំចុះហត្ថលេខានៅឯណា?", audio: aud_vi_105508_v1 }
+          - { speaker: "Nhân viên", text_vi: "Chị ký ở cuối trang nhé.", text_km: "បងចុះហត្ថលេខានៅចុងទំព័រណា។", audio: aud_vi_105509_v1 }
+    questions:
+      - id: q_a2_016_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "mẫu đơn", right: "ទម្រង់បែបបទ / ពាក្យស្នើសុំ" }
+          - { left: "điền", right: "បំពេញ" }
+          - { left: "họ và tên", right: "គោត្តនាម និងនាម" }
+          - { left: "ngày sinh", right: "ថ្ងៃខែឆ្នាំកំណើត" }
+        explanation_km: "mẫu đơn = ទម្រង់បែបបទ / ពាក្យស្នើសុំ, điền = បំពេញ, họ và tên = គោត្តនាម និងនាម, ngày sinh = ថ្ងៃខែឆ្នាំកំណើត។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_016_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000610_v1
+        options: [ { id: a, text: "បំពេញ" }, { id: b, text: "សញ្ជាតិ" }, { id: c, text: "ទម្រង់បែបបទ / ពាក្យស្នើសុំ" } ]
+        answer: [b]
+        explanation_km: "\"quốc tịch\" = សញ្ជាតិ។"
+        explanation_vi: "Ôn lại từ \"quốc tịch\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_016_03
+        type: mcq
+        prompt_km: "ប្រអប់ \"Ngày sinh\" ត្រូវសរសេរអ្វី?"
+        options: [ { id: a, text: "អាសយដ្ឋាន" }, { id: b, text: "សញ្ជាតិ" }, { id: c, text: "ថ្ងៃខែឆ្នាំកំណើត" } ]
+        answer: [c]
+        explanation_km: "ngày sinh = ថ្ងៃខែឆ្នាំកំណើត។"
+        explanation_vi: "Ngày sinh: ngày/tháng/năm."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_016_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំសរសេររួចហើយ។ ខ្ញុំចុះហត្ថលេខានៅឯណា?"
+        audio: aud_vi_105508_v1
+        tokens: ["rồi.", "ạ?", "Em", "xong", "ở", "Em", "viết", "ký", "đâu"]
+        answer: "Em viết xong rồi. Em ký ở đâu ạ?"
+        explanation_km: "Em viết xong rồi. Em ký ở đâu ạ? = ខ្ញុំសរសេររួចហើយ។ ខ្ញុំចុះហត្ថលេខានៅឯណា?"
+        explanation_vi: "Em viết xong rồi. Em ký ở đâu ạ?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_017
+    objectives_vi:
+      - "Nói về hộ chiếu, thị thực: còn hạn, hết hạn, gia hạn."
+      - "Hỏi cần mang theo giấy tờ gì."
+    objectives_km:
+      - "និយាយអំពីលិខិតឆ្លងដែន និងទិដ្ឋាការ៖ នៅមានសុពលភាព ផុតកំណត់ បន្តសុពលភាព។"
+      - "សួរថាត្រូវយកឯកសារអ្វីខ្លះមកជាមួយ។"
+    knowledge_points:
+      - id: kp_a2_017_01
+        type: grammar
+        explanation_vi: "Còn hạn / hết hạn / sắp hết hạn. Cần mang theo + giấy tờ. Nên xem ngày hết hạn của hộ chiếu thường xuyên."
+        explanation_km: "Còn hạn = នៅមានសុពលភាព; hết hạn = ផុតកំណត់; sắp hết hạn = ជិតផុតកំណត់។ Cần mang theo + ឯកសារ = ត្រូវយក…មកជាមួយ។ គួរពិនិត្យថ្ងៃផុតកំណត់នៃលិខិតឆ្លងដែនជាប្រចាំ។"
+        variants:
+          - { context_track: all, example_vi: "Hộ chiếu của tôi sắp hết hạn.", example_km: "លិខិតឆ្លងដែនរបស់ខ្ញុំជិតផុតកំណត់ហើយ។", audio: aud_vi_105601_v1 }
+          - { context_track: student, example_vi: "Em cần mang theo hộ chiếu và hai ảnh thẻ.", example_km: "ប្អូនត្រូវយកលិខិតឆ្លងដែន និងរូបថតកាតពីរសន្លឹកមកជាមួយ។", audio: aud_vi_105602_v1 }
+          - { context_track: worker, example_vi: "Công ty giúp tôi gia hạn thị thực.", example_km: "ក្រុមហ៊ុនជួយខ្ញុំបន្តទិដ្ឋាការ។", audio: aud_vi_105603_v1 }
+    dialogues:
+      - id: dlg_a2_017_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Sokha", text_vi: "Chào chị, em muốn gia hạn thị thực ạ.", text_km: "ជម្រាបសួរបង ខ្ញុំចង់បន្តទិដ្ឋាការ។", audio: aud_vi_105604_v1 }
+          - { speaker: "Nhân viên", text_vi: "Em có mang theo hộ chiếu không?", text_km: "ប្អូនយកលិខិតឆ្លងដែនមកជាមួយទេ?", audio: aud_vi_105605_v1 }
+          - { speaker: "Sokha", text_vi: "Có ạ. Đây là hộ chiếu và bản sao.", text_km: "មាន។ នេះជាលិខិតឆ្លងដែន និងច្បាប់ចម្លង។", audio: aud_vi_105606_v1 }
+          - { speaker: "Nhân viên", text_vi: "Em cần thêm một ảnh thẻ nữa nhé.", text_km: "ប្អូនត្រូវការរូបថតកាតមួយសន្លឹកទៀតណា។", audio: aud_vi_105607_v1 }
+    questions:
+      - id: q_a2_017_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "hộ chiếu", right: "លិខិតឆ្លងដែន" }
+          - { left: "thị thực", right: "ទិដ្ឋាការ" }
+          - { left: "hết hạn", right: "ផុតកំណត់" }
+          - { left: "gia hạn", right: "បន្តសុពលភាព" }
+        explanation_km: "hộ chiếu = លិខិតឆ្លងដែន, thị thực = ទិដ្ឋាការ, hết hạn = ផុតកំណត់, gia hạn = បន្តសុពលភាព។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_017_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000613_v1
+        options: [ { id: a, text: "ផុតកំណត់" }, { id: b, text: "លិខិតឆ្លងដែន" }, { id: c, text: "ទិដ្ឋាការ" } ]
+        answer: [b]
+        explanation_km: "\"hộ chiếu\" = លិខិតឆ្លងដែន។"
+        explanation_vi: "Ôn lại từ \"hộ chiếu\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_017_03
+        type: mcq
+        prompt_km: "\"Hộ chiếu của tôi sắp hết hạn.\" មានន័យថា៖"
+        options: [ { id: a, text: "ខ្ញុំមិនទាន់មានលិខិតឆ្លងដែនទេ។" }, { id: b, text: "លិខិតឆ្លងដែនរបស់ខ្ញុំជិតផុតកំណត់ហើយ។" }, { id: c, text: "លិខិតឆ្លងដែនរបស់ខ្ញុំបាត់ហើយ។" } ]
+        answer: [b]
+        explanation_km: "sắp hết hạn = ជិតផុតកំណត់។"
+        explanation_vi: "Sắp hết hạn = còn ít ngày."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_017_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ មាន។ នេះជាលិខិតឆ្លងដែន និងច្បាប់ចម្លង។"
+        audio: aud_vi_105606_v1
+        tokens: ["ạ.", "hộ", "là", "chiếu", "bản", "Đây", "Có", "và", "sao."]
+        answer: "Có ạ. Đây là hộ chiếu và bản sao."
+        explanation_km: "Có ạ. Đây là hộ chiếu và bản sao. = មាន។ នេះជាលិខិតឆ្លងដែន និងច្បាប់ចម្លង។"
+        explanation_vi: "Có ạ. Đây là hộ chiếu và bản sao."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_018
+    objectives_vi:
+      - "Lấy số, xếp hàng, chờ đến lượt ở nơi làm thủ tục."
+      - "Hỏi cần những giấy tờ gì."
+    objectives_km:
+      - "យកលេខរៀង តម្រង់ជួរ និងរង់ចាំដល់វេននៅកន្លែងធ្វើនីតិវិធី។"
+      - "សួរថាត្រូវការឯកសារអ្វីខ្លះ។"
+    knowledge_points:
+      - id: kp_a2_018_01
+        type: grammar
+        explanation_vi: "Hỏi thủ tục: Làm thủ tục này cần những giấy tờ gì? \"Những\" đứng trước danh từ để chỉ số nhiều."
+        explanation_km: "សួរនីតិវិធី៖ Làm thủ tục này cần những giấy tờ gì? (ធ្វើនីតិវិធីនេះត្រូវការឯកសារអ្វីខ្លះ?)។ \"những\" នៅពីមុខនាម បង្ហាញថាមានច្រើន។"
+        variants:
+          - { context_track: all, example_vi: "Làm thủ tục này cần những giấy tờ gì?", example_km: "ធ្វើនីតិវិធីនេះត្រូវការឯកសារអ្វីខ្លះ?", audio: aud_vi_105701_v1 }
+          - { context_track: student, example_vi: "Học sinh xếp hàng ở quầy để nộp học phí.", example_km: "សិស្សតម្រង់ជួរនៅបញ្ជរ ដើម្បីបង់ថ្លៃសិក្សា។", audio: aud_vi_105702_v1 }
+          - { context_track: worker, example_vi: "Anh lấy số rồi chờ ở đây, đến lượt thì lên quầy số ba.", example_km: "បងយកលេខរៀង រួចរង់ចាំនៅទីនេះ ដល់វេនហើយទៅបញ្ជរលេខបី។", audio: aud_vi_105703_v1 }
+    dialogues:
+      - id: dlg_a2_018_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Dara", text_vi: "Xin lỗi chị, nộp hồ sơ ở quầy nào ạ?", text_km: "សុំទោសបង ដាក់ឯកសារនៅបញ្ជរណា?", audio: aud_vi_105704_v1 }
+          - { speaker: "Nhân viên", text_vi: "Em lấy số ở máy kia trước nhé.", text_km: "ប្អូនយកលេខរៀងនៅម៉ាស៊ីននោះសិនណា។", audio: aud_vi_105705_v1 }
+          - { speaker: "Dara", text_vi: "Em lấy số rồi ạ. Số bốn mươi hai.", text_km: "ខ្ញុំយកលេខហើយ។ លេខសែសិបពីរ។", audio: aud_vi_105706_v1 }
+          - { speaker: "Nhân viên", text_vi: "Em ngồi chờ. Đến lượt thì lên quầy số năm.", text_km: "ប្អូនអង្គុយរង់ចាំ។ ដល់វេនហើយទៅបញ្ជរលេខប្រាំ។", audio: aud_vi_105707_v1 }
+    questions:
+      - id: q_a2_018_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "thủ tục", right: "នីតិវិធី" }
+          - { left: "giấy tờ", right: "ឯកសារ / លិខិត" }
+          - { left: "xếp hàng", right: "តម្រង់ជួរ" }
+          - { left: "lấy số", right: "យកលេខរៀង" }
+        explanation_km: "thủ tục = នីតិវិធី, giấy tờ = ឯកសារ / លិខិត, xếp hàng = តម្រង់ជួរ, lấy số = យកលេខរៀង។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_018_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000622_v1
+        options: [ { id: a, text: "នីតិវិធី" }, { id: b, text: "ឯកសារ / លិខិត" }, { id: c, text: "តម្រង់ជួរ" } ]
+        answer: [c]
+        explanation_km: "\"xếp hàng\" = តម្រង់ជួរ។"
+        explanation_vi: "Ôn lại từ \"xếp hàng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_018_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Làm thủ tục này cần ____ giấy tờ gì?"
+        answer: "những"
+        explanation_km: "\"những\" = …ខ្លះ (ច្រើន)។"
+        explanation_vi: "\"những\" chỉ số nhiều."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_018_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ប្អូនយកលេខរៀងនៅម៉ាស៊ីននោះសិនណា។"
+        audio: aud_vi_105705_v1
+        tokens: ["nhé.", "lấy", "Em", "máy", "ở", "trước", "kia", "số"]
+        answer: "Em lấy số ở máy kia trước nhé."
+        explanation_km: "Em lấy số ở máy kia trước nhé. = ប្អូនយកលេខរៀងនៅម៉ាស៊ីននោះសិនណា។"
+        explanation_vi: "Em lấy số ở máy kia trước nhé."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_030
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_030_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Giấy tờ và thủ tục\": Điền thông tin, Hộ chiếu và thị thực, Xếp hàng và hỏi thủ tục. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ឯកសារ និងនីតិវិធី\"៖ បំពេញព័ត៌មាន, លិខិតឆ្លងដែន និងទិដ្ឋាការ, តម្រង់ជួរ និងសួរនីតិវិធី។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Chào chị, em muốn gia hạn thị thực ạ.", example_km: "ជម្រាបសួរបង ខ្ញុំចង់បន្តទិដ្ឋាការ។", audio: aud_vi_105604_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_030_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000606_v1
+        options: [ { id: a, text: "thủ tục" }, { id: b, text: "mẫu đơn" }, { id: c, text: "hộ chiếu" } ]
+        answer: [b]
+        explanation_km: "\"mẫu đơn\" = ទម្រង់បែបបទ / ពាក្យស្នើសុំ។"
+        explanation_vi: "Ôn lại từ \"mẫu đơn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_030_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000613_v1
+        options: [ { id: a, text: "chữ ký" }, { id: b, text: "mang theo" }, { id: c, text: "hộ chiếu" } ]
+        answer: [c]
+        explanation_km: "\"hộ chiếu\" = លិខិតឆ្លងដែន។"
+        explanation_vi: "Ôn lại từ \"hộ chiếu\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_030_03
+        type: mcq
+        prompt_km: "តើ \"thủ tục\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ហត្ថលេខា" }, { id: b, text: "នីតិវិធី" }, { id: c, text: "យកមកជាមួយ / យកតាមខ្លួន" } ]
+        answer: [b]
+        explanation_km: "\"thủ tục\" = នីតិវិធី។"
+        explanation_vi: "Ôn lại từ \"thủ tục\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_030_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "mang theo", right: "យកមកជាមួយ / យកតាមខ្លួន" }
+          - { left: "đến lượt", right: "ដល់វេន" }
+          - { left: "nghề nghiệp", right: "មុខរបរ" }
+          - { left: "bản sao", right: "ច្បាប់ចម្លង" }
+        explanation_km: "mang theo = យកមកជាមួយ / យកតាមខ្លួន, đến lượt = ដល់វេន, nghề nghiệp = មុខរបរ, bản sao = ច្បាប់ចម្លង។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_030_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បងបំពេញទម្រង់នេះណា។"
+        audio: aud_vi_105505_v1
+        tokens: ["này", "Chị", "điền", "đơn", "nhé.", "mẫu", "vào"]
+        answer: "Chị điền vào mẫu đơn này nhé."
+        explanation_km: "Chị điền vào mẫu đơn này nhé. = បងបំពេញទម្រង់នេះណា។"
+        explanation_vi: "Chị điền vào mẫu đơn này nhé."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_030_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ប្អូនយកលេខរៀងនៅម៉ាស៊ីននោះសិនណា។"
+        audio: aud_vi_105705_v1
+        tokens: ["lấy", "trước", "nhé.", "kia", "Em", "ở", "số", "máy"]
+        answer: "Em lấy số ở máy kia trước nhé."
+        explanation_km: "Em lấy số ở máy kia trước nhé. = ប្អូនយកលេខរៀងនៅម៉ាស៊ីននោះសិនណា។"
+        explanation_vi: "Em lấy số ở máy kia trước nhé."
+        context_track: all
+        difficulty: 2

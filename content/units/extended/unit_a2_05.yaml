@@ -1,0 +1,311 @@
+# EXTENDED · A2 Unit 5. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_05
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_013
+    objectives_vi:
+      - "Mở tài khoản, rút tiền, gửi tiền ở ngân hàng."
+      - "Đọc đúng âm đầu ng (giống ង Khmer)."
+    objectives_km:
+      - "បើកគណនី ដកប្រាក់ និងដាក់ប្រាក់នៅធនាគារ។"
+      - "អានសូរដើម ng ឱ្យត្រូវ (ដូច ង ខ្មែរ)។"
+    knowledge_points:
+      - id: kp_a2_013_01
+        type: grammar
+        explanation_vi: "Tôi muốn + việc: Tôi muốn mở tài khoản. Ở ngân hàng: rút tiền, gửi tiền, chuyển tiền. Không bao giờ nói mật khẩu cho người khác."
+        explanation_km: "Tôi muốn + រឿង៖ Tôi muốn mở tài khoản (ខ្ញុំចង់បើកគណនី)។ ពាក្យនៅធនាគារ៖ rút tiền (ដកប្រាក់), gửi tiền (ដាក់ប្រាក់), chuyển tiền (ផ្ទេរប្រាក់)។ កុំប្រាប់លេខសម្ងាត់ដល់អ្នកដទៃឱ្យសោះ។"
+        variants:
+          - { context_track: all, example_vi: "Tôi muốn mở tài khoản ngân hàng.", example_km: "ខ្ញុំចង់បើកគណនីធនាគារ។", audio: aud_vi_105201_v1 }
+          - { context_track: student, example_vi: "Bố mẹ gửi tiền vào tài khoản cho mình mỗi tháng.", example_km: "ឪពុកម្ដាយដាក់ប្រាក់ចូលគណនីឱ្យខ្ញុំរៀងរាល់ខែ។", audio: aud_vi_105202_v1 }
+          - { context_track: worker, example_vi: "Công ty trả lương vào tài khoản của tôi.", example_km: "ក្រុមហ៊ុនបើកប្រាក់ខែចូលគណនីរបស់ខ្ញុំ។", audio: aud_vi_105203_v1 }
+      - id: kp_a2_013_02
+        type: pronunciation
+        explanation_vi: "Âm đầu ng giống ង Khmer ở đầu tiếng: ngân hàng, ngày, người."
+        explanation_km: "សូរដើម ng ដូច ង ខ្មែរនៅដើមព្យាង្គ៖ ngân hàng, ngày, người។"
+        variants:
+          - { context_track: all, example_vi: "Ngày mai tôi đến ngân hàng.", example_km: "ថ្ងៃស្អែកខ្ញុំទៅធនាគារ។", audio: aud_vi_105204_v1 }
+    dialogues:
+      - id: dlg_a2_013_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Nhân viên", text_vi: "Chào anh. Anh cần gì ạ?", text_km: "សួស្ដីបង។ បងត្រូវការអ្វី?", audio: aud_vi_105205_v1 }
+          - { speaker: "Sokha", text_vi: "Tôi muốn mở tài khoản và làm thẻ.", text_km: "ខ្ញុំចង់បើកគណនី និងធ្វើកាត។", audio: aud_vi_105206_v1 }
+          - { speaker: "Nhân viên", text_vi: "Anh cho em xem hộ chiếu nhé.", text_km: "សូមបងឱ្យខ្ញុំមើលលិខិតឆ្លងដែនបន្តិច។", audio: aud_vi_105207_v1 }
+          - { speaker: "Sokha", text_vi: "Đây ạ. Bao lâu thì có thẻ?", text_km: "នេះ។ យូរប៉ុណ្ណាទើបបានកាត?", audio: aud_vi_105208_v1 }
+          - { speaker: "Nhân viên", text_vi: "Khoảng một tuần anh ạ.", text_km: "ប្រហែលមួយសប្ដាហ៍ បង។", audio: aud_vi_105209_v1 }
+    questions:
+      - id: q_a2_013_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "ngân hàng", right: "ធនាគារ" }
+          - { left: "tài khoản", right: "គណនី" }
+          - { left: "thẻ", right: "កាត" }
+          - { left: "rút tiền", right: "ដកប្រាក់" }
+        explanation_km: "ngân hàng = ធនាគារ, tài khoản = គណនី, thẻ = កាត, rút tiền = ដកប្រាក់។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_013_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000587_v1
+        options: [ { id: a, text: "កាត" }, { id: b, text: "ធនាគារ" }, { id: c, text: "គណនី" } ]
+        answer: [c]
+        explanation_km: "\"tài khoản\" = គណនី។"
+        explanation_vi: "Ôn lại từ \"tài khoản\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_013_03
+        type: mcq
+        prompt_km: "អ្នកចង់យកប្រាក់ចេញពីគណនី។ តើនិយាយយ៉ាងម៉េច?"
+        options: [ { id: a, text: "Tôi muốn gửi tiền." }, { id: b, text: "Tôi muốn rút tiền." }, { id: c, text: "Tôi muốn mở thẻ." } ]
+        answer: [b]
+        explanation_km: "rút tiền = ដកប្រាក់, gửi tiền = ដាក់ប្រាក់។"
+        explanation_vi: "Rút tiền = lấy tiền ra."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_013_04
+        type: mcq
+        prompt_km: "បុគ្គលិកម្នាក់សុំលេខសម្ងាត់កាតរបស់អ្នក។ តើអ្នកគួរធ្វើយ៉ាងម៉េច?"
+        options: [ { id: a, text: "មិនប្រាប់លេខសម្ងាត់ទេ" }, { id: b, text: "ផ្ញើលេខសម្ងាត់តាមសារ" }, { id: c, text: "ប្រាប់លេខសម្ងាត់" } ]
+        answer: [a]
+        explanation_km: "កុំប្រាប់លេខសម្ងាត់ (mật khẩu) ដល់អ្នកណាឱ្យសោះ។"
+        explanation_vi: "Không bao giờ nói mật khẩu cho người khác."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_013_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំចង់បើកគណនី និងធ្វើកាត។"
+        audio: aud_vi_105206_v1
+        tokens: ["thẻ.", "Tôi", "muốn", "tài", "và", "khoản", "mở", "làm"]
+        answer: "Tôi muốn mở tài khoản và làm thẻ."
+        explanation_km: "Tôi muốn mở tài khoản và làm thẻ. = ខ្ញុំចង់បើកគណនី និងធ្វើកាត។"
+        explanation_vi: "Tôi muốn mở tài khoản và làm thẻ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_014
+    objectives_vi:
+      - "Gửi thư, gửi bưu kiện, hỏi phí và thời gian."
+      - "Viết và đọc địa chỉ người nhận."
+    objectives_km:
+      - "ផ្ញើសំបុត្រ ផ្ញើកញ្ចប់ សួរថ្លៃ និងរយៈពេល។"
+      - "សរសេរ និងអានអាសយដ្ឋានអ្នកទទួល។"
+    knowledge_points:
+      - id: kp_a2_014_01
+        type: grammar
+        explanation_vi: "Gửi + đồ + cho + người: Tôi gửi bưu kiện cho mẹ. Gửi về + nơi. Hỏi phí: Phí gửi bao nhiêu?"
+        explanation_km: "Gửi + របស់ + cho + មនុស្ស៖ Tôi gửi bưu kiện cho mẹ (ខ្ញុំផ្ញើកញ្ចប់ឱ្យម្ដាយ)។ Gửi về + កន្លែង = ផ្ញើទៅ…។ សួរថ្លៃ៖ Phí gửi bao nhiêu? (ថ្លៃផ្ញើប៉ុន្មាន?)"
+        variants:
+          - { context_track: all, example_vi: "Tôi muốn gửi bưu kiện này về Campuchia.", example_km: "ខ្ញុំចង់ផ្ញើកញ្ចប់នេះទៅកម្ពុជា។", audio: aud_vi_105301_v1 }
+          - { context_track: student, example_vi: "Mình gửi thư cho cô giáo cũ.", example_km: "ខ្ញុំផ្ញើសំបុត្រទៅអ្នកគ្រូចាស់។", audio: aud_vi_105302_v1 }
+          - { context_track: worker, example_vi: "Chị viết địa chỉ người nhận ở đây nhé.", example_km: "បងសរសេរអាសយដ្ឋានអ្នកទទួលនៅទីនេះណា។", audio: aud_vi_105303_v1 }
+    dialogues:
+      - id: dlg_a2_014_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Chị ơi, em muốn gửi bưu kiện này về Phnôm Pênh.", text_km: "បង ខ្ញុំចង់ផ្ញើកញ្ចប់នេះទៅភ្នំពេញ។", audio: aud_vi_105304_v1 }
+          - { speaker: "Nhân viên", text_vi: "Em để lên cân nhé. Hai cân rưỡi.", text_km: "ប្អូនដាក់លើជញ្ជីងណា។ ពីរគីឡូកន្លះ។", audio: aud_vi_105305_v1 }
+          - { speaker: "Vanna", text_vi: "Phí gửi bao nhiêu ạ?", text_km: "ថ្លៃផ្ញើប៉ុន្មាន?", audio: aud_vi_105306_v1 }
+          - { speaker: "Nhân viên", text_vi: "Ba trăm năm mươi nghìn. Khoảng năm ngày thì đến.", text_km: "បីរយហាសិបពាន់។ ប្រហែលប្រាំថ្ងៃទើបដល់។", audio: aud_vi_105307_v1 }
+    questions:
+      - id: q_a2_014_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "bưu điện", right: "ប្រៃសណីយ៍" }
+          - { left: "bưu kiện", right: "កញ្ចប់ផ្ញើ" }
+          - { left: "thư", right: "សំបុត្រ" }
+          - { left: "địa chỉ", right: "អាសយដ្ឋាន" }
+        explanation_km: "bưu điện = ប្រៃសណីយ៍, bưu kiện = កញ្ចប់ផ្ញើ, thư = សំបុត្រ, địa chỉ = អាសយដ្ឋាន។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_014_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000596_v1
+        options: [ { id: a, text: "ប្រៃសណីយ៍" }, { id: b, text: "អាសយដ្ឋាន" }, { id: c, text: "កញ្ចប់ផ្ញើ" } ]
+        answer: [b]
+        explanation_km: "\"địa chỉ\" = អាសយដ្ឋាន។"
+        explanation_vi: "Ôn lại từ \"địa chỉ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_014_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Tôi gửi bưu kiện ____ mẹ."
+        answer: "cho"
+        explanation_km: "Gửi + របស់ + cho + មនុស្ស (ផ្ញើ…ឱ្យ…)។"
+        explanation_vi: "Gửi + đồ + cho + người."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_014_04
+        type: mcq
+        prompt_km: "\"Ba trăm năm mươi nghìn\" គឺ៖"
+        options: [ { id: a, text: "៣.៥០០.០០០ ដុង" }, { id: b, text: "៣៥០.០០០ ដុង" }, { id: c, text: "៣៥.០០០ ដុង" } ]
+        answer: [b]
+        explanation_km: "ba trăm = ៣០០, năm mươi = ៥០, nghìn = ពាន់ → ៣៥០.០០០។"
+        explanation_vi: "Ôn lại cách đọc số tiền."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_014_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ថ្លៃផ្ញើប៉ុន្មាន?"
+        audio: aud_vi_105306_v1
+        tokens: ["Phí", "bao", "gửi", "ạ?", "nhiêu"]
+        answer: "Phí gửi bao nhiêu ạ?"
+        explanation_km: "Phí gửi bao nhiêu ạ? = ថ្លៃផ្ញើប៉ុន្មាន?"
+        explanation_vi: "Phí gửi bao nhiêu ạ?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_015
+    objectives_vi:
+      - "Nói về đặt hàng trên mạng và nhận hàng."
+      - "Nói điều kiện thời gian bằng \"khi\"."
+    objectives_km:
+      - "និយាយអំពីការបញ្ជាទិញទំនិញតាមអនឡាញ និងការទទួលទំនិញ។"
+      - "និយាយពីពេលវេលាដោយប្រើ \"khi\" (ពេល)។"
+    knowledge_points:
+      - id: kp_a2_015_01
+        type: grammar
+        explanation_vi: "Khi + việc, …: nói lúc việc xảy ra. Khi nào? = Lúc nào?"
+        explanation_km: "Khi + រឿង, … = ពេល…, …។ ឧ. Khi người giao hàng đến, … (ពេលអ្នកដឹកជញ្ជូនមកដល់ …)។ Khi nào? = ពេលណា?"
+        variants:
+          - { context_track: all, example_vi: "Hôm qua tôi đặt hàng trên mạng.", example_km: "ម្សិលមិញខ្ញុំបញ្ជាទិញទំនិញតាមអនឡាញ។", audio: aud_vi_105401_v1 }
+          - { context_track: student, example_vi: "Khi sách đến, mẹ nhận giúp con nhé.", example_km: "ពេលសៀវភៅមកដល់ ម៉ាក់ជួយទទួលឱ្យកូនផងណា។", audio: aud_vi_105402_v1 }
+          - { context_track: worker, example_vi: "Khi người giao hàng đến, anh ấy sẽ gọi cho tôi.", example_km: "ពេលអ្នកដឹកជញ្ជូនមកដល់ គាត់នឹងទូរស័ព្ទមកខ្ញុំ។", audio: aud_vi_105403_v1 }
+    dialogues:
+      - id: dlg_a2_015_01
+        scenario: service
+        context_track: all
+        lines:
+          - { speaker: "Người giao hàng", text_vi: "A lô, chị Vanna phải không ạ? Em giao hàng ạ.", text_km: "អាឡូ បងវណ្ណាមែនទេ? ខ្ញុំយកទំនិញមកជូន។", audio: aud_vi_105404_v1 }
+          - { speaker: "Vanna", text_vi: "Đúng rồi. Anh đến đâu rồi ạ?", text_km: "ត្រូវហើយ។ បងមកដល់ណាហើយ?", audio: aud_vi_105405_v1 }
+          - { speaker: "Người giao hàng", text_vi: "Em ở trước cổng rồi ạ.", text_km: "ខ្ញុំនៅមុខខ្លោងទ្វារហើយ។", audio: aud_vi_105406_v1 }
+          - { speaker: "Vanna", text_vi: "Anh chờ một chút, em xuống nhận ngay.", text_km: "បងចាំបន្តិច ខ្ញុំចុះទៅទទួលភ្លាម។", audio: aud_vi_105407_v1 }
+    questions:
+      - id: q_a2_015_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "đặt hàng", right: "បញ្ជាទិញទំនិញ" }
+          - { left: "giao hàng", right: "ដឹកជញ្ជូនទំនិញ" }
+          - { left: "người giao hàng", right: "អ្នកដឹកជញ្ជូនទំនិញ" }
+          - { left: "đơn hàng", right: "ការបញ្ជាទិញ" }
+        explanation_km: "đặt hàng = បញ្ជាទិញទំនិញ, giao hàng = ដឹកជញ្ជូនទំនិញ, người giao hàng = អ្នកដឹកជញ្ជូនទំនិញ, đơn hàng = ការបញ្ជាទិញ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_015_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000603_v1
+        options: [ { id: a, text: "បញ្ជាទិញទំនិញ" }, { id: b, text: "ដឹកជញ្ជូនទំនិញ" }, { id: c, text: "ការបញ្ជាទិញ" } ]
+        answer: [c]
+        explanation_km: "\"đơn hàng\" = ការបញ្ជាទិញ។"
+        explanation_vi: "Ôn lại từ \"đơn hàng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_015_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "____ người giao hàng đến, tôi sẽ xuống nhận."
+        answer: "Khi"
+        explanation_km: "\"Khi\" = ពេល។"
+        explanation_vi: "Khi + việc = lúc việc xảy ra."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_015_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ត្រូវហើយ។ បងមកដល់ណាហើយ?"
+        audio: aud_vi_105405_v1
+        tokens: ["ạ?", "đâu", "đến", "rồi", "rồi.", "Anh", "Đúng"]
+        answer: "Đúng rồi. Anh đến đâu rồi ạ?"
+        explanation_km: "Đúng rồi. Anh đến đâu rồi ạ? = ត្រូវហើយ។ បងមកដល់ណាហើយ?"
+        explanation_vi: "Đúng rồi. Anh đến đâu rồi ạ?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_029
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_029_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Ngân hàng và bưu điện\": Ở ngân hàng, Ở bưu điện, Đặt hàng, nhận hàng. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ធនាគារ និងប្រៃសណីយ៍\"៖ នៅធនាគារ, នៅប្រៃសណីយ៍, បញ្ជាទិញ និងទទួលទំនិញ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Chị ơi, em muốn gửi bưu kiện này về Phnôm Pênh.", example_km: "បង ខ្ញុំចង់ផ្ញើកញ្ចប់នេះទៅភ្នំពេញ។", audio: aud_vi_105304_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_029_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000586_v1
+        options: [ { id: a, text: "đặt hàng" }, { id: b, text: "ngân hàng" }, { id: c, text: "bưu điện" } ]
+        answer: [b]
+        explanation_km: "\"ngân hàng\" = ធនាគារ។"
+        explanation_vi: "Ôn lại từ \"ngân hàng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_029_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000593_v1
+        options: [ { id: a, text: "phí" }, { id: b, text: "mật khẩu" }, { id: c, text: "bưu điện" } ]
+        answer: [c]
+        explanation_km: "\"bưu điện\" = ប្រៃសណីយ៍។"
+        explanation_vi: "Ôn lại từ \"bưu điện\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_029_03
+        type: mcq
+        prompt_km: "តើ \"đặt hàng\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "លេខសម្ងាត់ / ពាក្យសម្ងាត់" }, { id: b, text: "បញ្ជាទិញទំនិញ" }, { id: c, text: "ថ្លៃ (សេវា)" } ]
+        answer: [b]
+        explanation_km: "\"đặt hàng\" = បញ្ជាទិញទំនិញ។"
+        explanation_vi: "Ôn lại từ \"đặt hàng\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_029_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "phí", right: "ថ្លៃ (សេវា)" }
+          - { left: "trên mạng", right: "តាមអនឡាញ / លើអ៊ីនធឺណិត" }
+          - { left: "máy rút tiền", right: "ម៉ាស៊ីនដកប្រាក់" }
+          - { left: "cân", right: "ថ្លឹង / គីឡូក្រាម" }
+        explanation_km: "phí = ថ្លៃ (សេវា), trên mạng = តាមអនឡាញ / លើអ៊ីនធឺណិត, máy rút tiền = ម៉ាស៊ីនដកប្រាក់, cân = ថ្លឹង / គីឡូក្រាម។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_029_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សូមបងឱ្យខ្ញុំមើលលិខិតឆ្លងដែនបន្តិច។"
+        audio: aud_vi_105207_v1
+        tokens: ["nhé.", "hộ", "em", "chiếu", "xem", "Anh", "cho"]
+        answer: "Anh cho em xem hộ chiếu nhé."
+        explanation_km: "Anh cho em xem hộ chiếu nhé. = សូមបងឱ្យខ្ញុំមើលលិខិតឆ្លងដែនបន្តិច។"
+        explanation_vi: "Anh cho em xem hộ chiếu nhé."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_029_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ត្រូវហើយ។ បងមកដល់ណាហើយ?"
+        audio: aud_vi_105405_v1
+        tokens: ["rồi", "Đúng", "đâu", "rồi.", "Anh", "đến", "ạ?"]
+        answer: "Đúng rồi. Anh đến đâu rồi ạ?"
+        explanation_km: "Đúng rồi. Anh đến đâu rồi ạ? = ត្រូវហើយ។ បងមកដល់ណាហើយ?"
+        explanation_vi: "Đúng rồi. Anh đến đâu rồi ạ?"
+        context_track: all
+        difficulty: 2

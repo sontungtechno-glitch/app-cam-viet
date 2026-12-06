@@ -1,0 +1,310 @@
+# EXTENDED · A2 Unit 4. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_04
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_010
+    objectives_vi:
+      - "Nói mình làm ở đâu, làm gì; giới thiệu đồng nghiệp."
+      - "Đọc đúng âm cuối ng."
+    objectives_km:
+      - "និយាយថាខ្លួនធ្វើការនៅឯណា ធ្វើអ្វី និងណែនាំមិត្តរួមការងារ។"
+      - "អានសូរចុង ng ឱ្យត្រូវ។"
+    knowledge_points:
+      - id: kp_a2_010_01
+        type: grammar
+        explanation_vi: "Làm ở + nơi: Tôi làm ở nhà máy. Làm + nghề: Tôi làm nhân viên văn phòng. \"Cùng\" = chung: bạn cùng lớp, làm cùng."
+        explanation_km: "Làm ở + កន្លែង៖ Tôi làm ở nhà máy (ខ្ញុំធ្វើការនៅរោងចក្រ)។ Làm + មុខរបរ៖ Tôi làm nhân viên văn phòng (ខ្ញុំធ្វើជាបុគ្គលិកការិយាល័យ)។ \"cùng\" = រួម/ជាមួយគ្នា៖ bạn cùng lớp (មិត្តរួមថ្នាក់)។"
+        variants:
+          - { context_track: all, example_vi: "Tôi làm ở một nhà máy may.", example_km: "ខ្ញុំធ្វើការនៅរោងចក្រកាត់ដេរមួយ។", audio: aud_vi_104901_v1 }
+          - { context_track: student, example_vi: "Bạn cùng lớp của mình rất thân thiện.", example_km: "មិត្តរួមថ្នាក់របស់ខ្ញុំរួសរាយរាក់ទាក់ណាស់។", audio: aud_vi_104902_v1 }
+          - { context_track: worker, example_vi: "Hôm nay tôi phải tăng ca đến tám giờ tối.", example_km: "ថ្ងៃនេះខ្ញុំត្រូវធ្វើការថែមម៉ោងដល់ម៉ោងប្រាំបីយប់។", audio: aud_vi_104903_v1 }
+      - id: kp_a2_010_02
+        type: pronunciation
+        explanation_vi: "Âm cuối ng giống ង Khmer ở cuối: lương, phòng, đồng. Miệng mở, không ngậm môi."
+        explanation_km: "សូរចុង ng ដូច ង នៅចុងព្យាង្គខ្មែរ៖ lương, phòng, đồng។ បើកមាត់ មិនបិទបបូរមាត់។"
+        variants:
+          - { context_track: all, example_vi: "Đồng nghiệp của tôi làm ở phòng bên cạnh.", example_km: "មិត្តរួមការងាររបស់ខ្ញុំធ្វើការនៅបន្ទប់ក្បែរនោះ។", audio: aud_vi_104904_v1 }
+    dialogues:
+      - id: dlg_a2_010_01
+        scenario: work
+        context_track: all
+        lines:
+          - { speaker: "Trưởng phòng", text_vi: "Đây là Sokha, đồng nghiệp mới của chúng ta.", text_km: "នេះគឺសុខា មិត្តរួមការងារថ្មីរបស់យើង។", audio: aud_vi_104905_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Chào em! Chị là Hoa, chị làm ở phòng bên cạnh.", text_km: "សួស្ដីប្អូន! បងឈ្មោះហ័រ បងធ្វើការនៅបន្ទប់ក្បែរនេះ។", audio: aud_vi_104906_v1 }
+          - { speaker: "Sokha", text_vi: "Em chào chị. Em rất vui được làm việc với chị.", text_km: "ជម្រាបសួរបង។ ខ្ញុំរីករាយណាស់ដែលបានធ្វើការជាមួយបង។", audio: aud_vi_104907_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Có gì không hiểu thì em cứ hỏi chị nhé.", text_km: "មានអ្វីមិនយល់ ប្អូនសួរបងបានណា។", audio: aud_vi_104908_v1 }
+    questions:
+      - id: q_a2_010_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "đồng nghiệp", right: "មិត្តរួមការងារ" }
+          - { left: "trưởng phòng", right: "ប្រធានផ្នែក" }
+          - { left: "văn phòng", right: "ការិយាល័យ" }
+          - { left: "nhà máy", right: "រោងចក្រ" }
+        explanation_km: "đồng nghiệp = មិត្តរួមការងារ, trưởng phòng = ប្រធានផ្នែក, văn phòng = ការិយាល័យ, nhà máy = រោងចក្រ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_010_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000570_v1
+        options: [ { id: a, text: "មិត្តរួមការងារ" }, { id: b, text: "ប្រធានផ្នែក" }, { id: c, text: "ប្រាក់ខែ" } ]
+        answer: [c]
+        explanation_km: "\"lương\" = ប្រាក់ខែ។"
+        explanation_vi: "Ôn lại từ \"lương\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_010_03
+        type: mcq
+        prompt_km: "\"nhà máy\" មានន័យថា៖"
+        options: [ { id: a, text: "ការិយាល័យ" }, { id: b, text: "ផ្ទះ" }, { id: c, text: "រោងចក្រ" } ]
+        answer: [c]
+        explanation_km: "nhà máy = រោងចក្រ, văn phòng = ការិយាល័យ។"
+        explanation_vi: "Nhà máy là nơi làm ra hàng hóa."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_010_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ជម្រាបសួរបង។ ខ្ញុំរីករាយណាស់ដែលបានធ្វើការជាមួយបង។"
+        audio: aud_vi_104907_v1
+        tokens: ["Em", "Em", "được", "làm", "chị.", "chị.", "việc", "với", "rất", "chào", "vui"]
+        answer: "Em chào chị. Em rất vui được làm việc với chị."
+        explanation_km: "Em chào chị. Em rất vui được làm việc với chị. = ជម្រាបសួរបង។ ខ្ញុំរីករាយណាស់ដែលបានធ្វើការជាមួយបង។"
+        explanation_vi: "Em chào chị. Em rất vui được làm việc với chị."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_011
+    objectives_vi:
+      - "Nhận việc, hỏi thời hạn, báo cáo khi làm xong."
+      - "Dùng phải, cần, kịp."
+    objectives_km:
+      - "ទទួលការងារ សួរពេលកំណត់ និងរាយការណ៍ពេលធ្វើរួច។"
+      - "ប្រើ phải (ត្រូវ), cần (ត្រូវការ), kịp (ទាន់)។"
+    knowledge_points:
+      - id: kp_a2_011_01
+        type: grammar
+        explanation_vi: "Phải + động từ: bắt buộc. Cần + danh từ/động từ: cần thiết. Kịp / không kịp: đủ thời gian hay không. Đến muộn thì xin lỗi và nói lý do."
+        explanation_km: "Phải + កិរិយាសព្ទ = ត្រូវតែ (ចាំបាច់)។ Cần + … = ត្រូវការ…។ Kịp = ទាន់ពេល; không kịp = មិនទាន់។ មកយឺត ត្រូវសុំទោស ហើយប្រាប់មូលហេតុ។"
+        variants:
+          - { context_track: all, example_vi: "Xin lỗi, tôi đến muộn mười phút.", example_km: "សុំទោស ខ្ញុំមកយឺតដប់នាទី។", audio: aud_vi_105001_v1 }
+          - { context_track: student, example_vi: "Em phải nộp bài tập trước thứ Sáu.", example_km: "ខ្ញុំត្រូវប្រគល់លំហាត់មុនថ្ងៃសុក្រ។", audio: aud_vi_105002_v1 }
+          - { context_track: worker, example_vi: "Chị cần báo cáo này trước năm giờ chiều.", example_km: "បងត្រូវការរបាយការណ៍នេះមុនម៉ោងប្រាំល្ងាច។", audio: aud_vi_105003_v1 }
+    dialogues:
+      - id: dlg_a2_011_01
+        scenario: work
+        context_track: all
+        lines:
+          - { speaker: "Trưởng phòng", text_vi: "Dara ơi, em sửa máy này giúp anh nhé.", text_km: "ដារ៉ា ជួយជួសជុលម៉ាស៊ីននេះឱ្យបងផង។", audio: aud_vi_105004_v1 }
+          - { speaker: "Dara", text_vi: "Vâng ạ. Bao giờ anh cần ạ?", text_km: "បាទ។ បងត្រូវការនៅពេលណា?", audio: aud_vi_105005_v1 }
+          - { speaker: "Trưởng phòng", text_vi: "Trước ba giờ chiều nay. Em làm kịp không?", text_km: "មុនម៉ោងបីរសៀលនេះ។ ប្អូនធ្វើទាន់ទេ?", audio: aud_vi_105006_v1 }
+          - { speaker: "Dara", text_vi: "Kịp ạ. Em làm xong sẽ báo cáo anh.", text_km: "ទាន់។ ខ្ញុំធ្វើរួចនឹងរាយការណ៍ប្រាប់បង។", audio: aud_vi_105007_v1 }
+    questions:
+      - id: q_a2_011_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "việc", right: "ការងារ / កិច្ចការ" }
+          - { left: "cần", right: "ត្រូវការ" }
+          - { left: "kịp", right: "ទាន់ (ពេល)" }
+          - { left: "muộn", right: "យឺត" }
+        explanation_km: "việc = ការងារ / កិច្ចការ, cần = ត្រូវការ, kịp = ទាន់ (ពេល), muộn = យឺត។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_011_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000575_v1
+        options: [ { id: a, text: "ត្រូវការ" }, { id: b, text: "ការងារ / កិច្ចការ" }, { id: c, text: "យឺត" } ]
+        answer: [c]
+        explanation_km: "\"muộn\" = យឺត។"
+        explanation_vi: "Ôn lại từ \"muộn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_011_03
+        type: mcq
+        prompt_km: "ពាក្យណាមានន័យផ្ទុយពី \"muộn\"?"
+        options: [ { id: a, text: "cần" }, { id: b, text: "kịp" }, { id: c, text: "sớm" } ]
+        answer: [c]
+        explanation_km: "muộn = យឺត, sớm = ឆាប់/មុនម៉ោង។"
+        explanation_vi: "Muộn >< sớm."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_011_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Em ____ nộp báo cáo trước thứ Sáu."
+        answer: "phải"
+        explanation_km: "\"phải\" = ត្រូវ (ចាំបាច់)។"
+        explanation_vi: "\"phải\" chỉ việc bắt buộc."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_011_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បាទ។ បងត្រូវការនៅពេលណា?"
+        audio: aud_vi_105005_v1
+        tokens: ["Bao", "ạ?", "ạ.", "anh", "cần", "Vâng", "giờ"]
+        answer: "Vâng ạ. Bao giờ anh cần ạ?"
+        explanation_km: "Vâng ạ. Bao giờ anh cần ạ? = បាទ។ បងត្រូវការនៅពេលណា?"
+        explanation_vi: "Vâng ạ. Bao giờ anh cần ạ?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_012
+    objectives_vi:
+      - "Nói kinh nghiệm: đã từng, chưa bao giờ."
+      - "Trả lời câu hỏi đơn giản khi phỏng vấn."
+    objectives_km:
+      - "និយាយពីបទពិសោធន៍៖ đã từng (ធ្លាប់), chưa bao giờ (មិនដែល)។"
+      - "ឆ្លើយសំណួរងាយៗពេលសម្ភាសន៍។"
+    knowledge_points:
+      - id: kp_a2_012_01
+        type: grammar
+        explanation_vi: "Đã từng + động từ: đã có kinh nghiệm. Chưa bao giờ + động từ: chưa có lần nào. Có thể + động từ: làm được."
+        explanation_km: "Đã từng + កិរិយាសព្ទ = ធ្លាប់…។ Chưa bao giờ + កិរិយាសព្ទ = មិនដែល…។ Có thể + កិរិយាសព្ទ = អាច…។"
+        variants:
+          - { context_track: all, example_vi: "Tôi đã từng làm phục vụ ở quán cà phê.", example_km: "ខ្ញុំធ្លាប់ធ្វើជាអ្នកបម្រើនៅហាងកាហ្វេ។", audio: aud_vi_105101_v1 }
+          - { context_track: student, example_vi: "Mình chưa bao giờ đi làm thêm.", example_km: "ខ្ញុំមិនដែលធ្វើការក្រៅម៉ោងទេ។", audio: aud_vi_105102_v1 }
+          - { context_track: worker, example_vi: "Ngày mai tôi đi phỏng vấn ở một công ty mới.", example_km: "ថ្ងៃស្អែកខ្ញុំទៅសម្ភាសន៍នៅក្រុមហ៊ុនថ្មីមួយ។", audio: aud_vi_105103_v1 }
+    dialogues:
+      - id: dlg_a2_012_01
+        scenario: work
+        context_track: all
+        lines:
+          - { speaker: "Quản lý", text_vi: "Em đã từng làm việc này chưa?", text_km: "ប្អូនធ្លាប់ធ្វើការងារនេះហើយឬនៅ?", audio: aud_vi_105104_v1 }
+          - { speaker: "Vanna", text_vi: "Dạ, em đã từng làm ở quán ăn được một năm ạ.", text_km: "បាទ/ចាស ខ្ញុំធ្លាប់ធ្វើការនៅហាងបាយបានមួយឆ្នាំ។", audio: aud_vi_105105_v1 }
+          - { speaker: "Quản lý", text_vi: "Em có thể làm vào thời gian nào?", text_km: "ប្អូនអាចធ្វើការនៅពេលណាខ្លះ?", audio: aud_vi_105106_v1 }
+          - { speaker: "Vanna", text_vi: "Em có thể làm buổi tối và cuối tuần ạ.", text_km: "ខ្ញុំអាចធ្វើការនៅពេលល្ងាច និងចុងសប្ដាហ៍។", audio: aud_vi_105107_v1 }
+    questions:
+      - id: q_a2_012_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "tìm việc", right: "រកការងារ" }
+          - { left: "việc làm thêm", right: "ការងារក្រៅម៉ោង" }
+          - { left: "phỏng vấn", right: "សម្ភាសន៍" }
+          - { left: "kinh nghiệm", right: "បទពិសោធន៍" }
+        explanation_km: "tìm việc = រកការងារ, việc làm thêm = ការងារក្រៅម៉ោង, phỏng vấn = សម្ភាសន៍, kinh nghiệm = បទពិសោធន៍។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_012_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000582_v1
+        options: [ { id: a, text: "រកការងារ" }, { id: b, text: "ការងារក្រៅម៉ោង" }, { id: c, text: "បទពិសោធន៍" } ]
+        answer: [c]
+        explanation_km: "\"kinh nghiệm\" = បទពិសោធន៍។"
+        explanation_vi: "Ôn lại từ \"kinh nghiệm\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_012_03
+        type: mcq
+        prompt_km: "\"Mình chưa bao giờ đi làm thêm.\" មានន័យថា៖"
+        options: [ { id: a, text: "ខ្ញុំធ្លាប់ធ្វើការក្រៅម៉ោង។" }, { id: b, text: "ខ្ញុំកំពុងធ្វើការក្រៅម៉ោង។" }, { id: c, text: "ខ្ញុំមិនដែលធ្វើការក្រៅម៉ោងទេ។" } ]
+        answer: [c]
+        explanation_km: "chưa bao giờ = មិនដែល។"
+        explanation_vi: "Chưa bao giờ = chưa có lần nào."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_012_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Tôi đã ____ làm phục vụ."
+        answer: "từng"
+        explanation_km: "đã từng = ធ្លាប់។"
+        explanation_vi: "Đã từng = đã có kinh nghiệm."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_012_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំអាចធ្វើការនៅពេលល្ងាច និងចុងសប្ដាហ៍។"
+        audio: aud_vi_105107_v1
+        tokens: ["cuối", "thể", "Em", "tối", "buổi", "ạ.", "tuần", "làm", "có", "và"]
+        answer: "Em có thể làm buổi tối và cuối tuần ạ."
+        explanation_km: "Em có thể làm buổi tối và cuối tuần ạ. = ខ្ញុំអាចធ្វើការនៅពេលល្ងាច និងចុងសប្ដាហ៍។"
+        explanation_vi: "Em có thể làm buổi tối và cuối tuần ạ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_028
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_028_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Công việc\": Ở nơi làm việc, Nhận việc và báo cáo, Tìm việc làm thêm. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការងារ\"៖ នៅកន្លែងធ្វើការ, ទទួលការងារ និងរាយការណ៍, រកការងារក្រៅម៉ោង។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Dara ơi, em sửa máy này giúp anh nhé.", example_km: "ដារ៉ា ជួយជួសជុលម៉ាស៊ីននេះឱ្យបងផង។", audio: aud_vi_105004_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_028_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000565_v1
+        options: [ { id: a, text: "tìm việc" }, { id: b, text: "việc" }, { id: c, text: "đồng nghiệp" } ]
+        answer: [c]
+        explanation_km: "\"đồng nghiệp\" = មិត្តរួមការងារ។"
+        explanation_vi: "Ôn lại từ \"đồng nghiệp\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_028_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000572_v1
+        options: [ { id: a, text: "việc" }, { id: b, text: "báo cáo" }, { id: c, text: "lương" } ]
+        answer: [a]
+        explanation_km: "\"việc\" = ការងារ / កិច្ចការ។"
+        explanation_vi: "Ôn lại từ \"việc\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_028_03
+        type: mcq
+        prompt_km: "តើ \"tìm việc\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ប្រាក់ខែ" }, { id: b, text: "រកការងារ" }, { id: c, text: "រាយការណ៍ / របាយការណ៍" } ]
+        answer: [b]
+        explanation_km: "\"tìm việc\" = រកការងារ។"
+        explanation_vi: "Ôn lại từ \"tìm việc\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_028_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "báo cáo", right: "រាយការណ៍ / របាយការណ៍" }
+          - { left: "hồ sơ", right: "ឯកសារ (ពាក្យសុំ)" }
+          - { left: "nhà máy", right: "រោងចក្រ" }
+          - { left: "sửa", right: "ជួសជុល / កែ" }
+        explanation_km: "báo cáo = រាយការណ៍ / របាយការណ៍, hồ sơ = ឯកសារ (ពាក្យសុំ), nhà máy = រោងចក្រ, sửa = ជួសជុល / កែ។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_028_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ នេះគឺសុខា មិត្តរួមការងារថ្មីរបស់យើង។"
+        audio: aud_vi_104905_v1
+        tokens: ["chúng", "Đây", "Sokha,", "mới", "ta.", "nghiệp", "của", "là", "đồng"]
+        answer: "Đây là Sokha, đồng nghiệp mới của chúng ta."
+        explanation_km: "Đây là Sokha, đồng nghiệp mới của chúng ta. = នេះគឺសុខា មិត្តរួមការងារថ្មីរបស់យើង។"
+        explanation_vi: "Đây là Sokha, đồng nghiệp mới của chúng ta."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_028_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ប្អូនធ្លាប់ធ្វើការងារនេះហើយឬនៅ?"
+        audio: aud_vi_105104_v1
+        tokens: ["này", "việc", "từng", "đã", "chưa?", "làm", "Em"]
+        answer: "Em đã từng làm việc này chưa?"
+        explanation_km: "Em đã từng làm việc này chưa? = ប្អូនធ្លាប់ធ្វើការងារនេះហើយឬនៅ?"
+        explanation_vi: "Em đã từng làm việc này chưa?"
+        context_track: all
+        difficulty: 2

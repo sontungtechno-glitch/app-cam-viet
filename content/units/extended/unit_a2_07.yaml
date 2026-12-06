@@ -1,0 +1,293 @@
+# EXTENDED · A2 Unit 7. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_07
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_019
+    objectives_vi:
+      - "Đặt phòng, hỏi giá, giờ nhận phòng và trả phòng."
+      - "Nghe phân biệt âm cuối m và n."
+    objectives_km:
+      - "កក់បន្ទប់ សួរតម្លៃ ម៉ោងចូល និងម៉ោងចេញពីបន្ទប់។"
+      - "ស្ដាប់បែងចែកសូរចុង m និង n។"
+    knowledge_points:
+      - id: kp_a2_019_01
+        type: grammar
+        explanation_vi: "Đặt phòng: Tôi muốn đặt + số + loại phòng + trong + số đêm. Hỏi giờ: Mấy giờ nhận phòng / trả phòng?"
+        explanation_km: "កក់បន្ទប់៖ Tôi muốn đặt + ចំនួន + ប្រភេទបន្ទប់ + trong + ចំនួនយប់។ សួរម៉ោង៖ Mấy giờ nhận phòng / trả phòng? (ចូល/ចេញពីបន្ទប់ម៉ោងប៉ុន្មាន?)"
+        variants:
+          - { context_track: all, example_vi: "Tôi muốn đặt một phòng đôi trong hai đêm.", example_km: "ខ្ញុំចង់កក់បន្ទប់សម្រាប់ពីរនាក់មួយ រយៈពេលពីរយប់។", audio: aud_vi_105801_v1 }
+          - { context_track: student, example_vi: "Cả lớp ở một khách sạn nhỏ gần biển.", example_km: "ថ្នាក់ទាំងមូលស្នាក់នៅសណ្ឋាគារតូចមួយជិតសមុទ្រ។", audio: aud_vi_105802_v1 }
+          - { context_track: worker, example_vi: "Công ty đã đặt phòng khách sạn cho tôi.", example_km: "ក្រុមហ៊ុនបានកក់បន្ទប់សណ្ឋាគារឱ្យខ្ញុំ។", audio: aud_vi_105803_v1 }
+      - id: kp_a2_019_02
+        type: pronunciation
+        explanation_vi: "Âm cuối m: ngậm môi (đêm). Âm cuối n: không ngậm môi (đen)."
+        explanation_km: "សូរចុង m៖ បិទបបូរមាត់ (đêm = យប់)។ សូរចុង n៖ មិនបិទបបូរមាត់ (đen = ខ្មៅ)។"
+        variants:
+          - { context_track: all, example_vi: "Tôi ở khách sạn ba đêm.", example_km: "ខ្ញុំស្នាក់នៅសណ្ឋាគារបីយប់។", audio: aud_vi_105804_v1 }
+    dialogues:
+      - id: dlg_a2_019_01
+        scenario: travel
+        context_track: all
+        lines:
+          - { speaker: "Lễ tân", text_vi: "Khách sạn Hoa Sen xin nghe.", text_km: "សណ្ឋាគារ Hoa Sen សូមជម្រាបសួរ។", audio: aud_vi_105805_v1 }
+          - { speaker: "Dara", text_vi: "Tôi muốn đặt một phòng đơn từ thứ Sáu đến Chủ nhật.", text_km: "ខ្ញុំចង់កក់បន្ទប់សម្រាប់មួយនាក់ ពីថ្ងៃសុក្រដល់ថ្ងៃអាទិត្យ។", audio: aud_vi_105806_v1 }
+          - { speaker: "Lễ tân", text_vi: "Vâng, hai đêm. Giá năm trăm nghìn một đêm ạ.", text_km: "បាទ ពីរយប់។ តម្លៃប្រាំរយពាន់មួយយប់។", audio: aud_vi_105807_v1 }
+          - { speaker: "Dara", text_vi: "Mấy giờ tôi nhận phòng được?", text_km: "ខ្ញុំអាចចូលបន្ទប់បាននៅម៉ោងប៉ុន្មាន?", audio: aud_vi_105808_v1 }
+          - { speaker: "Lễ tân", text_vi: "Từ hai giờ chiều ạ.", text_km: "ចាប់ពីម៉ោងពីររសៀល។", audio: aud_vi_105809_v1 }
+    questions:
+      - id: q_a2_019_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "khách sạn", right: "សណ្ឋាគារ" }
+          - { left: "đặt phòng", right: "កក់បន្ទប់" }
+          - { left: "phòng đơn", right: "បន្ទប់គ្រែមួយ (សម្រាប់មួយនាក់)" }
+          - { left: "phòng đôi", right: "បន្ទប់សម្រាប់ពីរនាក់" }
+        explanation_km: "khách sạn = សណ្ឋាគារ, đặt phòng = កក់បន្ទប់, phòng đơn = បន្ទប់គ្រែមួយ (សម្រាប់មួយនាក់), phòng đôi = បន្ទប់សម្រាប់ពីរនាក់។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_019_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000626_v1
+        options: [ { id: a, text: "កក់បន្ទប់" }, { id: b, text: "បន្ទប់គ្រែមួយ (សម្រាប់មួយនាក់)" }, { id: c, text: "សណ្ឋាគារ" } ]
+        answer: [c]
+        explanation_km: "\"khách sạn\" = សណ្ឋាគារ។"
+        explanation_vi: "Ôn lại từ \"khách sạn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_019_03
+        type: mcq
+        prompt_km: "អ្នកធ្វើដំណើរម្នាក់ឯង។ តើកក់បន្ទប់ប្រភេទណា?"
+        options: [ { id: a, text: "phòng đơn" }, { id: b, text: "phòng ngủ" }, { id: c, text: "phòng đôi" } ]
+        answer: [a]
+        explanation_km: "phòng đơn = បន្ទប់សម្រាប់មួយនាក់។"
+        explanation_vi: "Đi một mình thì đặt phòng đơn."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_019_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំអាចចូលបន្ទប់បាននៅម៉ោងប៉ុន្មាន?"
+        audio: aud_vi_105808_v1
+        tokens: ["được?", "nhận", "tôi", "giờ", "Mấy", "phòng"]
+        answer: "Mấy giờ tôi nhận phòng được?"
+        explanation_km: "Mấy giờ tôi nhận phòng được? = ខ្ញុំអាចចូលបន្ទប់បាននៅម៉ោងប៉ុន្មាន?"
+        explanation_vi: "Mấy giờ tôi nhận phòng được?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_020
+    objectives_vi:
+      - "Mua vé một chiều, vé khứ hồi."
+      - "Hỏi giờ tàu, xe chạy."
+    objectives_km:
+      - "ទិញសំបុត្រមួយផ្លូវ និងសំបុត្រទៅមក។"
+      - "សួរម៉ោងរថភ្លើង ឬឡានចេញដំណើរ។"
+    knowledge_points:
+      - id: kp_a2_020_01
+        type: grammar
+        explanation_vi: "Mua vé: Cho tôi + số + vé + loại vé + đi + nơi. Hỏi giờ: Tàu chạy lúc mấy giờ?"
+        explanation_km: "ទិញសំបុត្រ៖ Cho tôi + ចំនួន + vé + ប្រភេទ + đi + កន្លែង (សុំសំបុត្រ…ទៅ…)។ សួរម៉ោង៖ Tàu chạy lúc mấy giờ? (រថភ្លើងចេញម៉ោងប៉ុន្មាន?)"
+        variants:
+          - { context_track: all, example_vi: "Cho tôi hai vé khứ hồi đi Huế.", example_km: "សុំសំបុត្រទៅមកពីរសន្លឹក ទៅ Huế។", audio: aud_vi_105901_v1 }
+          - { context_track: student, example_vi: "Bọn mình đi tàu hỏa vào Huế nhé.", example_km: "ពួកយើងជិះរថភ្លើងទៅ Huếណា។", audio: aud_vi_105902_v1 }
+          - { context_track: worker, example_vi: "Tôi mua vé xe khách một chiều về quê.", example_km: "ខ្ញុំទិញសំបុត្រឡានក្រុងមួយផ្លូវ ទៅស្រុកកំណើត។", audio: aud_vi_105903_v1 }
+    dialogues:
+      - id: dlg_a2_020_01
+        scenario: travel
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Chị ơi, tàu đi Huế chạy lúc mấy giờ ạ?", text_km: "បង រថភ្លើងទៅ Huếចេញម៉ោងប៉ុន្មាន?", audio: aud_vi_105904_v1 }
+          - { speaker: "Nhân viên", text_vi: "Có chuyến bảy giờ tối và chuyến mười giờ tối.", text_km: "មានជើងម៉ោងប្រាំពីរយប់ និងជើងម៉ោងដប់យប់។", audio: aud_vi_105905_v1 }
+          - { speaker: "Vanna", text_vi: "Cho em một vé khứ hồi chuyến bảy giờ.", text_km: "សុំខ្ញុំសំបុត្រទៅមកមួយសន្លឹក ជើងម៉ោងប្រាំពីរ។", audio: aud_vi_105906_v1 }
+          - { speaker: "Nhân viên", text_vi: "Vé đây em. Em nhớ đến ga sớm nhé.", text_km: "នេះសំបុត្រ។ ចាំមកស្ថានីយ៍ឱ្យបានឆាប់ណា។", audio: aud_vi_105907_v1 }
+    questions:
+      - id: q_a2_020_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "vé", right: "សំបុត្រ" }
+          - { left: "tàu hỏa", right: "រថភ្លើង" }
+          - { left: "ga", right: "ស្ថានីយ៍រថភ្លើង" }
+          - { left: "bến xe", right: "ចំណតឡានក្រុង (ផ្លូវឆ្ងាយ)" }
+        explanation_km: "vé = សំបុត្រ, tàu hỏa = រថភ្លើង, ga = ស្ថានីយ៍រថភ្លើង, bến xe = ចំណតឡានក្រុង (ផ្លូវឆ្ងាយ)។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_020_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000634_v1
+        options: [ { id: a, text: "ស្ថានីយ៍រថភ្លើង" }, { id: b, text: "សំបុត្រ" }, { id: c, text: "រថភ្លើង" } ]
+        answer: [c]
+        explanation_km: "\"tàu hỏa\" = រថភ្លើង។"
+        explanation_vi: "Ôn lại từ \"tàu hỏa\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_020_03
+        type: mcq
+        prompt_km: "អ្នកចង់ទៅ Huế ហើយត្រឡប់មកវិញ។ តើទិញសំបុត្រអ្វី?"
+        options: [ { id: a, text: "vé khứ hồi" }, { id: b, text: "vé xem phim" }, { id: c, text: "vé một chiều" } ]
+        answer: [a]
+        explanation_km: "vé khứ hồi = សំបុត្រទៅមក។"
+        explanation_vi: "Đi và về: vé khứ hồi."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_020_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សុំខ្ញុំសំបុត្រទៅមកមួយសន្លឹក ជើងម៉ោងប្រាំពីរ។"
+        audio: aud_vi_105906_v1
+        tokens: ["bảy", "Cho", "một", "em", "vé", "chuyến", "khứ", "giờ.", "hồi"]
+        answer: "Cho em một vé khứ hồi chuyến bảy giờ."
+        explanation_km: "Cho em một vé khứ hồi chuyến bảy giờ. = សុំខ្ញុំសំបុត្រទៅមកមួយសន្លឹក ជើងម៉ោងប្រាំពីរ។"
+        explanation_vi: "Cho em một vé khứ hồi chuyến bảy giờ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_021
+    objectives_vi:
+      - "Nói về nơi nổi tiếng, khen phong cảnh."
+      - "Nhờ người khác chụp ảnh."
+    objectives_km:
+      - "និយាយអំពីកន្លែងល្បី និងសរសើរទេសភាព។"
+      - "សុំឱ្យអ្នកដទៃជួយថតរូប។"
+    knowledge_points:
+      - id: kp_a2_021_01
+        type: grammar
+        explanation_vi: "Nổi tiếng về + điều gì. Khen: Đẹp quá! / Đẹp thật! Nhờ chụp ảnh: … chụp giúp em một ảnh được không?"
+        explanation_km: "ល្បីខាង…៖ nổi tiếng về + … ។ សរសើរ៖ Đẹp quá! / Đẹp thật! (ស្អាតណាស់!)។ សុំឱ្យថតរូប៖ … chụp giúp em một ảnh được không? (ជួយថតរូបឱ្យខ្ញុំមួយបានទេ?)"
+        variants:
+          - { context_track: all, example_vi: "Vịnh Hạ Long nổi tiếng về phong cảnh đẹp.", example_km: "ឈូងសមុទ្រ Hạ Longល្បីខាងទេសភាពស្អាត។", audio: aud_vi_106001_v1 }
+          - { context_track: student, example_vi: "Lớp mình đi tham quan Văn Miếu.", example_km: "ថ្នាក់យើងទៅទស្សនា Văn Miếu។", audio: aud_vi_106002_v1 }
+          - { context_track: worker, example_vi: "Cuối tuần, gia đình tôi đi chùa ở gần nhà.", example_km: "ចុងសប្ដាហ៍ គ្រួសារខ្ញុំទៅវត្តនៅជិតផ្ទះ។", audio: aud_vi_106003_v1 }
+    dialogues:
+      - id: dlg_a2_021_01
+        scenario: travel
+        context_track: all
+        lines:
+          - { speaker: "Hướng dẫn viên", text_vi: "Đây là Hồ Gươm, một nơi rất nổi tiếng ở Hà Nội.", text_km: "នេះគឺបឹង Hồ Gươm ជាកន្លែងល្បីណាស់នៅហាណូយ។", audio: aud_vi_106004_v1 }
+          - { speaker: "Sokha", text_vi: "Đẹp quá! Em chụp ảnh ở đây được không ạ?", text_km: "ស្អាតណាស់! ខ្ញុំថតរូបនៅទីនេះបានទេ?", audio: aud_vi_106005_v1 }
+          - { speaker: "Hướng dẫn viên", text_vi: "Được chứ. Chúng ta nghỉ ở đây mười lăm phút.", text_km: "បានតើ។ យើងសម្រាកនៅទីនេះដប់ប្រាំនាទី។", audio: aud_vi_106006_v1 }
+          - { speaker: "Sokha", text_vi: "Anh chụp giúp em một ảnh được không ạ?", text_km: "បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?", audio: aud_vi_106007_v1 }
+    questions:
+      - id: q_a2_021_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "tham quan", right: "ទស្សនា (កន្លែងកម្សាន្ត)" }
+          - { left: "nổi tiếng", right: "ល្បី" }
+          - { left: "phong cảnh", right: "ទេសភាព" }
+          - { left: "biển", right: "សមុទ្រ" }
+        explanation_km: "tham quan = ទស្សនា (កន្លែងកម្សាន្ត), nổi tiếng = ល្បី, phong cảnh = ទេសភាព, biển = សមុទ្រ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_021_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000641_v1
+        options: [ { id: a, text: "ទស្សនា (កន្លែងកម្សាន្ត)" }, { id: b, text: "ទេសភាព" }, { id: c, text: "ល្បី" } ]
+        answer: [b]
+        explanation_km: "\"phong cảnh\" = ទេសភាព។"
+        explanation_vi: "Ôn lại từ \"phong cảnh\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_021_03
+        type: mcq
+        prompt_km: "តើ \"chùa\" គឺជាអ្វី?"
+        options: [ { id: a, text: "សមុទ្រ" }, { id: b, text: "ភ្នំ" }, { id: c, text: "វត្ត" } ]
+        answer: [c]
+        explanation_km: "chùa = វត្ត, núi = ភ្នំ, biển = សមុទ្រ។"
+        explanation_vi: "Ôn lại từ chùa, núi, biển."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_021_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?"
+        audio: aud_vi_106007_v1
+        tokens: ["ạ?", "được", "Anh", "em", "không", "chụp", "một", "giúp", "ảnh"]
+        answer: "Anh chụp giúp em một ảnh được không ạ?"
+        explanation_km: "Anh chụp giúp em một ảnh được không ạ? = បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?"
+        explanation_vi: "Anh chụp giúp em một ảnh được không ạ?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_031
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_031_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Du lịch\": Đặt phòng khách sạn, Mua vé tàu xe, Tham quan. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ទេសចរណ៍\"៖ កក់បន្ទប់សណ្ឋាគារ, ទិញសំបុត្ររថភ្លើង និងឡាន, ទស្សនាកន្លែងកម្សាន្ត។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Chị ơi, tàu đi Huế chạy lúc mấy giờ ạ?", example_km: "បង រថភ្លើងទៅ Huếចេញម៉ោងប៉ុន្មាន?", audio: aud_vi_105904_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_031_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000626_v1
+        options: [ { id: a, text: "khách sạn" }, { id: b, text: "tham quan" }, { id: c, text: "vé" } ]
+        answer: [a]
+        explanation_km: "\"khách sạn\" = សណ្ឋាគារ។"
+        explanation_vi: "Ôn lại từ \"khách sạn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_031_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000633_v1
+        options: [ { id: a, text: "vé" }, { id: b, text: "một chiều" }, { id: c, text: "trả phòng" } ]
+        answer: [a]
+        explanation_km: "\"vé\" = សំបុត្រ។"
+        explanation_vi: "Ôn lại từ \"vé\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_031_03
+        type: mcq
+        prompt_km: "តើ \"tham quan\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ចេញពីបន្ទប់ (ប្រគល់បន្ទប់)" }, { id: b, text: "ទស្សនា (កន្លែងកម្សាន្ត)" }, { id: c, text: "មួយផ្លូវ (ទៅតែម្ដង)" } ]
+        answer: [b]
+        explanation_km: "\"tham quan\" = ទស្សនា (កន្លែងកម្សាន្ត)។"
+        explanation_vi: "Ôn lại từ \"tham quan\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_031_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "một chiều", right: "មួយផ្លូវ (ទៅតែម្ដង)" }
+          - { left: "hướng dẫn viên", right: "មគ្គុទ្ទេសក៍" }
+          - { left: "nhận phòng", right: "ចូលស្នាក់បន្ទប់" }
+          - { left: "khứ hồi", right: "ទៅមក" }
+        explanation_km: "một chiều = មួយផ្លូវ (ទៅតែម្ដង), hướng dẫn viên = មគ្គុទ្ទេសក៍, nhận phòng = ចូលស្នាក់បន្ទប់, khứ hồi = ទៅមក។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_031_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សណ្ឋាគារ Hoa Sen សូមជម្រាបសួរ។"
+        audio: aud_vi_105805_v1
+        tokens: ["Khách", "Sen", "sạn", "Hoa", "xin", "nghe."]
+        answer: "Khách sạn Hoa Sen xin nghe."
+        explanation_km: "Khách sạn Hoa Sen xin nghe. = សណ្ឋាគារ Hoa Sen សូមជម្រាបសួរ។"
+        explanation_vi: "Khách sạn Hoa Sen xin nghe."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_031_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?"
+        audio: aud_vi_106007_v1
+        tokens: ["chụp", "giúp", "không", "được", "Anh", "một", "ạ?", "em", "ảnh"]
+        answer: "Anh chụp giúp em một ảnh được không ạ?"
+        explanation_km: "Anh chụp giúp em một ảnh được không ạ? = បងជួយថតរូបឱ្យខ្ញុំមួយបានទេ?"
+        explanation_vi: "Anh chụp giúp em một ảnh được không ạ?"
+        context_track: all
+        difficulty: 2

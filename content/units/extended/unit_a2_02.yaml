@@ -1,0 +1,319 @@
+# EXTENDED · A2 Unit 2. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_02
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_004
+    objectives_vi:
+      - "Nói việc đang làm, sắp làm và sẽ làm."
+      - "Nghe phân biệt sẽ (thanh ngã) và xe (không dấu)."
+    objectives_km:
+      - "និយាយពីរឿងដែលកំពុងធ្វើ ជិតធ្វើ និងនឹងធ្វើ។"
+      - "ស្ដាប់បែងចែក sẽ (សំនៀង ngã) និង xe (គ្មានសញ្ញា)។"
+    knowledge_points:
+      - id: kp_a2_004_01
+        type: grammar
+        explanation_vi: "Bốn từ chỉ thời gian đứng trước động từ: đã (đã qua), đang (bây giờ), sắp (rất gần), sẽ (tương lai). Hay nói: sắp … rồi."
+        explanation_km: "ពាក្យបួននៅពីមុខកិរិយាសព្ទ៖ đã (បាន រឿងកន្លងហើយ), đang (កំពុង ឥឡូវនេះ), sắp (ជិត ឆាប់ៗ), sẽ (នឹង ពេលខាងមុខ)។ ច្រើននិយាយ៖ sắp … rồi (ជិត…ហើយ)។"
+        variants:
+          - { context_track: all, example_vi: "Sắp đến kỳ nghỉ rồi!", example_km: "ជិតដល់វិស្សមកាលហើយ!", audio: aud_vi_104301_v1 }
+          - { context_track: student, example_vi: "Tuần sau lớp mình sẽ bắt đầu học bài mới.", example_km: "សប្ដាហ៍ក្រោយ ថ្នាក់យើងនឹងចាប់ផ្ដើមរៀនមេរៀនថ្មី។", audio: aud_vi_104302_v1 }
+          - { context_track: worker, example_vi: "Ca làm sắp kết thúc. Tôi đang dọn dẹp.", example_km: "វេនធ្វើការជិតចប់ហើយ។ ខ្ញុំកំពុងរៀបចំឱ្យស្អាត។", audio: aud_vi_104303_v1 }
+      - id: kp_a2_004_02
+        type: pronunciation
+        explanation_vi: "Ở Hà Nội, s và x đọc giống nhau. Nghe thanh để phân biệt: sẽ (thanh ngã) = tương lai, xe (không dấu) = xe cộ."
+        explanation_km: "នៅហាណូយ s និង x អានដូចគ្នា (ដូច ស ខ្មែរ)។ ត្រូវស្ដាប់សំនៀងដើម្បីបែងចែក៖ sẽ (សំនៀង ngã) = នឹង, xe (គ្មានសញ្ញា) = រថយន្ត/កង់។"
+        variants:
+          - { context_track: all, example_vi: "Tuần sau tôi sẽ mua xe đạp.", example_km: "សប្ដាហ៍ក្រោយខ្ញុំនឹងទិញកង់។", audio: aud_vi_104304_v1 }
+    dialogues:
+      - id: dlg_a2_004_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Anh Nam", text_vi: "Sắp đến kỳ nghỉ rồi. Em sẽ làm gì?", text_km: "ជិតដល់វិស្សមកាលហើយ។ ប្អូននឹងធ្វើអ្វី?", audio: aud_vi_104305_v1 }
+          - { speaker: "Sokha", text_vi: "Em sẽ về Campuchia hai tuần ạ.", text_km: "ខ្ញុំនឹងត្រឡប់ទៅកម្ពុជាពីរសប្ដាហ៍។", audio: aud_vi_104306_v1 }
+          - { speaker: "Anh Nam", text_vi: "Bao giờ em đi?", text_km: "ពេលណាប្អូនទៅ?", audio: aud_vi_104307_v1 }
+          - { speaker: "Sokha", text_vi: "Thứ Bảy tuần sau em đi.", text_km: "ថ្ងៃសៅរ៍សប្ដាហ៍ក្រោយខ្ញុំទៅ។", audio: aud_vi_104308_v1 }
+    questions:
+      - id: q_a2_004_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "đang", right: "កំពុង" }
+          - { left: "sắp", right: "ជិត (នឹងកើតឡើងឆាប់ៗ)" }
+          - { left: "tuần sau", right: "សប្ដាហ៍ក្រោយ" }
+          - { left: "tháng sau", right: "ខែក្រោយ" }
+        explanation_km: "đang = កំពុង, sắp = ជិត (នឹងកើតឡើងឆាប់ៗ), tuần sau = សប្ដាហ៍ក្រោយ, tháng sau = ខែក្រោយ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_004_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000527_v1
+        options: [ { id: a, text: "ជិត (នឹងកើតឡើងឆាប់ៗ)" }, { id: b, text: "វិស្សមកាល / ថ្ងៃឈប់សម្រាក" }, { id: c, text: "កំពុង" } ]
+        answer: [b]
+        explanation_km: "\"kỳ nghỉ\" = វិស្សមកាល / ថ្ងៃឈប់សម្រាក។"
+        explanation_vi: "Ôn lại từ \"kỳ nghỉ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_004_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Tháng sau tôi ____ về quê."
+        answer: "sẽ"
+        explanation_km: "\"sẽ\" = នឹង (រឿងនៅពេលខាងមុខ)។"
+        explanation_vi: "\"sẽ\" chỉ việc trong tương lai."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_004_04
+        type: mcq
+        prompt_km: "\"Tôi đang học.\" មានន័យថា៖"
+        options: [ { id: a, text: "ខ្ញុំបានរៀន។" }, { id: b, text: "ខ្ញុំកំពុងរៀន។" }, { id: c, text: "ខ្ញុំនឹងរៀន។" } ]
+        answer: [b]
+        explanation_km: "đang = កំពុង។"
+        explanation_vi: "Đang = việc xảy ra bây giờ."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_004_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំនឹងត្រឡប់ទៅកម្ពុជាពីរសប្ដាហ៍។"
+        audio: aud_vi_104306_v1
+        tokens: ["tuần", "hai", "ạ.", "về", "Em", "sẽ", "Campuchia"]
+        answer: "Em sẽ về Campuchia hai tuần ạ."
+        explanation_km: "Em sẽ về Campuchia hai tuần ạ. = ខ្ញុំនឹងត្រឡប់ទៅកម្ពុជាពីរសប្ដាហ៍។"
+        explanation_vi: "Em sẽ về Campuchia hai tuần ạ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_005
+    objectives_vi:
+      - "Nói dự định cho kỳ nghỉ, cuối tuần."
+      - "Nói mức chắc chắn: có lẽ, chắc chắn."
+    objectives_km:
+      - "និយាយពីគម្រោងសម្រាប់វិស្សមកាល ឬចុងសប្ដាហ៍។"
+      - "និយាយពីកម្រិតប្រាកដ៖ có lẽ (ប្រហែលជា), chắc chắn (ប្រាកដ)។"
+    knowledge_points:
+      - id: kp_a2_005_01
+        type: grammar
+        explanation_vi: "Định + động từ: nói dự định, chưa chắc chắn. Có lẽ … : chưa chắc. Chắc chắn … : rất chắc."
+        explanation_km: "Định + កិរិយាសព្ទ៖ និយាយពីគម្រោង តែមិនទាន់ប្រាកដ។ Có lẽ … = ប្រហែលជា…។ Chắc chắn … = ប្រាកដជា…។"
+        variants:
+          - { context_track: all, example_vi: "Cuối tuần này tôi định đi du lịch Hạ Long.", example_km: "ចុងសប្ដាហ៍នេះខ្ញុំគ្រោងទៅដើរលេង Hạ Long។", audio: aud_vi_104401_v1 }
+          - { context_track: student, example_vi: "Mình định ôn bài với bạn vào chiều thứ Bảy.", example_km: "ខ្ញុំគ្រោងរំលឹកមេរៀនជាមួយមិត្តនៅរសៀលថ្ងៃសៅរ៍។", audio: aud_vi_104402_v1 }
+          - { context_track: worker, example_vi: "Có lẽ tháng sau tôi sẽ chuyển sang ca sáng.", example_km: "ប្រហែលជាខែក្រោយខ្ញុំនឹងប្ដូរទៅវេនព្រឹក។", audio: aud_vi_104403_v1 }
+    dialogues:
+      - id: dlg_a2_005_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Bố", text_vi: "Con có kế hoạch gì cho kỳ nghỉ không?", text_km: "កូនមានគម្រោងអ្វីសម្រាប់វិស្សមកាលទេ?", audio: aud_vi_104404_v1 }
+          - { speaker: "Vanna", text_vi: "Con định đi du lịch Huế với bạn ạ.", text_km: "កូនគ្រោងទៅដើរលេងទីក្រុង Huếជាមួយមិត្ត។", audio: aud_vi_104405_v1 }
+          - { speaker: "Bố", text_vi: "Con đã chuẩn bị gì chưa?", text_km: "កូនបានរៀបចំអ្វីហើយឬនៅ?", audio: aud_vi_104406_v1 }
+          - { speaker: "Vanna", text_vi: "Con chuẩn bị xong rồi. Chắc chắn sẽ vui lắm ạ!", text_km: "កូនរៀបចំរួចហើយ។ ប្រាកដជាសប្បាយណាស់!", audio: aud_vi_104407_v1 }
+    questions:
+      - id: q_a2_005_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "định", right: "គ្រោង / មានបំណង" }
+          - { left: "kế hoạch", right: "គម្រោង / ផែនការ" }
+          - { left: "chuẩn bị", right: "រៀបចំ / ត្រៀម" }
+          - { left: "du lịch", right: "ទេសចរណ៍ / ដើរលេង" }
+        explanation_km: "định = គ្រោង / មានបំណង, kế hoạch = គម្រោង / ផែនការ, chuẩn bị = រៀបចំ / ត្រៀម, du lịch = ទេសចរណ៍ / ដើរលេង។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_005_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000532_v1
+        options: [ { id: a, text: "គ្រោង / មានបំណង" }, { id: b, text: "គម្រោង / ផែនការ" }, { id: c, text: "រៀបចំ / ត្រៀម" } ]
+        answer: [c]
+        explanation_km: "\"chuẩn bị\" = រៀបចំ / ត្រៀម។"
+        explanation_vi: "Ôn lại từ \"chuẩn bị\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_005_03
+        type: mcq
+        prompt_km: "ពាក្យណាមានន័យថា \"ប្រហែលជា\"?"
+        options: [ { id: a, text: "kế hoạch" }, { id: b, text: "chắc chắn" }, { id: c, text: "có lẽ" } ]
+        answer: [c]
+        explanation_km: "có lẽ = ប្រហែលជា, chắc chắn = ប្រាកដ។"
+        explanation_vi: "Có lẽ = chưa chắc."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_005_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Cuối tuần này tôi ____ đi du lịch."
+        answer: "định"
+        explanation_km: "\"định\" + កិរិយាសព្ទ = គ្រោងនឹង…។"
+        explanation_vi: "Định + động từ: nói dự định."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_005_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ កូនគ្រោងទៅដើរលេងទីក្រុង Huếជាមួយមិត្ត។"
+        audio: aud_vi_104405_v1
+        tokens: ["lịch", "bạn", "ạ.", "Huế", "đi", "du", "định", "với", "Con"]
+        answer: "Con định đi du lịch Huế với bạn ạ."
+        explanation_km: "Con định đi du lịch Huế với bạn ạ. = កូនគ្រោងទៅដើរលេងទីក្រុង Huếជាមួយមិត្ត។"
+        explanation_vi: "Con định đi du lịch Huế với bạn ạ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_006
+    objectives_vi:
+      - "Nói ước mơ nghề nghiệp và mục tiêu học tập."
+      - "Nói mục đích bằng \"để\"."
+    objectives_km:
+      - "និយាយពីក្ដីស្រមៃអំពីមុខរបរ និងគោលដៅសិក្សា។"
+      - "និយាយពីគោលបំណងដោយប្រើ \"để\" (ដើម្បី)។"
+    knowledge_points:
+      - id: kp_a2_006_01
+        type: grammar
+        explanation_vi: "Muốn trở thành + nghề: nói ước mơ. Học / làm + để + mục đích."
+        explanation_km: "Muốn trở thành + មុខរបរ៖ និយាយពីក្ដីស្រមៃ (ចង់ក្លាយជា…)។ Học / làm + để + គោលបំណង (រៀន/ធ្វើ … ដើម្បី…)។"
+        variants:
+          - { context_track: all, example_vi: "Tôi học tiếng Việt để nói chuyện với bạn bè Việt Nam.", example_km: "ខ្ញុំរៀនភាសាវៀតណាម ដើម្បីនិយាយជាមួយមិត្តភក្ដិវៀតណាម។", audio: aud_vi_104501_v1 }
+          - { context_track: student, example_vi: "Ước mơ của mình là trở thành bác sĩ.", example_km: "ក្ដីស្រមៃរបស់ខ្ញុំគឺក្លាយជាវេជ្ជបណ្ឌិត។", audio: aud_vi_104502_v1 }
+          - { context_track: worker, example_vi: "Mục tiêu năm nay của tôi là nói tiếng Việt giỏi.", example_km: "គោលដៅឆ្នាំនេះរបស់ខ្ញុំគឺនិយាយភាសាវៀតណាមឱ្យពូកែ។", audio: aud_vi_104503_v1 }
+    dialogues:
+      - id: dlg_a2_006_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Cô giáo", text_vi: "Ước mơ của em là gì?", text_km: "ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?", audio: aud_vi_104504_v1 }
+          - { speaker: "Sokha", text_vi: "Em muốn trở thành giáo viên dạy tiếng Việt ạ.", text_km: "ខ្ញុំចង់ក្លាយជាគ្រូបង្រៀនភាសាវៀតណាម។", audio: aud_vi_104505_v1 }
+          - { speaker: "Cô giáo", text_vi: "Ước mơ rất đẹp. Em cố gắng lên nhé!", text_km: "ក្ដីស្រមៃល្អណាស់។ ខិតខំឡើងណា!", audio: aud_vi_104506_v1 }
+          - { speaker: "Sokha", text_vi: "Vâng, em sẽ cố gắng học thật giỏi ạ.", text_km: "បាទ/ចាស ខ្ញុំនឹងខិតខំរៀនឱ្យពូកែ។", audio: aud_vi_104507_v1 }
+    questions:
+      - id: q_a2_006_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "ước mơ", right: "ក្ដីស្រមៃ" }
+          - { left: "mục tiêu", right: "គោលដៅ" }
+          - { left: "trở thành", right: "ក្លាយជា" }
+          - { left: "để", right: "ដើម្បី" }
+        explanation_km: "ước mơ = ក្ដីស្រមៃ, mục tiêu = គោលដៅ, trở thành = ក្លាយជា, để = ដើម្បី។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_006_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000542_v1
+        options: [ { id: a, text: "ក្ដីស្រមៃ" }, { id: b, text: "អនាគត" }, { id: c, text: "គោលដៅ" } ]
+        answer: [b]
+        explanation_km: "\"tương lai\" = អនាគត។"
+        explanation_vi: "Ôn lại từ \"tương lai\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_006_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Tôi học tiếng Việt ____ làm việc ở Việt Nam."
+        answer: "để"
+        explanation_km: "\"để\" = ដើម្បី (បង្ហាញគោលបំណង)។"
+        explanation_vi: "\"để\" chỉ mục đích."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_006_04
+        type: mcq
+        prompt_km: "\"Em muốn trở thành bác sĩ.\" មានន័យថា៖"
+        options: [ { id: a, text: "ខ្ញុំទៅជួបវេជ្ជបណ្ឌិត។" }, { id: b, text: "ខ្ញុំជាវេជ្ជបណ្ឌិត។" }, { id: c, text: "ខ្ញុំចង់ក្លាយជាវេជ្ជបណ្ឌិត។" } ]
+        answer: [c]
+        explanation_km: "trở thành = ក្លាយជា។"
+        explanation_vi: "Trở thành = nói ước mơ nghề."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_006_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?"
+        audio: aud_vi_104504_v1
+        tokens: ["mơ", "Ước", "em", "của", "gì?", "là"]
+        answer: "Ước mơ của em là gì?"
+        explanation_km: "Ước mơ của em là gì? = ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?"
+        explanation_vi: "Ước mơ của em là gì?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_026
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_026_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Kế hoạch và ước mơ\": Đang, sắp và sẽ, Tôi định…, Ước mơ và mục tiêu. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"គម្រោង និងក្ដីស្រមៃ\"៖ កំពុង ជិត និងនឹង, ខ្ញុំគ្រោងនឹង…, ក្ដីស្រមៃ និងគោលដៅ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Con có kế hoạch gì cho kỳ nghỉ không?", example_km: "កូនមានគម្រោងអ្វីសម្រាប់វិស្សមកាលទេ?", audio: aud_vi_104404_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_026_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000522_v1
+        options: [ { id: a, text: "ước mơ" }, { id: b, text: "định" }, { id: c, text: "đang" } ]
+        answer: [c]
+        explanation_km: "\"đang\" = កំពុង។"
+        explanation_vi: "Ôn lại từ \"đang\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_026_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000530_v1
+        options: [ { id: a, text: "kết thúc" }, { id: b, text: "định" }, { id: c, text: "chắc chắn" } ]
+        answer: [b]
+        explanation_km: "\"định\" = គ្រោង / មានបំណង។"
+        explanation_vi: "Ôn lại từ \"định\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_026_03
+        type: mcq
+        prompt_km: "តើ \"ước mơ\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "បញ្ចប់" }, { id: b, text: "ក្ដីស្រមៃ" }, { id: c, text: "ប្រាកដ / ច្បាស់" } ]
+        answer: [b]
+        explanation_km: "\"ước mơ\" = ក្ដីស្រមៃ។"
+        explanation_vi: "Ôn lại từ \"ước mơ\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_026_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "chắc chắn", right: "ប្រាកដ / ច្បាស់" }
+          - { left: "tương lai", right: "អនាគត" }
+          - { left: "bắt đầu", right: "ចាប់ផ្ដើម" }
+          - { left: "có lẽ", right: "ប្រហែលជា" }
+        explanation_km: "chắc chắn = ប្រាកដ / ច្បាស់, tương lai = អនាគត, bắt đầu = ចាប់ផ្ដើម, có lẽ = ប្រហែលជា។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_026_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំនឹងត្រឡប់ទៅកម្ពុជាពីរសប្ដាហ៍។"
+        audio: aud_vi_104306_v1
+        tokens: ["hai", "Campuchia", "ạ.", "về", "sẽ", "Em", "tuần"]
+        answer: "Em sẽ về Campuchia hai tuần ạ."
+        explanation_km: "Em sẽ về Campuchia hai tuần ạ. = ខ្ញុំនឹងត្រឡប់ទៅកម្ពុជាពីរសប្ដាហ៍។"
+        explanation_vi: "Em sẽ về Campuchia hai tuần ạ."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_026_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?"
+        audio: aud_vi_104504_v1
+        tokens: ["mơ", "em", "là", "Ước", "của", "gì?"]
+        answer: "Ước mơ của em là gì?"
+        explanation_km: "Ước mơ của em là gì? = ក្ដីស្រមៃរបស់ប្អូនគឺអ្វី?"
+        explanation_vi: "Ước mơ của em là gì?"
+        context_track: all
+        difficulty: 2

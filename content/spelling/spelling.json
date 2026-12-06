@@ -14603,6 +14603,9436 @@
     "say": "chờ một chút",
     "audio": "aud_vi_000267_v1"
    }
+  },
+  {
+   "vocab": "voc_000501",
+   "word_vi": "đã",
+   "syllables": [
+    {
+     "text": "đã",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "đa",
+       "say": "đa",
+       "audio": "aud_vi_200121_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "đã",
+       "say": "đã",
+       "audio": "aud_vi_000501_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000502",
+   "word_vi": "hôm kia",
+   "syllables": [
+    {
+     "text": "hôm",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ôm",
+       "say": "ôm",
+       "audio": "aud_vi_200287_v1"
+      },
+      {
+       "show": "hôm",
+       "say": "hôm",
+       "audio": "aud_vi_200288_v1"
+      }
+     ]
+    },
+    {
+     "text": "kia",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ia",
+       "say": "ia",
+       "audio": "aud_vi_200437_v1"
+      },
+      {
+       "show": "kia",
+       "say": "kia",
+       "audio": "aud_vi_200507_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "hôm kia",
+    "say": "hôm kia",
+    "audio": "aud_vi_000502_v1"
+   }
+  },
+  {
+   "vocab": "voc_000503",
+   "word_vi": "tuần trước",
+   "syllables": [
+    {
+     "text": "tuần",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "uân",
+       "say": "uân",
+       "audio": "aud_vi_200295_v1"
+      },
+      {
+       "show": "tuân",
+       "say": "tuân",
+       "audio": "aud_vi_200296_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tuần",
+       "say": "tuần",
+       "audio": "aud_vi_000113_v1"
+      }
+     ]
+    },
+    {
+     "text": "trước",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ươc",
+       "say": "ươc",
+       "audio": "aud_vi_200199_v1"
+      },
+      {
+       "show": "trươc",
+       "say": "trươc",
+       "audio": "aud_vi_200413_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "trước",
+       "say": "trước",
+       "audio": "aud_vi_000181_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tuần trước",
+    "say": "tuần trước",
+    "audio": "aud_vi_000503_v1"
+   }
+  },
+  {
+   "vocab": "voc_000504",
+   "word_vi": "tháng trước",
+   "syllables": [
+    {
+     "text": "tháng",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "thang",
+       "say": "thang",
+       "audio": "aud_vi_200315_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "tháng",
+       "say": "tháng",
+       "audio": "aud_vi_000269_v1"
+      }
+     ]
+    },
+    {
+     "text": "trước",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ươc",
+       "say": "ươc",
+       "audio": "aud_vi_200199_v1"
+      },
+      {
+       "show": "trươc",
+       "say": "trươc",
+       "audio": "aud_vi_200413_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "trước",
+       "say": "trước",
+       "audio": "aud_vi_000181_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tháng trước",
+    "say": "tháng trước",
+    "audio": "aud_vi_000504_v1"
+   }
+  },
+  {
+   "vocab": "voc_000505",
+   "word_vi": "năm ngoái",
+   "syllables": [
+    {
+     "text": "năm",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ăm",
+       "say": "ăm",
+       "audio": "aud_vi_200221_v1"
+      },
+      {
+       "show": "năm",
+       "say": "năm",
+       "audio": "aud_vi_000037_v1"
+      }
+     ]
+    },
+    {
+     "text": "ngoái",
+     "steps": [
+      {
+       "show": "ng",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "oai",
+       "say": "oai",
+       "audio": "aud_vi_200168_v1"
+      },
+      {
+       "show": "ngoai",
+       "say": "ngoai",
+       "audio": "aud_vi_200418_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "ngoái",
+       "say": "ngoái",
+       "audio": "aud_vi_200508_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "năm ngoái",
+    "say": "năm ngoái",
+    "audio": "aud_vi_000505_v1"
+   }
+  },
+  {
+   "vocab": "voc_000506",
+   "word_vi": "dọn dẹp",
+   "syllables": [
+    {
+     "text": "dọn",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "on",
+       "say": "on",
+       "audio": "aud_vi_200251_v1"
+      },
+      {
+       "show": "don",
+       "say": "don",
+       "audio": "aud_vi_200509_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "dọn",
+       "say": "dọn",
+       "audio": "aud_vi_200510_v1"
+      }
+     ]
+    },
+    {
+     "text": "dẹp",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "ep",
+       "say": "ep",
+       "audio": "aud_vi_200115_v1"
+      },
+      {
+       "show": "dep",
+       "say": "dep",
+       "audio": "aud_vi_200511_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "dẹp",
+       "say": "dẹp",
+       "audio": "aud_vi_200512_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "dọn dẹp",
+    "say": "dọn dẹp",
+    "audio": "aud_vi_000506_v1"
+   }
+  },
+  {
+   "vocab": "voc_000507",
+   "word_vi": "giặt quần áo",
+   "syllables": [
+    {
+     "text": "giặt",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ăt",
+       "say": "ăt",
+       "audio": "aud_vi_200118_v1"
+      },
+      {
+       "show": "giăt",
+       "say": "giăt",
+       "audio": "aud_vi_200513_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "giặt",
+       "say": "giặt",
+       "audio": "aud_vi_200514_v1"
+      }
+     ]
+    },
+    {
+     "text": "quần",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "quân",
+       "say": "quân",
+       "audio": "aud_vi_200347_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "quần",
+       "say": "quần",
+       "audio": "aud_vi_000150_v1"
+      }
+     ]
+    },
+    {
+     "text": "áo",
+     "steps": [
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "áo",
+       "say": "áo",
+       "audio": "aud_vi_000149_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "giặt quần áo",
+    "say": "giặt quần áo",
+    "audio": "aud_vi_000507_v1"
+   }
+  },
+  {
+   "vocab": "voc_000508",
+   "word_vi": "chưa",
+   "syllables": [
+    {
+     "text": "chưa",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "ưa",
+       "say": "ưa",
+       "audio": "aud_vi_200081_v1"
+      },
+      {
+       "show": "chưa",
+       "say": "chưa",
+       "audio": "aud_vi_000508_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000509",
+   "word_vi": "xong",
+   "syllables": [
+    {
+     "text": "xong",
+     "steps": [
+      {
+       "show": "x",
+       "say": "xờ",
+       "audio": "aud_vi_200010_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "xong",
+       "say": "xong",
+       "audio": "aud_vi_000509_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000510",
+   "word_vi": "vừa mới",
+   "syllables": [
+    {
+     "text": "vừa",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "ưa",
+       "say": "ưa",
+       "audio": "aud_vi_200081_v1"
+      },
+      {
+       "show": "vưa",
+       "say": "vưa",
+       "audio": "aud_vi_200361_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "vừa",
+       "say": "vừa",
+       "audio": "aud_vi_000163_v1"
+      }
+     ]
+    },
+    {
+     "text": "mới",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ơi",
+       "say": "ơi",
+       "audio": "aud_vi_200304_v1"
+      },
+      {
+       "show": "mơi",
+       "say": "mơi",
+       "audio": "aud_vi_200342_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "mới",
+       "say": "mới",
+       "audio": "aud_vi_200515_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "vừa mới",
+    "say": "vừa mới",
+    "audio": "aud_vi_000510_v1"
+   }
+  },
+  {
+   "vocab": "voc_000511",
+   "word_vi": "bài tập",
+   "syllables": [
+    {
+     "text": "bài",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "bai",
+       "say": "bai",
+       "audio": "aud_vi_200516_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "bài",
+       "say": "bài",
+       "audio": "aud_vi_200517_v1"
+      }
+     ]
+    },
+    {
+     "text": "tập",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "âp",
+       "say": "âp",
+       "audio": "aud_vi_200367_v1"
+      },
+      {
+       "show": "tâp",
+       "say": "tâp",
+       "audio": "aud_vi_200368_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "tập",
+       "say": "tập",
+       "audio": "aud_vi_200369_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bài tập",
+    "say": "bài tập",
+    "audio": "aud_vi_000511_v1"
+   }
+  },
+  {
+   "vocab": "voc_000512",
+   "word_vi": "gửi",
+   "syllables": [
+    {
+     "text": "gửi",
+     "steps": [
+      {
+       "show": "g",
+       "say": "gờ",
+       "audio": "aud_vi_200045_v1"
+      },
+      {
+       "show": "ưi",
+       "say": "ưi",
+       "audio": "aud_vi_200518_v1"
+      },
+      {
+       "show": "gưi",
+       "say": "gưi",
+       "audio": "aud_vi_200519_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "gửi",
+       "say": "gửi",
+       "audio": "aud_vi_000512_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000513",
+   "word_vi": "bao giờ",
+   "syllables": [
+    {
+     "text": "bao",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "bao",
+       "say": "bao",
+       "audio": "aud_vi_200225_v1"
+      }
+     ]
+    },
+    {
+     "text": "giờ",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "giơ",
+       "say": "giơ",
+       "audio": "aud_vi_200235_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "giờ",
+       "say": "giờ",
+       "audio": "aud_vi_000050_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bao giờ",
+    "say": "bao giờ",
+    "audio": "aud_vi_000513_v1"
+   }
+  },
+  {
+   "vocab": "voc_000514",
+   "word_vi": "lâu",
+   "syllables": [
+    {
+     "text": "lâu",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "lâu",
+       "say": "lâu",
+       "audio": "aud_vi_000514_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000515",
+   "word_vi": "chuyến đi",
+   "syllables": [
+    {
+     "text": "chuyến",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "uyên",
+       "say": "uyên",
+       "audio": "aud_vi_200378_v1"
+      },
+      {
+       "show": "chuyên",
+       "say": "chuyên",
+       "audio": "aud_vi_200379_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "chuyến",
+       "say": "chuyến",
+       "audio": "aud_vi_200520_v1"
+      }
+     ]
+    },
+    {
+     "text": "đi",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "đi",
+       "say": "đi",
+       "audio": "aud_vi_200018_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "chuyến đi",
+    "say": "chuyến đi",
+    "audio": "aud_vi_000515_v1"
+   }
+  },
+  {
+   "vocab": "voc_000516",
+   "word_vi": "đầu tiên",
+   "syllables": [
+    {
+     "text": "đầu",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "đâu",
+       "say": "đâu",
+       "audio": "aud_vi_200403_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "đầu",
+       "say": "đầu",
+       "audio": "aud_vi_000211_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiên",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "tiên",
+       "say": "tiên",
+       "audio": "aud_vi_200228_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đầu tiên",
+    "say": "đầu tiên",
+    "audio": "aud_vi_000516_v1"
+   }
+  },
+  {
+   "vocab": "voc_000517",
+   "word_vi": "cuối cùng",
+   "syllables": [
+    {
+     "text": "cuối",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "uôi",
+       "say": "uôi",
+       "audio": "aud_vi_200239_v1"
+      },
+      {
+       "show": "cuôi",
+       "say": "cuôi",
+       "audio": "aud_vi_200297_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "cuối",
+       "say": "cuối",
+       "audio": "aud_vi_200298_v1"
+      }
+     ]
+    },
+    {
+     "text": "cùng",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ung",
+       "say": "ung",
+       "audio": "aud_vi_200316_v1"
+      },
+      {
+       "show": "cung",
+       "say": "cung",
+       "audio": "aud_vi_200521_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "cùng",
+       "say": "cùng",
+       "audio": "aud_vi_200522_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "cuối cùng",
+    "say": "cuối cùng",
+    "audio": "aud_vi_000517_v1"
+   }
+  },
+  {
+   "vocab": "voc_000518",
+   "word_vi": "vui",
+   "syllables": [
+    {
+     "text": "vui",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "ui",
+       "say": "ui",
+       "audio": "aud_vi_200197_v1"
+      },
+      {
+       "show": "vui",
+       "say": "vui",
+       "audio": "aud_vi_000518_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000519",
+   "word_vi": "buồn",
+   "syllables": [
+    {
+     "text": "buồn",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "uôn",
+       "say": "uôn",
+       "audio": "aud_vi_200329_v1"
+      },
+      {
+       "show": "buôn",
+       "say": "buôn",
+       "audio": "aud_vi_200523_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "buồn",
+       "say": "buồn",
+       "audio": "aud_vi_000519_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000520",
+   "word_vi": "quê",
+   "syllables": [
+    {
+     "text": "quê",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "quê",
+       "say": "quê",
+       "audio": "aud_vi_000520_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000521",
+   "word_vi": "chụp ảnh",
+   "syllables": [
+    {
+     "text": "chụp",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "up",
+       "say": "up",
+       "audio": "aud_vi_200524_v1"
+      },
+      {
+       "show": "chup",
+       "say": "chup",
+       "audio": "aud_vi_200525_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "chụp",
+       "say": "chụp",
+       "audio": "aud_vi_200526_v1"
+      }
+     ]
+    },
+    {
+     "text": "ảnh",
+     "steps": [
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "anh",
+       "say": "anh",
+       "audio": "aud_vi_200114_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "ảnh",
+       "say": "ảnh",
+       "audio": "aud_vi_200527_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "chụp ảnh",
+    "say": "chụp ảnh",
+    "audio": "aud_vi_000521_v1"
+   }
+  },
+  {
+   "vocab": "voc_000522",
+   "word_vi": "đang",
+   "syllables": [
+    {
+     "text": "đang",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "đang",
+       "say": "đang",
+       "audio": "aud_vi_000522_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000523",
+   "word_vi": "sắp",
+   "syllables": [
+    {
+     "text": "sắp",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ăp",
+       "say": "ăp",
+       "audio": "aud_vi_200202_v1"
+      },
+      {
+       "show": "săp",
+       "say": "săp",
+       "audio": "aud_vi_200528_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "sắp",
+       "say": "sắp",
+       "audio": "aud_vi_000523_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000524",
+   "word_vi": "tuần sau",
+   "syllables": [
+    {
+     "text": "tuần",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "uân",
+       "say": "uân",
+       "audio": "aud_vi_200295_v1"
+      },
+      {
+       "show": "tuân",
+       "say": "tuân",
+       "audio": "aud_vi_200296_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tuần",
+       "say": "tuần",
+       "audio": "aud_vi_000113_v1"
+      }
+     ]
+    },
+    {
+     "text": "sau",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "au",
+       "say": "au",
+       "audio": "aud_vi_200078_v1"
+      },
+      {
+       "show": "sau",
+       "say": "sau",
+       "audio": "aud_vi_000182_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tuần sau",
+    "say": "tuần sau",
+    "audio": "aud_vi_000524_v1"
+   }
+  },
+  {
+   "vocab": "voc_000525",
+   "word_vi": "tháng sau",
+   "syllables": [
+    {
+     "text": "tháng",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "thang",
+       "say": "thang",
+       "audio": "aud_vi_200315_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "tháng",
+       "say": "tháng",
+       "audio": "aud_vi_000269_v1"
+      }
+     ]
+    },
+    {
+     "text": "sau",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "au",
+       "say": "au",
+       "audio": "aud_vi_200078_v1"
+      },
+      {
+       "show": "sau",
+       "say": "sau",
+       "audio": "aud_vi_000182_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tháng sau",
+    "say": "tháng sau",
+    "audio": "aud_vi_000525_v1"
+   }
+  },
+  {
+   "vocab": "voc_000526",
+   "word_vi": "năm sau",
+   "syllables": [
+    {
+     "text": "năm",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ăm",
+       "say": "ăm",
+       "audio": "aud_vi_200221_v1"
+      },
+      {
+       "show": "năm",
+       "say": "năm",
+       "audio": "aud_vi_000037_v1"
+      }
+     ]
+    },
+    {
+     "text": "sau",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "au",
+       "say": "au",
+       "audio": "aud_vi_200078_v1"
+      },
+      {
+       "show": "sau",
+       "say": "sau",
+       "audio": "aud_vi_000182_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "năm sau",
+    "say": "năm sau",
+    "audio": "aud_vi_000526_v1"
+   }
+  },
+  {
+   "vocab": "voc_000527",
+   "word_vi": "kỳ nghỉ",
+   "syllables": [
+    {
+     "text": "kỳ",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "y",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "ky",
+       "say": "ky",
+       "audio": "aud_vi_200443_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "kỳ",
+       "say": "kỳ",
+       "audio": "aud_vi_200529_v1"
+      }
+     ]
+    },
+    {
+     "text": "nghỉ",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "nghi",
+       "say": "nghi",
+       "audio": "aud_vi_200311_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "nghỉ",
+       "say": "nghỉ",
+       "audio": "aud_vi_200312_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "kỳ nghỉ",
+    "say": "kỳ nghỉ",
+    "audio": "aud_vi_000527_v1"
+   }
+  },
+  {
+   "vocab": "voc_000528",
+   "word_vi": "bắt đầu",
+   "syllables": [
+    {
+     "text": "bắt",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ăt",
+       "say": "ăt",
+       "audio": "aud_vi_200118_v1"
+      },
+      {
+       "show": "băt",
+       "say": "băt",
+       "audio": "aud_vi_200530_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "bắt",
+       "say": "bắt",
+       "audio": "aud_vi_200531_v1"
+      }
+     ]
+    },
+    {
+     "text": "đầu",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "đâu",
+       "say": "đâu",
+       "audio": "aud_vi_200403_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "đầu",
+       "say": "đầu",
+       "audio": "aud_vi_000211_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bắt đầu",
+    "say": "bắt đầu",
+    "audio": "aud_vi_000528_v1"
+   }
+  },
+  {
+   "vocab": "voc_000529",
+   "word_vi": "kết thúc",
+   "syllables": [
+    {
+     "text": "kết",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "êt",
+       "say": "êt",
+       "audio": "aud_vi_200334_v1"
+      },
+      {
+       "show": "kêt",
+       "say": "kêt",
+       "audio": "aud_vi_200532_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "kết",
+       "say": "kết",
+       "audio": "aud_vi_200533_v1"
+      }
+     ]
+    },
+    {
+     "text": "thúc",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "uc",
+       "say": "uc",
+       "audio": "aud_vi_200313_v1"
+      },
+      {
+       "show": "thuc",
+       "say": "thuc",
+       "audio": "aud_vi_200534_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "thúc",
+       "say": "thúc",
+       "audio": "aud_vi_200535_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "kết thúc",
+    "say": "kết thúc",
+    "audio": "aud_vi_000529_v1"
+   }
+  },
+  {
+   "vocab": "voc_000530",
+   "word_vi": "định",
+   "syllables": [
+    {
+     "text": "định",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "inh",
+       "say": "inh",
+       "audio": "aud_vi_200154_v1"
+      },
+      {
+       "show": "đinh",
+       "say": "đinh",
+       "audio": "aud_vi_200242_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "định",
+       "say": "định",
+       "audio": "aud_vi_000530_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000531",
+   "word_vi": "kế hoạch",
+   "syllables": [
+    {
+     "text": "kế",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "kê",
+       "say": "kê",
+       "audio": "aud_vi_200536_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "kế",
+       "say": "kế",
+       "audio": "aud_vi_200537_v1"
+      }
+     ]
+    },
+    {
+     "text": "hoạch",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "oach",
+       "say": "oach",
+       "audio": "aud_vi_200538_v1"
+      },
+      {
+       "show": "hoach",
+       "say": "hoach",
+       "audio": "aud_vi_200539_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "hoạch",
+       "say": "hoạch",
+       "audio": "aud_vi_200540_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "kế hoạch",
+    "say": "kế hoạch",
+    "audio": "aud_vi_000531_v1"
+   }
+  },
+  {
+   "vocab": "voc_000532",
+   "word_vi": "chuẩn bị",
+   "syllables": [
+    {
+     "text": "chuẩn",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "uân",
+       "say": "uân",
+       "audio": "aud_vi_200295_v1"
+      },
+      {
+       "show": "chuân",
+       "say": "chuân",
+       "audio": "aud_vi_200541_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "chuẩn",
+       "say": "chuẩn",
+       "audio": "aud_vi_200542_v1"
+      }
+     ]
+    },
+    {
+     "text": "bị",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "bi",
+       "say": "bi",
+       "audio": "aud_vi_200455_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "bị",
+       "say": "bị",
+       "audio": "aud_vi_200456_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "chuẩn bị",
+    "say": "chuẩn bị",
+    "audio": "aud_vi_000532_v1"
+   }
+  },
+  {
+   "vocab": "voc_000533",
+   "word_vi": "du lịch",
+   "syllables": [
+    {
+     "text": "du",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "u",
+       "say": "u",
+       "audio": "aud_vi_200028_v1"
+      },
+      {
+       "show": "du",
+       "say": "du",
+       "audio": "aud_vi_200543_v1"
+      }
+     ]
+    },
+    {
+     "text": "lịch",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ich",
+       "say": "ich",
+       "audio": "aud_vi_200469_v1"
+      },
+      {
+       "show": "lich",
+       "say": "lich",
+       "audio": "aud_vi_200544_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "lịch",
+       "say": "lịch",
+       "audio": "aud_vi_200545_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "du lịch",
+    "say": "du lịch",
+    "audio": "aud_vi_000533_v1"
+   }
+  },
+  {
+   "vocab": "voc_000534",
+   "word_vi": "có lẽ",
+   "syllables": [
+    {
+     "text": "có",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "o",
+       "say": "o",
+       "audio": "aud_vi_200020_v1"
+      },
+      {
+       "show": "co",
+       "say": "co",
+       "audio": "aud_vi_200212_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "có",
+       "say": "có",
+       "audio": "aud_vi_000062_v1"
+      }
+     ]
+    },
+    {
+     "text": "lẽ",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "e",
+       "say": "e",
+       "audio": "aud_vi_200011_v1"
+      },
+      {
+       "show": "le",
+       "say": "le",
+       "audio": "aud_vi_200374_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "lẽ",
+       "say": "lẽ",
+       "audio": "aud_vi_200546_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "có lẽ",
+    "say": "có lẽ",
+    "audio": "aud_vi_000534_v1"
+   }
+  },
+  {
+   "vocab": "voc_000535",
+   "word_vi": "chắc chắn",
+   "syllables": [
+    {
+     "text": "chắc",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "ăc",
+       "say": "ăc",
+       "audio": "aud_vi_200270_v1"
+      },
+      {
+       "show": "chăc",
+       "say": "chăc",
+       "audio": "aud_vi_200547_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "chắc",
+       "say": "chắc",
+       "audio": "aud_vi_200548_v1"
+      }
+     ]
+    },
+    {
+     "text": "chắn",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "ăn",
+       "say": "ăn",
+       "audio": "aud_vi_200006_v1"
+      },
+      {
+       "show": "chăn",
+       "say": "chăn",
+       "audio": "aud_vi_200549_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "chắn",
+       "say": "chắn",
+       "audio": "aud_vi_200550_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "chắc chắn",
+    "say": "chắc chắn",
+    "audio": "aud_vi_000535_v1"
+   }
+  },
+  {
+   "vocab": "voc_000536",
+   "word_vi": "ước mơ",
+   "syllables": [
+    {
+     "text": "ước",
+     "steps": [
+      {
+       "show": "ươc",
+       "say": "ươc",
+       "audio": "aud_vi_200199_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "ước",
+       "say": "ước",
+       "audio": "aud_vi_200551_v1"
+      }
+     ]
+    },
+    {
+     "text": "mơ",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "mơ",
+       "say": "mơ",
+       "audio": "aud_vi_200026_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ước mơ",
+    "say": "ước mơ",
+    "audio": "aud_vi_000536_v1"
+   }
+  },
+  {
+   "vocab": "voc_000537",
+   "word_vi": "mục tiêu",
+   "syllables": [
+    {
+     "text": "mục",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "uc",
+       "say": "uc",
+       "audio": "aud_vi_200313_v1"
+      },
+      {
+       "show": "muc",
+       "say": "muc",
+       "audio": "aud_vi_200552_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "mục",
+       "say": "mục",
+       "audio": "aud_vi_200553_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiêu",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iêu",
+       "say": "iêu",
+       "audio": "aud_vi_200209_v1"
+      },
+      {
+       "show": "tiêu",
+       "say": "tiêu",
+       "audio": "aud_vi_200554_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "mục tiêu",
+    "say": "mục tiêu",
+    "audio": "aud_vi_000537_v1"
+   }
+  },
+  {
+   "vocab": "voc_000538",
+   "word_vi": "trở thành",
+   "syllables": [
+    {
+     "text": "trở",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "trơ",
+       "say": "trơ",
+       "audio": "aud_vi_200555_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "trở",
+       "say": "trở",
+       "audio": "aud_vi_200556_v1"
+      }
+     ]
+    },
+    {
+     "text": "thành",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "anh",
+       "say": "anh",
+       "audio": "aud_vi_200114_v1"
+      },
+      {
+       "show": "thanh",
+       "say": "thanh",
+       "audio": "aud_vi_200557_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "thành",
+       "say": "thành",
+       "audio": "aud_vi_200558_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trở thành",
+    "say": "trở thành",
+    "audio": "aud_vi_000538_v1"
+   }
+  },
+  {
+   "vocab": "voc_000539",
+   "word_vi": "để",
+   "syllables": [
+    {
+     "text": "để",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "đê",
+       "say": "đê",
+       "audio": "aud_vi_200559_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "để",
+       "say": "để",
+       "audio": "aud_vi_000539_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000540",
+   "word_vi": "cố gắng",
+   "syllables": [
+    {
+     "text": "cố",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "cô",
+       "say": "cô",
+       "audio": "aud_vi_200023_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "cố",
+       "say": "cố",
+       "audio": "aud_vi_200560_v1"
+      }
+     ]
+    },
+    {
+     "text": "gắng",
+     "steps": [
+      {
+       "show": "g",
+       "say": "gờ",
+       "audio": "aud_vi_200045_v1"
+      },
+      {
+       "show": "ăng",
+       "say": "ăng",
+       "audio": "aud_vi_200337_v1"
+      },
+      {
+       "show": "găng",
+       "say": "găng",
+       "audio": "aud_vi_200561_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "gắng",
+       "say": "gắng",
+       "audio": "aud_vi_200562_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "cố gắng",
+    "say": "cố gắng",
+    "audio": "aud_vi_000540_v1"
+   }
+  },
+  {
+   "vocab": "voc_000541",
+   "word_vi": "giỏi",
+   "syllables": [
+    {
+     "text": "giỏi",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "oi",
+       "say": "oi",
+       "audio": "aud_vi_200267_v1"
+      },
+      {
+       "show": "gioi",
+       "say": "gioi",
+       "audio": "aud_vi_200563_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "giỏi",
+       "say": "giỏi",
+       "audio": "aud_vi_000541_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000542",
+   "word_vi": "tương lai",
+   "syllables": [
+    {
+     "text": "tương",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ương",
+       "say": "ương",
+       "audio": "aud_vi_200411_v1"
+      },
+      {
+       "show": "tương",
+       "say": "tương",
+       "audio": "aud_vi_200564_v1"
+      }
+     ]
+    },
+    {
+     "text": "lai",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "lai",
+       "say": "lai",
+       "audio": "aud_vi_200273_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tương lai",
+    "say": "tương lai",
+    "audio": "aud_vi_000542_v1"
+   }
+  },
+  {
+   "vocab": "voc_000543",
+   "word_vi": "môn học",
+   "syllables": [
+    {
+     "text": "môn",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ôn",
+       "say": "ôn",
+       "audio": "aud_vi_200219_v1"
+      },
+      {
+       "show": "môn",
+       "say": "môn",
+       "audio": "aud_vi_200565_v1"
+      }
+     ]
+    },
+    {
+     "text": "học",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "oc",
+       "say": "oc",
+       "audio": "aud_vi_200102_v1"
+      },
+      {
+       "show": "hoc",
+       "say": "hoc",
+       "audio": "aud_vi_200103_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "học",
+       "say": "học",
+       "audio": "aud_vi_200104_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "môn học",
+    "say": "môn học",
+    "audio": "aud_vi_000543_v1"
+   }
+  },
+  {
+   "vocab": "voc_000544",
+   "word_vi": "toán",
+   "syllables": [
+    {
+     "text": "toán",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "oan",
+       "say": "oan",
+       "audio": "aud_vi_200381_v1"
+      },
+      {
+       "show": "toan",
+       "say": "toan",
+       "audio": "aud_vi_200566_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "toán",
+       "say": "toán",
+       "audio": "aud_vi_000544_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000545",
+   "word_vi": "tiếng Anh",
+   "syllables": [
+    {
+     "text": "tiếng",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iêng",
+       "say": "iêng",
+       "audio": "aud_vi_200180_v1"
+      },
+      {
+       "show": "tiêng",
+       "say": "tiêng",
+       "audio": "aud_vi_200181_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "tiếng",
+       "say": "tiếng",
+       "audio": "aud_vi_200182_v1"
+      }
+     ]
+    },
+    {
+     "text": "Anh",
+     "steps": [
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "Anh",
+       "say": "anh",
+       "audio": "aud_vi_200114_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tiếng Anh",
+    "say": "tiếng Anh",
+    "audio": "aud_vi_000545_v1"
+   }
+  },
+  {
+   "vocab": "voc_000546",
+   "word_vi": "lịch sử",
+   "syllables": [
+    {
+     "text": "lịch",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ich",
+       "say": "ich",
+       "audio": "aud_vi_200469_v1"
+      },
+      {
+       "show": "lich",
+       "say": "lich",
+       "audio": "aud_vi_200544_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "lịch",
+       "say": "lịch",
+       "audio": "aud_vi_200545_v1"
+      }
+     ]
+    },
+    {
+     "text": "sử",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ư",
+       "say": "ư",
+       "audio": "aud_vi_200030_v1"
+      },
+      {
+       "show": "sư",
+       "say": "sư",
+       "audio": "aud_vi_200567_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "sử",
+       "say": "sử",
+       "audio": "aud_vi_200568_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "lịch sử",
+    "say": "lịch sử",
+    "audio": "aud_vi_000546_v1"
+   }
+  },
+  {
+   "vocab": "voc_000547",
+   "word_vi": "thể dục",
+   "syllables": [
+    {
+     "text": "thể",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "thê",
+       "say": "thê",
+       "audio": "aud_vi_200569_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "thể",
+       "say": "thể",
+       "audio": "aud_vi_200570_v1"
+      }
+     ]
+    },
+    {
+     "text": "dục",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "uc",
+       "say": "uc",
+       "audio": "aud_vi_200313_v1"
+      },
+      {
+       "show": "duc",
+       "say": "duc",
+       "audio": "aud_vi_200571_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "dục",
+       "say": "dục",
+       "audio": "aud_vi_200572_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thể dục",
+    "say": "thể dục",
+    "audio": "aud_vi_000547_v1"
+   }
+  },
+  {
+   "vocab": "voc_000548",
+   "word_vi": "khó",
+   "syllables": [
+    {
+     "text": "khó",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "o",
+       "say": "o",
+       "audio": "aud_vi_200020_v1"
+      },
+      {
+       "show": "kho",
+       "say": "kho",
+       "audio": "aud_vi_200573_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "khó",
+       "say": "khó",
+       "audio": "aud_vi_000548_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000549",
+   "word_vi": "dễ",
+   "syllables": [
+    {
+     "text": "dễ",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "dê",
+       "say": "dê",
+       "audio": "aud_vi_200574_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "dễ",
+       "say": "dễ",
+       "audio": "aud_vi_000549_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000550",
+   "word_vi": "khóa học",
+   "syllables": [
+    {
+     "text": "khóa",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "oa",
+       "say": "oa",
+       "audio": "aud_vi_200054_v1"
+      },
+      {
+       "show": "khoa",
+       "say": "khoa",
+       "audio": "aud_vi_200307_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "khóa",
+       "say": "khóa",
+       "audio": "aud_vi_200308_v1"
+      }
+     ]
+    },
+    {
+     "text": "học",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "oc",
+       "say": "oc",
+       "audio": "aud_vi_200102_v1"
+      },
+      {
+       "show": "hoc",
+       "say": "hoc",
+       "audio": "aud_vi_200103_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "học",
+       "say": "học",
+       "audio": "aud_vi_200104_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "khóa học",
+    "say": "khóa học",
+    "audio": "aud_vi_000550_v1"
+   }
+  },
+  {
+   "vocab": "voc_000551",
+   "word_vi": "bài kiểm tra",
+   "syllables": [
+    {
+     "text": "bài",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "bai",
+       "say": "bai",
+       "audio": "aud_vi_200516_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "bài",
+       "say": "bài",
+       "audio": "aud_vi_200517_v1"
+      }
+     ]
+    },
+    {
+     "text": "kiểm",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "iêm",
+       "say": "iêm",
+       "audio": "aud_vi_200398_v1"
+      },
+      {
+       "show": "kiêm",
+       "say": "kiêm",
+       "audio": "aud_vi_200575_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "kiểm",
+       "say": "kiểm",
+       "audio": "aud_vi_200576_v1"
+      }
+     ]
+    },
+    {
+     "text": "tra",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "tra",
+       "say": "tra",
+       "audio": "aud_vi_200089_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bài kiểm tra",
+    "say": "bài kiểm tra",
+    "audio": "aud_vi_000551_v1"
+   }
+  },
+  {
+   "vocab": "voc_000552",
+   "word_vi": "kỳ thi",
+   "syllables": [
+    {
+     "text": "kỳ",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "y",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "ky",
+       "say": "ky",
+       "audio": "aud_vi_200443_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "kỳ",
+       "say": "kỳ",
+       "audio": "aud_vi_200529_v1"
+      }
+     ]
+    },
+    {
+     "text": "thi",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "thi",
+       "say": "thi",
+       "audio": "aud_vi_200354_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "kỳ thi",
+    "say": "kỳ thi",
+    "audio": "aud_vi_000552_v1"
+   }
+  },
+  {
+   "vocab": "voc_000553",
+   "word_vi": "điểm",
+   "syllables": [
+    {
+     "text": "điểm",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "iêm",
+       "say": "iêm",
+       "audio": "aud_vi_200398_v1"
+      },
+      {
+       "show": "điêm",
+       "say": "điêm",
+       "audio": "aud_vi_200577_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "điểm",
+       "say": "điểm",
+       "audio": "aud_vi_000553_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000554",
+   "word_vi": "ôn thi",
+   "syllables": [
+    {
+     "text": "ôn",
+     "steps": [
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ôn",
+       "say": "ôn",
+       "audio": "aud_vi_200219_v1"
+      }
+     ]
+    },
+    {
+     "text": "thi",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "thi",
+       "say": "thi",
+       "audio": "aud_vi_200354_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ôn thi",
+    "say": "ôn thi",
+    "audio": "aud_vi_000554_v1"
+   }
+  },
+  {
+   "vocab": "voc_000555",
+   "word_vi": "thi đỗ",
+   "syllables": [
+    {
+     "text": "thi",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "thi",
+       "say": "thi",
+       "audio": "aud_vi_200354_v1"
+      }
+     ]
+    },
+    {
+     "text": "đỗ",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "đô",
+       "say": "đô",
+       "audio": "aud_vi_200363_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "đỗ",
+       "say": "đỗ",
+       "audio": "aud_vi_200578_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thi đỗ",
+    "say": "thi đỗ",
+    "audio": "aud_vi_000555_v1"
+   }
+  },
+  {
+   "vocab": "voc_000556",
+   "word_vi": "thi trượt",
+   "syllables": [
+    {
+     "text": "thi",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "thi",
+       "say": "thi",
+       "audio": "aud_vi_200354_v1"
+      }
+     ]
+    },
+    {
+     "text": "trượt",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ươt",
+       "say": "ươt",
+       "audio": "aud_vi_200579_v1"
+      },
+      {
+       "show": "trươt",
+       "say": "trươt",
+       "audio": "aud_vi_200580_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "trượt",
+       "say": "trượt",
+       "audio": "aud_vi_200581_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thi trượt",
+    "say": "thi trượt",
+    "audio": "aud_vi_000556_v1"
+   }
+  },
+  {
+   "vocab": "voc_000557",
+   "word_vi": "nộp",
+   "syllables": [
+    {
+     "text": "nộp",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ôp",
+       "say": "ôp",
+       "audio": "aud_vi_200582_v1"
+      },
+      {
+       "show": "nôp",
+       "say": "nôp",
+       "audio": "aud_vi_200583_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nộp",
+       "say": "nộp",
+       "audio": "aud_vi_000557_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000558",
+   "word_vi": "hỏi",
+   "syllables": [
+    {
+     "text": "hỏi",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "oi",
+       "say": "oi",
+       "audio": "aud_vi_200267_v1"
+      },
+      {
+       "show": "hoi",
+       "say": "hoi",
+       "audio": "aud_vi_200584_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_000558_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000559",
+   "word_vi": "trả lời",
+   "syllables": [
+    {
+     "text": "trả",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "tra",
+       "say": "tra",
+       "audio": "aud_vi_200089_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "trả",
+       "say": "trả",
+       "audio": "aud_vi_000278_v1"
+      }
+     ]
+    },
+    {
+     "text": "lời",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ơi",
+       "say": "ơi",
+       "audio": "aud_vi_200304_v1"
+      },
+      {
+       "show": "lơi",
+       "say": "lơi",
+       "audio": "aud_vi_200585_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "lời",
+       "say": "lời",
+       "audio": "aud_vi_200586_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trả lời",
+    "say": "trả lời",
+    "audio": "aud_vi_000559_v1"
+   }
+  },
+  {
+   "vocab": "voc_000560",
+   "word_vi": "giải thích",
+   "syllables": [
+    {
+     "text": "giải",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "giai",
+       "say": "giai",
+       "audio": "aud_vi_200587_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "giải",
+       "say": "giải",
+       "audio": "aud_vi_200588_v1"
+      }
+     ]
+    },
+    {
+     "text": "thích",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ich",
+       "say": "ich",
+       "audio": "aud_vi_200469_v1"
+      },
+      {
+       "show": "thich",
+       "say": "thich",
+       "audio": "aud_vi_200470_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "thích",
+       "say": "thích",
+       "audio": "aud_vi_000233_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "giải thích",
+    "say": "giải thích",
+    "audio": "aud_vi_000560_v1"
+   }
+  },
+  {
+   "vocab": "voc_000561",
+   "word_vi": "giúp",
+   "syllables": [
+    {
+     "text": "giúp",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "up",
+       "say": "up",
+       "audio": "aud_vi_200524_v1"
+      },
+      {
+       "show": "giup",
+       "say": "giup",
+       "audio": "aud_vi_200589_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "giúp",
+       "say": "giúp",
+       "audio": "aud_vi_000561_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000562",
+   "word_vi": "nhờ",
+   "syllables": [
+    {
+     "text": "nhờ",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "nhơ",
+       "say": "nhơ",
+       "audio": "aud_vi_200590_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "nhờ",
+       "say": "nhờ",
+       "audio": "aud_vi_000562_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000563",
+   "word_vi": "từ",
+   "syllables": [
+    {
+     "text": "từ",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ư",
+       "say": "ư",
+       "audio": "aud_vi_200030_v1"
+      },
+      {
+       "show": "tư",
+       "say": "tư",
+       "audio": "aud_vi_200238_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "từ",
+       "say": "từ",
+       "audio": "aud_vi_000563_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000564",
+   "word_vi": "nghĩa là",
+   "syllables": [
+    {
+     "text": "nghĩa",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ia",
+       "say": "ia",
+       "audio": "aud_vi_200437_v1"
+      },
+      {
+       "show": "nghia",
+       "say": "nghia",
+       "audio": "aud_vi_200591_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "nghĩa",
+       "say": "nghĩa",
+       "audio": "aud_vi_200592_v1"
+      }
+     ]
+    },
+    {
+     "text": "là",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "la",
+       "say": "la",
+       "audio": "aud_vi_200059_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "là",
+       "say": "là",
+       "audio": "aud_vi_000012_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "nghĩa là",
+    "say": "nghĩa là",
+    "audio": "aud_vi_000564_v1"
+   }
+  },
+  {
+   "vocab": "voc_000565",
+   "word_vi": "đồng nghiệp",
+   "syllables": [
+    {
+     "text": "đồng",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ông",
+       "say": "ông",
+       "audio": "aud_vi_200113_v1"
+      },
+      {
+       "show": "đông",
+       "say": "đông",
+       "audio": "aud_vi_200230_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "đồng",
+       "say": "đồng",
+       "audio": "aud_vi_000047_v1"
+      }
+     ]
+    },
+    {
+     "text": "nghiệp",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "iêp",
+       "say": "iêp",
+       "audio": "aud_vi_200593_v1"
+      },
+      {
+       "show": "nghiêp",
+       "say": "nghiêp",
+       "audio": "aud_vi_200594_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nghiệp",
+       "say": "nghiệp",
+       "audio": "aud_vi_200595_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đồng nghiệp",
+    "say": "đồng nghiệp",
+    "audio": "aud_vi_000565_v1"
+   }
+  },
+  {
+   "vocab": "voc_000566",
+   "word_vi": "trưởng phòng",
+   "syllables": [
+    {
+     "text": "trưởng",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ương",
+       "say": "ương",
+       "audio": "aud_vi_200411_v1"
+      },
+      {
+       "show": "trương",
+       "say": "trương",
+       "audio": "aud_vi_200421_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "trưởng",
+       "say": "trưởng",
+       "audio": "aud_vi_200596_v1"
+      }
+     ]
+    },
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trưởng phòng",
+    "say": "trưởng phòng",
+    "audio": "aud_vi_000566_v1"
+   }
+  },
+  {
+   "vocab": "voc_000567",
+   "word_vi": "văn phòng",
+   "syllables": [
+    {
+     "text": "văn",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "ăn",
+       "say": "ăn",
+       "audio": "aud_vi_200006_v1"
+      },
+      {
+       "show": "văn",
+       "say": "văn",
+       "audio": "aud_vi_200597_v1"
+      }
+     ]
+    },
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "văn phòng",
+    "say": "văn phòng",
+    "audio": "aud_vi_000567_v1"
+   }
+  },
+  {
+   "vocab": "voc_000568",
+   "word_vi": "nhà máy",
+   "syllables": [
+    {
+     "text": "nhà",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "nha",
+       "say": "nha",
+       "audio": "aud_vi_200070_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "nhà",
+       "say": "nhà",
+       "audio": "aud_vi_200071_v1"
+      }
+     ]
+    },
+    {
+     "text": "máy",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ay",
+       "say": "ay",
+       "audio": "aud_vi_200085_v1"
+      },
+      {
+       "show": "may",
+       "say": "may",
+       "audio": "aud_vi_200263_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "máy",
+       "say": "máy",
+       "audio": "aud_vi_200264_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "nhà máy",
+    "say": "nhà máy",
+    "audio": "aud_vi_000568_v1"
+   }
+  },
+  {
+   "vocab": "voc_000569",
+   "word_vi": "tăng ca",
+   "syllables": [
+    {
+     "text": "tăng",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ăng",
+       "say": "ăng",
+       "audio": "aud_vi_200337_v1"
+      },
+      {
+       "show": "tăng",
+       "say": "tăng",
+       "audio": "aud_vi_200598_v1"
+      }
+     ]
+    },
+    {
+     "text": "ca",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "ca",
+       "say": "ca",
+       "audio": "aud_vi_200033_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tăng ca",
+    "say": "tăng ca",
+    "audio": "aud_vi_000569_v1"
+   }
+  },
+  {
+   "vocab": "voc_000570",
+   "word_vi": "lương",
+   "syllables": [
+    {
+     "text": "lương",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ương",
+       "say": "ương",
+       "audio": "aud_vi_200411_v1"
+      },
+      {
+       "show": "lương",
+       "say": "lương",
+       "audio": "aud_vi_000570_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000571",
+   "word_vi": "bạn cùng lớp",
+   "syllables": [
+    {
+     "text": "bạn",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "ban",
+       "say": "ban",
+       "audio": "aud_vi_200111_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "bạn",
+       "say": "bạn",
+       "audio": "aud_vi_000010_v1"
+      }
+     ]
+    },
+    {
+     "text": "cùng",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ung",
+       "say": "ung",
+       "audio": "aud_vi_200316_v1"
+      },
+      {
+       "show": "cung",
+       "say": "cung",
+       "audio": "aud_vi_200521_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "cùng",
+       "say": "cùng",
+       "audio": "aud_vi_200522_v1"
+      }
+     ]
+    },
+    {
+     "text": "lớp",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ơp",
+       "say": "ơp",
+       "audio": "aud_vi_200233_v1"
+      },
+      {
+       "show": "lơp",
+       "say": "lơp",
+       "audio": "aud_vi_200234_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "lớp",
+       "say": "lớp",
+       "audio": "aud_vi_000049_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bạn cùng lớp",
+    "say": "bạn cùng lớp",
+    "audio": "aud_vi_000571_v1"
+   }
+  },
+  {
+   "vocab": "voc_000572",
+   "word_vi": "việc",
+   "syllables": [
+    {
+     "text": "việc",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "iêc",
+       "say": "iêc",
+       "audio": "aud_vi_200599_v1"
+      },
+      {
+       "show": "viêc",
+       "say": "viêc",
+       "audio": "aud_vi_200600_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "việc",
+       "say": "việc",
+       "audio": "aud_vi_000572_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000573",
+   "word_vi": "cần",
+   "syllables": [
+    {
+     "text": "cần",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "cân",
+       "say": "cân",
+       "audio": "aud_vi_200009_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "cần",
+       "say": "cần",
+       "audio": "aud_vi_000573_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000574",
+   "word_vi": "kịp",
+   "syllables": [
+    {
+     "text": "kịp",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ip",
+       "say": "ip",
+       "audio": "aud_vi_200601_v1"
+      },
+      {
+       "show": "kip",
+       "say": "kip",
+       "audio": "aud_vi_200602_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "kịp",
+       "say": "kịp",
+       "audio": "aud_vi_000574_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000575",
+   "word_vi": "muộn",
+   "syllables": [
+    {
+     "text": "muộn",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "uôn",
+       "say": "uôn",
+       "audio": "aud_vi_200329_v1"
+      },
+      {
+       "show": "muôn",
+       "say": "muôn",
+       "audio": "aud_vi_200330_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "muộn",
+       "say": "muộn",
+       "audio": "aud_vi_000575_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000576",
+   "word_vi": "sớm",
+   "syllables": [
+    {
+     "text": "sớm",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ơm",
+       "say": "ơm",
+       "audio": "aud_vi_200216_v1"
+      },
+      {
+       "show": "sơm",
+       "say": "sơm",
+       "audio": "aud_vi_200603_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "sớm",
+       "say": "sớm",
+       "audio": "aud_vi_000576_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000577",
+   "word_vi": "sửa",
+   "syllables": [
+    {
+     "text": "sửa",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ưa",
+       "say": "ưa",
+       "audio": "aud_vi_200081_v1"
+      },
+      {
+       "show": "sưa",
+       "say": "sưa",
+       "audio": "aud_vi_200082_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "sửa",
+       "say": "sửa",
+       "audio": "aud_vi_000577_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000578",
+   "word_vi": "báo cáo",
+   "syllables": [
+    {
+     "text": "báo",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "bao",
+       "say": "bao",
+       "audio": "aud_vi_200225_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "báo",
+       "say": "báo",
+       "audio": "aud_vi_200604_v1"
+      }
+     ]
+    },
+    {
+     "text": "cáo",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "cao",
+       "say": "cao",
+       "audio": "aud_vi_000650_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "cáo",
+       "say": "cáo",
+       "audio": "aud_vi_200605_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "báo cáo",
+    "say": "báo cáo",
+    "audio": "aud_vi_000578_v1"
+   }
+  },
+  {
+   "vocab": "voc_000579",
+   "word_vi": "tìm việc",
+   "syllables": [
+    {
+     "text": "tìm",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "im",
+       "say": "im",
+       "audio": "aud_vi_200479_v1"
+      },
+      {
+       "show": "tim",
+       "say": "tim",
+       "audio": "aud_vi_200606_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tìm",
+       "say": "tìm",
+       "audio": "aud_vi_200607_v1"
+      }
+     ]
+    },
+    {
+     "text": "việc",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "iêc",
+       "say": "iêc",
+       "audio": "aud_vi_200599_v1"
+      },
+      {
+       "show": "viêc",
+       "say": "viêc",
+       "audio": "aud_vi_200600_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "việc",
+       "say": "việc",
+       "audio": "aud_vi_000572_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tìm việc",
+    "say": "tìm việc",
+    "audio": "aud_vi_000579_v1"
+   }
+  },
+  {
+   "vocab": "voc_000580",
+   "word_vi": "việc làm thêm",
+   "syllables": [
+    {
+     "text": "việc",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "iêc",
+       "say": "iêc",
+       "audio": "aud_vi_200599_v1"
+      },
+      {
+       "show": "viêc",
+       "say": "viêc",
+       "audio": "aud_vi_200600_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "việc",
+       "say": "việc",
+       "audio": "aud_vi_000572_v1"
+      }
+     ]
+    },
+    {
+     "text": "làm",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "am",
+       "say": "am",
+       "audio": "aud_vi_200108_v1"
+      },
+      {
+       "show": "lam",
+       "say": "lam",
+       "audio": "aud_vi_200213_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "làm",
+       "say": "làm",
+       "audio": "aud_vi_200214_v1"
+      }
+     ]
+    },
+    {
+     "text": "thêm",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "êm",
+       "say": "êm",
+       "audio": "aud_vi_200608_v1"
+      },
+      {
+       "show": "thêm",
+       "say": "thêm",
+       "audio": "aud_vi_200609_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "việc làm thêm",
+    "say": "việc làm thêm",
+    "audio": "aud_vi_000580_v1"
+   }
+  },
+  {
+   "vocab": "voc_000581",
+   "word_vi": "phỏng vấn",
+   "syllables": [
+    {
+     "text": "phỏng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "phỏng",
+       "say": "phỏng",
+       "audio": "aud_vi_200610_v1"
+      }
+     ]
+    },
+    {
+     "text": "vấn",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "vân",
+       "say": "vân",
+       "audio": "aud_vi_200611_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "vấn",
+       "say": "vấn",
+       "audio": "aud_vi_200612_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "phỏng vấn",
+    "say": "phỏng vấn",
+    "audio": "aud_vi_000581_v1"
+   }
+  },
+  {
+   "vocab": "voc_000582",
+   "word_vi": "kinh nghiệm",
+   "syllables": [
+    {
+     "text": "kinh",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "inh",
+       "say": "inh",
+       "audio": "aud_vi_200154_v1"
+      },
+      {
+       "show": "kinh",
+       "say": "kinh",
+       "audio": "aud_vi_200613_v1"
+      }
+     ]
+    },
+    {
+     "text": "nghiệm",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "iêm",
+       "say": "iêm",
+       "audio": "aud_vi_200398_v1"
+      },
+      {
+       "show": "nghiêm",
+       "say": "nghiêm",
+       "audio": "aud_vi_200614_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nghiệm",
+       "say": "nghiệm",
+       "audio": "aud_vi_200615_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "kinh nghiệm",
+    "say": "kinh nghiệm",
+    "audio": "aud_vi_000582_v1"
+   }
+  },
+  {
+   "vocab": "voc_000583",
+   "word_vi": "có thể",
+   "syllables": [
+    {
+     "text": "có",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "o",
+       "say": "o",
+       "audio": "aud_vi_200020_v1"
+      },
+      {
+       "show": "co",
+       "say": "co",
+       "audio": "aud_vi_200212_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "có",
+       "say": "có",
+       "audio": "aud_vi_000062_v1"
+      }
+     ]
+    },
+    {
+     "text": "thể",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "thê",
+       "say": "thê",
+       "audio": "aud_vi_200569_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "thể",
+       "say": "thể",
+       "audio": "aud_vi_200570_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "có thể",
+    "say": "có thể",
+    "audio": "aud_vi_000583_v1"
+   }
+  },
+  {
+   "vocab": "voc_000584",
+   "word_vi": "thời gian",
+   "syllables": [
+    {
+     "text": "thời",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ơi",
+       "say": "ơi",
+       "audio": "aud_vi_200304_v1"
+      },
+      {
+       "show": "thơi",
+       "say": "thơi",
+       "audio": "aud_vi_200305_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "thời",
+       "say": "thời",
+       "audio": "aud_vi_200306_v1"
+      }
+     ]
+    },
+    {
+     "text": "gian",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "gian",
+       "say": "gian",
+       "audio": "aud_vi_200616_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thời gian",
+    "say": "thời gian",
+    "audio": "aud_vi_000584_v1"
+   }
+  },
+  {
+   "vocab": "voc_000585",
+   "word_vi": "hồ sơ",
+   "syllables": [
+    {
+     "text": "hồ",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "hô",
+       "say": "hô",
+       "audio": "aud_vi_200617_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hồ",
+       "say": "hồ",
+       "audio": "aud_vi_200618_v1"
+      }
+     ]
+    },
+    {
+     "text": "sơ",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "sơ",
+       "say": "sơ",
+       "audio": "aud_vi_200619_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "hồ sơ",
+    "say": "hồ sơ",
+    "audio": "aud_vi_000585_v1"
+   }
+  },
+  {
+   "vocab": "voc_000586",
+   "word_vi": "ngân hàng",
+   "syllables": [
+    {
+     "text": "ngân",
+     "steps": [
+      {
+       "show": "ng",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "ngân",
+       "say": "ngân",
+       "audio": "aud_vi_200620_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ngân hàng",
+    "say": "ngân hàng",
+    "audio": "aud_vi_000586_v1"
+   }
+  },
+  {
+   "vocab": "voc_000587",
+   "word_vi": "tài khoản",
+   "syllables": [
+    {
+     "text": "tài",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "tai",
+       "say": "tai",
+       "audio": "aud_vi_000213_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tài",
+       "say": "tài",
+       "audio": "aud_vi_200623_v1"
+      }
+     ]
+    },
+    {
+     "text": "khoản",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "oan",
+       "say": "oan",
+       "audio": "aud_vi_200381_v1"
+      },
+      {
+       "show": "khoan",
+       "say": "khoan",
+       "audio": "aud_vi_200382_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "khoản",
+       "say": "khoản",
+       "audio": "aud_vi_200383_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tài khoản",
+    "say": "tài khoản",
+    "audio": "aud_vi_000587_v1"
+   }
+  },
+  {
+   "vocab": "voc_000588",
+   "word_vi": "thẻ",
+   "syllables": [
+    {
+     "text": "thẻ",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "e",
+       "say": "e",
+       "audio": "aud_vi_200011_v1"
+      },
+      {
+       "show": "the",
+       "say": "the",
+       "audio": "aud_vi_200624_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "thẻ",
+       "say": "thẻ",
+       "audio": "aud_vi_000588_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000589",
+   "word_vi": "rút tiền",
+   "syllables": [
+    {
+     "text": "rút",
+     "steps": [
+      {
+       "show": "r",
+       "say": "rờ",
+       "audio": "aud_vi_200077_v1"
+      },
+      {
+       "show": "ut",
+       "say": "ut",
+       "audio": "aud_vi_200260_v1"
+      },
+      {
+       "show": "rut",
+       "say": "rut",
+       "audio": "aud_vi_200625_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "rút",
+       "say": "rút",
+       "audio": "aud_vi_200626_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiền",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "tiên",
+       "say": "tiên",
+       "audio": "aud_vi_200228_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tiền",
+       "say": "tiền",
+       "audio": "aud_vi_000045_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "rút tiền",
+    "say": "rút tiền",
+    "audio": "aud_vi_000589_v1"
+   }
+  },
+  {
+   "vocab": "voc_000590",
+   "word_vi": "gửi tiền",
+   "syllables": [
+    {
+     "text": "gửi",
+     "steps": [
+      {
+       "show": "g",
+       "say": "gờ",
+       "audio": "aud_vi_200045_v1"
+      },
+      {
+       "show": "ưi",
+       "say": "ưi",
+       "audio": "aud_vi_200518_v1"
+      },
+      {
+       "show": "gưi",
+       "say": "gưi",
+       "audio": "aud_vi_200519_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "gửi",
+       "say": "gửi",
+       "audio": "aud_vi_000512_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiền",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "tiên",
+       "say": "tiên",
+       "audio": "aud_vi_200228_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tiền",
+       "say": "tiền",
+       "audio": "aud_vi_000045_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "gửi tiền",
+    "say": "gửi tiền",
+    "audio": "aud_vi_000590_v1"
+   }
+  },
+  {
+   "vocab": "voc_000591",
+   "word_vi": "máy rút tiền",
+   "syllables": [
+    {
+     "text": "máy",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ay",
+       "say": "ay",
+       "audio": "aud_vi_200085_v1"
+      },
+      {
+       "show": "may",
+       "say": "may",
+       "audio": "aud_vi_200263_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "máy",
+       "say": "máy",
+       "audio": "aud_vi_200264_v1"
+      }
+     ]
+    },
+    {
+     "text": "rút",
+     "steps": [
+      {
+       "show": "r",
+       "say": "rờ",
+       "audio": "aud_vi_200077_v1"
+      },
+      {
+       "show": "ut",
+       "say": "ut",
+       "audio": "aud_vi_200260_v1"
+      },
+      {
+       "show": "rut",
+       "say": "rut",
+       "audio": "aud_vi_200625_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "rút",
+       "say": "rút",
+       "audio": "aud_vi_200626_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiền",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "tiên",
+       "say": "tiên",
+       "audio": "aud_vi_200228_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tiền",
+       "say": "tiền",
+       "audio": "aud_vi_000045_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "máy rút tiền",
+    "say": "máy rút tiền",
+    "audio": "aud_vi_000591_v1"
+   }
+  },
+  {
+   "vocab": "voc_000592",
+   "word_vi": "mật khẩu",
+   "syllables": [
+    {
+     "text": "mật",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ât",
+       "say": "ât",
+       "audio": "aud_vi_200194_v1"
+      },
+      {
+       "show": "mât",
+       "say": "mât",
+       "audio": "aud_vi_200627_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "mật",
+       "say": "mật",
+       "audio": "aud_vi_200628_v1"
+      }
+     ]
+    },
+    {
+     "text": "khẩu",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "khâu",
+       "say": "khâu",
+       "audio": "aud_vi_200629_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "khẩu",
+       "say": "khẩu",
+       "audio": "aud_vi_200630_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "mật khẩu",
+    "say": "mật khẩu",
+    "audio": "aud_vi_000592_v1"
+   }
+  },
+  {
+   "vocab": "voc_000593",
+   "word_vi": "bưu điện",
+   "syllables": [
+    {
+     "text": "bưu",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ưu",
+       "say": "ưu",
+       "audio": "aud_vi_200631_v1"
+      },
+      {
+       "show": "bưu",
+       "say": "bưu",
+       "audio": "aud_vi_200632_v1"
+      }
+     ]
+    },
+    {
+     "text": "điện",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "điên",
+       "say": "điên",
+       "audio": "aud_vi_200166_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "điện",
+       "say": "điện",
+       "audio": "aud_vi_200167_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bưu điện",
+    "say": "bưu điện",
+    "audio": "aud_vi_000593_v1"
+   }
+  },
+  {
+   "vocab": "voc_000594",
+   "word_vi": "bưu kiện",
+   "syllables": [
+    {
+     "text": "bưu",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ưu",
+       "say": "ưu",
+       "audio": "aud_vi_200631_v1"
+      },
+      {
+       "show": "bưu",
+       "say": "bưu",
+       "audio": "aud_vi_200632_v1"
+      }
+     ]
+    },
+    {
+     "text": "kiện",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "kiên",
+       "say": "kiên",
+       "audio": "aud_vi_200633_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "kiện",
+       "say": "kiện",
+       "audio": "aud_vi_200634_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bưu kiện",
+    "say": "bưu kiện",
+    "audio": "aud_vi_000594_v1"
+   }
+  },
+  {
+   "vocab": "voc_000595",
+   "word_vi": "thư",
+   "syllables": [
+    {
+     "text": "thư",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ư",
+       "say": "ư",
+       "audio": "aud_vi_200030_v1"
+      },
+      {
+       "show": "thư",
+       "say": "thư",
+       "audio": "aud_vi_000595_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000596",
+   "word_vi": "địa chỉ",
+   "syllables": [
+    {
+     "text": "địa",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ia",
+       "say": "ia",
+       "audio": "aud_vi_200437_v1"
+      },
+      {
+       "show": "đia",
+       "say": "đia",
+       "audio": "aud_vi_200635_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "địa",
+       "say": "địa",
+       "audio": "aud_vi_200636_v1"
+      }
+     ]
+    },
+    {
+     "text": "chỉ",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "chi",
+       "say": "chi",
+       "audio": "aud_vi_200174_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "chỉ",
+       "say": "chỉ",
+       "audio": "aud_vi_200637_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "địa chỉ",
+    "say": "địa chỉ",
+    "audio": "aud_vi_000596_v1"
+   }
+  },
+  {
+   "vocab": "voc_000597",
+   "word_vi": "người nhận",
+   "syllables": [
+    {
+     "text": "người",
+     "steps": [
+      {
+       "show": "ng",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ươi",
+       "say": "ươi",
+       "audio": "aud_vi_200191_v1"
+      },
+      {
+       "show": "ngươi",
+       "say": "ngươi",
+       "audio": "aud_vi_200192_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "người",
+       "say": "người",
+       "audio": "aud_vi_200193_v1"
+      }
+     ]
+    },
+    {
+     "text": "nhận",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "nhân",
+       "say": "nhân",
+       "audio": "aud_vi_200158_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nhận",
+       "say": "nhận",
+       "audio": "aud_vi_000604_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "người nhận",
+    "say": "người nhận",
+    "audio": "aud_vi_000597_v1"
+   }
+  },
+  {
+   "vocab": "voc_000598",
+   "word_vi": "cân",
+   "syllables": [
+    {
+     "text": "cân",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "cân",
+       "say": "cân",
+       "audio": "aud_vi_000598_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000599",
+   "word_vi": "phí",
+   "syllables": [
+    {
+     "text": "phí",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "phi",
+       "say": "phi",
+       "audio": "aud_vi_200638_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "phí",
+       "say": "phí",
+       "audio": "aud_vi_000599_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000600",
+   "word_vi": "đặt hàng",
+   "syllables": [
+    {
+     "text": "đặt",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ăt",
+       "say": "ăt",
+       "audio": "aud_vi_200118_v1"
+      },
+      {
+       "show": "đăt",
+       "say": "đăt",
+       "audio": "aud_vi_200348_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "đặt",
+       "say": "đặt",
+       "audio": "aud_vi_200639_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đặt hàng",
+    "say": "đặt hàng",
+    "audio": "aud_vi_000600_v1"
+   }
+  },
+  {
+   "vocab": "voc_000601",
+   "word_vi": "giao hàng",
+   "syllables": [
+    {
+     "text": "giao",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "giao",
+       "say": "giao",
+       "audio": "aud_vi_200254_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "giao hàng",
+    "say": "giao hàng",
+    "audio": "aud_vi_000601_v1"
+   }
+  },
+  {
+   "vocab": "voc_000602",
+   "word_vi": "người giao hàng",
+   "syllables": [
+    {
+     "text": "người",
+     "steps": [
+      {
+       "show": "ng",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ươi",
+       "say": "ươi",
+       "audio": "aud_vi_200191_v1"
+      },
+      {
+       "show": "ngươi",
+       "say": "ngươi",
+       "audio": "aud_vi_200192_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "người",
+       "say": "người",
+       "audio": "aud_vi_200193_v1"
+      }
+     ]
+    },
+    {
+     "text": "giao",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "giao",
+       "say": "giao",
+       "audio": "aud_vi_200254_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "người giao hàng",
+    "say": "người giao hàng",
+    "audio": "aud_vi_000602_v1"
+   }
+  },
+  {
+   "vocab": "voc_000603",
+   "word_vi": "đơn hàng",
+   "syllables": [
+    {
+     "text": "đơn",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ơn",
+       "say": "ơn",
+       "audio": "aud_vi_200142_v1"
+      },
+      {
+       "show": "đơn",
+       "say": "đơn",
+       "audio": "aud_vi_200371_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đơn hàng",
+    "say": "đơn hàng",
+    "audio": "aud_vi_000603_v1"
+   }
+  },
+  {
+   "vocab": "voc_000604",
+   "word_vi": "nhận",
+   "syllables": [
+    {
+     "text": "nhận",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "nhân",
+       "say": "nhân",
+       "audio": "aud_vi_200158_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nhận",
+       "say": "nhận",
+       "audio": "aud_vi_000604_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000605",
+   "word_vi": "trên mạng",
+   "syllables": [
+    {
+     "text": "trên",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ên",
+       "say": "ên",
+       "audio": "aud_vi_200190_v1"
+      },
+      {
+       "show": "trên",
+       "say": "trên",
+       "audio": "aud_vi_200640_v1"
+      }
+     ]
+    },
+    {
+     "text": "mạng",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "mang",
+       "say": "mang",
+       "audio": "aud_vi_200641_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "mạng",
+       "say": "mạng",
+       "audio": "aud_vi_200642_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trên mạng",
+    "say": "trên mạng",
+    "audio": "aud_vi_000605_v1"
+   }
+  },
+  {
+   "vocab": "voc_000606",
+   "word_vi": "mẫu đơn",
+   "syllables": [
+    {
+     "text": "mẫu",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "mâu",
+       "say": "mâu",
+       "audio": "aud_vi_200643_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "mẫu",
+       "say": "mẫu",
+       "audio": "aud_vi_200644_v1"
+      }
+     ]
+    },
+    {
+     "text": "đơn",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ơn",
+       "say": "ơn",
+       "audio": "aud_vi_200142_v1"
+      },
+      {
+       "show": "đơn",
+       "say": "đơn",
+       "audio": "aud_vi_200371_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "mẫu đơn",
+    "say": "mẫu đơn",
+    "audio": "aud_vi_000606_v1"
+   }
+  },
+  {
+   "vocab": "voc_000607",
+   "word_vi": "điền",
+   "syllables": [
+    {
+     "text": "điền",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "điên",
+       "say": "điên",
+       "audio": "aud_vi_200166_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "điền",
+       "say": "điền",
+       "audio": "aud_vi_000607_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000608",
+   "word_vi": "họ và tên",
+   "syllables": [
+    {
+     "text": "họ",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "o",
+       "say": "o",
+       "audio": "aud_vi_200020_v1"
+      },
+      {
+       "show": "ho",
+       "say": "ho",
+       "audio": "aud_vi_000221_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "họ",
+       "say": "họ",
+       "audio": "aud_vi_200645_v1"
+      }
+     ]
+    },
+    {
+     "text": "và",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "va",
+       "say": "va",
+       "audio": "aud_vi_200646_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "và",
+       "say": "và",
+       "audio": "aud_vi_200647_v1"
+      }
+     ]
+    },
+    {
+     "text": "tên",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ên",
+       "say": "ên",
+       "audio": "aud_vi_200190_v1"
+      },
+      {
+       "show": "tên",
+       "say": "tên",
+       "audio": "aud_vi_000011_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "họ và tên",
+    "say": "họ và tên",
+    "audio": "aud_vi_000608_v1"
+   }
+  },
+  {
+   "vocab": "voc_000609",
+   "word_vi": "ngày sinh",
+   "syllables": [
+    {
+     "text": "ngày",
+     "steps": [
+      {
+       "show": "ng",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ay",
+       "say": "ay",
+       "audio": "aud_vi_200085_v1"
+      },
+      {
+       "show": "ngay",
+       "say": "ngay",
+       "audio": "aud_vi_200289_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "ngày",
+       "say": "ngày",
+       "audio": "aud_vi_000268_v1"
+      }
+     ]
+    },
+    {
+     "text": "sinh",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "inh",
+       "say": "inh",
+       "audio": "aud_vi_200154_v1"
+      },
+      {
+       "show": "sinh",
+       "say": "sinh",
+       "audio": "aud_vi_200155_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ngày sinh",
+    "say": "ngày sinh",
+    "audio": "aud_vi_000609_v1"
+   }
+  },
+  {
+   "vocab": "voc_000610",
+   "word_vi": "quốc tịch",
+   "syllables": [
+    {
+     "text": "quốc",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "ôc",
+       "say": "ôc",
+       "audio": "aud_vi_200648_v1"
+      },
+      {
+       "show": "quôc",
+       "say": "quôc",
+       "audio": "aud_vi_200649_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "quốc",
+       "say": "quốc",
+       "audio": "aud_vi_200650_v1"
+      }
+     ]
+    },
+    {
+     "text": "tịch",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ich",
+       "say": "ich",
+       "audio": "aud_vi_200469_v1"
+      },
+      {
+       "show": "tich",
+       "say": "tich",
+       "audio": "aud_vi_200651_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "tịch",
+       "say": "tịch",
+       "audio": "aud_vi_200652_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "quốc tịch",
+    "say": "quốc tịch",
+    "audio": "aud_vi_000610_v1"
+   }
+  },
+  {
+   "vocab": "voc_000611",
+   "word_vi": "nghề nghiệp",
+   "syllables": [
+    {
+     "text": "nghề",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "ê",
+       "say": "ê",
+       "audio": "aud_vi_200014_v1"
+      },
+      {
+       "show": "nghê",
+       "say": "nghê",
+       "audio": "aud_vi_200256_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "nghề",
+       "say": "nghề",
+       "audio": "aud_vi_200257_v1"
+      }
+     ]
+    },
+    {
+     "text": "nghiệp",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "iêp",
+       "say": "iêp",
+       "audio": "aud_vi_200593_v1"
+      },
+      {
+       "show": "nghiêp",
+       "say": "nghiêp",
+       "audio": "aud_vi_200594_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nghiệp",
+       "say": "nghiệp",
+       "audio": "aud_vi_200595_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "nghề nghiệp",
+    "say": "nghề nghiệp",
+    "audio": "aud_vi_000611_v1"
+   }
+  },
+  {
+   "vocab": "voc_000612",
+   "word_vi": "chữ ký",
+   "syllables": [
+    {
+     "text": "chữ",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "ư",
+       "say": "ư",
+       "audio": "aud_vi_200030_v1"
+      },
+      {
+       "show": "chư",
+       "say": "chư",
+       "audio": "aud_vi_200176_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "chữ",
+       "say": "chữ",
+       "audio": "aud_vi_200177_v1"
+      }
+     ]
+    },
+    {
+     "text": "ký",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "y",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "ky",
+       "say": "ky",
+       "audio": "aud_vi_200443_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "ký",
+       "say": "ký",
+       "audio": "aud_vi_200444_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "chữ ký",
+    "say": "chữ ký",
+    "audio": "aud_vi_000612_v1"
+   }
+  },
+  {
+   "vocab": "voc_000613",
+   "word_vi": "hộ chiếu",
+   "syllables": [
+    {
+     "text": "hộ",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "hô",
+       "say": "hô",
+       "audio": "aud_vi_200617_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "hộ",
+       "say": "hộ",
+       "audio": "aud_vi_200653_v1"
+      }
+     ]
+    },
+    {
+     "text": "chiếu",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "iêu",
+       "say": "iêu",
+       "audio": "aud_vi_200209_v1"
+      },
+      {
+       "show": "chiêu",
+       "say": "chiêu",
+       "audio": "aud_vi_200286_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "chiếu",
+       "say": "chiếu",
+       "audio": "aud_vi_200654_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "hộ chiếu",
+    "say": "hộ chiếu",
+    "audio": "aud_vi_000613_v1"
+   }
+  },
+  {
+   "vocab": "voc_000614",
+   "word_vi": "thị thực",
+   "syllables": [
+    {
+     "text": "thị",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "thi",
+       "say": "thi",
+       "audio": "aud_vi_200354_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "thị",
+       "say": "thị",
+       "audio": "aud_vi_200355_v1"
+      }
+     ]
+    },
+    {
+     "text": "thực",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ưc",
+       "say": "ưc",
+       "audio": "aud_vi_200299_v1"
+      },
+      {
+       "show": "thưc",
+       "say": "thưc",
+       "audio": "aud_vi_200300_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "thực",
+       "say": "thực",
+       "audio": "aud_vi_200655_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thị thực",
+    "say": "thị thực",
+    "audio": "aud_vi_000614_v1"
+   }
+  },
+  {
+   "vocab": "voc_000615",
+   "word_vi": "hết hạn",
+   "syllables": [
+    {
+     "text": "hết",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "êt",
+       "say": "êt",
+       "audio": "aud_vi_200334_v1"
+      },
+      {
+       "show": "hêt",
+       "say": "hêt",
+       "audio": "aud_vi_200335_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "hết",
+       "say": "hết",
+       "audio": "aud_vi_200336_v1"
+      }
+     ]
+    },
+    {
+     "text": "hạn",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "han",
+       "say": "han",
+       "audio": "aud_vi_200656_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "hạn",
+       "say": "hạn",
+       "audio": "aud_vi_200657_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "hết hạn",
+    "say": "hết hạn",
+    "audio": "aud_vi_000615_v1"
+   }
+  },
+  {
+   "vocab": "voc_000616",
+   "word_vi": "gia hạn",
+   "syllables": [
+    {
+     "text": "gia",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "gia",
+       "say": "gia",
+       "audio": "aud_vi_200241_v1"
+      }
+     ]
+    },
+    {
+     "text": "hạn",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "han",
+       "say": "han",
+       "audio": "aud_vi_200656_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "hạn",
+       "say": "hạn",
+       "audio": "aud_vi_200657_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "gia hạn",
+    "say": "gia hạn",
+    "audio": "aud_vi_000616_v1"
+   }
+  },
+  {
+   "vocab": "voc_000617",
+   "word_vi": "ảnh thẻ",
+   "syllables": [
+    {
+     "text": "ảnh",
+     "steps": [
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "anh",
+       "say": "anh",
+       "audio": "aud_vi_200114_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "ảnh",
+       "say": "ảnh",
+       "audio": "aud_vi_200527_v1"
+      }
+     ]
+    },
+    {
+     "text": "thẻ",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "e",
+       "say": "e",
+       "audio": "aud_vi_200011_v1"
+      },
+      {
+       "show": "the",
+       "say": "the",
+       "audio": "aud_vi_200624_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "thẻ",
+       "say": "thẻ",
+       "audio": "aud_vi_000588_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ảnh thẻ",
+    "say": "ảnh thẻ",
+    "audio": "aud_vi_000617_v1"
+   }
+  },
+  {
+   "vocab": "voc_000618",
+   "word_vi": "bản sao",
+   "syllables": [
+    {
+     "text": "bản",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "ban",
+       "say": "ban",
+       "audio": "aud_vi_200111_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "bản",
+       "say": "bản",
+       "audio": "aud_vi_200658_v1"
+      }
+     ]
+    },
+    {
+     "text": "sao",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "sao",
+       "say": "sao",
+       "audio": "aud_vi_200208_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bản sao",
+    "say": "bản sao",
+    "audio": "aud_vi_000618_v1"
+   }
+  },
+  {
+   "vocab": "voc_000619",
+   "word_vi": "mang theo",
+   "syllables": [
+    {
+     "text": "mang",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "mang",
+       "say": "mang",
+       "audio": "aud_vi_200641_v1"
+      }
+     ]
+    },
+    {
+     "text": "theo",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "eo",
+       "say": "eo",
+       "audio": "aud_vi_200183_v1"
+      },
+      {
+       "show": "theo",
+       "say": "theo",
+       "audio": "aud_vi_200659_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "mang theo",
+    "say": "mang theo",
+    "audio": "aud_vi_000619_v1"
+   }
+  },
+  {
+   "vocab": "voc_000620",
+   "word_vi": "thủ tục",
+   "syllables": [
+    {
+     "text": "thủ",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "u",
+       "say": "u",
+       "audio": "aud_vi_200028_v1"
+      },
+      {
+       "show": "thu",
+       "say": "thu",
+       "audio": "aud_vi_200029_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "thủ",
+       "say": "thủ",
+       "audio": "aud_vi_200660_v1"
+      }
+     ]
+    },
+    {
+     "text": "tục",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "uc",
+       "say": "uc",
+       "audio": "aud_vi_200313_v1"
+      },
+      {
+       "show": "tuc",
+       "say": "tuc",
+       "audio": "aud_vi_200445_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "tục",
+       "say": "tục",
+       "audio": "aud_vi_200661_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thủ tục",
+    "say": "thủ tục",
+    "audio": "aud_vi_000620_v1"
+   }
+  },
+  {
+   "vocab": "voc_000621",
+   "word_vi": "giấy tờ",
+   "syllables": [
+    {
+     "text": "giấy",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ây",
+       "say": "ây",
+       "audio": "aud_vi_200226_v1"
+      },
+      {
+       "show": "giây",
+       "say": "giây",
+       "audio": "aud_vi_200662_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "giấy",
+       "say": "giấy",
+       "audio": "aud_vi_200663_v1"
+      }
+     ]
+    },
+    {
+     "text": "tờ",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "tơ",
+       "say": "tơ",
+       "audio": "aud_vi_200372_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tờ",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "giấy tờ",
+    "say": "giấy tờ",
+    "audio": "aud_vi_000621_v1"
+   }
+  },
+  {
+   "vocab": "voc_000622",
+   "word_vi": "xếp hàng",
+   "syllables": [
+    {
+     "text": "xếp",
+     "steps": [
+      {
+       "show": "x",
+       "say": "xờ",
+       "audio": "aud_vi_200010_v1"
+      },
+      {
+       "show": "êp",
+       "say": "êp",
+       "audio": "aud_vi_200425_v1"
+      },
+      {
+       "show": "xêp",
+       "say": "xêp",
+       "audio": "aud_vi_200664_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "xếp",
+       "say": "xếp",
+       "audio": "aud_vi_200665_v1"
+      }
+     ]
+    },
+    {
+     "text": "hàng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ang",
+       "say": "ang",
+       "audio": "aud_vi_200284_v1"
+      },
+      {
+       "show": "hang",
+       "say": "hang",
+       "audio": "aud_vi_200621_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hàng",
+       "say": "hàng",
+       "audio": "aud_vi_200622_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "xếp hàng",
+    "say": "xếp hàng",
+    "audio": "aud_vi_000622_v1"
+   }
+  },
+  {
+   "vocab": "voc_000623",
+   "word_vi": "lấy số",
+   "syllables": [
+    {
+     "text": "lấy",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ây",
+       "say": "ây",
+       "audio": "aud_vi_200226_v1"
+      },
+      {
+       "show": "lây",
+       "say": "lây",
+       "audio": "aud_vi_200666_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "lấy",
+       "say": "lấy",
+       "audio": "aud_vi_200667_v1"
+      }
+     ]
+    },
+    {
+     "text": "số",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ô",
+       "say": "ô",
+       "audio": "aud_vi_200022_v1"
+      },
+      {
+       "show": "sô",
+       "say": "sô",
+       "audio": "aud_vi_200231_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "số",
+       "say": "số",
+       "audio": "aud_vi_200232_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "lấy số",
+    "say": "lấy số",
+    "audio": "aud_vi_000623_v1"
+   }
+  },
+  {
+   "vocab": "voc_000624",
+   "word_vi": "quầy",
+   "syllables": [
+    {
+     "text": "quầy",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "ây",
+       "say": "ây",
+       "audio": "aud_vi_200226_v1"
+      },
+      {
+       "show": "quây",
+       "say": "quây",
+       "audio": "aud_vi_200668_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "quầy",
+       "say": "quầy",
+       "audio": "aud_vi_000624_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000625",
+   "word_vi": "đến lượt",
+   "syllables": [
+    {
+     "text": "đến",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ên",
+       "say": "ên",
+       "audio": "aud_vi_200190_v1"
+      },
+      {
+       "show": "đên",
+       "say": "đên",
+       "audio": "aud_vi_200669_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "đến",
+       "say": "đến",
+       "audio": "aud_vi_200670_v1"
+      }
+     ]
+    },
+    {
+     "text": "lượt",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ươt",
+       "say": "ươt",
+       "audio": "aud_vi_200579_v1"
+      },
+      {
+       "show": "lươt",
+       "say": "lươt",
+       "audio": "aud_vi_200671_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "lượt",
+       "say": "lượt",
+       "audio": "aud_vi_200672_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đến lượt",
+    "say": "đến lượt",
+    "audio": "aud_vi_000625_v1"
+   }
+  },
+  {
+   "vocab": "voc_000626",
+   "word_vi": "khách sạn",
+   "syllables": [
+    {
+     "text": "khách",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "ach",
+       "say": "ach",
+       "audio": "aud_vi_200105_v1"
+      },
+      {
+       "show": "khach",
+       "say": "khach",
+       "audio": "aud_vi_200673_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "khách",
+       "say": "khách",
+       "audio": "aud_vi_200674_v1"
+      }
+     ]
+    },
+    {
+     "text": "sạn",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "san",
+       "say": "san",
+       "audio": "aud_vi_200675_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "sạn",
+       "say": "sạn",
+       "audio": "aud_vi_200676_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "khách sạn",
+    "say": "khách sạn",
+    "audio": "aud_vi_000626_v1"
+   }
+  },
+  {
+   "vocab": "voc_000627",
+   "word_vi": "đặt phòng",
+   "syllables": [
+    {
+     "text": "đặt",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ăt",
+       "say": "ăt",
+       "audio": "aud_vi_200118_v1"
+      },
+      {
+       "show": "đăt",
+       "say": "đăt",
+       "audio": "aud_vi_200348_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "đặt",
+       "say": "đặt",
+       "audio": "aud_vi_200639_v1"
+      }
+     ]
+    },
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đặt phòng",
+    "say": "đặt phòng",
+    "audio": "aud_vi_000627_v1"
+   }
+  },
+  {
+   "vocab": "voc_000628",
+   "word_vi": "phòng đơn",
+   "syllables": [
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    },
+    {
+     "text": "đơn",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ơn",
+       "say": "ơn",
+       "audio": "aud_vi_200142_v1"
+      },
+      {
+       "show": "đơn",
+       "say": "đơn",
+       "audio": "aud_vi_200371_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "phòng đơn",
+    "say": "phòng đơn",
+    "audio": "aud_vi_000628_v1"
+   }
+  },
+  {
+   "vocab": "voc_000629",
+   "word_vi": "phòng đôi",
+   "syllables": [
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    },
+    {
+     "text": "đôi",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ôi",
+       "say": "ôi",
+       "audio": "aud_vi_200189_v1"
+      },
+      {
+       "show": "đôi",
+       "say": "đôi",
+       "audio": "aud_vi_200362_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "phòng đôi",
+    "say": "phòng đôi",
+    "audio": "aud_vi_000629_v1"
+   }
+  },
+  {
+   "vocab": "voc_000630",
+   "word_vi": "đêm",
+   "syllables": [
+    {
+     "text": "đêm",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "êm",
+       "say": "êm",
+       "audio": "aud_vi_200608_v1"
+      },
+      {
+       "show": "đêm",
+       "say": "đêm",
+       "audio": "aud_vi_000630_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000631",
+   "word_vi": "nhận phòng",
+   "syllables": [
+    {
+     "text": "nhận",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "nhân",
+       "say": "nhân",
+       "audio": "aud_vi_200158_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "nhận",
+       "say": "nhận",
+       "audio": "aud_vi_000604_v1"
+      }
+     ]
+    },
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "nhận phòng",
+    "say": "nhận phòng",
+    "audio": "aud_vi_000631_v1"
+   }
+  },
+  {
+   "vocab": "voc_000632",
+   "word_vi": "trả phòng",
+   "syllables": [
+    {
+     "text": "trả",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "tra",
+       "say": "tra",
+       "audio": "aud_vi_200089_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "trả",
+       "say": "trả",
+       "audio": "aud_vi_000278_v1"
+      }
+     ]
+    },
+    {
+     "text": "phòng",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "phòng",
+       "say": "phòng",
+       "audio": "aud_vi_000189_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trả phòng",
+    "say": "trả phòng",
+    "audio": "aud_vi_000632_v1"
+   }
+  },
+  {
+   "vocab": "voc_000633",
+   "word_vi": "vé",
+   "syllables": [
+    {
+     "text": "vé",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "e",
+       "say": "e",
+       "audio": "aud_vi_200011_v1"
+      },
+      {
+       "show": "ve",
+       "say": "ve",
+       "audio": "aud_vi_200130_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "vé",
+       "say": "vé",
+       "audio": "aud_vi_000633_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000634",
+   "word_vi": "tàu hỏa",
+   "syllables": [
+    {
+     "text": "tàu",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "au",
+       "say": "au",
+       "audio": "aud_vi_200078_v1"
+      },
+      {
+       "show": "tau",
+       "say": "tau",
+       "audio": "aud_vi_200677_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "tàu",
+       "say": "tàu",
+       "audio": "aud_vi_200678_v1"
+      }
+     ]
+    },
+    {
+     "text": "hỏa",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "oa",
+       "say": "oa",
+       "audio": "aud_vi_200054_v1"
+      },
+      {
+       "show": "hoa",
+       "say": "hoa",
+       "audio": "aud_vi_200055_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "hỏa",
+       "say": "hỏa",
+       "audio": "aud_vi_200679_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tàu hỏa",
+    "say": "tàu hỏa",
+    "audio": "aud_vi_000634_v1"
+   }
+  },
+  {
+   "vocab": "voc_000635",
+   "word_vi": "ga",
+   "syllables": [
+    {
+     "text": "ga",
+     "steps": [
+      {
+       "show": "g",
+       "say": "gờ",
+       "audio": "aud_vi_200045_v1"
+      },
+      {
+       "show": "a",
+       "say": "a",
+       "audio": "aud_vi_200002_v1"
+      },
+      {
+       "show": "ga",
+       "say": "ga",
+       "audio": "aud_vi_000635_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000636",
+   "word_vi": "bến xe",
+   "syllables": [
+    {
+     "text": "bến",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "ên",
+       "say": "ên",
+       "audio": "aud_vi_200190_v1"
+      },
+      {
+       "show": "bên",
+       "say": "bên",
+       "audio": "aud_vi_200414_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "bến",
+       "say": "bến",
+       "audio": "aud_vi_200419_v1"
+      }
+     ]
+    },
+    {
+     "text": "xe",
+     "steps": [
+      {
+       "show": "x",
+       "say": "xờ",
+       "audio": "aud_vi_200010_v1"
+      },
+      {
+       "show": "e",
+       "say": "e",
+       "audio": "aud_vi_200011_v1"
+      },
+      {
+       "show": "xe",
+       "say": "xe",
+       "audio": "aud_vi_200012_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "bến xe",
+    "say": "bến xe",
+    "audio": "aud_vi_000636_v1"
+   }
+  },
+  {
+   "vocab": "voc_000637",
+   "word_vi": "khứ hồi",
+   "syllables": [
+    {
+     "text": "khứ",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "ư",
+       "say": "ư",
+       "audio": "aud_vi_200030_v1"
+      },
+      {
+       "show": "khư",
+       "say": "khư",
+       "audio": "aud_vi_200680_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "khứ",
+       "say": "khứ",
+       "audio": "aud_vi_200681_v1"
+      }
+     ]
+    },
+    {
+     "text": "hồi",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ôi",
+       "say": "ôi",
+       "audio": "aud_vi_200189_v1"
+      },
+      {
+       "show": "hôi",
+       "say": "hôi",
+       "audio": "aud_vi_200682_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "hồi",
+       "say": "hồi",
+       "audio": "aud_vi_200683_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "khứ hồi",
+    "say": "khứ hồi",
+    "audio": "aud_vi_000637_v1"
+   }
+  },
+  {
+   "vocab": "voc_000638",
+   "word_vi": "một chiều",
+   "syllables": [
+    {
+     "text": "một",
+     "steps": [
+      {
+       "show": "m",
+       "say": "mờ",
+       "audio": "aud_vi_200024_v1"
+      },
+      {
+       "show": "ôt",
+       "say": "ôt",
+       "audio": "aud_vi_200217_v1"
+      },
+      {
+       "show": "môt",
+       "say": "môt",
+       "audio": "aud_vi_200218_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "một",
+       "say": "một",
+       "audio": "aud_vi_000034_v1"
+      }
+     ]
+    },
+    {
+     "text": "chiều",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "iêu",
+       "say": "iêu",
+       "audio": "aud_vi_200209_v1"
+      },
+      {
+       "show": "chiêu",
+       "say": "chiêu",
+       "audio": "aud_vi_200286_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "chiều",
+       "say": "chiều",
+       "audio": "aud_vi_000106_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "một chiều",
+    "say": "một chiều",
+    "audio": "aud_vi_000638_v1"
+   }
+  },
+  {
+   "vocab": "voc_000639",
+   "word_vi": "tham quan",
+   "syllables": [
+    {
+     "text": "tham",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "am",
+       "say": "am",
+       "audio": "aud_vi_200108_v1"
+      },
+      {
+       "show": "tham",
+       "say": "tham",
+       "audio": "aud_vi_200684_v1"
+      }
+     ]
+    },
+    {
+     "text": "quan",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "an",
+       "say": "an",
+       "audio": "aud_vi_200110_v1"
+      },
+      {
+       "show": "quan",
+       "say": "quan",
+       "audio": "aud_vi_200340_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tham quan",
+    "say": "tham quan",
+    "audio": "aud_vi_000639_v1"
+   }
+  },
+  {
+   "vocab": "voc_000640",
+   "word_vi": "nổi tiếng",
+   "syllables": [
+    {
+     "text": "nổi",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ôi",
+       "say": "ôi",
+       "audio": "aud_vi_200189_v1"
+      },
+      {
+       "show": "nôi",
+       "say": "nôi",
+       "audio": "aud_vi_200685_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "nổi",
+       "say": "nổi",
+       "audio": "aud_vi_200686_v1"
+      }
+     ]
+    },
+    {
+     "text": "tiếng",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "iêng",
+       "say": "iêng",
+       "audio": "aud_vi_200180_v1"
+      },
+      {
+       "show": "tiêng",
+       "say": "tiêng",
+       "audio": "aud_vi_200181_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "tiếng",
+       "say": "tiếng",
+       "audio": "aud_vi_200182_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "nổi tiếng",
+    "say": "nổi tiếng",
+    "audio": "aud_vi_000640_v1"
+   }
+  },
+  {
+   "vocab": "voc_000641",
+   "word_vi": "phong cảnh",
+   "syllables": [
+    {
+     "text": "phong",
+     "steps": [
+      {
+       "show": "ph",
+       "say": "phờ",
+       "audio": "aud_vi_200072_v1"
+      },
+      {
+       "show": "ong",
+       "say": "ong",
+       "audio": "aud_vi_200417_v1"
+      },
+      {
+       "show": "phong",
+       "say": "phong",
+       "audio": "aud_vi_200424_v1"
+      }
+     ]
+    },
+    {
+     "text": "cảnh",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "anh",
+       "say": "anh",
+       "audio": "aud_vi_200114_v1"
+      },
+      {
+       "show": "canh",
+       "say": "canh",
+       "audio": "aud_vi_200415_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "cảnh",
+       "say": "cảnh",
+       "audio": "aud_vi_200687_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "phong cảnh",
+    "say": "phong cảnh",
+    "audio": "aud_vi_000641_v1"
+   }
+  },
+  {
+   "vocab": "voc_000642",
+   "word_vi": "biển",
+   "syllables": [
+    {
+     "text": "biển",
+     "steps": [
+      {
+       "show": "b",
+       "say": "bờ",
+       "audio": "aud_vi_200001_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "biên",
+       "say": "biên",
+       "audio": "aud_vi_200688_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "biển",
+       "say": "biển",
+       "audio": "aud_vi_000642_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000643",
+   "word_vi": "núi",
+   "syllables": [
+    {
+     "text": "núi",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ui",
+       "say": "ui",
+       "audio": "aud_vi_200197_v1"
+      },
+      {
+       "show": "nui",
+       "say": "nui",
+       "audio": "aud_vi_200689_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "núi",
+       "say": "núi",
+       "audio": "aud_vi_000643_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000644",
+   "word_vi": "chùa",
+   "syllables": [
+    {
+     "text": "chùa",
+     "steps": [
+      {
+       "show": "ch",
+       "say": "chờ",
+       "audio": "aud_vi_200036_v1"
+      },
+      {
+       "show": "ua",
+       "say": "ua",
+       "audio": "aud_vi_200186_v1"
+      },
+      {
+       "show": "chua",
+       "say": "chua",
+       "audio": "aud_vi_200690_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "chùa",
+       "say": "chùa",
+       "audio": "aud_vi_000644_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000645",
+   "word_vi": "hướng dẫn viên",
+   "syllables": [
+    {
+     "text": "hướng",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ương",
+       "say": "ương",
+       "audio": "aud_vi_200411_v1"
+      },
+      {
+       "show": "hương",
+       "say": "hương",
+       "audio": "aud_vi_200691_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "hướng",
+       "say": "hướng",
+       "audio": "aud_vi_200692_v1"
+      }
+     ]
+    },
+    {
+     "text": "dẫn",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "dân",
+       "say": "dân",
+       "audio": "aud_vi_200693_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "dẫn",
+       "say": "dẫn",
+       "audio": "aud_vi_200694_v1"
+      }
+     ]
+    },
+    {
+     "text": "viên",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "viên",
+       "say": "viên",
+       "audio": "aud_vi_200253_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "hướng dẫn viên",
+    "say": "hướng dẫn viên",
+    "audio": "aud_vi_000645_v1"
+   }
+  },
+  {
+   "vocab": "voc_000646",
+   "word_vi": "hơn",
+   "syllables": [
+    {
+     "text": "hơn",
+     "steps": [
+      {
+       "show": "h",
+       "say": "hờ",
+       "audio": "aud_vi_200053_v1"
+      },
+      {
+       "show": "ơn",
+       "say": "ơn",
+       "audio": "aud_vi_200142_v1"
+      },
+      {
+       "show": "hơn",
+       "say": "hơn",
+       "audio": "aud_vi_000646_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000647",
+   "word_vi": "nhất",
+   "syllables": [
+    {
+     "text": "nhất",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ât",
+       "say": "ât",
+       "audio": "aud_vi_200194_v1"
+      },
+      {
+       "show": "nhât",
+       "say": "nhât",
+       "audio": "aud_vi_200293_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "nhất",
+       "say": "nhất",
+       "audio": "aud_vi_000647_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000648",
+   "word_vi": "giống",
+   "syllables": [
+    {
+     "text": "giống",
+     "steps": [
+      {
+       "show": "gi",
+       "say": "di",
+       "audio": "aud_vi_200050_v1"
+      },
+      {
+       "show": "ông",
+       "say": "ông",
+       "audio": "aud_vi_200113_v1"
+      },
+      {
+       "show": "giông",
+       "say": "giông",
+       "audio": "aud_vi_200695_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "giống",
+       "say": "giống",
+       "audio": "aud_vi_000648_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000649",
+   "word_vi": "khác",
+   "syllables": [
+    {
+     "text": "khác",
+     "steps": [
+      {
+       "show": "kh",
+       "say": "khờ",
+       "audio": "aud_vi_200056_v1"
+      },
+      {
+       "show": "ac",
+       "say": "ac",
+       "audio": "aud_vi_200247_v1"
+      },
+      {
+       "show": "khac",
+       "say": "khac",
+       "audio": "aud_vi_200696_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "khác",
+       "say": "khác",
+       "audio": "aud_vi_000649_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000650",
+   "word_vi": "cao",
+   "syllables": [
+    {
+     "text": "cao",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "cao",
+       "say": "cao",
+       "audio": "aud_vi_000650_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000651",
+   "word_vi": "thấp",
+   "syllables": [
+    {
+     "text": "thấp",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "âp",
+       "say": "âp",
+       "audio": "aud_vi_200367_v1"
+      },
+      {
+       "show": "thâp",
+       "say": "thâp",
+       "audio": "aud_vi_200697_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "thấp",
+       "say": "thấp",
+       "audio": "aud_vi_000651_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000652",
+   "word_vi": "đông",
+   "syllables": [
+    {
+     "text": "đông",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ông",
+       "say": "ông",
+       "audio": "aud_vi_200113_v1"
+      },
+      {
+       "show": "đông",
+       "say": "đông",
+       "audio": "aud_vi_000652_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000653",
+   "word_vi": "nghĩ",
+   "syllables": [
+    {
+     "text": "nghĩ",
+     "steps": [
+      {
+       "show": "ngh",
+       "say": "ngờ",
+       "audio": "aud_vi_200065_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "nghi",
+       "say": "nghi",
+       "audio": "aud_vi_200311_v1"
+      },
+      {
+       "show": "ngã",
+       "say": "ngã",
+       "audio": "aud_vi_200083_v1"
+      },
+      {
+       "show": "nghĩ",
+       "say": "nghĩ",
+       "audio": "aud_vi_000653_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000654",
+   "word_vi": "ý kiến",
+   "syllables": [
+    {
+     "text": "ý",
+     "steps": [
+      {
+       "show": "y",
+       "say": "y",
+       "audio": "aud_vi_200698_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "ý",
+       "say": "ý",
+       "audio": "aud_vi_200699_v1"
+      }
+     ]
+    },
+    {
+     "text": "kiến",
+     "steps": [
+      {
+       "show": "k",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "iên",
+       "say": "iên",
+       "audio": "aud_vi_200165_v1"
+      },
+      {
+       "show": "kiên",
+       "say": "kiên",
+       "audio": "aud_vi_200633_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "kiến",
+       "say": "kiến",
+       "audio": "aud_vi_200700_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "ý kiến",
+    "say": "ý kiến",
+    "audio": "aud_vi_000654_v1"
+   }
+  },
+  {
+   "vocab": "voc_000655",
+   "word_vi": "đồng ý",
+   "syllables": [
+    {
+     "text": "đồng",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ông",
+       "say": "ông",
+       "audio": "aud_vi_200113_v1"
+      },
+      {
+       "show": "đông",
+       "say": "đông",
+       "audio": "aud_vi_200230_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "đồng",
+       "say": "đồng",
+       "audio": "aud_vi_000047_v1"
+      }
+     ]
+    },
+    {
+     "text": "ý",
+     "steps": [
+      {
+       "show": "y",
+       "say": "y",
+       "audio": "aud_vi_200698_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "ý",
+       "say": "ý",
+       "audio": "aud_vi_200699_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "đồng ý",
+    "say": "đồng ý",
+    "audio": "aud_vi_000655_v1"
+   }
+  },
+  {
+   "vocab": "voc_000656",
+   "word_vi": "theo tôi",
+   "syllables": [
+    {
+     "text": "theo",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "eo",
+       "say": "eo",
+       "audio": "aud_vi_200183_v1"
+      },
+      {
+       "show": "theo",
+       "say": "theo",
+       "audio": "aud_vi_200659_v1"
+      }
+     ]
+    },
+    {
+     "text": "tôi",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ôi",
+       "say": "ôi",
+       "audio": "aud_vi_200189_v1"
+      },
+      {
+       "show": "tôi",
+       "say": "tôi",
+       "audio": "aud_vi_000009_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "theo tôi",
+    "say": "theo tôi",
+    "audio": "aud_vi_000656_v1"
+   }
+  },
+  {
+   "vocab": "voc_000657",
+   "word_vi": "nên",
+   "syllables": [
+    {
+     "text": "nên",
+     "steps": [
+      {
+       "show": "n",
+       "say": "nờ",
+       "audio": "aud_vi_200005_v1"
+      },
+      {
+       "show": "ên",
+       "say": "ên",
+       "audio": "aud_vi_200190_v1"
+      },
+      {
+       "show": "nên",
+       "say": "nên",
+       "audio": "aud_vi_000657_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000658",
+   "word_vi": "tại sao",
+   "syllables": [
+    {
+     "text": "tại",
+     "steps": [
+      {
+       "show": "t",
+       "say": "tờ",
+       "audio": "aud_vi_200019_v1"
+      },
+      {
+       "show": "ai",
+       "say": "ai",
+       "audio": "aud_vi_200134_v1"
+      },
+      {
+       "show": "tai",
+       "say": "tai",
+       "audio": "aud_vi_000213_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "tại",
+       "say": "tại",
+       "audio": "aud_vi_200701_v1"
+      }
+     ]
+    },
+    {
+     "text": "sao",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ao",
+       "say": "ao",
+       "audio": "aud_vi_200137_v1"
+      },
+      {
+       "show": "sao",
+       "say": "sao",
+       "audio": "aud_vi_200208_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "tại sao",
+    "say": "tại sao",
+    "audio": "aud_vi_000658_v1"
+   }
+  },
+  {
+   "vocab": "voc_000659",
+   "word_vi": "vì",
+   "syllables": [
+    {
+     "text": "vì",
+     "steps": [
+      {
+       "show": "v",
+       "say": "vờ",
+       "audio": "aud_vi_200091_v1"
+      },
+      {
+       "show": "i",
+       "say": "i",
+       "audio": "aud_vi_200017_v1"
+      },
+      {
+       "show": "vi",
+       "say": "vi",
+       "audio": "aud_vi_200387_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "vì",
+       "say": "vì",
+       "audio": "aud_vi_000659_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000660",
+   "word_vi": "cuộc sống",
+   "syllables": [
+    {
+     "text": "cuộc",
+     "steps": [
+      {
+       "show": "c",
+       "say": "cờ",
+       "audio": "aud_vi_200007_v1"
+      },
+      {
+       "show": "uôc",
+       "say": "uôc",
+       "audio": "aud_vi_200465_v1"
+      },
+      {
+       "show": "cuôc",
+       "say": "cuôc",
+       "audio": "aud_vi_200702_v1"
+      },
+      {
+       "show": "nặng",
+       "say": "nặng",
+       "audio": "aud_vi_200062_v1"
+      },
+      {
+       "show": "cuộc",
+       "say": "cuộc",
+       "audio": "aud_vi_200703_v1"
+      }
+     ]
+    },
+    {
+     "text": "sống",
+     "steps": [
+      {
+       "show": "s",
+       "say": "sờ",
+       "audio": "aud_vi_200080_v1"
+      },
+      {
+       "show": "ông",
+       "say": "ông",
+       "audio": "aud_vi_200113_v1"
+      },
+      {
+       "show": "sông",
+       "say": "sông",
+       "audio": "aud_vi_200704_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "sống",
+       "say": "sống",
+       "audio": "aud_vi_200705_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "cuộc sống",
+    "say": "cuộc sống",
+    "audio": "aud_vi_000660_v1"
+   }
+  },
+  {
+   "vocab": "voc_000661",
+   "word_vi": "lần đầu",
+   "syllables": [
+    {
+     "text": "lần",
+     "steps": [
+      {
+       "show": "l",
+       "say": "lờ",
+       "audio": "aud_vi_200013_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "lân",
+       "say": "lân",
+       "audio": "aud_vi_200706_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "lần",
+       "say": "lần",
+       "audio": "aud_vi_200707_v1"
+      }
+     ]
+    },
+    {
+     "text": "đầu",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "âu",
+       "say": "âu",
+       "audio": "aud_vi_200402_v1"
+      },
+      {
+       "show": "đâu",
+       "say": "đâu",
+       "audio": "aud_vi_200403_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "đầu",
+       "say": "đầu",
+       "audio": "aud_vi_000211_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "lần đầu",
+    "say": "lần đầu",
+    "audio": "aud_vi_000661_v1"
+   }
+  },
+  {
+   "vocab": "voc_000662",
+   "word_vi": "quen",
+   "syllables": [
+    {
+     "text": "quen",
+     "steps": [
+      {
+       "show": "qu",
+       "say": "quờ",
+       "audio": "aud_vi_200075_v1"
+      },
+      {
+       "show": "en",
+       "say": "en",
+       "audio": "aud_vi_200345_v1"
+      },
+      {
+       "show": "quen",
+       "say": "quen",
+       "audio": "aud_vi_000662_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000663",
+   "word_vi": "trước đây",
+   "syllables": [
+    {
+     "text": "trước",
+     "steps": [
+      {
+       "show": "tr",
+       "say": "trờ",
+       "audio": "aud_vi_200088_v1"
+      },
+      {
+       "show": "ươc",
+       "say": "ươc",
+       "audio": "aud_vi_200199_v1"
+      },
+      {
+       "show": "trươc",
+       "say": "trươc",
+       "audio": "aud_vi_200413_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "trước",
+       "say": "trước",
+       "audio": "aud_vi_000181_v1"
+      }
+     ]
+    },
+    {
+     "text": "đây",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ây",
+       "say": "ây",
+       "audio": "aud_vi_200226_v1"
+      },
+      {
+       "show": "đây",
+       "say": "đây",
+       "audio": "aud_vi_200708_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "trước đây",
+    "say": "trước đây",
+    "audio": "aud_vi_000663_v1"
+   }
+  },
+  {
+   "vocab": "voc_000664",
+   "word_vi": "dần dần",
+   "syllables": [
+    {
+     "text": "dần",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "dân",
+       "say": "dân",
+       "audio": "aud_vi_200693_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "dần",
+       "say": "dần",
+       "audio": "aud_vi_200709_v1"
+      }
+     ]
+    },
+    {
+     "text": "dần",
+     "steps": [
+      {
+       "show": "d",
+       "say": "dờ",
+       "audio": "aud_vi_200040_v1"
+      },
+      {
+       "show": "ân",
+       "say": "ân",
+       "audio": "aud_vi_200008_v1"
+      },
+      {
+       "show": "dân",
+       "say": "dân",
+       "audio": "aud_vi_200693_v1"
+      },
+      {
+       "show": "huyền",
+       "say": "huyền",
+       "audio": "aud_vi_200038_v1"
+      },
+      {
+       "show": "dần",
+       "say": "dần",
+       "audio": "aud_vi_200709_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "dần dần",
+    "say": "dần dần",
+    "audio": "aud_vi_000664_v1"
+   }
+  },
+  {
+   "vocab": "voc_000665",
+   "word_vi": "nhớ",
+   "syllables": [
+    {
+     "text": "nhớ",
+     "steps": [
+      {
+       "show": "nh",
+       "say": "nhờ",
+       "audio": "aud_vi_200069_v1"
+      },
+      {
+       "show": "ơ",
+       "say": "ơ",
+       "audio": "aud_vi_200025_v1"
+      },
+      {
+       "show": "nhơ",
+       "say": "nhơ",
+       "audio": "aud_vi_200590_v1"
+      },
+      {
+       "show": "sắc",
+       "say": "sắc",
+       "audio": "aud_vi_200048_v1"
+      },
+      {
+       "show": "nhớ",
+       "say": "nhớ",
+       "audio": "aud_vi_000665_v1"
+      }
+     ]
+    }
+   ],
+   "whole": null
+  },
+  {
+   "vocab": "voc_000666",
+   "word_vi": "thay đổi",
+   "syllables": [
+    {
+     "text": "thay",
+     "steps": [
+      {
+       "show": "th",
+       "say": "thờ",
+       "audio": "aud_vi_200027_v1"
+      },
+      {
+       "show": "ay",
+       "say": "ay",
+       "audio": "aud_vi_200085_v1"
+      },
+      {
+       "show": "thay",
+       "say": "thay",
+       "audio": "aud_vi_200710_v1"
+      }
+     ]
+    },
+    {
+     "text": "đổi",
+     "steps": [
+      {
+       "show": "đ",
+       "say": "đờ",
+       "audio": "aud_vi_200016_v1"
+      },
+      {
+       "show": "ôi",
+       "say": "ôi",
+       "audio": "aud_vi_200189_v1"
+      },
+      {
+       "show": "đôi",
+       "say": "đôi",
+       "audio": "aud_vi_200362_v1"
+      },
+      {
+       "show": "hỏi",
+       "say": "hỏi",
+       "audio": "aud_vi_200043_v1"
+      },
+      {
+       "show": "đổi",
+       "say": "đổi",
+       "audio": "aud_vi_000164_v1"
+      }
+     ]
+    }
+   ],
+   "whole": {
+    "show": "thay đổi",
+    "say": "thay đổi",
+    "audio": "aud_vi_000666_v1"
+   }
   }
  ]
 }

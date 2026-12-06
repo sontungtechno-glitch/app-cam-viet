@@ -47,8 +47,23 @@ Phần đi kèm A1:
 - Góc văn hóa: `content/culture/culture_a1.json` (8 cảnh, mỗi unit một cảnh, kèm mô tả hình). Hình: `content/images/culture/<image_key>.webp` (phong cách B, 3:2, cao 480 px).
 - Hình từ vựng: 60 từ có `image: img_000101…img_000160`; mô tả để vẽ ở `units/images_a1_briefs.csv`. Đã vẽ (Google Flow, 2026-12-05), chủ dự án duyệt, đăng ký trong `image_registry.csv`, file ở `content/images/` (WebP, 480 px, ~1,5 MB cả bộ).
 
-## A2 (định hướng)
-Công việc và học tập chi tiết, dịch vụ công (ngân hàng, bưu điện, giấy tờ), du lịch, kể chuyện quá khứ / kế hoạch tương lai.
+## A2 · Sơ cấp (đã soạn: 8 unit, 24 bài + 8 bài Ôn tập, 166 từ, 2026-12-06)
+Cùng phương pháp với A1: mỗi bài đi từ âm (bài đầu mỗi unit có một điểm phát âm, `type: pronunciation`) → từ (thẻ từ có nút Đánh vần) → câu ví dụ (all / student / worker) → hội thoại → câu hỏi (ghép từ, nghe chọn nghĩa, ngữ pháp, nghe rồi xếp câu). Mọi hướng dẫn cho người học bằng tiếng Khmer. Bài dễ trước, khó sau: kể việc đã qua và kế hoạch (dùng ở mọi unit sau), rồi học tập, công việc, dịch vụ, giấy tờ, du lịch, cuối cùng so sánh và nêu ý kiến.
+Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ.
+
+| Unit | Bài | Nội dung chính | Biến thể student / worker |
+|---|---|---|---|
+| a2_01 Chuyện đã qua | 001 Hôm qua bạn làm gì? · 002 Rồi hay chưa? · 003 Kể một chuyến đi · 025 Ôn tập | đã + V; hôm kia, tuần trước, năm ngoái; … chưa? – Rồi / Chưa; bao giờ đầu câu và cuối câu; đầu tiên, sau đó, cuối cùng; phát âm đã / đá | thư viện, bài tập / công ty cũ, báo cáo |
+| a2_02 Kế hoạch và ước mơ | 004 Đang, sắp và sẽ · 005 Tôi định… · 006 Ước mơ và mục tiêu · 026 Ôn tập | đã / đang / sắp / sẽ; định, có lẽ, chắc chắn; muốn trở thành; để + mục đích; phát âm sẽ / xe | bài mới, ôn bài / ca làm, chuyển ca |
+| a2_03 Học tập | 007 Môn học · 008 Bài kiểm tra và điểm · 009 Hỏi thầy cô, nhờ bạn · 027 Ôn tập | môn học; khó / dễ, không … lắm, hơi …; được + điểm, thi đỗ / trượt, phải; nhờ lịch sự, Từ này nghĩa là gì?; phát âm kh | môn học, điểm / khóa học, giấy khám sức khỏe |
+| a2_04 Công việc | 010 Ở nơi làm việc · 011 Nhận việc và báo cáo · 012 Tìm việc làm thêm · 028 Ôn tập | làm ở + nơi, đồng nghiệp, lương; phải / cần / kịp, đến muộn; đã từng / chưa bao giờ, có thể, phỏng vấn; phát âm âm cuối ng | bạn cùng lớp, chưa đi làm thêm / tăng ca, phỏng vấn |
+| a2_05 Ngân hàng và bưu điện | 013 Ở ngân hàng · 014 Ở bưu điện · 015 Đặt hàng, nhận hàng · 029 Ôn tập | tài khoản, thẻ, rút / gửi tiền, không nói mật khẩu cho ai; gửi + đồ + cho + người, phí, địa chỉ; khi + việc, giao hàng; phát âm âm đầu ng | bố mẹ gửi tiền, thư cho cô / lương vào tài khoản, người giao hàng |
+| a2_06 Giấy tờ và thủ tục | 016 Điền thông tin · 017 Hộ chiếu và thị thực · 018 Xếp hàng và hỏi thủ tục · 030 Ôn tập | các ô trên mẫu đơn (họ và tên, ngày sinh, quốc tịch, nghề nghiệp, chữ ký); còn hạn / hết hạn / gia hạn, mang theo; lấy số, quầy, đến lượt, những + N; phát âm ngh | điền đơn ở trường, học phí / gia hạn thị thực qua công ty |
+| a2_07 Du lịch | 019 Đặt phòng khách sạn · 020 Mua vé tàu xe · 021 Tham quan · 031 Ôn tập | phòng đơn / đôi, đêm, nhận / trả phòng; vé khứ hồi / một chiều, ga, bến xe; nổi tiếng về, Đẹp quá!, nhờ chụp ảnh; phát âm âm cuối m / n | đi với lớp, Văn Miếu / công ty đặt phòng, xe khách |
+| a2_08 So sánh và nêu ý kiến | 022 So sánh · 023 Nêu ý kiến · 024 Cuộc sống ở Việt Nam · 032 Ôn tập | hơn, nhất, giống / khác; Tôi nghĩ là…, theo tôi, đồng ý, tại sao – vì; trước đây / bây giờ, quen, vẫn; phát âm ơ / ô / o | cao nhất lớp, môn lịch sử / ca sáng đông hơn, ý kiến của anh |
+
+An toàn nội dung: ngân hàng nhắc không bao giờ nói mật khẩu cho ai (có câu hỏi riêng); "việc làm thêm" chỉ ở quán ăn, quán cà phê; không có hẹn hò, rượu bia. Địa danh (Hạ Long, Huế, Hồ Gươm, Văn Miếu) giữ chữ Việt trong câu Khmer.
+Chưa làm cho A2: hình từ vựng, câu giao tiếp (phrasebook), góc văn hóa. App chưa có nhãn A2 cho câu giao tiếp, văn hóa và huy hiệu "Về đích A2" (chỉ cần khi có các phần đó).
 
 ## Quy tắc nội dung (nhắc lại)
 - Lành mạnh, phù hợp 13+: không bạo lực, hẹn hò, rượu bia, cờ bạc, nội dung người lớn.
@@ -57,8 +72,8 @@ Công việc và học tập chi tiết, dịch vụ công (ngân hàng, bưu đ
 - Ảnh: 2D flat vector, nhân vật teen/người lớn, không phong cách trẻ con.
 
 ## Dải ID
-- `voc_000001`–`voc_099999`: từ vựng (A0: 000001–000100, A1: 000101–000300; từ 2026-12-05 A0 bổ sung dùng 000301+ vì dải A0 đã hết). Audio từ vựng `aud_vi_<cùng số>_v1`.
-- `aud_vi_100001`+ : audio câu (ví dụ, hội thoại). Mỗi unit một khối 100: unit_a0_01 → 1000xx, a0_02 → 1001xx, … a0_05 → 1004xx. A1: mỗi BÀI một khối 100, les_a1_001 → `1010xx`, les_a1_002 → `1011xx` … les_a1_024 → `1034xx`. Bổ sung 2026-12-05: unit_a0_00 → `1006xx`, les_a0_017 → `1007xx`, les_a0_018 → `1008xx`, les_a1_025 → `1035xx`, les_a1_026 → `1036xx`. Bài Ôn tập chỉ dùng lại audio sẵn có.
+- `voc_000001`–`voc_099999`: từ vựng (A0: 000001–000100, A1: 000101–000300; từ 2026-12-05 A0 bổ sung dùng 000301+ vì dải A0 đã hết; A2: 000501–000800). Audio từ vựng `aud_vi_<cùng số>_v1`.
+- `aud_vi_100001`+ : audio câu (ví dụ, hội thoại). Mỗi unit một khối 100: unit_a0_01 → 1000xx, a0_02 → 1001xx, … a0_05 → 1004xx. A1: mỗi BÀI một khối 100, les_a1_001 → `1010xx`, les_a1_002 → `1011xx` … les_a1_024 → `1034xx`. Bổ sung 2026-12-05: unit_a0_00 → `1006xx`, les_a0_017 → `1007xx`, les_a0_018 → `1008xx`, les_a1_025 → `1035xx`, les_a1_026 → `1036xx`. A2: mỗi BÀI một khối 100, les_a2_001 → `1040xx` … les_a2_024 → `1063xx`. Bài Ôn tập chỉ dùng lại audio sẵn có.
 - `aud_vi_200001`+ : clip đánh vần của mục Phát âm (`content/pronunciation/`). Mục này có ID riêng: `prg_nn` (nhóm), `prn_nnnnnn` (từ).
 - `aud_vi_200176`+ : clip đánh vần của từ vựng (`content/spelling/spelling.json`, tạo bằng `python -m audio_factory.spelling`). Chuỗi đọc giống nhau dùng chung một clip, kể cả clip 2000xx và clip từ vựng.
 - `img_000001`–`img_000100`: ảnh A0; `img_000101`+ : ảnh A1 (theo `image_registry.csv` / `images_a1_briefs.csv`).
