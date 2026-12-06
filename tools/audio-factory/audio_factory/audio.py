@@ -107,7 +107,7 @@ def process(master: Path, out: Path, cfg, work: Path) -> dict:
     encode(gain)
     # Short clips: R128 gating, padding and the limiter shift the result, and Opus can
     # overshoot the limiter on hard plosives. Correct peak first, then loudness, a few times.
-    for _ in range(6):
+    for _ in range(10):
         got = measure(out)
         if got.lufs == float("-inf"):
             break

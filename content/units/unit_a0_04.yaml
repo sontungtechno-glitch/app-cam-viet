@@ -29,16 +29,42 @@ lessons:
     content_version: 1
     vocab: [voc_000056, voc_000057, voc_000027, voc_000058, voc_000059, voc_000060, voc_000061, voc_000062]
 
+  - id: les_a0_018
+    order: 3
+    title_km: "ហៅមនុស្សចាស់ និងសាច់ញាតិ"
+    title_vi: "Gọi người lớn tuổi và họ hàng"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000306, voc_000307, voc_000308, voc_000309, voc_000310, voc_000311]
+
+  - id: les_a0_023
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000308, voc_000058, voc_000309, voc_000306, voc_000051, voc_000310, voc_000062, voc_000024]
+
 vocab:
-  - { id: voc_000051, word_vi: "anh", meaning_km: "បង (ប្រុស)", pos: pronoun, note: "Người nam lớn hơn mình (không quá nhiều tuổi)", audio: aud_vi_000051_v1, image: img_000062 }
-  - { id: voc_000052, word_vi: "chị", meaning_km: "បង (ស្រី)", pos: pronoun, note: "Người nữ lớn hơn mình (không quá nhiều tuổi)", audio: aud_vi_000052_v1, image: img_000063 }
-  - { id: voc_000053, word_vi: "em", meaning_km: "ប្អូន", pos: pronoun, note: "Người nhỏ tuổi hơn mình; cũng dùng để tự xưng với người lớn hơn", audio: aud_vi_000053_v1, image: img_000064 }
-  - { id: voc_000054, word_vi: "ông", meaning_km: "តា / លោក", pos: pronoun, note: "Người nam lớn tuổi; cũng là cách gọi trang trọng", audio: aud_vi_000054_v1, image: img_000065 }
-  - { id: voc_000055, word_vi: "cô", meaning_km: "អ្នកគ្រូ (ស្រី) / មីង", pos: pronoun, note: "Cô giáo; người nữ trạc tuổi bố mẹ", audio: aud_vi_000055_v1, image: img_000066 }
+  - { id: voc_000051, word_vi: "anh", meaning_km: "បង (ប្រុស)", pos: pronoun, note: "ហៅបុរសដែលចាស់ជាងយើង (មិនចាស់ពេក)។", audio: aud_vi_000051_v1, image: img_000062 }
+  - { id: voc_000052, word_vi: "chị", meaning_km: "បង (ស្រី)", pos: pronoun, note: "ហៅស្ត្រីដែលចាស់ជាងយើង (មិនចាស់ពេក)។", audio: aud_vi_000052_v1, image: img_000063 }
+  - { id: voc_000053, word_vi: "em", meaning_km: "ប្អូន", pos: pronoun, note: "ហៅអ្នកក្មេងជាងយើង។ ក៏ប្រើហៅខ្លួនឯង ពេលនិយាយជាមួយអ្នកចាស់ជាង។", audio: aud_vi_000053_v1, image: img_000064 }
+  - { id: voc_000054, word_vi: "ông", meaning_km: "តា / លោក", pos: pronoun, note: "ហៅបុរសចាស់។ ក៏ជាពាក្យហៅផ្លូវការ (លោក)។", audio: aud_vi_000054_v1, image: img_000065 }
+  - { id: voc_000055, word_vi: "cô", meaning_km: "អ្នកគ្រូ (ស្រី) / មីង", pos: pronoun, note: "អ្នកគ្រូស្រី ឬស្ត្រីវ័យប្រហែលឪពុកម្ដាយយើង។", audio: aud_vi_000055_v1, image: img_000066 }
   - { id: voc_000056, word_vi: "gia đình", meaning_km: "គ្រួសារ", pos: noun, audio: aud_vi_000056_v1, image: img_000007 }
-  - { id: voc_000057, word_vi: "bố", meaning_km: "ឪពុក", pos: noun, note: "Hà Nội nói \"bố\", miền Nam nói \"ba\"", audio: aud_vi_000057_v1, image: img_000067 }
+  - { id: voc_000057, word_vi: "bố", meaning_km: "ឪពុក", pos: noun, note: "នៅហាណូយនិយាយ bố, នៅភាគខាងត្បូងនិយាយ ba។", audio: aud_vi_000057_v1, image: img_000067 }
   - { id: voc_000058, word_vi: "anh trai", meaning_km: "បងប្រុស", pos: noun, audio: aud_vi_000058_v1, image: img_000068 }
   - { id: voc_000059, word_vi: "chị gái", meaning_km: "បងស្រី", pos: noun, audio: aud_vi_000059_v1, image: img_000069 }
   - { id: voc_000060, word_vi: "em trai", meaning_km: "ប្អូនប្រុស", pos: noun, audio: aud_vi_000060_v1, image: img_000070 }
   - { id: voc_000061, word_vi: "em gái", meaning_km: "ប្អូនស្រី", pos: noun, audio: aud_vi_000061_v1, image: img_000071 }
-  - { id: voc_000062, word_vi: "có", meaning_km: "មាន", pos: verb, note: "Tôi có hai em gái. Cũng dùng để trả lời \"có\" (បាទ/ចាស)", audio: aud_vi_000062_v1, image: img_000072 }
+  - { id: voc_000062, word_vi: "có", meaning_km: "មាន", pos: verb, note: "Tôi có hai em gái. = ខ្ញុំមានប្អូនស្រីពីរនាក់។ ក៏ប្រើឆ្លើយ \"មាន/បាទ/ចាស\" ផងដែរ។", audio: aud_vi_000062_v1, image: img_000072 }
+  - { id: voc_000306, word_vi: "bác", meaning_km: "អ៊ំ", pos: pronoun, note: "ហៅមនុស្សចាស់ជាងឪពុកម្ដាយយើង (ប្រុស ឬស្រី)។", audio: aud_vi_000306_v1, review_status: reviewed_vi }
+  - { id: voc_000307, word_vi: "chú", meaning_km: "ពូ", pos: pronoun, note: "ហៅបុរសក្មេងជាងឪពុកយើងបន្តិច។", audio: aud_vi_000307_v1, review_status: reviewed_vi }
+  - { id: voc_000308, word_vi: "dì", meaning_km: "មីង", pos: pronoun, note: "ប្អូនស្រីរបស់ម្ដាយ។ ក្នុងទីក្រុង គេច្រើនហៅស្ត្រីវ័យប្រហែលម្ដាយយើងថា cô។", audio: aud_vi_000308_v1, review_status: reviewed_vi }
+  - { id: voc_000309, word_vi: "cháu", meaning_km: "ចៅ / ក្មួយ", pos: pronoun, note: "ពេលនិយាយជាមួយ ông, bà, bác, chú, cô យើងហៅខ្លួនឯងថា cháu។", audio: aud_vi_000309_v1, review_status: reviewed_vi }
+  - { id: voc_000310, word_vi: "con", meaning_km: "កូន", pos: pronoun, note: "កូននិយាយជាមួយឪពុកម្ដាយ ហៅខ្លួនឯងថា con។", audio: aud_vi_000310_v1, review_status: reviewed_vi }
+  - { id: voc_000311, word_vi: "thầy", meaning_km: "លោកគ្រូ", pos: pronoun, note: "ហៅគ្រូប្រុស។ គ្រូស្រី ហៅថា cô។", audio: aud_vi_000311_v1, review_status: reviewed_vi }
