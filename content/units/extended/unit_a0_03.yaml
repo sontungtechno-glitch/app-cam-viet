@@ -68,6 +68,7 @@ lessons:
       - id: dlg_a0_007_01
         scenario: market
         context_track: all
+        image: img_000090
         lines:
           - { speaker: "Khách", text_vi: "Chị ơi, cái này bao nhiêu tiền?", text_km: "បងស្រី របស់នេះថ្លៃប៉ុន្មាន?", audio: aud_vi_100206_v1 }
           - { speaker: "Người bán", text_vi: "Mười nghìn đồng.", text_km: "មួយម៉ឺនដុង។", audio: aud_vi_100207_v1 }

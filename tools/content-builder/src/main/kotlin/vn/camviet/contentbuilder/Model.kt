@@ -145,6 +145,8 @@ data class DialogueSrc(
     val id: String,
     val scenario: String,
     @SerialName("context_track") val contextTrack: String = "all",
+    /** Scene illustration shown above the dialogue (image_registry.csv), optional. */
+    val image: String? = null,
     val lines: List<DialogueLineSrc> = emptyList(),
 )
 

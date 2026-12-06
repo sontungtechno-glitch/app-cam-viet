@@ -9,6 +9,8 @@ data class ListenDialogue(
     val lessonTitleKm: String,
     val scenario: String,
     val lines: List<Line>,
+    /** Scene illustration, if any. */
+    val image: vn.camviet.domain.learning.ImageRef? = null,
 ) {
     data class Line(val speaker: String, val vi: String, val km: String, val audio: AudioRef?)
 }

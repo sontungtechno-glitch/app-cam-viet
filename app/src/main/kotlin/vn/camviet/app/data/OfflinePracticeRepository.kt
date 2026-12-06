@@ -53,7 +53,7 @@ class OfflinePracticeRepository(
                 }
                 if (d.lines.count { it.audio != null } >= 2) {
                     dialogues += ListenDialogue(d.id, lesson.titleVi, lesson.titleKm, d.scenario,
-                        d.lines.map { ListenDialogue.Line(it.speaker, it.vi, it.km, it.audio) })
+                        d.lines.map { ListenDialogue.Line(it.speaker, it.vi, it.km, it.audio) }, d.image)
                 }
             }
         }

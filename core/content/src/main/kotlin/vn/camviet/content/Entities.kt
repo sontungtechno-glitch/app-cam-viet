@@ -152,6 +152,8 @@ data class DialogueEntity(
     val ord: Int,
     val scenario: String,
     @ColumnInfo(name = "context_track") val contextTrack: String,
+    /** Scene illustration (schema v4). */
+    @ColumnInfo(name = "image_id") val imageId: String?,
 )
 
 @Entity(tableName = "dialogue_line", primaryKeys = ["dialogue_id", "ord"])

@@ -17,6 +17,7 @@ fun ExtLessonSrc.audioRefs(): List<String> =
 
 fun ExtLessonSrc.imageRefs(): List<String> =
     knowledgePoints.flatMap { kp -> kp.variants.mapNotNull { it.image } } +
+        dialogues.mapNotNull { it.image } +
         questions.mapNotNull { it.image } + questions.flatMap { q -> q.options.mapNotNull { it.image } }
 
 /** answer: [a, b] (option ids) or "text". */
@@ -78,7 +79,7 @@ fun validateExtended(
     for (d in l.dialogues) {
         id(d.id, Ids.dialogue, "dialogue")
         if (d.scenario !in SCENARIOS) problem("${d.id}: scenario ${d.scenario} (one of $SCENARIOS)", false)
-        track(d.id, d.contextTrack)
+        track(d.id, d.contextTrack); imageRef(d.id, d.image)
         if (d.lines.size < 2) problem("${d.id}: a dialogue needs at least 2 lines", false)
         d.lines.forEach { ln -> audioRef(d.id, ln.audio); checkText(d.id, ln.textVi); checkText(d.id, ln.textKm); checkText(d.id, ln.speaker) }
     }
