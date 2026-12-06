@@ -1,0 +1,73 @@
+# A2 · Unit 4 – Công việc. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_04.yaml
+unit:
+  id: unit_a2_04
+  level: lvl_a2
+  title_km: "ការងារ"
+  title_vi: "Công việc"
+  order: 4
+  topics: [work, jobs]
+
+lessons:
+  - id: les_a2_010
+    order: 1
+    title_km: "នៅកន្លែងធ្វើការ"
+    title_vi: "Ở nơi làm việc"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000565, voc_000566, voc_000567, voc_000568, voc_000569, voc_000570, voc_000571]
+
+  - id: les_a2_011
+    order: 2
+    title_km: "ទទួលការងារ និងរាយការណ៍"
+    title_vi: "Nhận việc và báo cáo"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000572, voc_000573, voc_000574, voc_000575, voc_000576, voc_000577, voc_000578]
+
+  - id: les_a2_012
+    order: 3
+    title_km: "រកការងារក្រៅម៉ោង"
+    title_vi: "Tìm việc làm thêm"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000579, voc_000580, voc_000581, voc_000582, voc_000583, voc_000584, voc_000585]
+
+  - id: les_a2_028
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000565, voc_000572, voc_000579, voc_000570, voc_000578, voc_000585, voc_000568, voc_000577]
+
+vocab:
+  - { id: voc_000565, word_vi: "đồng nghiệp", meaning_km: "មិត្តរួមការងារ", pos: noun, audio: aud_vi_000565_v1, review_status: reviewed_vi }
+  - { id: voc_000566, word_vi: "trưởng phòng", meaning_km: "ប្រធានផ្នែក", pos: noun, audio: aud_vi_000566_v1, review_status: reviewed_vi }
+  - { id: voc_000567, word_vi: "văn phòng", meaning_km: "ការិយាល័យ", pos: noun, audio: aud_vi_000567_v1, review_status: reviewed_vi }
+  - { id: voc_000568, word_vi: "nhà máy", meaning_km: "រោងចក្រ", pos: noun, audio: aud_vi_000568_v1, review_status: reviewed_vi }
+  - { id: voc_000569, word_vi: "tăng ca", meaning_km: "ធ្វើការថែមម៉ោង", pos: verb, context_track: worker, audio: aud_vi_000569_v1, review_status: reviewed_vi }
+  - { id: voc_000570, word_vi: "lương", meaning_km: "ប្រាក់ខែ", pos: noun, audio: aud_vi_000570_v1, review_status: reviewed_vi }
+  - { id: voc_000571, word_vi: "bạn cùng lớp", meaning_km: "មិត្តរួមថ្នាក់", pos: noun, context_track: student, audio: aud_vi_000571_v1, review_status: reviewed_vi }
+  - { id: voc_000572, word_vi: "việc", meaning_km: "ការងារ / កិច្ចការ", pos: noun, audio: aud_vi_000572_v1, review_status: reviewed_vi }
+  - { id: voc_000573, word_vi: "cần", meaning_km: "ត្រូវការ", pos: verb, audio: aud_vi_000573_v1, review_status: reviewed_vi }
+  - { id: voc_000574, word_vi: "kịp", meaning_km: "ទាន់ (ពេល)", pos: adjective, note: "Kịp không? = ទាន់ទេ? Không kịp = មិនទាន់។", audio: aud_vi_000574_v1, review_status: reviewed_vi }
+  - { id: voc_000575, word_vi: "muộn", meaning_km: "យឺត", pos: adjective, audio: aud_vi_000575_v1, review_status: reviewed_vi }
+  - { id: voc_000576, word_vi: "sớm", meaning_km: "ឆាប់ / មុនម៉ោង", pos: adjective, audio: aud_vi_000576_v1, review_status: reviewed_vi }
+  - { id: voc_000577, word_vi: "sửa", meaning_km: "ជួសជុល / កែ", pos: verb, audio: aud_vi_000577_v1, review_status: reviewed_vi }
+  - { id: voc_000578, word_vi: "báo cáo", meaning_km: "រាយការណ៍ / របាយការណ៍", pos: verb, audio: aud_vi_000578_v1, review_status: reviewed_vi }
+  - { id: voc_000579, word_vi: "tìm việc", meaning_km: "រកការងារ", pos: verb, audio: aud_vi_000579_v1, review_status: reviewed_vi }
+  - { id: voc_000580, word_vi: "việc làm thêm", meaning_km: "ការងារក្រៅម៉ោង", pos: noun, audio: aud_vi_000580_v1, review_status: reviewed_vi }
+  - { id: voc_000581, word_vi: "phỏng vấn", meaning_km: "សម្ភាសន៍", pos: verb, audio: aud_vi_000581_v1, review_status: reviewed_vi }
+  - { id: voc_000582, word_vi: "kinh nghiệm", meaning_km: "បទពិសោធន៍", pos: noun, audio: aud_vi_000582_v1, review_status: reviewed_vi }
+  - { id: voc_000583, word_vi: "có thể", meaning_km: "អាច", pos: verb, audio: aud_vi_000583_v1, review_status: reviewed_vi }
+  - { id: voc_000584, word_vi: "thời gian", meaning_km: "ពេលវេលា", pos: noun, audio: aud_vi_000584_v1, review_status: reviewed_vi }
+  - { id: voc_000585, word_vi: "hồ sơ", meaning_km: "ឯកសារ (ពាក្យសុំ)", pos: noun, note: "nộp hồ sơ = ដាក់ពាក្យ/ដាក់ឯកសារ។", audio: aud_vi_000585_v1, review_status: reviewed_vi }

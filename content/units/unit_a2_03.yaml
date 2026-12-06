@@ -1,0 +1,74 @@
+# A2 · Unit 3 – Học tập. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_03.yaml
+unit:
+  id: unit_a2_03
+  level: lvl_a2
+  title_km: "ការសិក្សា"
+  title_vi: "Học tập"
+  order: 3
+  topics: [school, study]
+
+lessons:
+  - id: les_a2_007
+    order: 1
+    title_km: "មុខវិជ្ជា"
+    title_vi: "Môn học"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000543, voc_000544, voc_000545, voc_000546, voc_000547, voc_000548, voc_000549, voc_000550]
+
+  - id: les_a2_008
+    order: 2
+    title_km: "ការប្រឡង និងពិន្ទុ"
+    title_vi: "Bài kiểm tra và điểm"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000551, voc_000552, voc_000553, voc_000554, voc_000555, voc_000556, voc_000557]
+
+  - id: les_a2_009
+    order: 3
+    title_km: "សួរគ្រូ និងសុំឱ្យមិត្តជួយ"
+    title_vi: "Hỏi thầy cô, nhờ bạn"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000558, voc_000559, voc_000560, voc_000561, voc_000562, voc_000563, voc_000564]
+
+  - id: les_a2_027
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000543, voc_000551, voc_000558, voc_000549, voc_000557, voc_000564, voc_000548, voc_000556]
+
+vocab:
+  - { id: voc_000543, word_vi: "môn học", meaning_km: "មុខវិជ្ជា", pos: noun, audio: aud_vi_000543_v1, review_status: reviewed_vi }
+  - { id: voc_000544, word_vi: "toán", meaning_km: "គណិតវិទ្យា", pos: noun, note: "môn toán = មុខវិជ្ជាគណិតវិទ្យា។", audio: aud_vi_000544_v1, review_status: reviewed_vi }
+  - { id: voc_000545, word_vi: "tiếng Anh", meaning_km: "ភាសាអង់គ្លេស", pos: noun, audio: aud_vi_000545_v1, review_status: reviewed_vi }
+  - { id: voc_000546, word_vi: "lịch sử", meaning_km: "ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ", pos: noun, audio: aud_vi_000546_v1, review_status: reviewed_vi }
+  - { id: voc_000547, word_vi: "thể dục", meaning_km: "អប់រំកាយ / ហាត់ប្រាណ", pos: noun, audio: aud_vi_000547_v1, review_status: reviewed_vi }
+  - { id: voc_000548, word_vi: "khó", meaning_km: "ពិបាក", pos: adjective, audio: aud_vi_000548_v1, review_status: reviewed_vi }
+  - { id: voc_000549, word_vi: "dễ", meaning_km: "ងាយ / ស្រួល", pos: adjective, audio: aud_vi_000549_v1, review_status: reviewed_vi }
+  - { id: voc_000550, word_vi: "khóa học", meaning_km: "វគ្គសិក្សា", pos: noun, context_track: worker, audio: aud_vi_000550_v1, review_status: reviewed_vi }
+  - { id: voc_000551, word_vi: "bài kiểm tra", meaning_km: "តេស្ត / ការប្រឡងតូច", pos: noun, audio: aud_vi_000551_v1, review_status: reviewed_vi }
+  - { id: voc_000552, word_vi: "kỳ thi", meaning_km: "ការប្រឡង", pos: noun, audio: aud_vi_000552_v1, review_status: reviewed_vi }
+  - { id: voc_000553, word_vi: "điểm", meaning_km: "ពិន្ទុ", pos: noun, note: "នៅវៀតណាម ពិន្ទុពី ០ ដល់ ១០។ ១០ ពិន្ទុ (mười điểm) ខ្ពស់ជាងគេ។", audio: aud_vi_000553_v1, review_status: reviewed_vi }
+  - { id: voc_000554, word_vi: "ôn thi", meaning_km: "រំលឹកមេរៀនត្រៀមប្រឡង", pos: verb, audio: aud_vi_000554_v1, review_status: reviewed_vi }
+  - { id: voc_000555, word_vi: "thi đỗ", meaning_km: "ប្រឡងជាប់", pos: verb, audio: aud_vi_000555_v1, review_status: reviewed_vi }
+  - { id: voc_000556, word_vi: "thi trượt", meaning_km: "ប្រឡងធ្លាក់", pos: verb, audio: aud_vi_000556_v1, review_status: reviewed_vi }
+  - { id: voc_000557, word_vi: "nộp", meaning_km: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)", pos: verb, audio: aud_vi_000557_v1, review_status: reviewed_vi }
+  - { id: voc_000558, word_vi: "hỏi", meaning_km: "សួរ", pos: verb, audio: aud_vi_000558_v1, review_status: reviewed_vi }
+  - { id: voc_000559, word_vi: "trả lời", meaning_km: "ឆ្លើយ", pos: verb, audio: aud_vi_000559_v1, review_status: reviewed_vi }
+  - { id: voc_000560, word_vi: "giải thích", meaning_km: "ពន្យល់", pos: verb, audio: aud_vi_000560_v1, review_status: reviewed_vi }
+  - { id: voc_000561, word_vi: "giúp", meaning_km: "ជួយ", pos: verb, audio: aud_vi_000561_v1, review_status: reviewed_vi }
+  - { id: voc_000562, word_vi: "nhờ", meaning_km: "ពឹង / សុំឱ្យជួយ", pos: verb, audio: aud_vi_000562_v1, review_status: reviewed_vi }
+  - { id: voc_000563, word_vi: "từ", meaning_km: "ពាក្យ", pos: noun, note: "Từ này nghĩa là gì? = ពាក្យនេះមានន័យថាអ្វី?", audio: aud_vi_000563_v1, review_status: reviewed_vi }
+  - { id: voc_000564, word_vi: "nghĩa là", meaning_km: "មានន័យថា", pos: phrase, audio: aud_vi_000564_v1, review_status: reviewed_vi }

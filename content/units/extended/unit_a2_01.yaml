@@ -1,0 +1,317 @@
+# EXTENDED · A2 Unit 1. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_01
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_001
+    objectives_vi:
+      - "Kể việc đã làm hôm qua, tuần trước, năm ngoái."
+      - "Nghe và phân biệt thanh ngã (đã) với thanh sắc (đá)."
+    objectives_km:
+      - "និយាយពីអ្វីដែលបានធ្វើកាលពីម្សិលមិញ សប្ដាហ៍មុន ឆ្នាំមុន។"
+      - "ស្ដាប់ និងបែងចែកសំនៀង ngã (đã) ពីសំនៀង sắc (đá)។"
+    knowledge_points:
+      - id: kp_a2_001_01
+        type: grammar
+        explanation_vi: "Đã + động từ: việc đã xảy ra. Động từ tiếng Việt không đổi theo thời gian, chỉ thêm \"đã\" hoặc từ chỉ thời gian (hôm qua, tuần trước). Khi đã có từ chỉ thời gian, có thể bỏ \"đã\"."
+        explanation_km: "Đã + កិរិយាសព្ទ៖ រឿងដែលបានកើតឡើងហើយ។ ដូចភាសាខ្មែរ កិរិយាសព្ទមិនប្ដូររូបរាងតាមពេលវេលាទេ គ្រាន់តែថែម \"đã\" (បាន) ឬពាក្យបង្ហាញពេល (hôm qua, tuần trước)។ បើមានពាក្យបង្ហាញពេលហើយ មិនប្រើ \"đã\" ក៏បាន។"
+        variants:
+          - { context_track: all, example_vi: "Hôm qua tôi đã dọn dẹp nhà.", example_km: "ម្សិលមិញខ្ញុំបានសម្អាតផ្ទះ។", audio: aud_vi_104001_v1 }
+          - { context_track: student, example_vi: "Tuần trước mình đã đi thư viện với bạn.", example_km: "សប្ដាហ៍មុនខ្ញុំបានទៅបណ្ណាល័យជាមួយមិត្ត។", audio: aud_vi_104002_v1 }
+          - { context_track: worker, example_vi: "Năm ngoái tôi đã làm ở một công ty khác.", example_km: "ឆ្នាំមុនខ្ញុំបានធ្វើការនៅក្រុមហ៊ុនមួយផ្សេងទៀត។", audio: aud_vi_104003_v1 }
+      - id: kp_a2_001_02
+        type: pronunciation
+        explanation_vi: "Nghe kỹ thanh: đã (thanh ngã, giọng lên và gãy ở giữa) khác đá (thanh sắc, giọng lên cao). đã = việc đã qua, đá = đá bóng."
+        explanation_km: "ស្ដាប់សំនៀងឱ្យច្បាស់៖ đã (សំនៀង ngã សំឡេងឡើង ហើយបាក់នៅកណ្ដាល) ខុសពី đá (សំនៀង sắc សំឡេងឡើងខ្ពស់)។ đã = បាន, đá = ទាត់ (đá bóng = ទាត់បាល់)។"
+        variants:
+          - { context_track: all, example_vi: "Hôm qua tôi đã đá bóng.", example_km: "ម្សិលមិញខ្ញុំបានទាត់បាល់។", audio: aud_vi_104004_v1 }
+    dialogues:
+      - id: dlg_a2_001_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Hôm qua bạn làm gì?", text_km: "ម្សិលមិញអ្នកធ្វើអ្វី?", audio: aud_vi_104005_v1 }
+          - { speaker: "Sokha", text_vi: "Sáng mình giặt quần áo, chiều mình dọn dẹp phòng.", text_km: "ពេលព្រឹកខ្ញុំបោកខោអាវ ពេលរសៀលខ្ញុំសម្អាតបន្ទប់។", audio: aud_vi_104006_v1 }
+          - { speaker: "Lan", text_vi: "Còn hôm kia? Bạn đã đi đâu?", text_km: "ចុះម្សិលម្ង៉ៃវិញ? អ្នកបានទៅណា?", audio: aud_vi_104007_v1 }
+          - { speaker: "Sokha", text_vi: "Hôm kia mình đã đi chợ với chị gái.", text_km: "ម្សិលម្ង៉ៃខ្ញុំបានទៅផ្សារជាមួយបងស្រី។", audio: aud_vi_104008_v1 }
+    questions:
+      - id: q_a2_001_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "đã", right: "បាន (រឿងកន្លងហើយ)" }
+          - { left: "hôm kia", right: "ម្សិលម្ង៉ៃ" }
+          - { left: "tuần trước", right: "សប្ដាហ៍មុន" }
+          - { left: "tháng trước", right: "ខែមុន" }
+        explanation_km: "đã = បាន (រឿងកន្លងហើយ), hôm kia = ម្សិលម្ង៉ៃ, tuần trước = សប្ដាហ៍មុន, tháng trước = ខែមុន។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_001_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000505_v1
+        options: [ { id: a, text: "ម្សិលម្ង៉ៃ" }, { id: b, text: "បាន (រឿងកន្លងហើយ)" }, { id: c, text: "ឆ្នាំមុន / ឆ្នាំទៅ" } ]
+        answer: [c]
+        explanation_km: "\"năm ngoái\" = ឆ្នាំមុន / ឆ្នាំទៅ។"
+        explanation_vi: "Ôn lại từ \"năm ngoái\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_001_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Hôm qua tôi ____ giặt quần áo."
+        answer: "đã"
+        explanation_km: "\"đã\" នៅពីមុខកិរិយាសព្ទ សម្រាប់រឿងដែលបានកើតឡើងហើយ។"
+        explanation_vi: "\"đã\" đứng trước động từ, chỉ việc đã xảy ra."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_001_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ម្សិលម្ង៉ៃខ្ញុំបានទៅផ្សារជាមួយបងស្រី។"
+        audio: aud_vi_104008_v1
+        tokens: ["chị", "đi", "mình", "gái.", "Hôm", "chợ", "đã", "kia", "với"]
+        answer: "Hôm kia mình đã đi chợ với chị gái."
+        explanation_km: "Hôm kia mình đã đi chợ với chị gái. = ម្សិលម្ង៉ៃខ្ញុំបានទៅផ្សារជាមួយបងស្រី។"
+        explanation_vi: "Hôm kia mình đã đi chợ với chị gái."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_002
+    objectives_vi:
+      - "Hỏi và trả lời một việc đã làm xong chưa: … chưa? – Rồi / Chưa."
+      - "Hỏi thời gian bằng \"bao giờ\"."
+    objectives_km:
+      - "សួរ និងឆ្លើយថាធ្វើរួចហើយឬនៅ៖ … chưa? – Rồi / Chưa។"
+      - "សួរពេលវេលាដោយប្រើ \"bao giờ\"។"
+    knowledge_points:
+      - id: kp_a2_002_01
+        type: grammar
+        explanation_vi: "Hỏi một việc đã làm hay chưa: (Đã) + động từ + chưa? Trả lời: Rồi, … / Chưa, … Người Việt hay hỏi \"Ăn cơm chưa?\" như một lời chào."
+        explanation_km: "សួរថាធ្វើរួចហើយឬនៅ៖ (Đã) + កិរិយាសព្ទ + chưa? ឆ្លើយ៖ Rồi, … (ហើយ) ឬ Chưa, … (នៅទេ)។ ជនជាតិវៀតណាមច្រើនសួរ \"Ăn cơm chưa?\" (ញ៉ាំបាយហើយឬនៅ?) ជាពាក្យសួរសុខទុក្ខ។"
+        variants:
+          - { context_track: all, example_vi: "Bạn ăn cơm chưa? – Rồi, mình vừa mới ăn xong.", example_km: "អ្នកញ៉ាំបាយហើយឬនៅ? – ហើយ ខ្ញុំទើបតែញ៉ាំរួច។", audio: aud_vi_104101_v1 }
+          - { context_track: student, example_vi: "Em làm bài tập chưa? – Dạ, em làm xong rồi ạ.", example_km: "ប្អូនធ្វើលំហាត់ហើយឬនៅ? – បាទ/ចាស ខ្ញុំធ្វើរួចហើយ។", audio: aud_vi_104102_v1 }
+          - { context_track: worker, example_vi: "Anh gửi báo cáo chưa? – Chưa, chiều nay tôi gửi.", example_km: "បងផ្ញើរបាយការណ៍ហើយឬនៅ? – នៅទេ រសៀលនេះខ្ញុំផ្ញើ។", audio: aud_vi_104103_v1 }
+      - id: kp_a2_002_02
+        type: grammar
+        explanation_vi: "\"Bao giờ\" ở cuối câu hỏi về việc đã qua; ở đầu câu hỏi về việc sắp tới."
+        explanation_km: "\"Bao giờ\" នៅចុងប្រយោគ សួររឿងដែលកន្លងទៅ (ពីពេលណា?)។ \"Bao giờ\" នៅដើមប្រយោគ សួររឿងដែលនឹងកើតឡើង (ពេលណានឹង…?)។"
+        variants:
+          - { context_track: all, example_vi: "Bạn đến Việt Nam bao giờ? – Mình đến tháng trước.", example_km: "អ្នកមកដល់វៀតណាមពីពេលណា? – ខ្ញុំមកដល់កាលពីខែមុន។", audio: aud_vi_104104_v1 }
+          - { context_track: all, example_vi: "Bao giờ bạn về Campuchia? – Tháng sau mình về.", example_km: "ពេលណាអ្នកនឹងត្រឡប់ទៅកម្ពុជាវិញ? – ខែក្រោយខ្ញុំត្រឡប់ទៅវិញ។", audio: aud_vi_104105_v1 }
+    dialogues:
+      - id: dlg_a2_002_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Minh", text_vi: "Dara ơi, bạn ăn cơm chưa?", text_km: "ដារ៉ា អ្នកញ៉ាំបាយហើយឬនៅ?", audio: aud_vi_104106_v1 }
+          - { speaker: "Dara", text_vi: "Chưa, mình vừa mới đi học về.", text_km: "នៅទេ ខ្ញុំទើបតែមកពីសាលាវិញ។", audio: aud_vi_104107_v1 }
+          - { speaker: "Minh", text_vi: "Thế đi ăn với mình nhé. Bạn làm bài tập xong chưa?", text_km: "ចឹងទៅញ៉ាំជាមួយខ្ញុំណា។ អ្នកធ្វើលំហាត់រួចហើយឬនៅ?", audio: aud_vi_104108_v1 }
+          - { speaker: "Dara", text_vi: "Xong rồi. Mình làm xong từ hôm qua.", text_km: "រួចហើយ។ ខ្ញុំធ្វើរួចតាំងពីម្សិលមិញ។", audio: aud_vi_104109_v1 }
+    questions:
+      - id: q_a2_002_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "chưa", right: "នៅ / មិនទាន់" }
+          - { left: "xong", right: "រួច / ចប់" }
+          - { left: "vừa mới", right: "ទើបតែ" }
+          - { left: "gửi", right: "ផ្ញើ" }
+        explanation_km: "chưa = នៅ / មិនទាន់, xong = រួច / ចប់, vừa mới = ទើបតែ, gửi = ផ្ញើ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_002_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000513_v1
+        options: [ { id: a, text: "នៅ / មិនទាន់" }, { id: b, text: "ពេលណា" }, { id: c, text: "រួច / ចប់" } ]
+        answer: [b]
+        explanation_km: "\"bao giờ\" = ពេលណា។"
+        explanation_vi: "Ôn lại từ \"bao giờ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_002_03
+        type: mcq
+        prompt_km: "\"Bạn ăn cơm chưa?\" ឆ្លើយថា \"ញ៉ាំហើយ\" តើនិយាយយ៉ាងម៉េច?"
+        options: [ { id: a, text: "Mình không ăn cơm." }, { id: b, text: "Chưa, mình chưa ăn." }, { id: c, text: "Rồi, mình ăn rồi." } ]
+        answer: [c]
+        explanation_km: "Rồi = ហើយ។ Chưa = នៅទេ។"
+        explanation_vi: "Trả lời \"rồi\" khi đã làm xong."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_002_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Bạn làm bài tập ____? – Rồi."
+        answer: "chưa"
+        explanation_km: "សួរថារួចហើយឬនៅ ប្រើ \"chưa\" នៅចុងប្រយោគ។"
+        explanation_vi: "Hỏi đã làm hay chưa: … chưa?"
+        context_track: all
+        difficulty: 2
+      - id: q_a2_002_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ នៅទេ ខ្ញុំទើបតែមកពីសាលាវិញ។"
+        audio: aud_vi_104107_v1
+        tokens: ["mình", "đi", "mới", "vừa", "Chưa,", "học", "về."]
+        answer: "Chưa, mình vừa mới đi học về."
+        explanation_km: "Chưa, mình vừa mới đi học về. = នៅទេ ខ្ញុំទើបតែមកពីសាលាវិញ។"
+        explanation_vi: "Chưa, mình vừa mới đi học về."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_003
+    objectives_vi:
+      - "Kể một chuyến đi theo thứ tự: đầu tiên, sau đó, cuối cùng."
+      - "Nói cảm xúc: vui, buồn."
+    objectives_km:
+      - "និទានអំពីដំណើរមួយតាមលំដាប់៖ đầu tiên, sau đó, cuối cùng។"
+      - "និយាយពីអារម្មណ៍៖ vui (សប្បាយ), buồn (ក្រៀមក្រំ)។"
+    knowledge_points:
+      - id: kp_a2_003_01
+        type: grammar
+        explanation_vi: "Kể chuyện theo thứ tự: Đầu tiên, … Sau đó, … Cuối cùng, … Hỏi cảm xúc: … có vui không?"
+        explanation_km: "និទានរឿងតាមលំដាប់៖ Đầu tiên, … (ដំបូង) Sau đó, … (បន្ទាប់មក) Cuối cùng, … (ចុងក្រោយ)។ សួរអារម្មណ៍៖ … có vui không? (សប្បាយទេ?)"
+        variants:
+          - { context_track: all, example_vi: "Đầu tiên chúng tôi ăn sáng, sau đó đi xe buýt về quê.", example_km: "ដំបូងយើងញ៉ាំអាហារពេលព្រឹក បន្ទាប់មកជិះឡានក្រុងទៅស្រុកកំណើត។", audio: aud_vi_104201_v1 }
+          - { context_track: student, example_vi: "Chuyến đi với lớp rất vui. Cuối cùng, cả lớp chụp ảnh chung.", example_km: "ដំណើរជាមួយថ្នាក់សប្បាយណាស់។ ចុងក្រោយ ថ្នាក់ទាំងមូលថតរូបជុំគ្នា។", audio: aud_vi_104202_v1 }
+          - { context_track: worker, example_vi: "Tháng trước công ty tôi có một chuyến đi ra biển.", example_km: "ខែមុនក្រុមហ៊ុនខ្ញុំមានដំណើរមួយទៅសមុទ្រ។", audio: aud_vi_104203_v1 }
+    dialogues:
+      - id: dlg_a2_003_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Tuần trước em về quê à?", text_km: "សប្ដាហ៍មុនប្អូនទៅស្រុកកំណើតមែនទេ?", audio: aud_vi_104204_v1 }
+          - { speaker: "Vanna", text_vi: "Vâng, em về quê thăm bà ạ.", text_km: "បាទ/ចាស ខ្ញុំទៅស្រុកលេងយាយ។", audio: aud_vi_104205_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Chuyến đi có vui không?", text_km: "ដំណើរសប្បាយទេ?", audio: aud_vi_104206_v1 }
+          - { speaker: "Vanna", text_vi: "Vui lắm ạ! Em chụp rất nhiều ảnh.", text_km: "សប្បាយណាស់! ខ្ញុំថតរូបច្រើនណាស់។", audio: aud_vi_104207_v1 }
+    questions:
+      - id: q_a2_003_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "chuyến đi", right: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)" }
+          - { left: "đầu tiên", right: "ដំបូង" }
+          - { left: "cuối cùng", right: "ចុងក្រោយ" }
+          - { left: "vui", right: "សប្បាយ" }
+        explanation_km: "chuyến đi = ដំណើរ (ធ្វើដំណើរទៅណាមួយ), đầu tiên = ដំបូង, cuối cùng = ចុងក្រោយ, vui = សប្បាយ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_003_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000517_v1
+        options: [ { id: a, text: "ដំបូង" }, { id: b, text: "ចុងក្រោយ" }, { id: c, text: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)" } ]
+        answer: [b]
+        explanation_km: "\"cuối cùng\" = ចុងក្រោយ។"
+        explanation_vi: "Ôn lại từ \"cuối cùng\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_003_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Đầu tiên tôi ăn sáng, ____ tôi đi học."
+        answer: "sau đó"
+        explanation_km: "\"sau đó\" = បន្ទាប់មក។"
+        explanation_vi: "Sau đó = việc tiếp theo."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_003_04
+        type: mcq
+        prompt_km: "ពាក្យណាមានន័យផ្ទុយពី \"vui\"?"
+        options: [ { id: a, text: "lâu" }, { id: b, text: "buồn" }, { id: c, text: "quê" } ]
+        answer: [b]
+        explanation_km: "vui = សប្បាយ, buồn = ក្រៀមក្រំ។"
+        explanation_vi: "Vui >< buồn."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_003_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ សប្បាយណាស់! ខ្ញុំថតរូបច្រើនណាស់។"
+        audio: aud_vi_104207_v1
+        tokens: ["rất", "Vui", "nhiều", "Em", "ạ!", "lắm", "ảnh.", "chụp"]
+        answer: "Vui lắm ạ! Em chụp rất nhiều ảnh."
+        explanation_km: "Vui lắm ạ! Em chụp rất nhiều ảnh. = សប្បាយណាស់! ខ្ញុំថតរូបច្រើនណាស់។"
+        explanation_vi: "Vui lắm ạ! Em chụp rất nhiều ảnh."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_025
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_025_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Chuyện đã qua\": Hôm qua bạn làm gì?, Rồi hay chưa?, Kể một chuyến đi. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"រឿងដែលកន្លងផុតទៅ\"៖ ម្សិលមិញអ្នកធ្វើអ្វី?, រួចហើយ ឬនៅ?, និទានអំពីដំណើរមួយ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Dara ơi, bạn ăn cơm chưa?", example_km: "ដារ៉ា អ្នកញ៉ាំបាយហើយឬនៅ?", audio: aud_vi_104106_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_025_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000501_v1
+        options: [ { id: a, text: "chưa" }, { id: b, text: "đã" }, { id: c, text: "chuyến đi" } ]
+        answer: [b]
+        explanation_km: "\"đã\" = បាន (រឿងកន្លងហើយ)។"
+        explanation_vi: "Ôn lại từ \"đã\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_025_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000508_v1
+        options: [ { id: a, text: "giặt quần áo" }, { id: b, text: "chưa" }, { id: c, text: "lâu" } ]
+        answer: [b]
+        explanation_km: "\"chưa\" = នៅ / មិនទាន់។"
+        explanation_vi: "Ôn lại từ \"chưa\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_025_03
+        type: mcq
+        prompt_km: "តើ \"chuyến đi\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "យូរ" }, { id: b, text: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)" }, { id: c, text: "បោកខោអាវ" } ]
+        answer: [b]
+        explanation_km: "\"chuyến đi\" = ដំណើរ (ធ្វើដំណើរទៅណាមួយ)។"
+        explanation_vi: "Ôn lại từ \"chuyến đi\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_025_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "lâu", right: "យូរ" }
+          - { left: "chụp ảnh", right: "ថតរូប" }
+          - { left: "dọn dẹp", right: "សម្អាត / រៀបចំឱ្យស្អាត" }
+          - { left: "bao giờ", right: "ពេលណា" }
+        explanation_km: "lâu = យូរ, chụp ảnh = ថតរូប, dọn dẹp = សម្អាត / រៀបចំឱ្យស្អាត, bao giờ = ពេលណា។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_025_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ចុះម្សិលម្ង៉ៃវិញ? អ្នកបានទៅណា?"
+        audio: aud_vi_104007_v1
+        tokens: ["hôm", "Còn", "đâu?", "kia?", "đã", "đi", "Bạn"]
+        answer: "Còn hôm kia? Bạn đã đi đâu?"
+        explanation_km: "Còn hôm kia? Bạn đã đi đâu? = ចុះម្សិលម្ង៉ៃវិញ? អ្នកបានទៅណា?"
+        explanation_vi: "Còn hôm kia? Bạn đã đi đâu?"
+        context_track: all
+        difficulty: 2
+      - id: q_a2_025_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បាទ/ចាស ខ្ញុំទៅស្រុកលេងយាយ។"
+        audio: aud_vi_104205_v1
+        tokens: ["về", "ạ.", "em", "bà", "Vâng,", "thăm", "quê"]
+        answer: "Vâng, em về quê thăm bà ạ."
+        explanation_km: "Vâng, em về quê thăm bà ạ. = បាទ/ចាស ខ្ញុំទៅស្រុកលេងយាយ។"
+        explanation_vi: "Vâng, em về quê thăm bà ạ."
+        context_track: all
+        difficulty: 2

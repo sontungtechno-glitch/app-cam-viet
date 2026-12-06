@@ -7,3 +7,7 @@ levels:
     title_km: "កម្រិត A1"
     title_vi: "Sơ cấp A1"
     order: 1
+  - id: lvl_a2
+    title_km: "កម្រិត A2"
+    title_vi: "Sơ cấp A2"
+    order: 2

@@ -1,0 +1,73 @@
+# A2 · Unit 1 – Chuyện đã qua. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_01.yaml
+unit:
+  id: unit_a2_01
+  level: lvl_a2
+  title_km: "រឿងដែលកន្លងផុតទៅ"
+  title_vi: "Chuyện đã qua"
+  order: 1
+  topics: [past, daily]
+
+lessons:
+  - id: les_a2_001
+    order: 1
+    title_km: "ម្សិលមិញអ្នកធ្វើអ្វី?"
+    title_vi: "Hôm qua bạn làm gì?"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000501, voc_000502, voc_000503, voc_000504, voc_000505, voc_000506, voc_000507]
+
+  - id: les_a2_002
+    order: 2
+    title_km: "រួចហើយ ឬនៅ?"
+    title_vi: "Rồi hay chưa?"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000508, voc_000509, voc_000510, voc_000511, voc_000512, voc_000513, voc_000514]
+
+  - id: les_a2_003
+    order: 3
+    title_km: "និទានអំពីដំណើរមួយ"
+    title_vi: "Kể một chuyến đi"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000515, voc_000516, voc_000517, voc_000518, voc_000519, voc_000520, voc_000521]
+
+  - id: les_a2_025
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000501, voc_000508, voc_000515, voc_000507, voc_000514, voc_000521, voc_000506, voc_000513]
+
+vocab:
+  - { id: voc_000501, word_vi: "đã", meaning_km: "បាន (រឿងកន្លងហើយ)", pos: particle, note: "đã + កិរិយាសព្ទ = បាន…។ Tôi đã ăn = ខ្ញុំបានញ៉ាំ។", audio: aud_vi_000501_v1, review_status: reviewed_vi }
+  - { id: voc_000502, word_vi: "hôm kia", meaning_km: "ម្សិលម្ង៉ៃ", pos: noun, note: "hôm kia (ម្សិលម្ង៉ៃ) → hôm qua (ម្សិលមិញ) → hôm nay (ថ្ងៃនេះ)។", audio: aud_vi_000502_v1, review_status: reviewed_vi }
+  - { id: voc_000503, word_vi: "tuần trước", meaning_km: "សប្ដាហ៍មុន", pos: noun, audio: aud_vi_000503_v1, review_status: reviewed_vi }
+  - { id: voc_000504, word_vi: "tháng trước", meaning_km: "ខែមុន", pos: noun, audio: aud_vi_000504_v1, review_status: reviewed_vi }
+  - { id: voc_000505, word_vi: "năm ngoái", meaning_km: "ឆ្នាំមុន / ឆ្នាំទៅ", pos: noun, audio: aud_vi_000505_v1, review_status: reviewed_vi }
+  - { id: voc_000506, word_vi: "dọn dẹp", meaning_km: "សម្អាត / រៀបចំឱ្យស្អាត", pos: verb, audio: aud_vi_000506_v1, review_status: reviewed_vi }
+  - { id: voc_000507, word_vi: "giặt quần áo", meaning_km: "បោកខោអាវ", pos: verb, audio: aud_vi_000507_v1, review_status: reviewed_vi }
+  - { id: voc_000508, word_vi: "chưa", meaning_km: "នៅ / មិនទាន់", pos: adverb, note: "… chưa? = …ហើយឬនៅ? ឆ្លើយ៖ Rồi (ហើយ) ឬ Chưa (នៅទេ)។", audio: aud_vi_000508_v1, review_status: reviewed_vi }
+  - { id: voc_000509, word_vi: "xong", meaning_km: "រួច / ចប់", pos: verb, note: "làm xong = ធ្វើរួច, ăn xong = ញ៉ាំរួច។", audio: aud_vi_000509_v1, review_status: reviewed_vi }
+  - { id: voc_000510, word_vi: "vừa mới", meaning_km: "ទើបតែ", pos: adverb, audio: aud_vi_000510_v1, review_status: reviewed_vi }
+  - { id: voc_000511, word_vi: "bài tập", meaning_km: "លំហាត់", pos: noun, context_track: student, audio: aud_vi_000511_v1, review_status: reviewed_vi }
+  - { id: voc_000512, word_vi: "gửi", meaning_km: "ផ្ញើ", pos: verb, audio: aud_vi_000512_v1, review_status: reviewed_vi }
+  - { id: voc_000513, word_vi: "bao giờ", meaning_km: "ពេលណា", pos: question, note: "នៅចុងប្រយោគ = ពីពេលណា (រឿងកន្លងទៅ)។ នៅដើមប្រយោគ = ពេលណានឹង… (រឿងខាងមុខ)។", audio: aud_vi_000513_v1, review_status: reviewed_vi }
+  - { id: voc_000514, word_vi: "lâu", meaning_km: "យូរ", pos: adjective, audio: aud_vi_000514_v1, review_status: reviewed_vi }
+  - { id: voc_000515, word_vi: "chuyến đi", meaning_km: "ដំណើរ (ធ្វើដំណើរទៅណាមួយ)", pos: noun, audio: aud_vi_000515_v1, review_status: reviewed_vi }
+  - { id: voc_000516, word_vi: "đầu tiên", meaning_km: "ដំបូង", pos: adverb, audio: aud_vi_000516_v1, review_status: reviewed_vi }
+  - { id: voc_000517, word_vi: "cuối cùng", meaning_km: "ចុងក្រោយ", pos: adverb, audio: aud_vi_000517_v1, review_status: reviewed_vi }
+  - { id: voc_000518, word_vi: "vui", meaning_km: "សប្បាយ", pos: adjective, audio: aud_vi_000518_v1, review_status: reviewed_vi }
+  - { id: voc_000519, word_vi: "buồn", meaning_km: "ក្រៀមក្រំ / សោកសៅ", pos: adjective, audio: aud_vi_000519_v1, review_status: reviewed_vi }
+  - { id: voc_000520, word_vi: "quê", meaning_km: "ស្រុកកំណើត", pos: noun, note: "về quê = ទៅលេងស្រុកកំណើត។", audio: aud_vi_000520_v1, review_status: reviewed_vi }
+  - { id: voc_000521, word_vi: "chụp ảnh", meaning_km: "ថតរូប", pos: verb, audio: aud_vi_000521_v1, review_status: reviewed_vi }

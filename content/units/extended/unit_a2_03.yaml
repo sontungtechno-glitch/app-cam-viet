@@ -1,0 +1,302 @@
+# EXTENDED · A2 Unit 3. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_03
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_007
+    objectives_vi:
+      - "Gọi tên môn học, nói môn nào khó, môn nào dễ."
+      - "Đọc đúng âm kh (giống ខ Khmer)."
+    objectives_km:
+      - "ហៅឈ្មោះមុខវិជ្ជា និយាយថាមុខវិជ្ជាណាពិបាក មុខវិជ្ជាណាងាយ។"
+      - "អានសូរ kh ឱ្យត្រូវ (ដូច ខ ខ្មែរ)។"
+    knowledge_points:
+      - id: kp_a2_007_01
+        type: grammar
+        explanation_vi: "Khó / dễ đứng sau danh từ: môn toán khó. Hỏi: Bạn thích môn gì nhất? Nói nhẹ: không … lắm, hơi …"
+        explanation_km: "khó (ពិបាក) / dễ (ងាយ) នៅក្រោយនាម៖ môn toán khó (គណិតវិទ្យាពិបាក)។ សួរ៖ Bạn thích môn gì nhất? (អ្នកចូលចិត្តមុខវិជ្ជាអ្វីជាងគេ?)។ និយាយបន្ទន់៖ không … lắm (មិនសូវ…), hơi … (…បន្តិច)។"
+        variants:
+          - { context_track: all, example_vi: "Tiếng Việt không khó lắm, nhưng thanh điệu hơi khó.", example_km: "ភាសាវៀតណាមមិនសូវពិបាកទេ ប៉ុន្តែសំនៀងពិបាកបន្តិច។", audio: aud_vi_104601_v1 }
+          - { context_track: student, example_vi: "Mình thích môn thể dục, nhưng môn toán hơi khó.", example_km: "ខ្ញុំចូលចិត្តមុខវិជ្ជាអប់រំកាយ ប៉ុន្តែគណិតវិទ្យាពិបាកបន្តិច។", audio: aud_vi_104602_v1 }
+          - { context_track: worker, example_vi: "Tôi học khóa tiếng Việt vào tối thứ Ba.", example_km: "ខ្ញុំរៀនវគ្គភាសាវៀតណាមនៅល្ងាចថ្ងៃអង្គារ។", audio: aud_vi_104603_v1 }
+      - id: kp_a2_007_02
+        type: pronunciation
+        explanation_vi: "Âm kh đọc có hơi, giống ខ trong tiếng Khmer: khó, khỏe, khóa học. Đừng đọc thành k."
+        explanation_km: "សូរ kh អានមានខ្យល់ចេញ ដូច ខ ក្នុងភាសាខ្មែរ៖ khó, khỏe, khóa học។ កុំអានជា k (ក)។"
+        variants:
+          - { context_track: all, example_vi: "Môn này khó không? – Không khó lắm.", example_km: "មុខវិជ្ជានេះពិបាកទេ? – មិនសូវពិបាកទេ។", audio: aud_vi_104604_v1 }
+    dialogues:
+      - id: dlg_a2_007_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn thích môn gì nhất?", text_km: "អ្នកចូលចិត្តមុខវិជ្ជាអ្វីជាងគេ?", audio: aud_vi_104605_v1 }
+          - { speaker: "Dara", text_vi: "Mình thích môn toán. Còn bạn?", text_km: "ខ្ញុំចូលចិត្តគណិតវិទ្យា។ ចុះអ្នកវិញ?", audio: aud_vi_104606_v1 }
+          - { speaker: "Lan", text_vi: "Mình thích lịch sử. Toán khó quá!", text_km: "ខ្ញុំចូលចិត្តប្រវត្តិវិទ្យា។ គណិតវិទ្យាពិបាកណាស់!", audio: aud_vi_104607_v1 }
+          - { speaker: "Dara", text_vi: "Không khó đâu. Mình sẽ giúp bạn.", text_km: "មិនពិបាកទេ។ ខ្ញុំនឹងជួយអ្នក។", audio: aud_vi_104608_v1 }
+    questions:
+      - id: q_a2_007_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "môn học", right: "មុខវិជ្ជា" }
+          - { left: "toán", right: "គណិតវិទ្យា" }
+          - { left: "tiếng Anh", right: "ភាសាអង់គ្លេស" }
+          - { left: "lịch sử", right: "ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ" }
+        explanation_km: "môn học = មុខវិជ្ជា, toán = គណិតវិទ្យា, tiếng Anh = ភាសាអង់គ្លេស, lịch sử = ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_007_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000546_v1
+        options: [ { id: a, text: "គណិតវិទ្យា" }, { id: b, text: "មុខវិជ្ជា" }, { id: c, text: "ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ" } ]
+        answer: [c]
+        explanation_km: "\"lịch sử\" = ប្រវត្តិវិទ្យា / ប្រវត្តិសាស្ត្រ។"
+        explanation_vi: "Ôn lại từ \"lịch sử\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_007_03
+        type: mcq
+        prompt_km: "ពាក្យណាមានន័យផ្ទុយពី \"khó\"?"
+        options: [ { id: a, text: "lâu" }, { id: b, text: "dễ" }, { id: c, text: "giỏi" } ]
+        answer: [b]
+        explanation_km: "khó = ពិបាក, dễ = ងាយ។"
+        explanation_vi: "Khó >< dễ."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_007_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំចូលចិត្តគណិតវិទ្យា។ ចុះអ្នកវិញ?"
+        audio: aud_vi_104606_v1
+        tokens: ["Còn", "môn", "bạn?", "thích", "Mình", "toán."]
+        answer: "Mình thích môn toán. Còn bạn?"
+        explanation_km: "Mình thích môn toán. Còn bạn? = ខ្ញុំចូលចិត្តគណិតវិទ្យា។ ចុះអ្នកវិញ?"
+        explanation_vi: "Mình thích môn toán. Còn bạn?"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_008
+    objectives_vi:
+      - "Nói về bài kiểm tra, kỳ thi, điểm số."
+      - "Nói việc bắt buộc bằng \"phải\"."
+    objectives_km:
+      - "និយាយអំពីតេស្ត ការប្រឡង និងពិន្ទុ។"
+      - "និយាយពីរឿងដែលត្រូវធ្វើដោយប្រើ \"phải\" (ត្រូវ)។"
+    knowledge_points:
+      - id: kp_a2_008_01
+        type: grammar
+        explanation_vi: "Được + số điểm: Em được chín điểm. Phải + động từ: việc bắt buộc làm."
+        explanation_km: "Được + ពិន្ទុ៖ Em được chín điểm (ខ្ញុំបានប្រាំបួនពិន្ទុ)។ Phải + កិរិយាសព្ទ = ត្រូវ… (រឿងដែលចាំបាច់ត្រូវធ្វើ)។"
+        variants:
+          - { context_track: all, example_vi: "Tuần sau có kỳ thi, tôi phải ôn thi.", example_km: "សប្ដាហ៍ក្រោយមានការប្រឡង ខ្ញុំត្រូវរំលឹកមេរៀន។", audio: aud_vi_104701_v1 }
+          - { context_track: student, example_vi: "Bài kiểm tra toán, em được chín điểm.", example_km: "តេស្តគណិតវិទ្យា ខ្ញុំបានប្រាំបួនពិន្ទុ។", audio: aud_vi_104702_v1 }
+          - { context_track: worker, example_vi: "Tôi phải nộp giấy khám sức khỏe cho công ty.", example_km: "ខ្ញុំត្រូវប្រគល់លិខិតពិនិត្យសុខភាពឱ្យក្រុមហ៊ុន។", audio: aud_vi_104703_v1 }
+    dialogues:
+      - id: dlg_a2_008_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Mẹ", text_vi: "Bài kiểm tra hôm qua thế nào con?", text_km: "តេស្តម្សិលមិញយ៉ាងម៉េចដែរកូន?", audio: aud_vi_104704_v1 }
+          - { speaker: "Dara", text_vi: "Con được tám điểm ạ.", text_km: "កូនបានប្រាំបីពិន្ទុ។", audio: aud_vi_104705_v1 }
+          - { speaker: "Mẹ", text_vi: "Giỏi quá! Bao giờ con thi cuối kỳ?", text_km: "ពូកែណាស់! ពេលណាកូនប្រឡងឆមាស?", audio: aud_vi_104706_v1 }
+          - { speaker: "Dara", text_vi: "Tuần sau ạ. Con đang ôn thi.", text_km: "សប្ដាហ៍ក្រោយ។ កូនកំពុងរំលឹកមេរៀនត្រៀមប្រឡង។", audio: aud_vi_104707_v1 }
+    questions:
+      - id: q_a2_008_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "bài kiểm tra", right: "តេស្ត / ការប្រឡងតូច" }
+          - { left: "kỳ thi", right: "ការប្រឡង" }
+          - { left: "điểm", right: "ពិន្ទុ" }
+          - { left: "ôn thi", right: "រំលឹកមេរៀនត្រៀមប្រឡង" }
+        explanation_km: "bài kiểm tra = តេស្ត / ការប្រឡងតូច, kỳ thi = ការប្រឡង, điểm = ពិន្ទុ, ôn thi = រំលឹកមេរៀនត្រៀមប្រឡង។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_008_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000557_v1
+        options: [ { id: a, text: "តេស្ត / ការប្រឡងតូច" }, { id: b, text: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)" }, { id: c, text: "ការប្រឡង" } ]
+        answer: [b]
+        explanation_km: "\"nộp\" = ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)។"
+        explanation_vi: "Ôn lại từ \"nộp\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_008_03
+        type: mcq
+        prompt_km: "\"thi đỗ\" មានន័យថា៖"
+        options: [ { id: a, text: "ប្រឡងជាប់" }, { id: b, text: "រំលឹកមេរៀន" }, { id: c, text: "ប្រឡងធ្លាក់" } ]
+        answer: [a]
+        explanation_km: "thi đỗ = ប្រឡងជាប់, thi trượt = ប្រឡងធ្លាក់។"
+        explanation_vi: "Thi đỗ >< thi trượt."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_008_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Ngày mai có kỳ thi, em ____ ôn thi."
+        answer: "phải"
+        explanation_km: "\"phải\" = ត្រូវ (ចាំបាច់)។"
+        explanation_vi: "\"phải\" chỉ việc bắt buộc."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_008_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ កូនបានប្រាំបីពិន្ទុ។"
+        audio: aud_vi_104705_v1
+        tokens: ["ạ.", "điểm", "được", "tám", "Con"]
+        answer: "Con được tám điểm ạ."
+        explanation_km: "Con được tám điểm ạ. = កូនបានប្រាំបីពិន្ទុ។"
+        explanation_vi: "Con được tám điểm ạ."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_009
+    objectives_vi:
+      - "Nhờ người khác giúp một cách lịch sự."
+      - "Hỏi nghĩa của một từ."
+    objectives_km:
+      - "សុំឱ្យអ្នកដទៃជួយដោយគួរសម។"
+      - "សួរន័យនៃពាក្យមួយ។"
+    knowledge_points:
+      - id: kp_a2_009_01
+        type: grammar
+        explanation_vi: "Nhờ lịch sự: … giúp mình/em … được không? Với thầy cô thêm \"ạ\". Hỏi nghĩa: Từ này nghĩa là gì?"
+        explanation_km: "សុំជំនួយដោយគួរសម៖ … giúp mình/em … được không? (ជួយខ្ញុំ…បានទេ?)។ ជាមួយគ្រូ ថែម \"ạ\" នៅចុងប្រយោគ។ សួរន័យ៖ Từ này nghĩa là gì? (ពាក្យនេះមានន័យថាអ្វី?)"
+        variants:
+          - { context_track: all, example_vi: "Từ này nghĩa là gì?", example_km: "ពាក្យនេះមានន័យថាអ្វី?", audio: aud_vi_104801_v1 }
+          - { context_track: student, example_vi: "Cô ơi, cô giải thích lại giúp em được không ạ?", example_km: "អ្នកគ្រូ សូមពន្យល់ម្ដងទៀតឱ្យខ្ញុំបានទេ?", audio: aud_vi_104802_v1 }
+          - { context_track: worker, example_vi: "Anh ơi, anh đọc giúp em tờ giấy này được không?", example_km: "បង ជួយអានក្រដាសនេះឱ្យខ្ញុំបានទេ?", audio: aud_vi_104803_v1 }
+    dialogues:
+      - id: dlg_a2_009_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Vanna", text_vi: "Minh ơi, mình nhờ bạn một chút được không?", text_km: "មិញ ខ្ញុំសុំឱ្យអ្នកជួយបន្តិចបានទេ?", audio: aud_vi_104804_v1 }
+          - { speaker: "Minh", text_vi: "Được chứ. Có chuyện gì thế?", text_km: "បានតើ។ មានរឿងអ្វី?", audio: aud_vi_104805_v1 }
+          - { speaker: "Vanna", text_vi: "Từ \"ôn thi\" nghĩa là gì?", text_km: "ពាក្យ \"ôn thi\" មានន័យថាអ្វី?", audio: aud_vi_104806_v1 }
+          - { speaker: "Minh", text_vi: "Ôn thi là học lại bài trước kỳ thi.", text_km: "\"ôn thi\" គឺរៀនមេរៀនឡើងវិញ មុនពេលប្រឡង។", audio: aud_vi_104807_v1 }
+          - { speaker: "Vanna", text_vi: "À, mình hiểu rồi. Cảm ơn bạn nhé!", text_km: "អូ ខ្ញុំយល់ហើយ។ អរគុណណា!", audio: aud_vi_104808_v1 }
+    questions:
+      - id: q_a2_009_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "hỏi", right: "សួរ" }
+          - { left: "trả lời", right: "ឆ្លើយ" }
+          - { left: "giải thích", right: "ពន្យល់" }
+          - { left: "giúp", right: "ជួយ" }
+        explanation_km: "hỏi = សួរ, trả lời = ឆ្លើយ, giải thích = ពន្យល់, giúp = ជួយ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_009_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000560_v1
+        options: [ { id: a, text: "ពន្យល់" }, { id: b, text: "ឆ្លើយ" }, { id: c, text: "សួរ" } ]
+        answer: [a]
+        explanation_km: "\"giải thích\" = ពន្យល់។"
+        explanation_vi: "Ôn lại từ \"giải thích\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_009_03
+        type: mcq
+        prompt_km: "អ្នកចង់ដឹងន័យពាក្យមួយ។ តើសួរយ៉ាងម៉េច?"
+        options: [ { id: a, text: "Cái này bao nhiêu tiền?" }, { id: b, text: "Từ này nghĩa là gì?" }, { id: c, text: "Bạn tên là gì?" } ]
+        answer: [b]
+        explanation_km: "Từ này nghĩa là gì? = ពាក្យនេះមានន័យថាអ្វី?"
+        explanation_vi: "Hỏi nghĩa của từ."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_009_04
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ អូ ខ្ញុំយល់ហើយ។ អរគុណណា!"
+        audio: aud_vi_104808_v1
+        tokens: ["bạn", "À,", "Cảm", "mình", "rồi.", "hiểu", "nhé!", "ơn"]
+        answer: "À, mình hiểu rồi. Cảm ơn bạn nhé!"
+        explanation_km: "À, mình hiểu rồi. Cảm ơn bạn nhé! = អូ ខ្ញុំយល់ហើយ។ អរគុណណា!"
+        explanation_vi: "À, mình hiểu rồi. Cảm ơn bạn nhé!"
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_027
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_027_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"Học tập\": Môn học, Bài kiểm tra và điểm, Hỏi thầy cô, nhờ bạn. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការសិក្សា\"៖ មុខវិជ្ជា, ការប្រឡង និងពិន្ទុ, សួរគ្រូ និងសុំឱ្យមិត្តជួយ។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Bài kiểm tra hôm qua thế nào con?", example_km: "តេស្តម្សិលមិញយ៉ាងម៉េចដែរកូន?", audio: aud_vi_104704_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_027_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000543_v1
+        options: [ { id: a, text: "hỏi" }, { id: b, text: "bài kiểm tra" }, { id: c, text: "môn học" } ]
+        answer: [c]
+        explanation_km: "\"môn học\" = មុខវិជ្ជា។"
+        explanation_vi: "Ôn lại từ \"môn học\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_027_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000551_v1
+        options: [ { id: a, text: "nộp" }, { id: b, text: "dễ" }, { id: c, text: "bài kiểm tra" } ]
+        answer: [c]
+        explanation_km: "\"bài kiểm tra\" = តេស្ត / ការប្រឡងតូច។"
+        explanation_vi: "Ôn lại từ \"bài kiểm tra\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_027_03
+        type: mcq
+        prompt_km: "តើ \"hỏi\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ងាយ / ស្រួល" }, { id: b, text: "សួរ" }, { id: c, text: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)" } ]
+        answer: [b]
+        explanation_km: "\"hỏi\" = សួរ។"
+        explanation_vi: "Ôn lại từ \"hỏi\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_027_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "nộp", right: "ប្រគល់ / ដាក់ (ឯកសារ លំហាត់)" }
+          - { left: "nghĩa là", right: "មានន័យថា" }
+          - { left: "khó", right: "ពិបាក" }
+          - { left: "thi trượt", right: "ប្រឡងធ្លាក់" }
+        explanation_km: "nộp = ប្រគល់ / ដាក់ (ឯកសារ លំហាត់), nghĩa là = មានន័យថា, khó = ពិបាក, thi trượt = ប្រឡងធ្លាក់។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_027_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំចូលចិត្តប្រវត្តិវិទ្យា។ គណិតវិទ្យាពិបាកណាស់!"
+        audio: aud_vi_104607_v1
+        tokens: ["quá!", "thích", "Toán", "khó", "Mình", "lịch", "sử."]
+        answer: "Mình thích lịch sử. Toán khó quá!"
+        explanation_km: "Mình thích lịch sử. Toán khó quá! = ខ្ញុំចូលចិត្តប្រវត្តិវិទ្យា។ គណិតវិទ្យាពិបាកណាស់!"
+        explanation_vi: "Mình thích lịch sử. Toán khó quá!"
+        context_track: all
+        difficulty: 2
+      - id: q_a2_027_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ បានតើ។ មានរឿងអ្វី?"
+        audio: aud_vi_104805_v1
+        tokens: ["thế?", "chuyện", "Được", "Có", "chứ.", "gì"]
+        answer: "Được chứ. Có chuyện gì thế?"
+        explanation_km: "Được chứ. Có chuyện gì thế? = បានតើ។ មានរឿងអ្វី?"
+        explanation_vi: "Được chứ. Có chuyện gì thế?"
+        context_track: all
+        difficulty: 2

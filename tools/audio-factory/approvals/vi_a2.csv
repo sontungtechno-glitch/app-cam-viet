@@ -1,0 +1,350 @@
+audio_id,text_vi,source_ref,kind,context_track,status,approved_by,approved_on
+aud_vi_000501_v1,đã,voc_000501,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000502_v1,hôm kia,voc_000502,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000503_v1,tuần trước,voc_000503,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000504_v1,tháng trước,voc_000504,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000505_v1,năm ngoái,voc_000505,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000506_v1,dọn dẹp,voc_000506,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000507_v1,giặt quần áo,voc_000507,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104001_v1,Hôm qua tôi đã dọn dẹp nhà.,kp_a2_001_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104002_v1,Tuần trước mình đã đi thư viện với bạn.,kp_a2_001_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104003_v1,Năm ngoái tôi đã làm ở một công ty khác.,kp_a2_001_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104004_v1,Hôm qua tôi đã đá bóng.,kp_a2_001_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104005_v1,Hôm qua bạn làm gì?,dlg_a2_001_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104006_v1,"Sáng mình giặt quần áo, chiều mình dọn dẹp phòng.",dlg_a2_001_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104007_v1,Còn hôm kia? Bạn đã đi đâu?,dlg_a2_001_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104008_v1,Hôm kia mình đã đi chợ với chị gái.,dlg_a2_001_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000508_v1,chưa,voc_000508,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000509_v1,xong,voc_000509,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000510_v1,vừa mới,voc_000510,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000511_v1,bài tập,voc_000511,vocab,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000512_v1,gửi,voc_000512,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000513_v1,bao giờ,voc_000513,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000514_v1,lâu,voc_000514,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104101_v1,"Bạn ăn cơm chưa? – Rồi, mình vừa mới ăn xong.",kp_a2_002_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104102_v1,"Em làm bài tập chưa? – Dạ, em làm xong rồi ạ.",kp_a2_002_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104103_v1,"Anh gửi báo cáo chưa? – Chưa, chiều nay tôi gửi.",kp_a2_002_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104104_v1,Bạn đến Việt Nam bao giờ? – Mình đến tháng trước.,kp_a2_002_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104105_v1,Bao giờ bạn về Campuchia? – Tháng sau mình về.,kp_a2_002_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104106_v1,"Dara ơi, bạn ăn cơm chưa?",dlg_a2_002_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104107_v1,"Chưa, mình vừa mới đi học về.",dlg_a2_002_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104108_v1,Thế đi ăn với mình nhé. Bạn làm bài tập xong chưa?,dlg_a2_002_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104109_v1,Xong rồi. Mình làm xong từ hôm qua.,dlg_a2_002_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000515_v1,chuyến đi,voc_000515,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000516_v1,đầu tiên,voc_000516,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000517_v1,cuối cùng,voc_000517,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000518_v1,vui,voc_000518,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000519_v1,buồn,voc_000519,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000520_v1,quê,voc_000520,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000521_v1,chụp ảnh,voc_000521,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104201_v1,"Đầu tiên chúng tôi ăn sáng, sau đó đi xe buýt về quê.",kp_a2_003_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104202_v1,"Chuyến đi với lớp rất vui. Cuối cùng, cả lớp chụp ảnh chung.",kp_a2_003_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104203_v1,Tháng trước công ty tôi có một chuyến đi ra biển.,kp_a2_003_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104204_v1,Tuần trước em về quê à?,dlg_a2_003_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104205_v1,"Vâng, em về quê thăm bà ạ.",dlg_a2_003_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104206_v1,Chuyến đi có vui không?,dlg_a2_003_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104207_v1,Vui lắm ạ! Em chụp rất nhiều ảnh.,dlg_a2_003_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000522_v1,đang,voc_000522,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000523_v1,sắp,voc_000523,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000524_v1,tuần sau,voc_000524,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000525_v1,tháng sau,voc_000525,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000526_v1,năm sau,voc_000526,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000527_v1,kỳ nghỉ,voc_000527,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000528_v1,bắt đầu,voc_000528,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000529_v1,kết thúc,voc_000529,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104301_v1,Sắp đến kỳ nghỉ rồi!,kp_a2_004_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104302_v1,Tuần sau lớp mình sẽ bắt đầu học bài mới.,kp_a2_004_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104303_v1,Ca làm sắp kết thúc. Tôi đang dọn dẹp.,kp_a2_004_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104304_v1,Tuần sau tôi sẽ mua xe đạp.,kp_a2_004_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104305_v1,Sắp đến kỳ nghỉ rồi. Em sẽ làm gì?,dlg_a2_004_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104306_v1,Em sẽ về Campuchia hai tuần ạ.,dlg_a2_004_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104307_v1,Bao giờ em đi?,dlg_a2_004_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104308_v1,Thứ Bảy tuần sau em đi.,dlg_a2_004_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000530_v1,định,voc_000530,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000531_v1,kế hoạch,voc_000531,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000532_v1,chuẩn bị,voc_000532,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000533_v1,du lịch,voc_000533,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000534_v1,có lẽ,voc_000534,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000535_v1,chắc chắn,voc_000535,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104401_v1,Cuối tuần này tôi định đi du lịch Hạ Long.,kp_a2_005_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104402_v1,Mình định ôn bài với bạn vào chiều thứ Bảy.,kp_a2_005_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104403_v1,Có lẽ tháng sau tôi sẽ chuyển sang ca sáng.,kp_a2_005_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104404_v1,Con có kế hoạch gì cho kỳ nghỉ không?,dlg_a2_005_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104405_v1,Con định đi du lịch Huế với bạn ạ.,dlg_a2_005_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104406_v1,Con đã chuẩn bị gì chưa?,dlg_a2_005_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104407_v1,Con chuẩn bị xong rồi. Chắc chắn sẽ vui lắm ạ!,dlg_a2_005_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000536_v1,ước mơ,voc_000536,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000537_v1,mục tiêu,voc_000537,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000538_v1,trở thành,voc_000538,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000539_v1,để,voc_000539,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000540_v1,cố gắng,voc_000540,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000541_v1,giỏi,voc_000541,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000542_v1,tương lai,voc_000542,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104501_v1,Tôi học tiếng Việt để nói chuyện với bạn bè Việt Nam.,kp_a2_006_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104502_v1,Ước mơ của mình là trở thành bác sĩ.,kp_a2_006_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104503_v1,Mục tiêu năm nay của tôi là nói tiếng Việt giỏi.,kp_a2_006_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104504_v1,Ước mơ của em là gì?,dlg_a2_006_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104505_v1,Em muốn trở thành giáo viên dạy tiếng Việt ạ.,dlg_a2_006_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104506_v1,Ước mơ rất đẹp. Em cố gắng lên nhé!,dlg_a2_006_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104507_v1,"Vâng, em sẽ cố gắng học thật giỏi ạ.",dlg_a2_006_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000543_v1,môn học,voc_000543,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000544_v1,toán,voc_000544,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000545_v1,tiếng Anh,voc_000545,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000546_v1,lịch sử,voc_000546,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000547_v1,thể dục,voc_000547,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000548_v1,khó,voc_000548,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000549_v1,dễ,voc_000549,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000550_v1,khóa học,voc_000550,vocab,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104601_v1,"Tiếng Việt không khó lắm, nhưng thanh điệu hơi khó.",kp_a2_007_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104602_v1,"Mình thích môn thể dục, nhưng môn toán hơi khó.",kp_a2_007_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104603_v1,Tôi học khóa tiếng Việt vào tối thứ Ba.,kp_a2_007_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104604_v1,Môn này khó không? – Không khó lắm.,kp_a2_007_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104605_v1,Bạn thích môn gì nhất?,dlg_a2_007_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104606_v1,Mình thích môn toán. Còn bạn?,dlg_a2_007_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104607_v1,Mình thích lịch sử. Toán khó quá!,dlg_a2_007_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104608_v1,Không khó đâu. Mình sẽ giúp bạn.,dlg_a2_007_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000551_v1,bài kiểm tra,voc_000551,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000552_v1,kỳ thi,voc_000552,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000553_v1,điểm,voc_000553,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000554_v1,ôn thi,voc_000554,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000555_v1,thi đỗ,voc_000555,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000556_v1,thi trượt,voc_000556,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000557_v1,nộp,voc_000557,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104701_v1,"Tuần sau có kỳ thi, tôi phải ôn thi.",kp_a2_008_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104702_v1,"Bài kiểm tra toán, em được chín điểm.",kp_a2_008_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104703_v1,Tôi phải nộp giấy khám sức khỏe cho công ty.,kp_a2_008_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104704_v1,Bài kiểm tra hôm qua thế nào con?,dlg_a2_008_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104705_v1,Con được tám điểm ạ.,dlg_a2_008_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104706_v1,Giỏi quá! Bao giờ con thi cuối kỳ?,dlg_a2_008_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104707_v1,Tuần sau ạ. Con đang ôn thi.,dlg_a2_008_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000558_v1,hỏi,voc_000558,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000559_v1,trả lời,voc_000559,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000560_v1,giải thích,voc_000560,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000561_v1,giúp,voc_000561,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000562_v1,nhờ,voc_000562,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000563_v1,từ,voc_000563,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000564_v1,nghĩa là,voc_000564,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104801_v1,Từ này nghĩa là gì?,kp_a2_009_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104802_v1,"Cô ơi, cô giải thích lại giúp em được không ạ?",kp_a2_009_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104803_v1,"Anh ơi, anh đọc giúp em tờ giấy này được không?",kp_a2_009_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104804_v1,"Minh ơi, mình nhờ bạn một chút được không?",dlg_a2_009_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104805_v1,Được chứ. Có chuyện gì thế?,dlg_a2_009_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104806_v1,"Từ ""ôn thi"" nghĩa là gì?",dlg_a2_009_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104807_v1,Ôn thi là học lại bài trước kỳ thi.,dlg_a2_009_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104808_v1,"À, mình hiểu rồi. Cảm ơn bạn nhé!",dlg_a2_009_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000565_v1,đồng nghiệp,voc_000565,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000566_v1,trưởng phòng,voc_000566,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000567_v1,văn phòng,voc_000567,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000568_v1,nhà máy,voc_000568,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000569_v1,tăng ca,voc_000569,vocab,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000570_v1,lương,voc_000570,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000571_v1,bạn cùng lớp,voc_000571,vocab,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104901_v1,Tôi làm ở một nhà máy may.,kp_a2_010_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104902_v1,Bạn cùng lớp của mình rất thân thiện.,kp_a2_010_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104903_v1,Hôm nay tôi phải tăng ca đến tám giờ tối.,kp_a2_010_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104904_v1,Đồng nghiệp của tôi làm ở phòng bên cạnh.,kp_a2_010_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104905_v1,"Đây là Sokha, đồng nghiệp mới của chúng ta.",dlg_a2_010_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104906_v1,"Chào em! Chị là Hoa, chị làm ở phòng bên cạnh.",dlg_a2_010_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104907_v1,Em chào chị. Em rất vui được làm việc với chị.,dlg_a2_010_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_104908_v1,Có gì không hiểu thì em cứ hỏi chị nhé.,dlg_a2_010_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000572_v1,việc,voc_000572,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000573_v1,cần,voc_000573,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000574_v1,kịp,voc_000574,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000575_v1,muộn,voc_000575,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000576_v1,sớm,voc_000576,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000577_v1,sửa,voc_000577,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000578_v1,báo cáo,voc_000578,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105001_v1,"Xin lỗi, tôi đến muộn mười phút.",kp_a2_011_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105002_v1,Em phải nộp bài tập trước thứ Sáu.,kp_a2_011_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105003_v1,Chị cần báo cáo này trước năm giờ chiều.,kp_a2_011_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105004_v1,"Dara ơi, em sửa máy này giúp anh nhé.",dlg_a2_011_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105005_v1,Vâng ạ. Bao giờ anh cần ạ?,dlg_a2_011_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105006_v1,Trước ba giờ chiều nay. Em làm kịp không?,dlg_a2_011_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105007_v1,Kịp ạ. Em làm xong sẽ báo cáo anh.,dlg_a2_011_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000579_v1,tìm việc,voc_000579,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000580_v1,việc làm thêm,voc_000580,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000581_v1,phỏng vấn,voc_000581,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000582_v1,kinh nghiệm,voc_000582,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000583_v1,có thể,voc_000583,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000584_v1,thời gian,voc_000584,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000585_v1,hồ sơ,voc_000585,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105101_v1,Tôi đã từng làm phục vụ ở quán cà phê.,kp_a2_012_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105102_v1,Mình chưa bao giờ đi làm thêm.,kp_a2_012_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105103_v1,Ngày mai tôi đi phỏng vấn ở một công ty mới.,kp_a2_012_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105104_v1,Em đã từng làm việc này chưa?,dlg_a2_012_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105105_v1,"Dạ, em đã từng làm ở quán ăn được một năm ạ.",dlg_a2_012_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105106_v1,Em có thể làm vào thời gian nào?,dlg_a2_012_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105107_v1,Em có thể làm buổi tối và cuối tuần ạ.,dlg_a2_012_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000586_v1,ngân hàng,voc_000586,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000587_v1,tài khoản,voc_000587,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000588_v1,thẻ,voc_000588,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000589_v1,rút tiền,voc_000589,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000590_v1,gửi tiền,voc_000590,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000591_v1,máy rút tiền,voc_000591,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000592_v1,mật khẩu,voc_000592,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105201_v1,Tôi muốn mở tài khoản ngân hàng.,kp_a2_013_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105202_v1,Bố mẹ gửi tiền vào tài khoản cho mình mỗi tháng.,kp_a2_013_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105203_v1,Công ty trả lương vào tài khoản của tôi.,kp_a2_013_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105204_v1,Ngày mai tôi đến ngân hàng.,kp_a2_013_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105205_v1,Chào anh. Anh cần gì ạ?,dlg_a2_013_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105206_v1,Tôi muốn mở tài khoản và làm thẻ.,dlg_a2_013_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105207_v1,Anh cho em xem hộ chiếu nhé.,dlg_a2_013_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105208_v1,Đây ạ. Bao lâu thì có thẻ?,dlg_a2_013_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105209_v1,Khoảng một tuần anh ạ.,dlg_a2_013_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000593_v1,bưu điện,voc_000593,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000594_v1,bưu kiện,voc_000594,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000595_v1,thư,voc_000595,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000596_v1,địa chỉ,voc_000596,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000597_v1,người nhận,voc_000597,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000598_v1,cân,voc_000598,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000599_v1,phí,voc_000599,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105301_v1,Tôi muốn gửi bưu kiện này về Campuchia.,kp_a2_014_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105302_v1,Mình gửi thư cho cô giáo cũ.,kp_a2_014_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105303_v1,Chị viết địa chỉ người nhận ở đây nhé.,kp_a2_014_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105304_v1,"Chị ơi, em muốn gửi bưu kiện này về Phnôm Pênh.",dlg_a2_014_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105305_v1,Em để lên cân nhé. Hai cân rưỡi.,dlg_a2_014_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105306_v1,Phí gửi bao nhiêu ạ?,dlg_a2_014_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105307_v1,Ba trăm năm mươi nghìn. Khoảng năm ngày thì đến.,dlg_a2_014_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000600_v1,đặt hàng,voc_000600,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000601_v1,giao hàng,voc_000601,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000602_v1,người giao hàng,voc_000602,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000603_v1,đơn hàng,voc_000603,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000604_v1,nhận,voc_000604,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000605_v1,trên mạng,voc_000605,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105401_v1,Hôm qua tôi đặt hàng trên mạng.,kp_a2_015_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105402_v1,"Khi sách đến, mẹ nhận giúp con nhé.",kp_a2_015_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105403_v1,"Khi người giao hàng đến, anh ấy sẽ gọi cho tôi.",kp_a2_015_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105404_v1,"A lô, chị Vanna phải không ạ? Em giao hàng ạ.",dlg_a2_015_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105405_v1,Đúng rồi. Anh đến đâu rồi ạ?,dlg_a2_015_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105406_v1,Em ở trước cổng rồi ạ.,dlg_a2_015_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105407_v1,"Anh chờ một chút, em xuống nhận ngay.",dlg_a2_015_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000606_v1,mẫu đơn,voc_000606,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000607_v1,điền,voc_000607,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000608_v1,họ và tên,voc_000608,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000609_v1,ngày sinh,voc_000609,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000610_v1,quốc tịch,voc_000610,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000611_v1,nghề nghiệp,voc_000611,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000612_v1,chữ ký,voc_000612,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105501_v1,Quốc tịch của tôi là Campuchia.,kp_a2_016_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105502_v1,"Em điền họ và tên vào đây, rồi ký tên ở dưới.",kp_a2_016_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105503_v1,"Ở ô nghề nghiệp, tôi viết là công nhân.",kp_a2_016_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105504_v1,Nghề nghiệp của bạn là gì?,kp_a2_016_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105505_v1,Chị điền vào mẫu đơn này nhé.,dlg_a2_016_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105506_v1,"Dạ, chỗ này viết gì ạ?",dlg_a2_016_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105507_v1,Chỗ đó chị viết địa chỉ hiện tại.,dlg_a2_016_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105508_v1,Em viết xong rồi. Em ký ở đâu ạ?,dlg_a2_016_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105509_v1,Chị ký ở cuối trang nhé.,dlg_a2_016_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000613_v1,hộ chiếu,voc_000613,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000614_v1,thị thực,voc_000614,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000615_v1,hết hạn,voc_000615,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000616_v1,gia hạn,voc_000616,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000617_v1,ảnh thẻ,voc_000617,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000618_v1,bản sao,voc_000618,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000619_v1,mang theo,voc_000619,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105601_v1,Hộ chiếu của tôi sắp hết hạn.,kp_a2_017_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105602_v1,Em cần mang theo hộ chiếu và hai ảnh thẻ.,kp_a2_017_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105603_v1,Công ty giúp tôi gia hạn thị thực.,kp_a2_017_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105604_v1,"Chào chị, em muốn gia hạn thị thực ạ.",dlg_a2_017_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105605_v1,Em có mang theo hộ chiếu không?,dlg_a2_017_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105606_v1,Có ạ. Đây là hộ chiếu và bản sao.,dlg_a2_017_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105607_v1,Em cần thêm một ảnh thẻ nữa nhé.,dlg_a2_017_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000620_v1,thủ tục,voc_000620,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000621_v1,giấy tờ,voc_000621,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000622_v1,xếp hàng,voc_000622,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000623_v1,lấy số,voc_000623,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000624_v1,quầy,voc_000624,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000625_v1,đến lượt,voc_000625,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105701_v1,Làm thủ tục này cần những giấy tờ gì?,kp_a2_018_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105702_v1,Học sinh xếp hàng ở quầy để nộp học phí.,kp_a2_018_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105703_v1,"Anh lấy số rồi chờ ở đây, đến lượt thì lên quầy số ba.",kp_a2_018_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105704_v1,"Xin lỗi chị, nộp hồ sơ ở quầy nào ạ?",dlg_a2_018_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105705_v1,Em lấy số ở máy kia trước nhé.,dlg_a2_018_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105706_v1,Em lấy số rồi ạ. Số bốn mươi hai.,dlg_a2_018_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105707_v1,Em ngồi chờ. Đến lượt thì lên quầy số năm.,dlg_a2_018_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000626_v1,khách sạn,voc_000626,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000627_v1,đặt phòng,voc_000627,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000628_v1,phòng đơn,voc_000628,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000629_v1,phòng đôi,voc_000629,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000630_v1,đêm,voc_000630,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000631_v1,nhận phòng,voc_000631,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000632_v1,trả phòng,voc_000632,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105801_v1,Tôi muốn đặt một phòng đôi trong hai đêm.,kp_a2_019_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105802_v1,Cả lớp ở một khách sạn nhỏ gần biển.,kp_a2_019_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105803_v1,Công ty đã đặt phòng khách sạn cho tôi.,kp_a2_019_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105804_v1,Tôi ở khách sạn ba đêm.,kp_a2_019_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105805_v1,Khách sạn Hoa Sen xin nghe.,dlg_a2_019_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105806_v1,Tôi muốn đặt một phòng đơn từ thứ Sáu đến Chủ nhật.,dlg_a2_019_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105807_v1,"Vâng, hai đêm. Giá năm trăm nghìn một đêm ạ.",dlg_a2_019_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105808_v1,Mấy giờ tôi nhận phòng được?,dlg_a2_019_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105809_v1,Từ hai giờ chiều ạ.,dlg_a2_019_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000633_v1,vé,voc_000633,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000634_v1,tàu hỏa,voc_000634,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000635_v1,ga,voc_000635,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000636_v1,bến xe,voc_000636,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000637_v1,khứ hồi,voc_000637,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000638_v1,một chiều,voc_000638,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105901_v1,Cho tôi hai vé khứ hồi đi Huế.,kp_a2_020_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105902_v1,Bọn mình đi tàu hỏa vào Huế nhé.,kp_a2_020_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105903_v1,Tôi mua vé xe khách một chiều về quê.,kp_a2_020_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105904_v1,"Chị ơi, tàu đi Huế chạy lúc mấy giờ ạ?",dlg_a2_020_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105905_v1,Có chuyến bảy giờ tối và chuyến mười giờ tối.,dlg_a2_020_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105906_v1,Cho em một vé khứ hồi chuyến bảy giờ.,dlg_a2_020_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_105907_v1,Vé đây em. Em nhớ đến ga sớm nhé.,dlg_a2_020_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000639_v1,tham quan,voc_000639,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000640_v1,nổi tiếng,voc_000640,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000641_v1,phong cảnh,voc_000641,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000642_v1,biển,voc_000642,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000643_v1,núi,voc_000643,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000644_v1,chùa,voc_000644,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000645_v1,hướng dẫn viên,voc_000645,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106001_v1,Vịnh Hạ Long nổi tiếng về phong cảnh đẹp.,kp_a2_021_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106002_v1,Lớp mình đi tham quan Văn Miếu.,kp_a2_021_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106003_v1,"Cuối tuần, gia đình tôi đi chùa ở gần nhà.",kp_a2_021_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106004_v1,"Đây là Hồ Gươm, một nơi rất nổi tiếng ở Hà Nội.",dlg_a2_021_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106005_v1,Đẹp quá! Em chụp ảnh ở đây được không ạ?,dlg_a2_021_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106006_v1,Được chứ. Chúng ta nghỉ ở đây mười lăm phút.,dlg_a2_021_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106007_v1,Anh chụp giúp em một ảnh được không ạ?,dlg_a2_021_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000646_v1,hơn,voc_000646,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000647_v1,nhất,voc_000647,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000648_v1,giống,voc_000648,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000649_v1,khác,voc_000649,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000650_v1,cao,voc_000650,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000651_v1,thấp,voc_000651,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000652_v1,đông,voc_000652,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106101_v1,Hà Nội lạnh hơn Phnôm Pênh.,kp_a2_022_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106102_v1,Nam cao nhất lớp mình.,kp_a2_022_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106103_v1,Ca sáng đông người hơn ca chiều.,kp_a2_022_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106104_v1,Hôm nay nóng hơn hôm qua.,kp_a2_022_02,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106105_v1,"Hà Nội và Phnôm Pênh, chỗ nào nóng hơn?",dlg_a2_022_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106106_v1,Phnôm Pênh nóng hơn. Tháng Tư nóng nhất.,dlg_a2_022_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106107_v1,Còn đồ ăn thì sao? Có giống nhau không?,dlg_a2_022_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106108_v1,"Có món giống, có món khác. Món nào cũng ngon!",dlg_a2_022_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000653_v1,nghĩ,voc_000653,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000654_v1,ý kiến,voc_000654,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000655_v1,đồng ý,voc_000655,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000656_v1,theo tôi,voc_000656,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000657_v1,nên,voc_000657,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000658_v1,tại sao,voc_000658,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000659_v1,vì,voc_000659,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106201_v1,"Theo tôi, học tiếng Việt mỗi ngày một chút là tốt nhất.",kp_a2_023_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106202_v1,Tại sao bạn thích môn lịch sử? – Vì cô giáo dạy rất hay.,kp_a2_023_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106203_v1,Tôi đồng ý với ý kiến của anh.,kp_a2_023_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106204_v1,Cuối tuần lớp mình nên đi đâu? Các bạn nghĩ sao?,dlg_a2_023_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106205_v1,"Mình nghĩ là nên đi Văn Miếu, vì gần và đẹp.",dlg_a2_023_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106206_v1,Mình đồng ý. Đi xe buýt chỉ mất khoảng hai mươi phút.,dlg_a2_023_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106207_v1,"Được, vậy chúng ta đi Văn Miếu nhé!",dlg_a2_023_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000660_v1,cuộc sống,voc_000660,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000661_v1,lần đầu,voc_000661,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000662_v1,quen,voc_000662,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000663_v1,trước đây,voc_000663,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000664_v1,dần dần,voc_000664,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000665_v1,nhớ,voc_000665,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_000666_v1,thay đổi,voc_000666,vocab,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106301_v1,"Trước đây tôi không biết tiếng Việt, bây giờ tôi nói được một chút.",kp_a2_024_01,example,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106302_v1,"Lần đầu đến lớp, mình chưa quen ai.",kp_a2_024_01,example,student,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106303_v1,Dần dần tôi đã quen với công việc mới.,kp_a2_024_01,example,worker,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106304_v1,Bạn sống ở Việt Nam bao lâu rồi?,dlg_a2_024_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106305_v1,"Một năm rồi. Lần đầu đến đây, mình chưa quen gì cả.",dlg_a2_024_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106306_v1,Còn bây giờ thì sao?,dlg_a2_024_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106307_v1,"Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà.",dlg_a2_024_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06
+aud_vi_106308_v1,Cuối tuần sang nhà mình ăn cơm nhé!,dlg_a2_024_01,dialogue,all,approved,"AI reviewer (PO giao, 2026-12-06)",2026-12-06

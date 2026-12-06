@@ -1,0 +1,320 @@
+# EXTENDED · A2 Unit 8. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ duyệt.
+unit: unit_a2_08
+review: { vi: approved, km: draft_needs_native_review, safety_checked: false }
+
+lessons:
+  - lesson: les_a2_022
+    objectives_vi:
+      - "So sánh hai người, hai nơi, hai việc: hơn, nhất, giống, khác."
+      - "Nghe phân biệt ơ, ô, o."
+    objectives_km:
+      - "ប្រៀបធៀបមនុស្ស កន្លែង ឬរឿងពីរ៖ hơn, nhất, giống, khác។"
+      - "ស្ដាប់បែងចែក ơ, ô, o។"
+    knowledge_points:
+      - id: kp_a2_022_01
+        type: grammar
+        explanation_vi: "A + tính từ + hơn + B. A + tính từ + nhất. A và B giống nhau / khác nhau. Giống tiếng Khmer: từ so sánh đứng sau tính từ."
+        explanation_km: "A + គុណនាម + hơn + B = A …ជាង B។ A + គុណនាម + nhất = A …ជាងគេ។ A và B giống nhau / khác nhau = A និង B ដូចគ្នា / ខុសគ្នា។ ដូចភាសាខ្មែរ ពាក្យប្រៀបធៀបនៅក្រោយគុណនាម។"
+        variants:
+          - { context_track: all, example_vi: "Hà Nội lạnh hơn Phnôm Pênh.", example_km: "ហាណូយត្រជាក់ជាងភ្នំពេញ។", audio: aud_vi_106101_v1 }
+          - { context_track: student, example_vi: "Nam cao nhất lớp mình.", example_km: "ណាមខ្ពស់ជាងគេក្នុងថ្នាក់ខ្ញុំ។", audio: aud_vi_106102_v1 }
+          - { context_track: worker, example_vi: "Ca sáng đông người hơn ca chiều.", example_km: "វេនព្រឹកមានមនុស្សច្រើនជាងវេនរសៀល។", audio: aud_vi_106103_v1 }
+      - id: kp_a2_022_02
+        type: pronunciation
+        explanation_vi: "Nghe ba nguyên âm: ơ (hơn), ô (hôm), o (họ). ơ giống អឺ Khmer."
+        explanation_km: "ស្ដាប់ស្រៈបី៖ ơ (hơn), ô (hôm), o (họ)។ ơ អានប្រហែល អឺ ខ្មែរ។"
+        variants:
+          - { context_track: all, example_vi: "Hôm nay nóng hơn hôm qua.", example_km: "ថ្ងៃនេះក្ដៅជាងម្សិលមិញ។", audio: aud_vi_106104_v1 }
+    dialogues:
+      - id: dlg_a2_022_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Chị Hoa", text_vi: "Hà Nội và Phnôm Pênh, chỗ nào nóng hơn?", text_km: "ហាណូយ និងភ្នំពេញ កន្លែងណាក្ដៅជាង?", audio: aud_vi_106105_v1 }
+          - { speaker: "Dara", text_vi: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất.", text_km: "ភ្នំពេញក្ដៅជាង។ ខែមេសាក្ដៅជាងគេ។", audio: aud_vi_106106_v1 }
+          - { speaker: "Chị Hoa", text_vi: "Còn đồ ăn thì sao? Có giống nhau không?", text_km: "ចុះម្ហូបវិញ? ដូចគ្នាទេ?", audio: aud_vi_106107_v1 }
+          - { speaker: "Dara", text_vi: "Có món giống, có món khác. Món nào cũng ngon!", text_km: "មានម្ហូបខ្លះដូចគ្នា ខ្លះខុសគ្នា។ ម្ហូបណាក៏ឆ្ងាញ់ដែរ!", audio: aud_vi_106108_v1 }
+    questions:
+      - id: q_a2_022_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "hơn", right: "ជាង" }
+          - { left: "nhất", right: "ជាងគេ / បំផុត" }
+          - { left: "giống", right: "ដូច" }
+          - { left: "khác", right: "ផ្សេង / ខុស" }
+        explanation_km: "hơn = ជាង, nhất = ជាងគេ / បំផុត, giống = ដូច, khác = ផ្សេង / ខុស។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_022_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000651_v1
+        options: [ { id: a, text: "ជាង" }, { id: b, text: "ទាប" }, { id: c, text: "ជាងគេ / បំផុត" } ]
+        answer: [b]
+        explanation_km: "\"thấp\" = ទាប។"
+        explanation_vi: "Ôn lại từ \"thấp\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_022_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Hôm nay nóng ____ hôm qua."
+        answer: "hơn"
+        explanation_km: "A + គុណនាម + hơn + B = …ជាង។"
+        explanation_vi: "So sánh hơn: A + tính từ + hơn + B."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_022_04
+        type: mcq
+        prompt_km: "\"Nam cao nhất lớp.\" មានន័យថា៖"
+        options: [ { id: a, text: "ណាមខ្ពស់ជាងគេក្នុងថ្នាក់។" }, { id: b, text: "ណាមទាបជាងគេក្នុងថ្នាក់។" }, { id: c, text: "ណាមខ្ពស់ជាងខ្ញុំ។" } ]
+        answer: [a]
+        explanation_km: "nhất = ជាងគេ។"
+        explanation_vi: "Nhất = hơn tất cả."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_022_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ភ្នំពេញក្ដៅជាង។ ខែមេសាក្ដៅជាងគេ។"
+        audio: aud_vi_106106_v1
+        tokens: ["Pênh", "hơn.", "nóng", "nhất.", "Tư", "Phnôm", "Tháng", "nóng"]
+        answer: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất."
+        explanation_km: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất. = ភ្នំពេញក្ដៅជាង។ ខែមេសាក្ដៅជាងគេ។"
+        explanation_vi: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_023
+    objectives_vi:
+      - "Nói ý kiến, hỏi và nói lý do: tại sao, vì."
+      - "Đồng ý và không đồng ý lịch sự."
+    objectives_km:
+      - "បញ្ចេញមតិ សួរ និងប្រាប់មូលហេតុ៖ tại sao (ហេតុអ្វី), vì (ព្រោះ)។"
+      - "យល់ស្រប និងមិនយល់ស្របដោយគួរសម។"
+    knowledge_points:
+      - id: kp_a2_023_01
+        type: grammar
+        explanation_vi: "Nói ý kiến: Tôi nghĩ là … / Theo tôi, … Hỏi lý do: Tại sao? – Vì … Không đồng ý lịch sự: Tôi nghĩ hơi khác một chút."
+        explanation_km: "បញ្ចេញមតិ៖ Tôi nghĩ là … (ខ្ញុំគិតថា…) / Theo tôi, … (តាមគំនិតខ្ញុំ…)។ សួរមូលហេតុ៖ Tại sao? (ហេតុអ្វី?) – Vì … (ព្រោះ…)។ មិនយល់ស្របដោយគួរសម៖ Tôi nghĩ hơi khác một chút (ខ្ញុំគិតខុសបន្តិច)។"
+        variants:
+          - { context_track: all, example_vi: "Theo tôi, học tiếng Việt mỗi ngày một chút là tốt nhất.", example_km: "តាមគំនិតខ្ញុំ រៀនភាសាវៀតណាមបន្តិចរៀងរាល់ថ្ងៃគឺល្អបំផុត។", audio: aud_vi_106201_v1 }
+          - { context_track: student, example_vi: "Tại sao bạn thích môn lịch sử? – Vì cô giáo dạy rất hay.", example_km: "ហេតុអ្វីអ្នកចូលចិត្តប្រវត្តិវិទ្យា? – ព្រោះអ្នកគ្រូបង្រៀនល្អណាស់។", audio: aud_vi_106202_v1 }
+          - { context_track: worker, example_vi: "Tôi đồng ý với ý kiến của anh.", example_km: "ខ្ញុំយល់ស្របនឹងមតិរបស់បង។", audio: aud_vi_106203_v1 }
+    dialogues:
+      - id: dlg_a2_023_01
+        scenario: school
+        context_track: all
+        lines:
+          - { speaker: "Minh", text_vi: "Cuối tuần lớp mình nên đi đâu? Các bạn nghĩ sao?", text_km: "ចុងសប្ដាហ៍ថ្នាក់យើងគួរទៅណា? អ្នកទាំងអស់គ្នាគិតយ៉ាងម៉េច?", audio: aud_vi_106204_v1 }
+          - { speaker: "Sokha", text_vi: "Mình nghĩ là nên đi Văn Miếu, vì gần và đẹp.", text_km: "ខ្ញុំគិតថាគួរទៅ Văn Miếu ព្រោះជិត ហើយស្អាត។", audio: aud_vi_106205_v1 }
+          - { speaker: "Lan", text_vi: "Mình đồng ý. Đi xe buýt chỉ mất khoảng hai mươi phút.", text_km: "ខ្ញុំយល់ស្រប។ ជិះឡានក្រុងប្រហែលតែម្ភៃនាទីប៉ុណ្ណោះ។", audio: aud_vi_106206_v1 }
+          - { speaker: "Minh", text_vi: "Được, vậy chúng ta đi Văn Miếu nhé!", text_km: "បាន ចឹងយើងទៅ Văn Miếu ណា!", audio: aud_vi_106207_v1 }
+    questions:
+      - id: q_a2_023_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "nghĩ", right: "គិត" }
+          - { left: "ý kiến", right: "មតិ / យោបល់" }
+          - { left: "đồng ý", right: "យល់ស្រប / យល់ព្រម" }
+          - { left: "theo tôi", right: "តាមគំនិតខ្ញុំ" }
+        explanation_km: "nghĩ = គិត, ý kiến = មតិ / យោបល់, đồng ý = យល់ស្រប / យល់ព្រម, theo tôi = តាមគំនិតខ្ញុំ។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_023_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000654_v1
+        options: [ { id: a, text: "យល់ស្រប / យល់ព្រម" }, { id: b, text: "មតិ / យោបល់" }, { id: c, text: "គិត" } ]
+        answer: [b]
+        explanation_km: "\"ý kiến\" = មតិ / យោបល់។"
+        explanation_vi: "Ôn lại từ \"ý kiến\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_023_03
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Tại sao bạn thích Hà Nội? – ____ Hà Nội có nhiều món ngon."
+        answer: "Vì"
+        explanation_km: "Tại sao? (ហេតុអ្វី?) – Vì … (ព្រោះ…)។"
+        explanation_vi: "Trả lời \"tại sao\" bằng \"vì\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_023_04
+        type: mcq
+        prompt_km: "ពាក្យណាមានន័យថា \"យល់ស្រប\"?"
+        options: [ { id: a, text: "đồng ý" }, { id: b, text: "theo tôi" }, { id: c, text: "ý kiến" } ]
+        answer: [a]
+        explanation_km: "đồng ý = យល់ស្រប។"
+        explanation_vi: "Đồng ý = nghĩ giống người kia."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_023_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ខ្ញុំគិតថាគួរទៅ Văn Miếu ព្រោះជិត ហើយស្អាត។"
+        audio: aud_vi_106205_v1
+        tokens: ["Miếu,", "nên", "vì", "đi", "Mình", "là", "đẹp.", "gần", "nghĩ", "và", "Văn"]
+        answer: "Mình nghĩ là nên đi Văn Miếu, vì gần và đẹp."
+        explanation_km: "Mình nghĩ là nên đi Văn Miếu, vì gần và đẹp. = ខ្ញុំគិតថាគួរទៅ Văn Miếu ព្រោះជិត ហើយស្អាត។"
+        explanation_vi: "Mình nghĩ là nên đi Văn Miếu, vì gần và đẹp."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_024
+    objectives_vi:
+      - "Kể trước đây và bây giờ, những điều đã thay đổi."
+      - "Ôn đã, chưa, rồi, sẽ, so sánh (cả cấp A2)."
+    objectives_km:
+      - "និទានពីមុន និងឥឡូវ និងរឿងដែលបានផ្លាស់ប្ដូរ។"
+      - "រំលឹក đã, chưa, rồi, sẽ និងការប្រៀបធៀប (កម្រិត A2 ទាំងមូល)។"
+    knowledge_points:
+      - id: kp_a2_024_01
+        type: grammar
+        explanation_vi: "Trước đây …, bây giờ … : so sánh xưa và nay. Chưa quen / đã quen với … Vẫn + động từ: chưa thay đổi."
+        explanation_km: "Trước đây … (ពីមុន), bây giờ … (ឥឡូវ)៖ ប្រៀបធៀបពីមុន និងឥឡូវ។ Chưa quen / đã quen với … = មិនទាន់ស៊ាំ / ស៊ាំហើយនឹង…។ Vẫn + កិរិយាសព្ទ = នៅតែ…។"
+        variants:
+          - { context_track: all, example_vi: "Trước đây tôi không biết tiếng Việt, bây giờ tôi nói được một chút.", example_km: "ពីមុនខ្ញុំមិនចេះភាសាវៀតណាមទេ ឥឡូវខ្ញុំនិយាយបានបន្តិច។", audio: aud_vi_106301_v1 }
+          - { context_track: student, example_vi: "Lần đầu đến lớp, mình chưa quen ai.", example_km: "លើកដំបូងមកថ្នាក់ ខ្ញុំមិនទាន់ស្គាល់អ្នកណាទេ។", audio: aud_vi_106302_v1 }
+          - { context_track: worker, example_vi: "Dần dần tôi đã quen với công việc mới.", example_km: "បន្តិចម្ដងៗ ខ្ញុំបានស៊ាំនឹងការងារថ្មីហើយ។", audio: aud_vi_106303_v1 }
+    dialogues:
+      - id: dlg_a2_024_01
+        scenario: family
+        context_track: all
+        lines:
+          - { speaker: "Lan", text_vi: "Bạn sống ở Việt Nam bao lâu rồi?", text_km: "អ្នករស់នៅវៀតណាមយូរប៉ុណ្ណាហើយ?", audio: aud_vi_106304_v1 }
+          - { speaker: "Vanna", text_vi: "Một năm rồi. Lần đầu đến đây, mình chưa quen gì cả.", text_km: "មួយឆ្នាំហើយ។ លើកដំបូងមកដល់ទីនេះ ខ្ញុំមិនទាន់ស៊ាំអ្វីសោះ។", audio: aud_vi_106305_v1 }
+          - { speaker: "Lan", text_vi: "Còn bây giờ thì sao?", text_km: "ចុះឥឡូវវិញ?", audio: aud_vi_106306_v1 }
+          - { speaker: "Vanna", text_vi: "Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà.", text_km: "ឥឡូវខ្ញុំស៊ាំហើយ ប៉ុន្តែខ្ញុំនៅតែនឹកផ្ទះ។", audio: aud_vi_106307_v1 }
+          - { speaker: "Lan", text_vi: "Cuối tuần sang nhà mình ăn cơm nhé!", text_km: "ចុងសប្ដាហ៍មកញ៉ាំបាយនៅផ្ទះខ្ញុំណា!", audio: aud_vi_106308_v1 }
+    questions:
+      - id: q_a2_024_01
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "cuộc sống", right: "ជីវិត / ការរស់នៅ" }
+          - { left: "lần đầu", right: "លើកដំបូង" }
+          - { left: "quen", right: "ស៊ាំ / ស្គាល់" }
+          - { left: "trước đây", right: "ពីមុន" }
+        explanation_km: "cuộc sống = ជីវិត / ការរស់នៅ, lần đầu = លើកដំបូង, quen = ស៊ាំ / ស្គាល់, trước đây = ពីមុន។"
+        explanation_vi: "Ôn lại từ của bài."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_024_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសន័យដែលត្រូវ"
+        audio: aud_vi_000660_v1
+        options: [ { id: a, text: "ស៊ាំ / ស្គាល់" }, { id: b, text: "លើកដំបូង" }, { id: c, text: "ជីវិត / ការរស់នៅ" } ]
+        answer: [c]
+        explanation_km: "\"cuộc sống\" = ជីវិត / ការរស់នៅ។"
+        explanation_vi: "Ôn lại từ \"cuộc sống\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_024_03
+        type: mcq
+        prompt_km: "\"Mình vẫn nhớ nhà.\" មានន័យថា៖"
+        options: [ { id: a, text: "ខ្ញុំទៅផ្ទះហើយ។" }, { id: b, text: "ខ្ញុំចាំផ្លូវទៅផ្ទះ។" }, { id: c, text: "ខ្ញុំនៅតែនឹកផ្ទះ។" } ]
+        answer: [c]
+        explanation_km: "vẫn = នៅតែ, nhớ nhà = នឹកផ្ទះ។"
+        explanation_vi: "Vẫn nhớ nhà = chưa hết nhớ."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_024_04
+        type: fill_blank
+        prompt_km: "បំពេញពាក្យដែលខ្វះ"
+        prompt_vi: "Trước đây tôi chưa quen, bây giờ tôi quen ____."
+        answer: "rồi"
+        explanation_km: "\"rồi\" នៅចុងប្រយោគ = …ហើយ។"
+        explanation_vi: "\"rồi\" = đã xong, đã thay đổi."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_024_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ឥឡូវខ្ញុំស៊ាំហើយ ប៉ុន្តែខ្ញុំនៅតែនឹកផ្ទះ។"
+        audio: aud_vi_106307_v1
+        tokens: ["nhà.", "vẫn", "rồi,", "giờ", "nhớ", "mình", "quen", "mình", "Bây", "nhưng"]
+        answer: "Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà."
+        explanation_km: "Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà. = ឥឡូវខ្ញុំស៊ាំហើយ ប៉ុន្តែខ្ញុំនៅតែនឹកផ្ទះ។"
+        explanation_vi: "Bây giờ mình quen rồi, nhưng mình vẫn nhớ nhà."
+        context_track: all
+        difficulty: 2
+
+  - lesson: les_a2_032
+    objectives_vi:
+      - "Ôn lại từ và câu của cả unit."
+      - "Nghe, nhận ra và dùng lại mà không cần xem bài."
+    objectives_km:
+      - "រំលឹកពាក្យ និងប្រយោគនៃជំពូកទាំងមូល។"
+      - "ស្ដាប់ ស្គាល់ និងប្រើឡើងវិញ ដោយមិនបាច់មើលមេរៀន។"
+    knowledge_points:
+      - id: kp_a2_032_01
+        type: grammar
+        explanation_vi: "Bài ôn của unit \"So sánh và nêu ý kiến\": So sánh, Nêu ý kiến, Cuộc sống ở Việt Nam. Bấm Play để nghe lại, nói to theo, rồi làm bài. Sai câu nào thì quay lại bài đó."
+        explanation_km: "មេរៀនរំលឹកនៃជំពូក \"ការប្រៀបធៀប និងការបញ្ចេញមតិ\"៖ ការប្រៀបធៀប, បញ្ចេញមតិ, ជីវិតនៅវៀតណាម។ ចុចប៊ូតុងចាក់ ដើម្បីស្ដាប់ម្ដងទៀត និយាយតាមឱ្យឮៗ រួចធ្វើលំហាត់។ ខុសត្រង់ណា ត្រឡប់ទៅមើលមេរៀននោះវិញ។"
+        variants:
+          - { context_track: all, example_vi: "Cuối tuần lớp mình nên đi đâu? Các bạn nghĩ sao?", example_km: "ចុងសប្ដាហ៍ថ្នាក់យើងគួរទៅណា? អ្នកទាំងអស់គ្នាគិតយ៉ាងម៉េច?", audio: aud_vi_106204_v1 }
+    dialogues: []
+    questions:
+      - id: q_a2_032_01
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000646_v1
+        options: [ { id: a, text: "nghĩ" }, { id: b, text: "cuộc sống" }, { id: c, text: "hơn" } ]
+        answer: [c]
+        explanation_km: "\"hơn\" = ជាង។"
+        explanation_vi: "Ôn lại từ \"hơn\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_032_02
+        type: listen_choose
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយជ្រើសរើសពាក្យដែលអ្នកឮ"
+        audio: aud_vi_000653_v1
+        options: [ { id: a, text: "nghĩ" }, { id: b, text: "vì" }, { id: c, text: "đông" } ]
+        answer: [a]
+        explanation_km: "\"nghĩ\" = គិត។"
+        explanation_vi: "Ôn lại từ \"nghĩ\"."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_032_03
+        type: mcq
+        prompt_km: "តើ \"cuộc sống\" មានន័យថាអ្វី?"
+        options: [ { id: a, text: "ព្រោះ" }, { id: b, text: "មនុស្សច្រើន / កកកុញ" }, { id: c, text: "ជីវិត / ការរស់នៅ" } ]
+        answer: [c]
+        explanation_km: "\"cuộc sống\" = ជីវិត / ការរស់នៅ។"
+        explanation_vi: "Ôn lại từ \"cuộc sống\"."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_032_04
+        type: match
+        prompt_km: "ផ្គូផ្គងពាក្យ និងន័យ"
+        pairs:
+          - { left: "vì", right: "ព្រោះ" }
+          - { left: "thay đổi", right: "ផ្លាស់ប្ដូរ" }
+          - { left: "thấp", right: "ទាប" }
+          - { left: "tại sao", right: "ហេតុអ្វី" }
+        explanation_km: "vì = ព្រោះ, thay đổi = ផ្លាស់ប្ដូរ, thấp = ទាប, tại sao = ហេតុអ្វី។"
+        explanation_vi: "Ôn lại từ của unit."
+        context_track: all
+        difficulty: 1
+      - id: q_a2_032_05
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ ភ្នំពេញក្ដៅជាង។ ខែមេសាក្ដៅជាងគេ។"
+        audio: aud_vi_106106_v1
+        tokens: ["hơn.", "Pênh", "Tháng", "nhất.", "nóng", "Tư", "nóng", "Phnôm"]
+        answer: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất."
+        explanation_km: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất. = ភ្នំពេញក្ដៅជាង។ ខែមេសាក្ដៅជាងគេ។"
+        explanation_vi: "Phnôm Pênh nóng hơn. Tháng Tư nóng nhất."
+        context_track: all
+        difficulty: 2
+      - id: q_a2_032_06
+        type: order_words
+        prompt_km: "ចុចប៊ូតុងចាក់ ស្ដាប់ ហើយរៀបពាក្យឱ្យត្រូវ៖ អ្នករស់នៅវៀតណាមយូរប៉ុណ្ណាហើយ?"
+        audio: aud_vi_106304_v1
+        tokens: ["bao", "sống", "Nam", "Việt", "Bạn", "lâu", "rồi?", "ở"]
+        answer: "Bạn sống ở Việt Nam bao lâu rồi?"
+        explanation_km: "Bạn sống ở Việt Nam bao lâu rồi? = អ្នករស់នៅវៀតណាមយូរប៉ុណ្ណាហើយ?"
+        explanation_vi: "Bạn sống ở Việt Nam bao lâu rồi?"
+        context_track: all
+        difficulty: 2

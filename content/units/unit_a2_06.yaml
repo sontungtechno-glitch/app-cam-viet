@@ -1,0 +1,72 @@
+# A2 · Unit 6 – Giấy tờ và thủ tục. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_06.yaml
+unit:
+  id: unit_a2_06
+  level: lvl_a2
+  title_km: "ឯកសារ និងនីតិវិធី"
+  title_vi: "Giấy tờ và thủ tục"
+  order: 6
+  topics: [service, documents]
+
+lessons:
+  - id: les_a2_016
+    order: 1
+    title_km: "បំពេញព័ត៌មាន"
+    title_vi: "Điền thông tin"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000606, voc_000607, voc_000608, voc_000609, voc_000610, voc_000611, voc_000612]
+
+  - id: les_a2_017
+    order: 2
+    title_km: "លិខិតឆ្លងដែន និងទិដ្ឋាការ"
+    title_vi: "Hộ chiếu và thị thực"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000613, voc_000614, voc_000615, voc_000616, voc_000617, voc_000618, voc_000619]
+
+  - id: les_a2_018
+    order: 3
+    title_km: "តម្រង់ជួរ និងសួរនីតិវិធី"
+    title_vi: "Xếp hàng và hỏi thủ tục"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000620, voc_000621, voc_000622, voc_000623, voc_000624, voc_000625]
+
+  - id: les_a2_030
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000606, voc_000613, voc_000620, voc_000612, voc_000619, voc_000625, voc_000611, voc_000618]
+
+vocab:
+  - { id: voc_000606, word_vi: "mẫu đơn", meaning_km: "ទម្រង់បែបបទ / ពាក្យស្នើសុំ", pos: noun, audio: aud_vi_000606_v1, review_status: reviewed_vi }
+  - { id: voc_000607, word_vi: "điền", meaning_km: "បំពេញ", pos: verb, audio: aud_vi_000607_v1, review_status: reviewed_vi }
+  - { id: voc_000608, word_vi: "họ và tên", meaning_km: "គោត្តនាម និងនាម", pos: noun, note: "សរសេរនាមត្រកូលមុន នាមខ្លួនក្រោយ ដូចខ្មែរ។", audio: aud_vi_000608_v1, review_status: reviewed_vi }
+  - { id: voc_000609, word_vi: "ngày sinh", meaning_km: "ថ្ងៃខែឆ្នាំកំណើត", pos: noun, note: "សរសេរ ថ្ងៃ/ខែ/ឆ្នាំ ឧ. ១៥/០៨/២០០៥។", audio: aud_vi_000609_v1, review_status: reviewed_vi }
+  - { id: voc_000610, word_vi: "quốc tịch", meaning_km: "សញ្ជាតិ", pos: noun, audio: aud_vi_000610_v1, review_status: reviewed_vi }
+  - { id: voc_000611, word_vi: "nghề nghiệp", meaning_km: "មុខរបរ", pos: noun, audio: aud_vi_000611_v1, review_status: reviewed_vi }
+  - { id: voc_000612, word_vi: "chữ ký", meaning_km: "ហត្ថលេខា", pos: noun, note: "ký tên = ចុះហត្ថលេខា។", audio: aud_vi_000612_v1, review_status: reviewed_vi }
+  - { id: voc_000613, word_vi: "hộ chiếu", meaning_km: "លិខិតឆ្លងដែន", pos: noun, audio: aud_vi_000613_v1, review_status: reviewed_vi }
+  - { id: voc_000614, word_vi: "thị thực", meaning_km: "ទិដ្ឋាការ", pos: noun, note: "ជនជាតិវៀតណាមក៏និយាយ \"visa\" ដែរ។", audio: aud_vi_000614_v1, review_status: reviewed_vi }
+  - { id: voc_000615, word_vi: "hết hạn", meaning_km: "ផុតកំណត់", pos: verb, audio: aud_vi_000615_v1, review_status: reviewed_vi }
+  - { id: voc_000616, word_vi: "gia hạn", meaning_km: "បន្តសុពលភាព", pos: verb, audio: aud_vi_000616_v1, review_status: reviewed_vi }
+  - { id: voc_000617, word_vi: "ảnh thẻ", meaning_km: "រូបថតកាត (រូបថតតូចសម្រាប់ឯកសារ)", pos: noun, audio: aud_vi_000617_v1, review_status: reviewed_vi }
+  - { id: voc_000618, word_vi: "bản sao", meaning_km: "ច្បាប់ចម្លង", pos: noun, audio: aud_vi_000618_v1, review_status: reviewed_vi }
+  - { id: voc_000619, word_vi: "mang theo", meaning_km: "យកមកជាមួយ / យកតាមខ្លួន", pos: verb, audio: aud_vi_000619_v1, review_status: reviewed_vi }
+  - { id: voc_000620, word_vi: "thủ tục", meaning_km: "នីតិវិធី", pos: noun, audio: aud_vi_000620_v1, review_status: reviewed_vi }
+  - { id: voc_000621, word_vi: "giấy tờ", meaning_km: "ឯកសារ / លិខិត", pos: noun, audio: aud_vi_000621_v1, review_status: reviewed_vi }
+  - { id: voc_000622, word_vi: "xếp hàng", meaning_km: "តម្រង់ជួរ", pos: verb, audio: aud_vi_000622_v1, review_status: reviewed_vi }
+  - { id: voc_000623, word_vi: "lấy số", meaning_km: "យកលេខរៀង", pos: verb, audio: aud_vi_000623_v1, review_status: reviewed_vi }
+  - { id: voc_000624, word_vi: "quầy", meaning_km: "បញ្ជរ", pos: noun, audio: aud_vi_000624_v1, review_status: reviewed_vi }
+  - { id: voc_000625, word_vi: "đến lượt", meaning_km: "ដល់វេន", pos: verb, audio: aud_vi_000625_v1, review_status: reviewed_vi }

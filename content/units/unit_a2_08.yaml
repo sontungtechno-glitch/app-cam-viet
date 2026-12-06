@@ -1,0 +1,73 @@
+# A2 · Unit 8 – So sánh và nêu ý kiến. Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ người bản ngữ (T2-02).
+# Nội dung mở rộng: extended/unit_a2_08.yaml
+unit:
+  id: unit_a2_08
+  level: lvl_a2
+  title_km: "ការប្រៀបធៀប និងការបញ្ចេញមតិ"
+  title_vi: "So sánh và nêu ý kiến"
+  order: 8
+  topics: [opinion, review]
+
+lessons:
+  - id: les_a2_022
+    order: 1
+    title_km: "ការប្រៀបធៀប"
+    title_vi: "So sánh"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000646, voc_000647, voc_000648, voc_000649, voc_000650, voc_000651, voc_000652]
+
+  - id: les_a2_023
+    order: 2
+    title_km: "បញ្ចេញមតិ"
+    title_vi: "Nêu ý kiến"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000653, voc_000654, voc_000655, voc_000656, voc_000657, voc_000658, voc_000659]
+
+  - id: les_a2_024
+    order: 3
+    title_km: "ជីវិតនៅវៀតណាម"
+    title_vi: "Cuộc sống ở Việt Nam"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000660, voc_000661, voc_000662, voc_000663, voc_000664, voc_000665, voc_000666]
+
+  - id: les_a2_032
+    order: 4
+    title_km: "រំលឹកមេរៀន"
+    title_vi: "Ôn tập"
+    context_track: all
+    review_status: reviewed_vi
+    safety_checked: false
+    content_version: 1
+    vocab: [voc_000646, voc_000653, voc_000660, voc_000652, voc_000659, voc_000666, voc_000651, voc_000658]
+
+vocab:
+  - { id: voc_000646, word_vi: "hơn", meaning_km: "ជាង", pos: adverb, audio: aud_vi_000646_v1, review_status: reviewed_vi }
+  - { id: voc_000647, word_vi: "nhất", meaning_km: "ជាងគេ / បំផុត", pos: adverb, audio: aud_vi_000647_v1, review_status: reviewed_vi }
+  - { id: voc_000648, word_vi: "giống", meaning_km: "ដូច", pos: adjective, note: "giống nhau = ដូចគ្នា។", audio: aud_vi_000648_v1, review_status: reviewed_vi }
+  - { id: voc_000649, word_vi: "khác", meaning_km: "ផ្សេង / ខុស", pos: adjective, note: "khác nhau = ខុសគ្នា។", audio: aud_vi_000649_v1, review_status: reviewed_vi }
+  - { id: voc_000650, word_vi: "cao", meaning_km: "ខ្ពស់", pos: adjective, audio: aud_vi_000650_v1, review_status: reviewed_vi }
+  - { id: voc_000651, word_vi: "thấp", meaning_km: "ទាប", pos: adjective, audio: aud_vi_000651_v1, review_status: reviewed_vi }
+  - { id: voc_000652, word_vi: "đông", meaning_km: "មនុស្សច្រើន / កកកុញ", pos: adjective, audio: aud_vi_000652_v1, review_status: reviewed_vi }
+  - { id: voc_000653, word_vi: "nghĩ", meaning_km: "គិត", pos: verb, audio: aud_vi_000653_v1, review_status: reviewed_vi }
+  - { id: voc_000654, word_vi: "ý kiến", meaning_km: "មតិ / យោបល់", pos: noun, audio: aud_vi_000654_v1, review_status: reviewed_vi }
+  - { id: voc_000655, word_vi: "đồng ý", meaning_km: "យល់ស្រប / យល់ព្រម", pos: verb, audio: aud_vi_000655_v1, review_status: reviewed_vi }
+  - { id: voc_000656, word_vi: "theo tôi", meaning_km: "តាមគំនិតខ្ញុំ", pos: phrase, audio: aud_vi_000656_v1, review_status: reviewed_vi }
+  - { id: voc_000657, word_vi: "nên", meaning_km: "គួរ", pos: verb, audio: aud_vi_000657_v1, review_status: reviewed_vi }
+  - { id: voc_000658, word_vi: "tại sao", meaning_km: "ហេតុអ្វី", pos: question, audio: aud_vi_000658_v1, review_status: reviewed_vi }
+  - { id: voc_000659, word_vi: "vì", meaning_km: "ព្រោះ", pos: conjunction, audio: aud_vi_000659_v1, review_status: reviewed_vi }
+  - { id: voc_000660, word_vi: "cuộc sống", meaning_km: "ជីវិត / ការរស់នៅ", pos: noun, audio: aud_vi_000660_v1, review_status: reviewed_vi }
+  - { id: voc_000661, word_vi: "lần đầu", meaning_km: "លើកដំបូង", pos: noun, audio: aud_vi_000661_v1, review_status: reviewed_vi }
+  - { id: voc_000662, word_vi: "quen", meaning_km: "ស៊ាំ / ស្គាល់", pos: verb, note: "quen với … = ស៊ាំនឹង…; quen ai = ស្គាល់អ្នកណា។", audio: aud_vi_000662_v1, review_status: reviewed_vi }
+  - { id: voc_000663, word_vi: "trước đây", meaning_km: "ពីមុន", pos: adverb, audio: aud_vi_000663_v1, review_status: reviewed_vi }
+  - { id: voc_000664, word_vi: "dần dần", meaning_km: "បន្តិចម្ដងៗ", pos: adverb, audio: aud_vi_000664_v1, review_status: reviewed_vi }
+  - { id: voc_000665, word_vi: "nhớ", meaning_km: "នឹក / ចាំ", pos: verb, note: "nhớ nhà = នឹកផ្ទះ; nhớ từ mới = ចាំពាក្យថ្មី។", audio: aud_vi_000665_v1, review_status: reviewed_vi }
+  - { id: voc_000666, word_vi: "thay đổi", meaning_km: "ផ្លាស់ប្ដូរ", pos: verb, audio: aud_vi_000666_v1, review_status: reviewed_vi }
