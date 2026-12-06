@@ -41,6 +41,8 @@ enum class Badge(
         { if ("lvl_a0" in it.levelsDone) 1 else 0 }),
     LEVEL_A1("level_a1", "Về đích A1", "ដល់ទីបញ្ចប់ A1", "Học xong mọi bài A1", "រៀនចប់គ្រប់មេរៀន A1", 0, "trophy",
         { if ("lvl_a1" in it.levelsDone) 1 else 0 }),
+    LEVEL_A2("level_a2", "Về đích A2", "ដល់ទីបញ្ចប់ A2", "Học xong mọi bài A2", "រៀនចប់គ្រប់មេរៀន A2", 0, "trophy",
+        { if ("lvl_a2" in it.levelsDone) 1 else 0 }),
     WORDS_30("words_30", "30 từ đầu tiên", "ពាក្យ ៣០ ដំបូង", "Biết 30 từ", "ស្គាល់ ៣០ ពាក្យ", 30, "notebook", { it.learnedWords }),
     WORDS_80("words_80", "Kho từ vựng", "ឃ្លាំងពាក្យ", "Biết 80 từ", "ស្គាល់ ៨០ ពាក្យ", 80, "notebook", { it.learnedWords }),
     STREAK_3("streak_3", "Lửa 3 ngày", "ភ្លើង ៣ ថ្ងៃ", "Học 3 ngày liền", "រៀន ៣ ថ្ងៃជាប់គ្នា", 3, "flame", { it.streakDays }),

@@ -58,5 +58,6 @@ internal fun rememberCultureNotes(): List<CultureNote> {
 internal fun levelTitle(levelId: String): Pair<String, String> = when (levelId) {
     "lvl_a0" -> "Nhập môn · A0" to "កម្រិតដំបូង"
     "lvl_a1" -> "Sơ cấp · A1" to "កម្រិត A1"
+    "lvl_a2" -> "Sơ cấp · A2" to "កម្រិត A2"
     else -> levelId.removePrefix("lvl_").uppercase() to ""
 }

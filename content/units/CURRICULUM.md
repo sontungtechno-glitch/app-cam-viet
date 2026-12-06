@@ -63,7 +63,12 @@ Tiếng Việt: AI đã duyệt (PO giao, 2026-12-06). Khmer: bản nháp, chờ
 | a2_08 So sánh và nêu ý kiến | 022 So sánh · 023 Nêu ý kiến · 024 Cuộc sống ở Việt Nam · 032 Ôn tập | hơn, nhất, giống / khác; Tôi nghĩ là…, theo tôi, đồng ý, tại sao – vì; trước đây / bây giờ, quen, vẫn; phát âm ơ / ô / o | cao nhất lớp, môn lịch sử / ca sáng đông hơn, ý kiến của anh |
 
 An toàn nội dung: ngân hàng nhắc không bao giờ nói mật khẩu cho ai (có câu hỏi riêng); "việc làm thêm" chỉ ở quán ăn, quán cà phê; không có hẹn hò, rượu bia. Địa danh (Hạ Long, Huế, Hồ Gươm, Văn Miếu) giữ chữ Việt trong câu Khmer.
-Chưa làm cho A2: hình từ vựng, câu giao tiếp (phrasebook), góc văn hóa. App chưa có nhãn A2 cho câu giao tiếp, văn hóa và huy hiệu "Về đích A2" (chỉ cần khi có các phần đó).
+Phần đi kèm A2 (2026-12-06):
+- Câu giao tiếp: `content/phrasebook/phrasebook_a2.json` (8 tình huống, mỗi unit một tình huống, 68 câu). 52 câu dùng lại audio của bài; 16 câu mới hay dùng ngoài đời (rút tiền, trả phòng, xin nghỉ, không đồng ý lịch sự…) có audio riêng `aud_vi_1064xx`, tiếng Việt AI duyệt (`tools/audio-factory/approvals/vi_phrasebook_a2.csv`).
+- Góc văn hóa: `content/culture/culture_a2.json` (8 cảnh: "Ăn cơm chưa?", kỳ nghỉ hè, Văn Miếu, giờ nghỉ trưa, trả tiền bằng mã QR, họ tên người Việt, vịnh Hạ Long, ba miền). Hình đang vẽ bằng Google Flow.
+- Luyện nghe: tự lấy từ, câu ví dụ và hội thoại của các bài A2 đã học (không cần dữ liệu riêng); vẫn chỉ phát khi người học bấm Play.
+- Tranh cảnh hội thoại: mô tả 24 cảnh ở `units/images_a2_dialogue_briefs.csv` (`img_000801`–`img_000824`), gắn vào hội thoại khi trường `image` của hội thoại (PR 21) đã vào main.
+- App: nhãn "Sơ cấp · A2" cho câu giao tiếp và văn hóa, huy hiệu "Về đích A2".
 
 ## Quy tắc nội dung (nhắc lại)
 - Lành mạnh, phù hợp 13+: không bạo lực, hẹn hò, rượu bia, cờ bạc, nội dung người lớn.
@@ -77,5 +82,6 @@ Chưa làm cho A2: hình từ vựng, câu giao tiếp (phrasebook), góc văn h
 - `aud_vi_200001`+ : clip đánh vần của mục Phát âm (`content/pronunciation/`). Mục này có ID riêng: `prg_nn` (nhóm), `prn_nnnnnn` (từ).
 - `aud_vi_200176`+ : clip đánh vần của từ vựng (`content/spelling/spelling.json`, tạo bằng `python -m audio_factory.spelling`). Chuỗi đọc giống nhau dùng chung một clip, kể cả clip 2000xx và clip từ vựng.
 - `img_000001`–`img_000100`: ảnh A0; `img_000101`+ : ảnh A1 (theo `image_registry.csv` / `images_a1_briefs.csv`).
-- `phr_000001`–`phr_000100`: câu giao tiếp A0; `phr_000101`+ : A1.
+- `phr_000001`–`phr_000100`: câu giao tiếp A0; `phr_000101`–`phr_000200`: A1; `phr_000201`–`phr_000300`: A2. Câu giao tiếp mới (không có trong bài) của A0 dùng audio `aud_vi_1005xx`, của A2 dùng `aud_vi_1064xx`.
+- `img_000801`–`img_000824`: tranh cảnh hội thoại A2 (`images_a2_dialogue_briefs.csv`, mỗi bài một cảnh). Tranh Góc văn hóa đặt tên theo `image_key` (`content/images/culture/<key>.webp`).
 - ID con: `kp_<cấp>_<bài>_<nn>`, `dlg_…`, `q_…` (vd `q_a0_001_02`).
