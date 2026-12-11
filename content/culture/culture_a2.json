@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "level": "lvl_a2",
+ "review": {
+  "vi": "approved",
+  "km": "draft_needs_native_review"
+ },
+ "note": "Góc văn hóa A2, mỗi unit một cảnh. image_key: tên ảnh dự kiến (cv_culture_<key>), vẽ theo phong cách minh họa văn hóa đã duyệt.",
+ "notes": [
+  {
+   "unit": "unit_a2_01",
+   "image_key": "eaten_yet",
+   "title_vi": "\"Ăn cơm chưa?\"",
+   "title_km": "\"Ăn cơm chưa?\" (ញ៉ាំបាយហើយឬនៅ?)",
+   "text_vi": "Người Việt hay hỏi \"Ăn cơm chưa?\" khi gặp nhau, nhất là vào buổi trưa và buổi tối. Đây là một cách chào và hỏi thăm, không phải lời mời ăn. Chỉ cần trả lời \"Rồi, cảm ơn!\" hoặc \"Chưa, mình sắp ăn.\"",
+   "text_km": "ជនជាតិវៀតណាមតែងសួរថា \"Ăn cơm chưa?\" (ញ៉ាំបាយហើយឬនៅ?) ពេលជួបគ្នា ជាពិសេសនៅពេលថ្ងៃត្រង់ និងពេលល្ងាច។ នេះជាការស្វាគមន៍ និងសួរសុខទុក្ខ មិនមែនជាការអញ្ជើញឱ្យញ៉ាំបាយទេ។ គ្រាន់តែឆ្លើយថា \"Rồi, cảm ơn!\" (ហើយ អរគុណ!) ឬ \"Chưa, mình sắp ăn.\" (នៅទេ ខ្ញុំជិតញ៉ាំហើយ)។ ខ្មែរយើងក៏មានទម្លាប់ស្រដៀងគ្នានេះដែរ។",
+   "image_brief_vi": "Hai người hàng xóm gặp nhau trước cửa nhà ống lúc trưa, một người cầm cặp lồng cơm, cả hai cười chào nhau"
+  },
+  {
+   "unit": "unit_a2_02",
+   "image_key": "summer_holiday",
+   "title_vi": "Kỳ nghỉ hè",
+   "title_km": "វិស្សមកាលរដូវក្ដៅ",
+   "text_vi": "Học sinh Việt Nam được nghỉ hè khoảng hai, ba tháng, từ tháng Sáu đến tháng Tám. Nhiều gia đình lên kế hoạch đi biển hoặc về quê thăm ông bà. Năm học mới bắt đầu vào ngày 5 tháng 9 với lễ khai giảng.",
+   "text_km": "សិស្សវៀតណាមបានឈប់សម្រាករដូវក្ដៅប្រហែលពីរ ទៅបីខែ ពីខែមិថុនា ដល់ខែសីហា។ គ្រួសារជាច្រើនរៀបគម្រោងទៅលេងសមុទ្រ ឬទៅស្រុកកំណើតលេងជីដូនជីតា។ ឆ្នាំសិក្សាថ្មីចាប់ផ្ដើមនៅថ្ងៃទី៥ ខែកញ្ញា ដោយមានពិធីបើកបវេសនកាល (lễ khai giảng)។",
+   "image_brief_vi": "Một gia đình trên bãi biển miền Bắc mùa hè: bố mẹ dựng ô, hai anh em chơi với sóng, xa xa có thuyền đánh cá"
+  },
+  {
+   "unit": "unit_a2_03",
+   "image_key": "temple_of_literature",
+   "title_vi": "Văn Miếu – Quốc Tử Giám",
+   "title_km": "វិហារវ៉ាន់មៀវ (Văn Miếu – Quốc Tử Giám)",
+   "text_vi": "Văn Miếu ở Hà Nội được xây năm 1070. Quốc Tử Giám bên trong được coi là trường đại học đầu tiên của Việt Nam. Trước kỳ thi, nhiều học sinh, sinh viên đến đây thăm quan và cầu mong thi tốt.",
+   "text_km": "វិហារ Văn Miếu នៅហាណូយ ត្រូវបានសាងសង់នៅឆ្នាំ១០៧០។ Quốc Tử Giám ដែលនៅខាងក្នុង ត្រូវបានចាត់ទុកថាជាសាកលវិទ្យាល័យដំបូងបង្អស់របស់វៀតណាម។ មុនពេលប្រឡង សិស្ស និងនិស្សិតជាច្រើនមកទស្សនាទីនេះ ហើយបួងសួងសុំឱ្យប្រឡងបានល្អ។",
+   "image_brief_vi": "Cổng Văn Miếu – Quốc Tử Giám với mái ngói cổ, hàng cây xanh, vài học sinh mặc đồng phục chụp ảnh trước cổng, không có chữ trên biển"
+  },
+  {
+   "unit": "unit_a2_04",
+   "image_key": "lunch_nap",
+   "title_vi": "Giờ nghỉ trưa",
+   "title_km": "ម៉ោងសម្រាកថ្ងៃត្រង់",
+   "text_vi": "Ở nhiều công ty và nhà máy Việt Nam, giờ nghỉ trưa dài khoảng một tiếng. Mọi người ăn cơm cùng đồng nghiệp rồi ngủ trưa một chút ngay tại chỗ làm, để buổi chiều làm việc tốt hơn.",
+   "text_km": "នៅក្រុមហ៊ុន និងរោងចក្រជាច្រើននៅវៀតណាម ម៉ោងសម្រាកថ្ងៃត្រង់មានរយៈពេលប្រហែលមួយម៉ោង។ គ្រប់គ្នាញ៉ាំបាយជាមួយមិត្តរួមការងារ រួចគេងថ្ងៃត្រង់បន្តិចនៅកន្លែងធ្វើការតែម្ដង ដើម្បីឱ្យពេលរសៀលធ្វើការបានល្អជាងមុន។",
+   "image_brief_vi": "Phòng nghỉ của một nhà máy giờ trưa: công nhân mặc đồng phục ăn cơm hộp cùng nhau, góc bên có người nằm nghỉ trên ghế gấp"
+  },
+  {
+   "unit": "unit_a2_05",
+   "image_key": "qr_payment",
+   "title_vi": "Trả tiền bằng mã QR",
+   "title_km": "បង់ប្រាក់ដោយស្កេនកូដ QR",
+   "text_vi": "Ở Việt Nam, nhiều người trả tiền bằng cách quét mã QR trên điện thoại, từ cửa hàng lớn đến quán ăn nhỏ bên đường. Tiền chuyển thẳng vào tài khoản ngân hàng của người bán. Trước khi chuyển, hãy kiểm tra tên người nhận và số tiền.",
+   "text_km": "នៅវៀតណាម មនុស្សជាច្រើនបង់ប្រាក់ដោយស្កេនកូដ QR តាមទូរស័ព្ទ ចាប់ពីហាងធំៗ រហូតដល់ហាងបាយតូចៗតាមផ្លូវ។ ប្រាក់ត្រូវបានផ្ទេរចូលគណនីធនាគាររបស់អ្នកលក់ភ្លាមៗ។ មុនពេលផ្ទេរ ត្រូវពិនិត្យឈ្មោះអ្នកទទួល និងចំនួនប្រាក់ឱ្យបានច្បាស់។",
+   "image_brief_vi": "Một bạn trẻ đưa điện thoại quét tấm mã QR (chỉ là ô vuông hoa văn, không có chữ) dán ở quầy bánh mì, người bán mỉm cười"
+  },
+  {
+   "unit": "unit_a2_06",
+   "image_key": "vietnamese_names",
+   "title_vi": "Họ tên người Việt",
+   "title_km": "ឈ្មោះរបស់ជនជាតិវៀតណាម",
+   "text_vi": "Tên người Việt có ba phần: họ, tên đệm, tên, ví dụ Nguyễn Thị Hoa. Họ đứng đầu, tên đứng cuối. Rất nhiều người mang họ Nguyễn, nên người ta gọi nhau bằng tên: \"chị Hoa\", không nói \"chị Nguyễn\". Khi điền giấy tờ, hãy viết đúng thứ tự như trong hộ chiếu.",
+   "text_km": "ឈ្មោះជនជាតិវៀតណាមមានបីផ្នែក៖ នាមត្រកូល ឈ្មោះកណ្ដាល និងនាមខ្លួន ឧទាហរណ៍ Nguyễn Thị Hoa។ នាមត្រកូលនៅខាងមុខ នាមខ្លួននៅខាងចុង។ មនុស្សជាច្រើនណាស់មាននាមត្រកូល Nguyễn ដូច្នេះគេហៅគ្នាតាមនាមខ្លួន៖ \"chị Hoa\" មិនហៅថា \"chị Nguyễn\" ទេ។ ពេលបំពេញឯកសារ ត្រូវសរសេរតាមលំដាប់ឱ្យដូចក្នុងលិខិតឆ្លងដែន។",
+   "image_brief_vi": "Một người đang điền mẫu đơn ở quầy, bên cạnh là tấm thẻ tên lớn chia ba ô màu (họ, tên đệm, tên) không có chữ cụ thể, phong cách trưởng thành"
+  },
+  {
+   "unit": "unit_a2_07",
+   "image_key": "ha_long_bay",
+   "title_vi": "Vịnh Hạ Long",
+   "title_km": "ឈូងសមុទ្រហាឡុង (Vịnh Hạ Long)",
+   "text_vi": "Vịnh Hạ Long ở tỉnh Quảng Ninh có gần hai nghìn hòn đảo đá vôi lớn nhỏ. Năm 1994, UNESCO công nhận đây là Di sản thiên nhiên thế giới. Du khách thường đi thuyền ngắm đảo và thăm hang động.",
+   "text_km": "ឈូងសមុទ្រហាឡុង នៅខេត្ត Quảng Ninh មានកោះថ្មកំបោរធំតូចជិតពីរពាន់។ នៅឆ្នាំ១៩៩៤ អង្គការយូណេស្កូបានទទួលស្គាល់ទីនេះជាបេតិកភណ្ឌធម្មជាតិពិភពលោក។ ភ្ញៀវទេសចរតែងជិះទូកមើលកោះ និងទស្សនារូងភ្នំ។",
+   "image_brief_vi": "Thuyền du lịch buồm nâu đi giữa các đảo đá vôi xanh trên vịnh Hạ Long, mặt nước xanh ngọc, vài du khách đứng trên boong"
+  },
+  {
+   "unit": "unit_a2_08",
+   "image_key": "three_regions",
+   "title_vi": "Bắc, Trung, Nam",
+   "title_km": "ភាគខាងជើង កណ្ដាល និងខាងត្បូង",
+   "text_vi": "Việt Nam có ba miền: Bắc, Trung, Nam. Mỗi miền có giọng nói và món ăn riêng; ví dụ: miền Bắc nói \"bát\", miền Nam nói \"chén\". Ứng dụng này dạy giọng Hà Nội. Nếu nghe giọng khác, đừng lo: người Việt ở mọi miền đều hiểu nhau.",
+   "text_km": "វៀតណាមមានបីតំបន់៖ ភាគខាងជើង ភាគកណ្ដាល និងភាគខាងត្បូង។ តំបន់នីមួយៗមានសំនៀងនិយាយ និងម្ហូបផ្ទាល់ខ្លួន ឧទាហរណ៍៖ ភាគខាងជើងនិយាយថា \"bát\" (ចាន) ភាគខាងត្បូងនិយាយថា \"chén\"។ កម្មវិធីនេះបង្រៀនសំនៀងហាណូយ។ បើឮសំនៀងផ្សេង កុំបារម្ភ៖ ជនជាតិវៀតណាមគ្រប់តំបន់យល់គ្នាទាំងអស់។",
+   "image_brief_vi": "Bản đồ Việt Nam hình chữ S cách điệu chia ba màu nhẹ, mỗi miền có một món ăn tiêu biểu nhỏ (phở, bún bò, cơm tấm) và một người mỉm cười, không có chữ"
+  }
+ ]
+}

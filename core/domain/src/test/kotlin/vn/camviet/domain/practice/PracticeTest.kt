@@ -33,7 +33,7 @@ class PhrasebookFileTest {
     }
 
     @Test fun everyLevelFileIsComplete() {
-        assertTrue("A0 and A1", books.size >= 2)
+        assertTrue("A0, A1 and A2", books.size >= 3)
         val all = books.values.flatMap { it.phrases }
         assertEquals("phrase ids are unique across levels", all.size, all.map { it.id }.toSet().size)
         for ((name, b) in books) {
@@ -52,7 +52,7 @@ class PhrasebookFileTest {
     @Test fun cultureFilesParse() {
         val files = File(root, "content/culture").listFiles { f -> f.extension == "json" }!!.sortedBy { it.name }
         val corners = files.map { CultureCorner.parse(it.readText()) }
-        assertEquals(listOf("lvl_a0", "lvl_a1"), corners.map { it.level })
+        assertEquals(listOf("lvl_a0", "lvl_a1", "lvl_a2"), corners.map { it.level })
         val notes = corners.flatMap { it.notes }
         assertEquals("one scene per unit", notes.size, notes.map { it.unit }.toSet().size)
         assertTrue(notes.all { it.titleVi.isNotBlank() && it.textVi.isNotBlank() && it.imageKey.matches(Regex("[a-z0-9_]+")) })
@@ -171,6 +171,8 @@ class BadgeRulesTest {
         assertTrue(Badge.ALL_LESSONS.reached(a0))
         assertFalse(Badge.LEVEL_A1.reached(a0))
         assertTrue(Badge.LEVEL_A1.reached(a0.copy(levelsDone = setOf("lvl_a0", "lvl_a1"))))
+        assertFalse(Badge.LEVEL_A2.reached(a0.copy(levelsDone = setOf("lvl_a0", "lvl_a1"))))
+        assertTrue(Badge.LEVEL_A2.reached(a0.copy(levelsDone = setOf("lvl_a0", "lvl_a1", "lvl_a2"))))
     }
 
     @Test fun encodeDecode() {
